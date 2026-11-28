@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-28T17:23:21",
+  "updatedAt": "2026-11-28T17:26:36",
   "now": {
-    "artist": "Sam Cooke",
-    "title": "A Change Is Gonna Come",
-    "album": "Aint That Good News • 1964",
+    "artist": "Stevie Wonder",
+    "title": "Signed, Sealed, Delivered I'm Yours",
+    "album": "Signed, Sealed & Delivered • 1970",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:26 pm",
-      "artist": "Stevie Wonder",
-      "title": "Signed, Sealed, Delivered I'm Yours"
-    },
     {
       "time": "5:29 pm",
       "artist": "Sam Cooke",
@@ -26,9 +21,25 @@
       "time": "5:38 pm",
       "artist": "Counting Crows",
       "title": "A Long December"
+    },
+    {
+      "time": "5:43 pm",
+      "artist": "Nina Simone",
+      "title": "My Baby Just Cares for Me"
+    },
+    {
+      "time": "5:47 pm",
+      "artist": "Beyonce",
+      "title": "Diva"
     }
   ],
   "recent": [
+    {
+      "time": "5:26 pm",
+      "artist": "Stevie Wonder",
+      "title": "Signed, Sealed, Delivered I'm Yours",
+      "album": "Signed, Sealed & Delivered • 1970"
+    },
     {
       "time": "5:23 pm",
       "artist": "Sam Cooke",
@@ -172,12 +183,6 @@
       "artist": "Rolling Stones",
       "title": "She's a Rainbow",
       "album": "Their Satanic Majesties Request • 1967"
-    },
-    {
-      "time": "3:40 pm",
-      "artist": "Dido",
-      "title": "Thank You",
-      "album": "No Angel • 2000"
     }
   ]
 }
