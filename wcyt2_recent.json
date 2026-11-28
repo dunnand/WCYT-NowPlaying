@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-28T17:08:58",
+  "updatedAt": "2026-11-28T17:10:48",
   "now": {
-    "artist": "The Smiths",
-    "title": "Please, Please, Please Let Me Get What I Want",
-    "album": "Hatful of Hollow • 1984",
+    "artist": "The Jam",
+    "title": "That's Entertainment",
+    "album": "Sound Affects • 1980",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:10 pm",
-      "artist": "The Jam",
-      "title": "That's Entertainment"
-    },
     {
       "time": "5:14 pm",
       "artist": "Koji Kondo",
@@ -21,9 +16,20 @@
       "time": "5:16 pm",
       "artist": "Rolling Stones",
       "title": "You Can't Always Get What You Want"
+    },
+    {
+      "time": "5:23 pm",
+      "artist": "Sam Cooke",
+      "title": "A Change Is Gonna Come"
     }
   ],
   "recent": [
+    {
+      "time": "5:10 pm",
+      "artist": "The Jam",
+      "title": "That's Entertainment",
+      "album": "Sound Affects • 1980"
+    },
     {
       "time": "5:08 pm",
       "artist": "The Smiths",
@@ -167,12 +173,6 @@
       "artist": "Queen",
       "title": "Somebody To Love",
       "album": "A Day at the Races • 1977"
-    },
-    {
-      "time": "3:26 pm",
-      "artist": "Rolling Stones",
-      "title": "Mother's Little Helper",
-      "album": "Aftermath • 1966"
     }
   ]
 }
