@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-28T17:16:04",
+  "updatedAt": "2026-11-28T17:23:21",
   "now": {
-    "artist": "Rolling Stones",
-    "title": "You Can't Always Get What You Want",
-    "album": "Let It Bleed • 1973",
+    "artist": "Sam Cooke",
+    "title": "A Change Is Gonna Come",
+    "album": "Aint That Good News • 1964",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:23 pm",
-      "artist": "Sam Cooke",
-      "title": "A Change Is Gonna Come"
-    },
     {
       "time": "5:26 pm",
       "artist": "Stevie Wonder",
@@ -26,9 +21,20 @@
       "time": "5:31 pm",
       "artist": "Derek and the Dominos",
       "title": "Layla"
+    },
+    {
+      "time": "5:38 pm",
+      "artist": "Counting Crows",
+      "title": "A Long December"
     }
   ],
   "recent": [
+    {
+      "time": "5:23 pm",
+      "artist": "Sam Cooke",
+      "title": "A Change Is Gonna Come",
+      "album": "Aint That Good News • 1964"
+    },
     {
       "time": "5:16 pm",
       "artist": "Rolling Stones",
@@ -172,12 +178,6 @@
       "artist": "Dido",
       "title": "Thank You",
       "album": "No Angel • 2000"
-    },
-    {
-      "time": "3:38 pm",
-      "artist": "Chuck Berry",
-      "title": "Brown Eyed Handsome Man",
-      "album": "After School Session • 1957"
     }
   ]
 }
