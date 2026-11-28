@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-28T13:57:26",
+  "updatedAt": "2026-11-28T13:57:56",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
-    "category": "AUDIO"
+    "artist": "Bright Eyes",
+    "title": "Lua",
+    "album": "Fevers Mirrors • 2000",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "1:57 pm",
-      "artist": "Bright Eyes",
-      "title": "Lua"
-    },
     {
       "time": "2:02 pm",
       "artist": "Otis Redding",
@@ -26,9 +21,20 @@
       "time": "2:07 pm",
       "artist": "Suede",
       "title": "Trash"
+    },
+    {
+      "time": "2:12 pm",
+      "artist": "The Everly Brothers",
+      "title": "Wake Up Little Susie"
     }
   ],
   "recent": [
+    {
+      "time": "1:57 pm",
+      "artist": "Bright Eyes",
+      "title": "Lua",
+      "album": "Fevers Mirrors • 2000"
+    },
     {
       "time": "1:53 pm",
       "artist": "Gordon Lightfoot",
@@ -172,12 +178,6 @@
       "artist": "Doris Day",
       "title": "A Guy Is A Guy",
       "album": "single • 1952"
-    },
-    {
-      "time": "12:17 pm",
-      "artist": "Smog",
-      "title": "Cold Blooded Old Times",
-      "album": "Knock Knock • 1999"
     }
   ]
 }
