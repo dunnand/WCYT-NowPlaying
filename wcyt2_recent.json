@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-29T17:10:11",
+  "updatedAt": "2026-11-29T17:10:21",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "The Allman Brothers Band",
+    "title": "Melissa",
+    "album": "Eat a Peach • 1972",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:10 pm",
-      "artist": "The Allman Brothers Band",
-      "title": "Melissa"
-    },
     {
       "time": "5:14 pm",
       "artist": "The Beatles",
@@ -31,9 +26,20 @@
       "time": "5:25 pm",
       "artist": "Coasters",
       "title": "Charlie Brown"
+    },
+    {
+      "time": "5:27 pm",
+      "artist": "Elliott Smith",
+      "title": "Somebody That I Used To Know"
     }
   ],
   "recent": [
+    {
+      "time": "5:10 pm",
+      "artist": "The Allman Brothers Band",
+      "title": "Melissa",
+      "album": "Eat a Peach • 1972"
+    },
     {
       "time": "5:07 pm",
       "artist": "The Beatles",
@@ -177,12 +183,6 @@
       "artist": "The Beatles",
       "title": "Golden Slumbers",
       "album": "Abbey Road • 1969"
-    },
-    {
-      "time": "3:37 pm",
-      "artist": "Deftones",
-      "title": "Change (In the House of Flies)",
-      "album": "White Pony • 2000"
     }
   ]
 }
