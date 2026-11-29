@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-28T20:58:21",
+  "updatedAt": "2026-11-28T21:01:29",
   "now": {
-    "artist": "Arctic Monkeys",
-    "title": "Don't Sit Down 'cause I've Moved Your Chair",
-    "album": "Suck It And See • 2011",
-    "category": "TUNES"
+    "artist": "Jamiroquai",
+    "title": "Virtual Insanity",
+    "album": "Travelling Without Moving • 1996",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:01 pm",
-      "artist": "Jamiroquai",
-      "title": "Virtual Insanity"
-    },
     {
       "time": "9:06 pm",
       "artist": "John Prine",
@@ -21,9 +16,25 @@
       "time": "9:10 pm",
       "artist": "Strawberry Switchblade",
       "title": "Trees and Flowers"
+    },
+    {
+      "time": "9:13 pm",
+      "artist": "The Crash Crew",
+      "title": "On the Radio"
+    },
+    {
+      "time": "9:18 pm",
+      "artist": "Kenji Yamamoto",
+      "title": "Famicom Tantei Club PART II: Ushiro ni Tatsu Shoujo (Staff Roll)"
     }
   ],
   "recent": [
+    {
+      "time": "9:01 pm",
+      "artist": "Jamiroquai",
+      "title": "Virtual Insanity",
+      "album": "Travelling Without Moving • 1996"
+    },
     {
       "time": "8:58 pm",
       "artist": "Arctic Monkeys",
@@ -167,12 +178,6 @@
       "artist": "The Cars",
       "title": "Good Times Roll",
       "album": "The Cars • 1979"
-    },
-    {
-      "time": "7:16 pm",
-      "artist": "The Decemberists",
-      "title": "The Crane Wife 1 & 2",
-      "album": "The Crane Wife • 2006"
     }
   ]
 }
