@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-29T17:03:46",
+  "updatedAt": "2026-11-29T17:07:29",
   "now": {
-    "artist": "AC/DC",
-    "title": "Dirty Deeds Done Dirt Cheap",
-    "album": "Dirty Deeds Done Dirt Cheap • 1976",
+    "artist": "The Beatles",
+    "title": "Money (That's What I Want)",
+    "album": "With the Beatles • 1963",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:07 pm",
-      "artist": "The Beatles",
-      "title": "Money (That's What I Want)"
-    },
     {
       "time": "5:10 pm",
       "artist": "The Allman Brothers Band",
@@ -26,9 +21,20 @@
       "time": "5:16 pm",
       "artist": "Boney M.",
       "title": "Daddy Cool"
+    },
+    {
+      "time": "5:20 pm",
+      "artist": "Madonna",
+      "title": "Take A Bow"
     }
   ],
   "recent": [
+    {
+      "time": "5:07 pm",
+      "artist": "The Beatles",
+      "title": "Money (That's What I Want)",
+      "album": "With the Beatles • 1963"
+    },
     {
       "time": "5:03 pm",
       "artist": "AC/DC",
@@ -172,12 +178,6 @@
       "artist": "Deftones",
       "title": "Change (In the House of Flies)",
       "album": "White Pony • 2000"
-    },
-    {
-      "time": "3:35 pm",
-      "artist": "Ritchie Valens",
-      "title": "Donna",
-      "album": "Ritchie Valens • 1959"
     }
   ]
 }
