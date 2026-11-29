@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-29T17:19:47",
+  "updatedAt": "2026-11-29T17:25:02",
   "now": {
-    "artist": "Madonna",
-    "title": "Take A Bow",
-    "album": "Bedtime Stories • 1994",
+    "artist": "Coasters",
+    "title": "Charlie Brown",
+    "album": "single • 1959",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:25 pm",
-      "artist": "Coasters",
-      "title": "Charlie Brown"
-    },
     {
       "time": "5:27 pm",
       "artist": "Elliott Smith",
@@ -26,9 +21,20 @@
       "time": "5:32 pm",
       "artist": "Beach House",
       "title": "Space Song"
+    },
+    {
+      "time": "5:36 pm",
+      "artist": "Del Amitri",
+      "title": "Roll To Me"
     }
   ],
   "recent": [
+    {
+      "time": "5:25 pm",
+      "artist": "Coasters",
+      "title": "Charlie Brown",
+      "album": "single • 1959"
+    },
     {
       "time": "5:19 pm",
       "artist": "Madonna",
@@ -172,12 +178,6 @@
       "artist": "R.E.M.",
       "title": "Orange Crush",
       "album": "Green • 1988"
-    },
-    {
-      "time": "3:53 pm",
-      "artist": "Elliott Smith",
-      "title": "Say Yes",
-      "album": "Either Or • 1997"
     }
   ]
 }
