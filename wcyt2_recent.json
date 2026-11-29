@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-29T15:18:23",
+  "updatedAt": "2026-11-29T15:20:28",
   "now": {
-    "artist": "The Beatles",
-    "title": "Eleanor Rigby",
-    "album": "Revolver • 1966",
+    "artist": "Van Morrison",
+    "title": "Sweet Thing",
+    "album": "",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:20 pm",
-      "artist": "Van Morrison",
-      "title": "Sweet Thing"
-    },
     {
       "time": "3:24 pm",
       "artist": "The Beatles",
@@ -26,9 +21,25 @@
       "time": "3:31 pm",
       "artist": "Babes in Toyland",
       "title": "Sweet '69"
+    },
+    {
+      "time": "3:35 pm",
+      "artist": "Ritchie Valens",
+      "title": "Donna"
+    },
+    {
+      "time": "3:37 pm",
+      "artist": "Deftones",
+      "title": "Change (In the House of Flies)"
     }
   ],
   "recent": [
+    {
+      "time": "3:20 pm",
+      "artist": "Van Morrison",
+      "title": "Sweet Thing",
+      "album": ""
+    },
     {
       "time": "3:18 pm",
       "artist": "The Beatles",
@@ -172,12 +183,6 @@
       "artist": "The Cure",
       "title": "Boys Don't Cry",
       "album": "ALBUM: Boys Don't Cry • 1979"
-    },
-    {
-      "time": "1:49 pm",
-      "artist": "The Beatles",
-      "title": "Baby It's You",
-      "album": "Please Please Me • 1963"
     }
   ]
 }
