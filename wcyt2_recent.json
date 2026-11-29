@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-29T13:44:55",
+  "updatedAt": "2026-11-29T13:49:09",
   "now": {
-    "artist": "Alicia Keys",
-    "title": "No One",
-    "album": "As I Am • 2007",
+    "artist": "The Beatles",
+    "title": "Baby It's You",
+    "album": "Please Please Me • 1963",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:49 pm",
-      "artist": "The Beatles",
-      "title": "Baby It's You"
-    },
     {
       "time": "1:51 pm",
       "artist": "The Cure",
@@ -34,6 +29,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "1:49 pm",
+      "artist": "The Beatles",
+      "title": "Baby It's You",
+      "album": "Please Please Me • 1963"
+    },
     {
       "time": "1:44 pm",
       "artist": "Alicia Keys",
@@ -177,12 +178,6 @@
       "artist": "Ariana Grande",
       "title": "The Way",
       "album": "Yours Truly • 2013"
-    },
-    {
-      "time": "12:14 pm",
-      "artist": "The Beatles",
-      "title": "And Your Bird Can Sing",
-      "album": "Revolver • 1966"
     }
   ]
 }
