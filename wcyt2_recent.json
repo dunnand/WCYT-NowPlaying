@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-29T05:44:48",
+  "updatedAt": "2026-11-29T05:45:08",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Bee Gees",
+    "title": "Stayin' Alive",
+    "album": "Saturday Night Fever • 1978",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:45 am",
-      "artist": "Bee Gees",
-      "title": "Stayin' Alive"
-    },
     {
       "time": "5:49 am",
       "artist": "Doobie Brothers",
@@ -26,9 +21,20 @@
       "time": "5:58 am",
       "artist": "The Band",
       "title": "The Night They Drove Old Dixie Down"
+    },
+    {
+      "time": "6:02 am",
+      "artist": "Queen",
+      "title": "We Will Rock You/ We Are The Champions"
     }
   ],
   "recent": [
+    {
+      "time": "5:45 am",
+      "artist": "Bee Gees",
+      "title": "Stayin' Alive",
+      "album": "Saturday Night Fever • 1978"
+    },
     {
       "time": "5:41 am",
       "artist": "Haim",
@@ -172,12 +178,6 @@
       "artist": "Elvis Presley",
       "title": "Blue Suede Shoes",
       "album": "Elvis Presley • 1956"
-    },
-    {
-      "time": "3:59 am",
-      "artist": "Seal",
-      "title": "Crazy",
-      "album": "Seal • 1991"
     }
   ]
 }
