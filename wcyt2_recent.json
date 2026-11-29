@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-29T07:55:26",
+  "updatedAt": "2026-11-29T07:59:50",
   "now": {
-    "artist": "The Band",
-    "title": "Up on Cripple Creek",
-    "album": "The Band • 1969",
+    "artist": "Bob Marley and the Wailers",
+    "title": "Stir It Up",
+    "album": "Catch A Fire • 1973",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:59 am",
-      "artist": "Bob Marley and the Wailers",
-      "title": "Stir It Up"
-    },
     {
       "time": "8:05 am",
       "artist": "Garbage",
@@ -26,9 +21,20 @@
       "time": "8:12 am",
       "artist": "Aphex Twin",
       "title": "Avril 14th"
+    },
+    {
+      "time": "8:14 am",
+      "artist": "The Beatles",
+      "title": "A Day In The Life"
     }
   ],
   "recent": [
+    {
+      "time": "7:59 am",
+      "artist": "Bob Marley and the Wailers",
+      "title": "Stir It Up",
+      "album": "Catch A Fire • 1973"
+    },
     {
       "time": "7:55 am",
       "artist": "The Band",
@@ -172,12 +178,6 @@
       "artist": "Flo-Rida",
       "title": "Wild Ones feat. Sia",
       "album": "Wild Ones • 2012"
-    },
-    {
-      "time": "6:19 am",
-      "artist": "Andrew W.K.",
-      "title": "Party Hard",
-      "album": "I Get Wet • 2001"
     }
   ]
 }
