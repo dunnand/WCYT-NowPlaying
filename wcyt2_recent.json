@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-29T01:03:03",
+  "updatedAt": "2026-11-29T01:06:25",
   "now": {
-    "artist": "James Taylor",
-    "title": "How Sweet It Is (To Be Loved By You)",
-    "album": "Gorilla • 1975",
+    "artist": "Michael Jackson",
+    "title": "Black or White",
+    "album": "Dangerous • 1991",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:06 am",
-      "artist": "Michael Jackson",
-      "title": "Black or White"
-    },
     {
       "time": "1:10 am",
       "artist": "Johnny Cash",
@@ -21,9 +16,20 @@
       "time": "1:12 am",
       "artist": "Bloc Party",
       "title": "Like Eating Glass"
+    },
+    {
+      "time": "1:17 am",
+      "artist": "Smokey Robinson & The Miracles",
+      "title": "Ooo Baby, Baby"
     }
   ],
   "recent": [
+    {
+      "time": "1:06 am",
+      "artist": "Michael Jackson",
+      "title": "Black or White",
+      "album": "Dangerous • 1991"
+    },
     {
       "time": "1:03 am",
       "artist": "James Taylor",
@@ -167,12 +173,6 @@
       "artist": "Whitney Houston",
       "title": "I Have Nothing",
       "album": "The Bodyguard • 1992"
-    },
-    {
-      "time": "11:21 pm",
-      "artist": "The B-52's",
-      "title": "Rock Lobster",
-      "album": "The B-52's • 1979"
     }
   ]
 }
