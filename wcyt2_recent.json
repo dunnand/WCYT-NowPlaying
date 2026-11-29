@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-29T12:06:14",
+  "updatedAt": "2026-11-29T12:07:45",
   "now": {
-    "artist": "The Magnetic Fields",
-    "title": "Absolutely Cuckoo",
-    "album": "69 Love Songs • 1999",
-    "category": "TUNES"
+    "artist": "Chuck Berry",
+    "title": "Rock & Roll Music",
+    "album": "One Dozen Berrys • 1958",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:07 pm",
-      "artist": "Chuck Berry",
-      "title": "Rock & Roll Music"
-    },
     {
       "time": "12:10 pm",
       "artist": "The Flaming Lips",
@@ -26,9 +21,20 @@
       "time": "12:16 pm",
       "artist": "Ariana Grande",
       "title": "The Way"
+    },
+    {
+      "time": "12:20 pm",
+      "artist": "Billy Joel",
+      "title": "The River Of Dreams"
     }
   ],
   "recent": [
+    {
+      "time": "12:07 pm",
+      "artist": "Chuck Berry",
+      "title": "Rock & Roll Music",
+      "album": "One Dozen Berrys • 1958"
+    },
     {
       "time": "12:06 pm",
       "artist": "The Magnetic Fields",
@@ -154,11 +160,6 @@
       "time": "10:05 am",
       "artist": "Badly Drawn Boy",
       "title": "The Shining"
-    },
-    {
-      "time": "10:03 am",
-      "artist": "Creedence Clearwater Revival",
-      "title": "Who'll Stop The Rain"
     }
   ]
 }
