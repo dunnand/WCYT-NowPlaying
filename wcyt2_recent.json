@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-29T09:49:27",
+  "updatedAt": "2026-11-29T09:49:48",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Creedence Clearwater Revival",
+    "title": "Heard It Through The Grapevine",
+    "album": "Cosmo's Factory • 1970",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:49 am",
-      "artist": "Creedence Clearwater Revival",
-      "title": "Heard It Through The Grapevine"
-    },
     {
       "time": "10:00 am",
       "artist": "The Beatles",
@@ -31,9 +26,20 @@
       "time": "10:10 am",
       "artist": "Ray Charles",
       "title": "Mess Around"
+    },
+    {
+      "time": "10:13 am",
+      "artist": "Beck",
+      "title": "It's All in Your Mind"
     }
   ],
   "recent": [
+    {
+      "time": "9:49 am",
+      "artist": "Creedence Clearwater Revival",
+      "title": "Heard It Through The Grapevine",
+      "album": "Cosmo's Factory • 1970"
+    },
     {
       "time": "9:47 am",
       "artist": "The Beatles",
@@ -177,12 +183,6 @@
       "artist": "The Beatles",
       "title": "A Day In The Life",
       "album": "Sgt. Pepper's Lonely Hearts Club Band • 1967"
-    },
-    {
-      "time": "8:12 am",
-      "artist": "Aphex Twin",
-      "title": "Avril 14th",
-      "album": "Drukqs • 2001"
     }
   ]
 }
