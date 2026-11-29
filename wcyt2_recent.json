@@ -1,19 +1,14 @@
 {
-  "updatedAt": "2026-11-29T17:27:18",
+  "updatedAt": "2026-11-29T17:29:31",
   "now": {
-    "artist": "Elliott Smith",
-    "title": "Somebody That I Used To Know",
-    "album": "Figure 8 • 2000",
-    "category": "TUNES"
+    "artist": "The Beatles",
+    "title": "Run For Your Life",
+    "album": "Rubber Soul • 1965",
+    "category": "AUDIO"
   },
   "comingUp": [
     {
-      "time": "5:29 pm",
-      "artist": "The Beatles",
-      "title": "Run For Your Life"
-    },
-    {
-      "time": "5:32 pm",
+      "time": "5:31 pm",
       "artist": "Beach House",
       "title": "Space Song"
     },
@@ -21,9 +16,25 @@
       "time": "5:36 pm",
       "artist": "Del Amitri",
       "title": "Roll To Me"
+    },
+    {
+      "time": "5:39 pm",
+      "artist": "The Magnetic Fields",
+      "title": "Promises of Eternity"
+    },
+    {
+      "time": "5:42 pm",
+      "artist": "The Reverbs",
+      "title": "Trusted Woods"
     }
   ],
   "recent": [
+    {
+      "time": "5:29 pm",
+      "artist": "The Beatles",
+      "title": "Run For Your Life",
+      "album": "Rubber Soul • 1965"
+    },
     {
       "time": "5:27 pm",
       "artist": "Elliott Smith",
@@ -167,12 +178,6 @@
       "artist": "Haim",
       "title": "Don't Wanna",
       "album": "Women in Music, Pt. III • 2020"
-    },
-    {
-      "time": "3:59 pm",
-      "artist": "Tom Tom Club",
-      "title": "On the Line Again",
-      "album": "Close to the Bone • 1983"
     }
   ]
 }
