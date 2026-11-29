@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-29T15:24:53",
+  "updatedAt": "2026-11-29T15:27:14",
   "now": {
-    "artist": "The Beatles",
-    "title": "Everybody's Trying To Be My Baby",
-    "album": "Beatles for Sale • 1964",
+    "artist": "Jefferson Starship",
+    "title": "Jane",
+    "album": "",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:27 pm",
-      "artist": "Jefferson Starship",
-      "title": "Jane"
-    },
     {
       "time": "3:31 pm",
       "artist": "Babes in Toyland",
@@ -26,9 +21,20 @@
       "time": "3:37 pm",
       "artist": "Deftones",
       "title": "Change (In the House of Flies)"
+    },
+    {
+      "time": "3:42 pm",
+      "artist": "The Beatles",
+      "title": "Golden Slumbers"
     }
   ],
   "recent": [
+    {
+      "time": "3:27 pm",
+      "artist": "Jefferson Starship",
+      "title": "Jane",
+      "album": ""
+    },
     {
       "time": "3:24 pm",
       "artist": "The Beatles",
@@ -172,12 +178,6 @@
       "artist": "Champs",
       "title": "Tequila",
       "album": "single • 1958"
-    },
-    {
-      "time": "1:54 pm",
-      "artist": "Del the Funky Homosapien",
-      "title": "Mistadobalina",
-      "album": "I Wish My Brother George Was Here • 1991"
     }
   ]
 }
