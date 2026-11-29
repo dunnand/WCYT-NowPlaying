@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-29T12:07:45",
+  "updatedAt": "2026-11-29T12:10:15",
   "now": {
-    "artist": "Chuck Berry",
-    "title": "Rock & Roll Music",
-    "album": "One Dozen Berrys • 1958",
-    "category": "AUDIO"
+    "artist": "The Flaming Lips",
+    "title": "Ego Tripping at the Gates of Hell",
+    "album": "Yoshimi Battles The Pink Robots • 2002",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "12:10 pm",
-      "artist": "The Flaming Lips",
-      "title": "Ego Tripping at the Gates of Hell"
-    },
     {
       "time": "12:14 pm",
       "artist": "The Beatles",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "12:10 pm",
+      "artist": "The Flaming Lips",
+      "title": "Ego Tripping at the Gates of Hell",
+      "album": "Yoshimi Battles The Pink Robots • 2002"
+    },
     {
       "time": "12:07 pm",
       "artist": "Chuck Berry",
@@ -155,11 +156,6 @@
       "time": "10:10 am",
       "artist": "Ray Charles",
       "title": "Mess Around"
-    },
-    {
-      "time": "10:05 am",
-      "artist": "Badly Drawn Boy",
-      "title": "The Shining"
     }
   ]
 }
