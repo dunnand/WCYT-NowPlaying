@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-29T04:03:29",
+  "updatedAt": "2026-11-29T04:03:42",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Elvis Presley",
+    "title": "Blue Suede Shoes",
+    "album": "Elvis Presley • 1956",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:03 am",
-      "artist": "Elvis Presley",
-      "title": "Blue Suede Shoes"
-    },
     {
       "time": "4:05 am",
       "artist": "The Decemberists",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "4:03 am",
+      "artist": "Elvis Presley",
+      "title": "Blue Suede Shoes",
+      "album": "Elvis Presley • 1956"
+    },
     {
       "time": "3:59 am",
       "artist": "Seal",
@@ -163,11 +164,6 @@
       "time": "1:51 am",
       "artist": "Death Cab for Cutie",
       "title": "405"
-    },
-    {
-      "time": "1:47 am",
-      "artist": "Fleetwood Mac",
-      "title": "Rhiannon"
     }
   ]
 }
