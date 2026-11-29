@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-29T06:48:22",
+  "updatedAt": "2026-11-29T06:51:04",
   "now": {
-    "artist": "The Who",
-    "title": "Squeeze Box",
-    "album": "The Who By Numbers • 1975",
+    "artist": "The Band",
+    "title": "The Weight",
+    "album": "Music from Big Pink • 1968",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "6:51 am",
-      "artist": "The Band",
-      "title": "The Weight"
-    },
     {
       "time": "6:55 am",
       "artist": "Chicago",
@@ -26,9 +21,20 @@
       "time": "7:01 am",
       "artist": "Elvis Presley",
       "title": "Burning Love"
+    },
+    {
+      "time": "7:04 am",
+      "artist": "Jeff Buckley",
+      "title": "Lover, You Should've Come Over"
     }
   ],
   "recent": [
+    {
+      "time": "6:51 am",
+      "artist": "The Band",
+      "title": "The Weight",
+      "album": "Music from Big Pink • 1968"
+    },
     {
       "time": "6:48 am",
       "artist": "The Who",
@@ -172,12 +178,6 @@
       "artist": "Bo Diddley",
       "title": "I'm A Man",
       "album": "Bo Diddley • 1958"
-    },
-    {
-      "time": "5:02 am",
-      "artist": "Sugar Ray",
-      "title": "Fly",
-      "album": "Floored • 1997"
     }
   ]
 }
