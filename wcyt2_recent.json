@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-29T13:44:41",
+  "updatedAt": "2026-11-29T13:44:55",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Alicia Keys",
+    "title": "No One",
+    "album": "As I Am • 2007",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:45 pm",
-      "artist": "Alicia Keys",
-      "title": "No One"
-    },
     {
       "time": "1:49 pm",
       "artist": "The Beatles",
@@ -31,9 +26,20 @@
       "time": "1:58 pm",
       "artist": "Champs",
       "title": "Tequila"
+    },
+    {
+      "time": "2:00 pm",
+      "artist": "Beck",
+      "title": "Guess I'm Doing Fine"
     }
   ],
   "recent": [
+    {
+      "time": "1:44 pm",
+      "artist": "Alicia Keys",
+      "title": "No One",
+      "album": "As I Am • 2007"
+    },
     {
       "time": "1:40 pm",
       "artist": "The Temptations",
@@ -177,12 +183,6 @@
       "artist": "The Beatles",
       "title": "And Your Bird Can Sing",
       "album": "Revolver • 1966"
-    },
-    {
-      "time": "12:10 pm",
-      "artist": "The Flaming Lips",
-      "title": "Ego Tripping at the Gates of Hell",
-      "album": "Yoshimi Battles The Pink Robots • 2002"
     }
   ]
 }
