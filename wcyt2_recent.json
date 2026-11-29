@@ -1,24 +1,19 @@
 {
-  "updatedAt": "2026-11-29T17:29:31",
+  "updatedAt": "2026-11-29T17:31:33",
   "now": {
-    "artist": "The Beatles",
-    "title": "Run For Your Life",
-    "album": "Rubber Soul • 1965",
-    "category": "AUDIO"
+    "artist": "Beach House",
+    "title": "Space Song",
+    "album": "Depression Cherry • 2015",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "5:31 pm",
-      "artist": "Beach House",
-      "title": "Space Song"
-    },
     {
       "time": "5:36 pm",
       "artist": "Del Amitri",
       "title": "Roll To Me"
     },
     {
-      "time": "5:39 pm",
+      "time": "5:38 pm",
       "artist": "The Magnetic Fields",
       "title": "Promises of Eternity"
     },
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "5:31 pm",
+      "artist": "Beach House",
+      "title": "Space Song",
+      "album": "Depression Cherry • 2015"
+    },
     {
       "time": "5:29 pm",
       "artist": "The Beatles",
@@ -172,12 +173,6 @@
       "artist": "Franz Ferdinand",
       "title": "Do You Want To",
       "album": "You Could Have It So Much Better • 2005"
-    },
-    {
-      "time": "4:03 pm",
-      "artist": "Haim",
-      "title": "Don't Wanna",
-      "album": "Women in Music, Pt. III • 2020"
     }
   ]
 }
