@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-29T04:40:01",
+  "updatedAt": "2026-11-29T04:40:11",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Don Cherry",
+    "title": "Brown Rice",
+    "album": "Don Cherry • 1975",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:40 am",
-      "artist": "Don Cherry",
-      "title": "Brown Rice"
-    },
     {
       "time": "4:45 am",
       "artist": "Elton John",
@@ -26,9 +21,20 @@
       "time": "4:53 am",
       "artist": "The Band",
       "title": "I Shall Be Released"
+    },
+    {
+      "time": "4:56 am",
+      "artist": "Eagles",
+      "title": "Lyin' Eyes"
     }
   ],
   "recent": [
+    {
+      "time": "4:40 am",
+      "artist": "Don Cherry",
+      "title": "Brown Rice",
+      "album": "Don Cherry • 1975"
+    },
     {
       "time": "4:36 am",
       "artist": "Haim",
@@ -172,11 +178,6 @@
       "artist": "Platters",
       "title": "Twilight Time",
       "album": "single • 1958"
-    },
-    {
-      "time": "2:18 am",
-      "artist": "Primal Scream",
-      "title": "Come Together"
     }
   ]
 }
