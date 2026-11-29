@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-29T15:52:38",
+  "updatedAt": "2026-11-29T15:53:03",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
-    "category": "AUDIO"
+    "artist": "Elliott Smith",
+    "title": "Say Yes",
+    "album": "Either Or • 1997",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "3:53 pm",
-      "artist": "Elliott Smith",
-      "title": "Say Yes"
-    },
     {
       "time": "3:55 pm",
       "artist": "R.E.M.",
@@ -26,9 +21,20 @@
       "time": "4:03 pm",
       "artist": "Haim",
       "title": "Don't Wanna"
+    },
+    {
+      "time": "4:07 pm",
+      "artist": "Franz Ferdinand",
+      "title": "Do You Want To"
     }
   ],
   "recent": [
+    {
+      "time": "3:53 pm",
+      "artist": "Elliott Smith",
+      "title": "Say Yes",
+      "album": "Either Or • 1997"
+    },
     {
       "time": "3:47 pm",
       "artist": "Chapterhouse",
@@ -172,12 +178,6 @@
       "artist": "Arcade Fire",
       "title": "Windowsill",
       "album": "Neon Bible • 2007"
-    },
-    {
-      "time": "2:20 pm",
-      "artist": "The Jam",
-      "title": "All Around The World",
-      "album": "single • 1977"
     }
   ]
 }
