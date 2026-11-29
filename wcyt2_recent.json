@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-29T15:00:48",
+  "updatedAt": "2026-11-29T15:04:24",
   "now": {
-    "artist": "Roy Orbison",
-    "title": "You Got It",
-    "album": "Mystery Girl • 1989",
+    "artist": "Thomas Dolby",
+    "title": "She Blinded Me With Science",
+    "album": "The Golden Age Of Wireless • 1982",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:04 pm",
-      "artist": "Thomas Dolby",
-      "title": "She Blinded Me With Science"
-    },
     {
       "time": "3:08 pm",
       "artist": "Magdalena Bay",
@@ -21,9 +16,20 @@
       "time": "3:11 pm",
       "artist": "Love",
       "title": "You Set the Scene"
+    },
+    {
+      "time": "3:18 pm",
+      "artist": "The Beatles",
+      "title": "Eleanor Rigby"
     }
   ],
   "recent": [
+    {
+      "time": "3:04 pm",
+      "artist": "Thomas Dolby",
+      "title": "She Blinded Me With Science",
+      "album": "The Golden Age Of Wireless • 1982"
+    },
     {
       "time": "3:00 pm",
       "artist": "Roy Orbison",
@@ -167,12 +173,6 @@
       "artist": "The Temptations",
       "title": "Just My Imagination (Running Away With Me)",
       "album": "Sky's the Limit • 1971"
-    },
-    {
-      "time": "1:31 pm",
-      "artist": "Magdalena Bay",
-      "title": "Death & Romance",
-      "album": "Imaginal Disk • 2024"
     }
   ]
 }
