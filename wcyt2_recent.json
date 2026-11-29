@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-29T16:48:50",
+  "updatedAt": "2026-11-29T16:51:53",
   "now": {
-    "artist": "Yo La Tengo",
-    "title": "Sugarcube",
-    "album": "I Can Hear the Heart Beating as One • 1997",
-    "category": "TUNES"
+    "artist": "David Bowie",
+    "title": "Modern Love",
+    "album": "Lets Dance • 1983",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:51 pm",
-      "artist": "David Bowie",
-      "title": "Modern Love"
-    },
     {
       "time": "4:56 pm",
       "artist": "Yello",
@@ -21,9 +16,20 @@
       "time": "4:59 pm",
       "artist": "HAIM",
       "title": "The Steps"
+    },
+    {
+      "time": "5:04 pm",
+      "artist": "AC/DC",
+      "title": "Dirty Deeds Done Dirt Cheap"
     }
   ],
   "recent": [
+    {
+      "time": "4:51 pm",
+      "artist": "David Bowie",
+      "title": "Modern Love",
+      "album": "Lets Dance • 1983"
+    },
     {
       "time": "4:48 pm",
       "artist": "Yo La Tengo",
@@ -167,12 +173,6 @@
       "artist": "The Beatles",
       "title": "Everybody's Trying To Be My Baby",
       "album": "Beatles for Sale • 1964"
-    },
-    {
-      "time": "3:20 pm",
-      "artist": "Van Morrison",
-      "title": "Sweet Thing",
-      "album": ""
     }
   ]
 }
