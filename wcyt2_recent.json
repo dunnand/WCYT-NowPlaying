@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-29T14:26:42",
+  "updatedAt": "2026-11-29T14:30:02",
   "now": {
-    "artist": "Beach Weather",
-    "title": "Chit Chat",
-    "album": "Chit Chat • 2016",
+    "artist": "Frank Sinatra",
+    "title": "My Way",
+    "album": "",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:30 pm",
-      "artist": "Frank Sinatra",
-      "title": "My Way"
-    },
     {
       "time": "2:34 pm",
       "artist": "Modest Mouse",
@@ -26,9 +21,20 @@
       "time": "2:42 pm",
       "artist": "Clap Your Hands Say Yeah",
       "title": "The Skin of My Yellow Country Teeth"
+    },
+    {
+      "time": "2:47 pm",
+      "artist": "Amy Winehouse",
+      "title": "Rehab"
     }
   ],
   "recent": [
+    {
+      "time": "2:30 pm",
+      "artist": "Frank Sinatra",
+      "title": "My Way",
+      "album": ""
+    },
     {
       "time": "2:26 pm",
       "artist": "Beach Weather",
@@ -172,12 +178,6 @@
       "artist": "Little Richard",
       "title": "Lucille",
       "album": "Little Richard • 1958"
-    },
-    {
-      "time": "12:59 pm",
-      "artist": "3rd Bass",
-      "title": "Pop Goes The Weasel",
-      "album": "Derelicts of Dialect • 1991"
     }
   ]
 }
