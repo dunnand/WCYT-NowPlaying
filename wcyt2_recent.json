@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-29T18:19:21",
+  "updatedAt": "2026-11-29T18:22:05",
   "now": {
-    "artist": "The Beatles",
-    "title": "Tomorrow Never Knows",
-    "album": "Revolver • 1966",
+    "artist": "Beyonce",
+    "title": "Blue",
+    "album": "Beyonce • 2013",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "6:22 pm",
-      "artist": "Beyonce",
-      "title": "Blue"
-    },
     {
       "time": "6:26 pm",
       "artist": "Beck",
@@ -21,9 +16,20 @@
       "time": "6:28 pm",
       "artist": "Bjork",
       "title": "Human Behaviour"
+    },
+    {
+      "time": "6:32 pm",
+      "artist": "Torment",
+      "title": "Time To Think"
     }
   ],
   "recent": [
+    {
+      "time": "6:22 pm",
+      "artist": "Beyonce",
+      "title": "Blue",
+      "album": "Beyonce • 2013"
+    },
     {
       "time": "6:19 pm",
       "artist": "The Beatles",
@@ -167,12 +173,6 @@
       "artist": "AC/DC",
       "title": "Dirty Deeds Done Dirt Cheap",
       "album": "Dirty Deeds Done Dirt Cheap • 1976"
-    },
-    {
-      "time": "4:59 pm",
-      "artist": "HAIM",
-      "title": "The Steps",
-      "album": "Women in Music, Pt. III • 2020"
     }
   ]
 }
