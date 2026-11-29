@@ -1,19 +1,14 @@
 {
-  "updatedAt": "2026-11-29T07:52:10",
+  "updatedAt": "2026-11-29T07:55:26",
   "now": {
-    "artist": "Olivia Newton-John",
-    "title": "A Little More Love",
-    "album": "Totally Hot • 1978",
+    "artist": "The Band",
+    "title": "Up on Cripple Creek",
+    "album": "The Band • 1969",
     "category": "AUDIO"
   },
   "comingUp": [
     {
-      "time": "7:55 am",
-      "artist": "The Band",
-      "title": "Up on Cripple Creek"
-    },
-    {
-      "time": "8:00 am",
+      "time": "7:59 am",
       "artist": "Bob Marley and the Wailers",
       "title": "Stir It Up"
     },
@@ -34,6 +29,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "7:55 am",
+      "artist": "The Band",
+      "title": "Up on Cripple Creek",
+      "album": "The Band • 1969"
+    },
     {
       "time": "7:52 am",
       "artist": "Olivia Newton-John",
@@ -177,12 +178,6 @@
       "artist": "Andrew W.K.",
       "title": "Party Hard",
       "album": "I Get Wet • 2001"
-    },
-    {
-      "time": "6:15 am",
-      "artist": "Beirut",
-      "title": "Postcards From Italy",
-      "album": "Gulag Orkestar • 2005"
     }
   ]
 }
