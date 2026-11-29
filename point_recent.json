@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-29T00:50:03",
+  "updatedAt": "2026-11-29T00:50:23",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Radiohead",
+    "title": "Lucky",
+    "album": "OK Computer • 1997",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:50 am",
-      "artist": "Radiohead",
-      "title": "Lucky"
-    },
     {
       "time": "12:54 am",
       "artist": "Radiohead",
@@ -26,9 +21,20 @@
       "time": "1:02 am",
       "artist": "Dazy",
       "title": "Unreasonable Person"
+    },
+    {
+      "time": "1:04 am",
+      "artist": "Big Thief",
+      "title": "No Reason"
     }
   ],
   "recent": [
+    {
+      "time": "12:50 am",
+      "artist": "Radiohead",
+      "title": "Lucky",
+      "album": "OK Computer • 1997"
+    },
     {
       "time": "12:46 am",
       "artist": "Gilla Band",
@@ -172,12 +178,6 @@
       "artist": "Whitmer Thomas",
       "title": "Green Room Blues",
       "album": "Green Room Blues • 2026"
-    },
-    {
-      "time": "11:18 pm",
-      "artist": "Men I Trust",
-      "title": "I Come With Mud",
-      "album": "Equus Asinus • 2025"
     }
   ]
 }
