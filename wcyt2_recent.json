@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-29T03:33:25",
+  "updatedAt": "2026-11-29T03:33:45",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Kate Bush",
+    "title": "This Woman's Work",
+    "album": "The Sensual World • 1989",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:33 am",
-      "artist": "Kate Bush",
-      "title": "This Woman's Work"
-    },
     {
       "time": "3:37 am",
       "artist": "Haim",
@@ -26,9 +21,20 @@
       "time": "3:44 am",
       "artist": "Bellamy Brothers",
       "title": "Let Your Love Flow"
+    },
+    {
+      "time": "3:47 am",
+      "artist": "Camera Obscura",
+      "title": "Keep It Clean"
     }
   ],
   "recent": [
+    {
+      "time": "3:33 am",
+      "artist": "Kate Bush",
+      "title": "This Woman's Work",
+      "album": "The Sensual World • 1989"
+    },
     {
       "time": "3:30 am",
       "artist": "Terence Trent D'Arby",
@@ -155,11 +161,6 @@
       "time": "1:20 am",
       "artist": "Arctic Monkeys",
       "title": "R U Mine?"
-    },
-    {
-      "time": "1:17 am",
-      "artist": "Smokey Robinson & The Miracles",
-      "title": "Ooo Baby, Baby"
     }
   ]
 }
