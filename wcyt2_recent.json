@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-29T07:48:55",
+  "updatedAt": "2026-11-29T07:52:10",
   "now": {
-    "artist": "The Band",
-    "title": "To Kingdom Come",
-    "album": "Music from Big Pink • 1968",
+    "artist": "Olivia Newton-John",
+    "title": "A Little More Love",
+    "album": "Totally Hot • 1978",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:52 am",
-      "artist": "Olivia Newton",
-      "title": "John - A Little More Love"
-    },
     {
       "time": "7:55 am",
       "artist": "The Band",
@@ -31,9 +26,20 @@
       "time": "8:09 am",
       "artist": "Gene Vincent & His Blue Caps",
       "title": "Be-Bop-A-Lula"
+    },
+    {
+      "time": "8:12 am",
+      "artist": "Aphex Twin",
+      "title": "Avril 14th"
     }
   ],
   "recent": [
+    {
+      "time": "7:52 am",
+      "artist": "Olivia Newton-John",
+      "title": "A Little More Love",
+      "album": "Totally Hot • 1978"
+    },
     {
       "time": "7:48 am",
       "artist": "The Band",
@@ -177,12 +183,6 @@
       "artist": "Beirut",
       "title": "Postcards From Italy",
       "album": "Gulag Orkestar • 2005"
-    },
-    {
-      "time": "6:11 am",
-      "artist": "Bruno Mars",
-      "title": "It Will Rain",
-      "album": "The Twilight Saga: Breaking Dawn, Pt. 1 • 2011"
     }
   ]
 }
