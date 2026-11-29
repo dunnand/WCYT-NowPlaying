@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-29T12:16:46",
+  "updatedAt": "2026-11-29T12:20:25",
   "now": {
-    "artist": "Ariana Grande",
-    "title": "The Way",
-    "album": "Yours Truly • 2013",
+    "artist": "Billy Joel",
+    "title": "The River Of Dreams",
+    "album": "River of Dreams • 1993",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:20 pm",
-      "artist": "Billy Joel",
-      "title": "The River Of Dreams"
-    },
     {
       "time": "12:24 pm",
       "artist": "R.E.M.",
@@ -21,9 +16,20 @@
       "time": "12:29 pm",
       "artist": "Prince and The Revolution",
       "title": "Paisley Park"
+    },
+    {
+      "time": "12:34 pm",
+      "artist": "Prince",
+      "title": "Alphabet St."
     }
   ],
   "recent": [
+    {
+      "time": "12:20 pm",
+      "artist": "Billy Joel",
+      "title": "The River Of Dreams",
+      "album": "River of Dreams • 1993"
+    },
     {
       "time": "12:16 pm",
       "artist": "Ariana Grande",
@@ -153,11 +159,6 @@
       "time": "10:18 am",
       "artist": "Coldplay",
       "title": "Princess of China"
-    },
-    {
-      "time": "10:16 am",
-      "artist": "The Beatles",
-      "title": "All I've Got To Do"
     }
   ]
 }
