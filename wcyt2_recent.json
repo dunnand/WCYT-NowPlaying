@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-29T15:11:37",
+  "updatedAt": "2026-11-29T15:18:23",
   "now": {
-    "artist": "Love",
-    "title": "You Set the Scene",
-    "album": "",
+    "artist": "The Beatles",
+    "title": "Eleanor Rigby",
+    "album": "Revolver • 1966",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:18 pm",
-      "artist": "The Beatles",
-      "title": "Eleanor Rigby"
-    },
     {
       "time": "3:20 pm",
       "artist": "Van Morrison",
@@ -26,9 +21,20 @@
       "time": "3:27 pm",
       "artist": "Jefferson Starship",
       "title": "Jane"
+    },
+    {
+      "time": "3:31 pm",
+      "artist": "Babes in Toyland",
+      "title": "Sweet '69"
     }
   ],
   "recent": [
+    {
+      "time": "3:18 pm",
+      "artist": "The Beatles",
+      "title": "Eleanor Rigby",
+      "album": "Revolver • 1966"
+    },
     {
       "time": "3:11 pm",
       "artist": "Love",
@@ -172,12 +178,6 @@
       "artist": "The Beatles",
       "title": "Baby It's You",
       "album": "Please Please Me • 1963"
-    },
-    {
-      "time": "1:44 pm",
-      "artist": "Alicia Keys",
-      "title": "No One",
-      "album": "As I Am • 2007"
     }
   ]
 }
