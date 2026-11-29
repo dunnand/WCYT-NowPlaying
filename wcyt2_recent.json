@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-29T04:50:30",
+  "updatedAt": "2026-11-29T04:50:40",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
-    "category": "AUDIO"
+    "artist": "Cat Power",
+    "title": "I Don't Blame You",
+    "album": "You Are Free • 2003",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "4:50 am",
-      "artist": "Cat Power",
-      "title": "I Don't Blame You"
-    },
     {
       "time": "4:53 am",
       "artist": "The Band",
@@ -26,9 +21,20 @@
       "time": "5:03 am",
       "artist": "Sugar Ray",
       "title": "Fly"
+    },
+    {
+      "time": "5:07 am",
+      "artist": "Bo Diddley",
+      "title": "I'm A Man"
     }
   ],
   "recent": [
+    {
+      "time": "4:50 am",
+      "artist": "Cat Power",
+      "title": "I Don't Blame You",
+      "album": "You Are Free • 2003"
+    },
     {
       "time": "4:45 am",
       "artist": "Elton John",
@@ -172,12 +178,6 @@
       "artist": "The Stooges",
       "title": "I Wanna Be Your Dog",
       "album": "The Stooges • 1969"
-    },
-    {
-      "time": "3:08 am",
-      "artist": "Death Cab for Cutie",
-      "title": "The New Year",
-      "album": "Transatlanticism • 2003"
     }
   ]
 }
