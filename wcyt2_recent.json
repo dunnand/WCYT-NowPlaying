@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-29T14:30:02",
+  "updatedAt": "2026-11-29T14:34:38",
   "now": {
-    "artist": "Frank Sinatra",
-    "title": "My Way",
-    "album": "",
-    "category": "AUDIO"
+    "artist": "Modest Mouse",
+    "title": "Broke",
+    "album": "Building Nothing Out of Something • 1999",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "2:34 pm",
-      "artist": "Modest Mouse",
-      "title": "Broke"
-    },
     {
       "time": "2:37 pm",
       "artist": "Eminem",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "2:34 pm",
+      "artist": "Modest Mouse",
+      "title": "Broke",
+      "album": "Building Nothing Out of Something • 1999"
+    },
     {
       "time": "2:30 pm",
       "artist": "Frank Sinatra",
@@ -172,12 +173,6 @@
       "artist": "At the Drive-In",
       "title": "One Armed Scissor",
       "album": "Relationship of Command • 2000"
-    },
-    {
-      "time": "1:03 pm",
-      "artist": "Little Richard",
-      "title": "Lucille",
-      "album": "Little Richard • 1958"
     }
   ]
 }
