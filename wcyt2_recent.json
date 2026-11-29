@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-29T15:53:03",
+  "updatedAt": "2026-11-29T15:55:16",
   "now": {
-    "artist": "Elliott Smith",
-    "title": "Say Yes",
-    "album": "Either Or • 1997",
-    "category": "TUNES"
+    "artist": "R.E.M.",
+    "title": "Orange Crush",
+    "album": "Green • 1988",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:55 pm",
-      "artist": "R.E.M.",
-      "title": "Orange Crush"
-    },
     {
       "time": "3:59 pm",
       "artist": "Tom Tom Club",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "3:55 pm",
+      "artist": "R.E.M.",
+      "title": "Orange Crush",
+      "album": "Green • 1988"
+    },
     {
       "time": "3:53 pm",
       "artist": "Elliott Smith",
@@ -172,12 +173,6 @@
       "artist": "Beach Weather",
       "title": "Chit Chat",
       "album": "Chit Chat • 2016"
-    },
-    {
-      "time": "2:22 pm",
-      "artist": "Arcade Fire",
-      "title": "Windowsill",
-      "album": "Neon Bible • 2007"
     }
   ]
 }
