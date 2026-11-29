@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-29T02:54:33",
+  "updatedAt": "2026-11-29T02:58:27",
   "now": {
-    "artist": "The Stooges",
-    "title": "1969",
-    "album": "The Stooges • 1969",
+    "artist": "Dr. John",
+    "title": "Right Place Wrong Time",
+    "album": "In the Right Place • 1973",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:58 am",
-      "artist": "Dr. John",
-      "title": "Right Place Wrong Time"
-    },
     {
       "time": "3:01 am",
       "artist": "Rod Stewart",
@@ -26,9 +21,20 @@
       "time": "3:08 am",
       "artist": "Death Cab for Cutie",
       "title": "The New Year"
+    },
+    {
+      "time": "3:12 am",
+      "artist": "The Stooges",
+      "title": "I Wanna Be Your Dog"
     }
   ],
   "recent": [
+    {
+      "time": "2:58 am",
+      "artist": "Dr. John",
+      "title": "Right Place Wrong Time",
+      "album": "In the Right Place • 1973"
+    },
     {
       "time": "2:54 am",
       "artist": "The Stooges",
@@ -172,12 +178,6 @@
       "artist": "The Olivia Tremor Control",
       "title": "The Opera House",
       "album": "Music from the Unrealized Film Script: Dusk at Cubist Castle • 1996"
-    },
-    {
-      "time": "1:20 am",
-      "artist": "Arctic Monkeys",
-      "title": "R U Mine?",
-      "album": "AM • 2013"
     }
   ]
 }
