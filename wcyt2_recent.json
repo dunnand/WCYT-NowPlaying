@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-28T19:27:34",
+  "updatedAt": "2026-11-28T19:31:17",
   "now": {
-    "artist": "The Cars",
-    "title": "Good Times Roll",
-    "album": "The Cars • 1979",
-    "category": "AUDIO"
+    "artist": "Cat Power",
+    "title": "Good Woman",
+    "album": "You Are Free • 2003",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "7:31 pm",
-      "artist": "Cat Power",
-      "title": "Good Woman"
-    },
     {
       "time": "7:35 pm",
       "artist": "Drake",
@@ -26,9 +21,20 @@
       "time": "7:42 pm",
       "artist": "Gang Starr",
       "title": "Take It Personal"
+    },
+    {
+      "time": "7:46 pm",
+      "artist": "The Dave Brubeck Quartet",
+      "title": "Take Five"
     }
   ],
   "recent": [
+    {
+      "time": "7:31 pm",
+      "artist": "Cat Power",
+      "title": "Good Woman",
+      "album": "You Are Free • 2003"
+    },
     {
       "time": "7:27 pm",
       "artist": "The Cars",
@@ -171,11 +177,6 @@
       "time": "5:26 pm",
       "artist": "Stevie Wonder",
       "title": "Signed, Sea"
-    },
-    {
-      "time": "5:23 pm",
-      "artist": "Sam Cooke",
-      "title": "A Change Is Gonna Come"
     }
   ]
 }
