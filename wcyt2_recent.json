@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-28T19:27:22",
+  "updatedAt": "2026-11-28T19:27:34",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "The Cars",
+    "title": "Good Times Roll",
+    "album": "The Cars • 1979",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:27 pm",
-      "artist": "The Cars",
-      "title": "Good Times Roll"
-    },
     {
       "time": "7:31 pm",
       "artist": "Cat Power",
@@ -34,6 +29,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "7:27 pm",
+      "artist": "The Cars",
+      "title": "Good Times Roll",
+      "album": "The Cars • 1979"
+    },
     {
       "time": "7:16 pm",
       "artist": "The Decemberists",
@@ -175,11 +176,6 @@
       "time": "5:23 pm",
       "artist": "Sam Cooke",
       "title": "A Change Is Gonna Come"
-    },
-    {
-      "time": "5:16 pm",
-      "artist": "Rolling Stones",
-      "title": "You Can't Always Get What You Want"
     }
   ]
 }
