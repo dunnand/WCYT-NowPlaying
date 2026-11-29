@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-29T14:22:35",
+  "updatedAt": "2026-11-29T14:26:42",
   "now": {
-    "artist": "Arcade Fire",
-    "title": "Windowsill",
-    "album": "Neon Bible • 2007",
-    "category": "TUNES"
+    "artist": "Beach Weather",
+    "title": "Chit Chat",
+    "album": "Chit Chat • 2016",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:26 pm",
-      "artist": "Beach Weather",
-      "title": "Chit Chat"
-    },
     {
       "time": "2:30 pm",
       "artist": "Frank Sinatra",
@@ -26,9 +21,20 @@
       "time": "2:37 pm",
       "artist": "Eminem",
       "title": "Not Afraid"
+    },
+    {
+      "time": "2:42 pm",
+      "artist": "Clap Your Hands Say Yeah",
+      "title": "The Skin of My Yellow Country Teeth"
     }
   ],
   "recent": [
+    {
+      "time": "2:26 pm",
+      "artist": "Beach Weather",
+      "title": "Chit Chat",
+      "album": "Chit Chat • 2016"
+    },
     {
       "time": "2:22 pm",
       "artist": "Arcade Fire",
@@ -172,12 +178,6 @@
       "artist": "3rd Bass",
       "title": "Pop Goes The Weasel",
       "album": "Derelicts of Dialect • 1991"
-    },
-    {
-      "time": "12:56 pm",
-      "artist": "Sly and the Family Stone",
-      "title": "Family Affair",
-      "album": "Theres a Riot Goin On • 1971"
     }
   ]
 }
