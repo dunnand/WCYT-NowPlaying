@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-29T06:58:32",
+  "updatedAt": "2026-11-29T07:01:36",
   "now": {
-    "artist": "The Band",
-    "title": "This Wheel's on Fire",
-    "album": "Music from Big Pink • 1968",
+    "artist": "Elvis Presley",
+    "title": "Burning Love",
+    "album": "single • 1972",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:01 am",
-      "artist": "Elvis Presley",
-      "title": "Burning Love"
-    },
     {
       "time": "7:04 am",
       "artist": "Jeff Buckley",
@@ -26,9 +21,20 @@
       "time": "7:14 am",
       "artist": "Aesop Rock",
       "title": "Daylight"
+    },
+    {
+      "time": "7:19 am",
+      "artist": "Broadcast",
+      "title": "Come On Let's Go"
     }
   ],
   "recent": [
+    {
+      "time": "7:01 am",
+      "artist": "Elvis Presley",
+      "title": "Burning Love",
+      "album": "single • 1972"
+    },
     {
       "time": "6:58 am",
       "artist": "The Band",
@@ -172,12 +178,6 @@
       "artist": "Avenged Sevenfold",
       "title": "Shepherd of Fire",
       "album": "Hail to the King • 2013"
-    },
-    {
-      "time": "5:14 am",
-      "artist": "The Band",
-      "title": "Tears of Rage",
-      "album": "Music from Big Pink • 1968"
     }
   ]
 }
