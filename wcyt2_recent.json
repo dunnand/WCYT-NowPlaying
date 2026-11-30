@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-30T14:29:33",
+  "updatedAt": "2026-11-30T14:31:36",
   "now": {
-    "artist": "The Beatles",
-    "title": "Glass Onion",
-    "album": "The Beatles • 1968",
+    "artist": "ABBA",
+    "title": "SOS",
+    "album": "ABBA • 1975",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:31 pm",
-      "artist": "ABBA",
-      "title": "SOS"
-    },
     {
       "time": "2:35 pm",
       "artist": "Aaron Neville",
@@ -26,9 +21,20 @@
       "time": "2:42 pm",
       "artist": "The Decemberists",
       "title": "Billy Liar"
+    },
+    {
+      "time": "2:46 pm",
+      "artist": "Dixie Chicks",
+      "title": "Not Ready to Make Nice"
     }
   ],
   "recent": [
+    {
+      "time": "2:31 pm",
+      "artist": "ABBA",
+      "title": "SOS",
+      "album": "ABBA • 1975"
+    },
     {
       "time": "2:29 pm",
       "artist": "The Beatles",
@@ -172,12 +178,6 @@
       "artist": "The Beatles",
       "title": "Anna (Go To Him)",
       "album": "Please Please Me • 1963"
-    },
-    {
-      "time": "12:52 pm",
-      "artist": "Counting Crows",
-      "title": "She Don't Want Nobody Near",
-      "album": "Films About Ghosts • 2003"
     }
   ]
 }
