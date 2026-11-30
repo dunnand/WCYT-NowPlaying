@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-29T20:41:53",
+  "updatedAt": "2026-11-29T20:44:57",
   "now": {
-    "artist": "The Black Keys",
-    "title": "10 A.M. Automatic",
-    "album": "Rubber Factory • 2004",
-    "category": "TUNES"
+    "artist": "The Beatles",
+    "title": "A Hard Days Night",
+    "album": "A Hard Day's Night • 1964",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:44 pm",
-      "artist": "The Beatles",
-      "title": "A Hard Days Night"
-    },
     {
       "time": "8:47 pm",
       "artist": "The O'Jays",
@@ -34,6 +29,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "8:44 pm",
+      "artist": "The Beatles",
+      "title": "A Hard Days Night",
+      "album": "A Hard Day's Night • 1964"
+    },
     {
       "time": "8:41 pm",
       "artist": "The Black Keys",
@@ -177,12 +178,6 @@
       "artist": "Bruno Mars",
       "title": "Treasure",
       "album": "Unorthodox Jukebox • 2012"
-    },
-    {
-      "time": "7:12 pm",
-      "artist": "The Beatles",
-      "title": "Carry That Weight",
-      "album": "Abbey Road • 1969"
     }
   ]
 }
