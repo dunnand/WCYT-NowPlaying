@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-30T14:58:00",
+  "updatedAt": "2026-11-30T15:02:04",
   "now": {
-    "artist": "Aerosmith",
-    "title": "Crazy",
-    "album": "Get a Grip • 1994",
+    "artist": "Steve Miller Band",
+    "title": "Abracadabra",
+    "album": "Abracadabra • 1982",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:02 pm",
-      "artist": "Steve Miller Band",
-      "title": "Abracadabra"
-    },
     {
       "time": "3:07 pm",
       "artist": "Roxette",
@@ -21,9 +16,20 @@
       "time": "3:11 pm",
       "artist": "Olivia Rodrigo",
       "title": "stupid song"
+    },
+    {
+      "time": "3:14 pm",
+      "artist": "Barry Manilow",
+      "title": "Mandy"
     }
   ],
   "recent": [
+    {
+      "time": "3:02 pm",
+      "artist": "Steve Miller Band",
+      "title": "Abracadabra",
+      "album": "Abracadabra • 1982"
+    },
     {
       "time": "2:58 pm",
       "artist": "Aerosmith",
@@ -167,12 +173,6 @@
       "artist": "Magazine",
       "title": "Shot By Both Sides",
       "album": "Real Life • 1978"
-    },
-    {
-      "time": "1:24 pm",
-      "artist": "Kenny Loggins",
-      "title": "Whenever I Call You \"Friend\"",
-      "album": "Nightwatch • 1978"
     }
   ]
 }
