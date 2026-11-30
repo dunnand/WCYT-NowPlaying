@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-30T00:54:07",
+  "updatedAt": "2026-11-30T00:54:28",
   "now": {
-    "artist": "The Beatles",
-    "title": "Yer Majesty",
-    "album": "Abbey Road • 1969",
+    "artist": "Simon & Garfunkel",
+    "title": "The Only Living Boy in New York",
+    "album": "Bridge Over Troubled Water • 1970",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:54 am",
-      "artist": "Simon & Garfunkel",
-      "title": "The Only Living Boy in New York"
-    },
     {
       "time": "12:58 am",
       "artist": "Everything But The Girl",
@@ -26,9 +21,20 @@
       "time": "1:05 am",
       "artist": "The Decemberists",
       "title": "Here I Dreamt I Was an Architect"
+    },
+    {
+      "time": "1:10 am",
+      "artist": "The Beatles",
+      "title": "Bad Boy"
     }
   ],
   "recent": [
+    {
+      "time": "12:54 am",
+      "artist": "Simon & Garfunkel",
+      "title": "The Only Living Boy in New York",
+      "album": "Bridge Over Troubled Water • 1970"
+    },
     {
       "time": "12:54 am",
       "artist": "The Beatles",
@@ -172,12 +178,6 @@
       "artist": "DeVotchKa",
       "title": "How It Ends",
       "album": "How It Ends • 2004"
-    },
-    {
-      "time": "10:26 pm",
-      "artist": "The Cure",
-      "title": "Fire in Cairo",
-      "album": "Three Imaginary Boys • 1979"
     }
   ]
 }
