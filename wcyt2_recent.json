@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-30T08:42:34",
+  "updatedAt": "2026-11-30T08:45:37",
   "now": {
-    "artist": "Arctic Monkeys",
-    "title": "Old Yellow Bricks",
-    "album": "Favourite Worst Nightmare • 2007",
-    "category": "TUNES"
+    "artist": "Beyonce",
+    "title": "Countdown",
+    "album": "4 • 2011",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:45 am",
-      "artist": "Beyonce",
-      "title": "Countdown"
-    },
     {
       "time": "8:49 am",
       "artist": "Rolling Stones",
@@ -34,6 +29,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "8:45 am",
+      "artist": "Beyonce",
+      "title": "Countdown",
+      "album": "4 • 2011"
+    },
     {
       "time": "8:42 am",
       "artist": "Arctic Monkeys",
@@ -177,12 +178,6 @@
       "artist": "Alvvays",
       "title": "In Undertow",
       "album": "Antisocialites • 2017"
-    },
-    {
-      "time": "7:00 am",
-      "artist": "The Beatles",
-      "title": "Something",
-      "album": "Abbey Road • 1969"
     }
   ]
 }
