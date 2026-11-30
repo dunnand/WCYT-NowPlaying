@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-29T19:48:08",
+  "updatedAt": "2026-11-29T19:50:40",
   "now": {
-    "artist": "Common",
-    "title": "Testify",
-    "album": "Be • 2005",
+    "artist": "The Beatles",
+    "title": "Black Bird",
+    "album": "The Beatles • 1968",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:50 pm",
-      "artist": "The Beatles",
-      "title": "Black Bird"
-    },
     {
       "time": "7:53 pm",
       "artist": "Labi Siffre",
@@ -26,9 +21,20 @@
       "time": "8:00 pm",
       "artist": "Teddy Bears",
       "title": "To Know Him, Is To Love Him"
+    },
+    {
+      "time": "8:02 pm",
+      "artist": "Dilated Peoples",
+      "title": "Worst Comes To Worst"
     }
   ],
   "recent": [
+    {
+      "time": "7:50 pm",
+      "artist": "The Beatles",
+      "title": "Black Bird",
+      "album": "The Beatles • 1968"
+    },
     {
       "time": "7:48 pm",
       "artist": "Common",
@@ -172,12 +178,6 @@
       "artist": "Beyonce",
       "title": "Blue",
       "album": "Beyonce • 2013"
-    },
-    {
-      "time": "6:19 pm",
-      "artist": "The Beatles",
-      "title": "Tomorrow Never Knows",
-      "album": "Revolver • 1966"
     }
   ]
 }
