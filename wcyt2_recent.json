@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-30T07:51:13",
+  "updatedAt": "2026-11-30T07:52:55",
   "now": {
-    "artist": "The Beatles",
-    "title": "Misery",
-    "album": "Please Please Me • 1963",
+    "artist": "Paul Simon",
+    "title": "50 Ways To Leave Your Lover",
+    "album": "Still Crazy After All These Years • 1976",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:53 am",
-      "artist": "Paul Simon",
-      "title": "50 Ways To Leave Your Lover"
-    },
     {
       "time": "7:56 am",
       "artist": "Dave Matthews Band",
@@ -26,9 +21,20 @@
       "time": "8:04 am",
       "artist": "Elliott Smith",
       "title": "Everything Reminds Me of Her"
+    },
+    {
+      "time": "8:06 am",
+      "artist": "The Beatles",
+      "title": "I'm A Loser"
     }
   ],
   "recent": [
+    {
+      "time": "7:52 am",
+      "artist": "Paul Simon",
+      "title": "50 Ways To Leave Your Lover",
+      "album": "Still Crazy After All These Years • 1976"
+    },
     {
       "time": "7:51 am",
       "artist": "The Beatles",
@@ -170,11 +176,6 @@
       "time": "5:48 am",
       "artist": "Drake",
       "title": "Hotline Bling"
-    },
-    {
-      "time": "5:45 am",
-      "artist": "Animal Collective",
-      "title": "Grass"
     }
   ]
 }
