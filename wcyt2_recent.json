@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-29T19:12:08",
+  "updatedAt": "2026-11-29T19:12:16",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "The Beatles",
+    "title": "Carry That Weight",
+    "album": "Abbey Road • 1969",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:12 pm",
-      "artist": "The Beatles",
-      "title": "Carry That Weight"
-    },
     {
       "time": "7:14 pm",
       "artist": "Bruno Mars",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "7:12 pm",
+      "artist": "The Beatles",
+      "title": "Carry That Weight",
+      "album": "Abbey Road • 1969"
+    },
     {
       "time": "7:08 pm",
       "artist": "Circulatory System",
@@ -172,12 +173,6 @@
       "artist": "HAIM",
       "title": "Up From a Dream",
       "album": "Women in Music, Pt. III • 2020"
-    },
-    {
-      "time": "5:45 pm",
-      "artist": "Yes",
-      "title": "Owner Of A Lonely Heart",
-      "album": "90125 • 1984"
     }
   ]
 }
