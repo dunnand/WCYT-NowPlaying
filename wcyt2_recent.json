@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-30T01:19:36",
+  "updatedAt": "2026-11-30T01:22:38",
   "now": {
-    "artist": "Elliott Smith",
-    "title": "Southern Belle",
-    "album": "Elliott Smith • 1995",
-    "category": "TUNES"
+    "artist": "Sting",
+    "title": "We'll Be Together",
+    "album": "Nothing Like the Sun • 1987",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:22 am",
-      "artist": "Sting",
-      "title": "We'll Be Together"
-    },
     {
       "time": "1:31 am",
       "artist": "Satomi Terui",
@@ -24,6 +19,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "1:22 am",
+      "artist": "Sting",
+      "title": "We'll Be Together",
+      "album": "Nothing Like the Sun • 1987"
+    },
     {
       "time": "1:19 am",
       "artist": "Elliott Smith",
@@ -167,12 +168,6 @@
       "artist": "Pavement",
       "title": "Frontwards",
       "album": "Slanted & Enchanted • 1992"
-    },
-    {
-      "time": "10:54 pm",
-      "artist": "Bruno Mars",
-      "title": "Just the Way You Are",
-      "album": "Doo-Wops & Hooligans • 2010"
     }
   ]
 }
