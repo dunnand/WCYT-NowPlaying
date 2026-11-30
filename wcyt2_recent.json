@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-29T21:11:40",
+  "updatedAt": "2026-11-29T21:15:44",
   "now": {
-    "artist": "Deep Blue Something",
-    "title": "Breakfast At Tiffany's",
-    "album": "11th Song • 1995",
+    "artist": "Stevie Wonder",
+    "title": "Go Home",
+    "album": "In Square Circle • 1985",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:15 pm",
-      "artist": "Stevie Wonder",
-      "title": "Go Home"
-    },
     {
       "time": "9:20 pm",
       "artist": "Tom Petty",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "9:15 pm",
+      "artist": "Stevie Wonder",
+      "title": "Go Home",
+      "album": "In Square Circle • 1985"
+    },
     {
       "time": "9:11 pm",
       "artist": "Deep Blue Something",
@@ -172,12 +173,6 @@
       "artist": "The Beatles",
       "title": "Black Bird",
       "album": "The Beatles • 1968"
-    },
-    {
-      "time": "7:48 pm",
-      "artist": "Common",
-      "title": "Testify",
-      "album": "Be • 2005"
     }
   ]
 }
