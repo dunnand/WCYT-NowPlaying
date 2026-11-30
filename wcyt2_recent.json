@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-30T08:45:37",
+  "updatedAt": "2026-11-30T08:49:10",
   "now": {
-    "artist": "Beyonce",
-    "title": "Countdown",
-    "album": "4 • 2011",
+    "artist": "Rolling Stones",
+    "title": "Wild Horses",
+    "album": "Sticky Fingers • 1971",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:49 am",
-      "artist": "Rolling Stones",
-      "title": "Wild Horses"
-    },
     {
       "time": "8:54 am",
       "artist": "PJ Harvey",
@@ -26,9 +21,20 @@
       "time": "9:00 am",
       "artist": "Eels",
       "title": "Fresh Feeling"
+    },
+    {
+      "time": "9:04 am",
+      "artist": "The Beatles",
+      "title": "The Fool On The Hill"
     }
   ],
   "recent": [
+    {
+      "time": "8:49 am",
+      "artist": "Rolling Stones",
+      "title": "Wild Horses",
+      "album": "Sticky Fingers • 1971"
+    },
     {
       "time": "8:45 am",
       "artist": "Beyonce",
@@ -172,12 +178,6 @@
       "artist": "Alanis Morissette",
       "title": "Ironic",
       "album": "Jagged Little Pill • 1996"
-    },
-    {
-      "time": "7:03 am",
-      "artist": "Alvvays",
-      "title": "In Undertow",
-      "album": "Antisocialites • 2017"
     }
   ]
 }
