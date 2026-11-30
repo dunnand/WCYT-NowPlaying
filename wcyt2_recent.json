@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-30T07:56:18",
+  "updatedAt": "2026-11-30T08:01:25",
   "now": {
-    "artist": "Dave Matthews Band",
-    "title": "Crash into Me",
-    "album": "Crash • 1996",
+    "artist": "Johnny Cash",
+    "title": "Cry! Cry! Cry!",
+    "album": "Cry! Cry! Cry! • 1955",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:01 am",
-      "artist": "Johnny Cash",
-      "title": "Cry! Cry! Cry!"
-    },
     {
       "time": "8:03 am",
       "artist": "Elliott Smith",
@@ -26,9 +21,20 @@
       "time": "8:09 am",
       "artist": "Beyonce",
       "title": "XO"
+    },
+    {
+      "time": "8:12 am",
+      "artist": "Janet Jackson",
+      "title": "That's The Way Love Goes"
     }
   ],
   "recent": [
+    {
+      "time": "8:01 am",
+      "artist": "Johnny Cash",
+      "title": "Cry! Cry! Cry!",
+      "album": "Cry! Cry! Cry! • 1955"
+    },
     {
       "time": "7:56 am",
       "artist": "Dave Matthews Band",
@@ -172,11 +178,6 @@
       "artist": "Fleetwood Mac",
       "title": "Everywhere",
       "album": "Tango in the Night • 1988"
-    },
-    {
-      "time": "5:52 am",
-      "artist": "Gary Numan",
-      "title": "Cars"
     }
   ]
 }
