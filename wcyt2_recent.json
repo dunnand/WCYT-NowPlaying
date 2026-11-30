@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-30T17:34:49",
+  "updatedAt": "2026-11-30T17:37:20",
   "now": {
-    "artist": "Buddy Holly",
-    "title": "Peggy Sue",
-    "album": "Buddy Holly • 1958",
+    "artist": "Basement Jaxx",
+    "title": "Romeo",
+    "album": "Rooty • 2001",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:37 pm",
-      "artist": "Basement Jaxx",
-      "title": "Romeo"
-    },
     {
       "time": "5:41 pm",
       "artist": "The Beatles",
@@ -21,9 +16,20 @@
       "time": "5:43 pm",
       "artist": "Bruno Mars",
       "title": "Locked Out Of Heaven"
+    },
+    {
+      "time": "5:47 pm",
+      "artist": "Extreme",
+      "title": "More Than Words"
     }
   ],
   "recent": [
+    {
+      "time": "5:37 pm",
+      "artist": "Basement Jaxx",
+      "title": "Romeo",
+      "album": "Rooty • 2001"
+    },
     {
       "time": "5:34 pm",
       "artist": "Buddy Holly",
@@ -151,11 +157,6 @@
       "time": "3:37 pm",
       "artist": "Bloc Party",
       "title": "Helicopter"
-    },
-    {
-      "time": "3:34 pm",
-      "artist": "Sister Rosetta Tharpe",
-      "title": "Strange Things Happening Every Day"
     }
   ]
 }
