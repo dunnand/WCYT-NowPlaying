@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-30T01:19:19",
+  "updatedAt": "2026-11-30T01:19:36",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
-    "category": "AUDIO"
+    "artist": "Elliott Smith",
+    "title": "Southern Belle",
+    "album": "Elliott Smith • 1995",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "1:19 am",
-      "artist": "Elliott Smith",
-      "title": "Southern Belle"
-    },
     {
       "time": "1:22 am",
       "artist": "Sting",
@@ -21,9 +16,20 @@
       "time": "1:31 am",
       "artist": "Satomi Terui",
       "title": "Star Fox 64 3D (Staff Credits)"
+    },
+    {
+      "time": "1:41 am",
+      "artist": "Arcade Fire",
+      "title": "Une année sans lumière"
     }
   ],
   "recent": [
+    {
+      "time": "1:19 am",
+      "artist": "Elliott Smith",
+      "title": "Southern Belle",
+      "album": "Elliott Smith • 1995"
+    },
     {
       "time": "1:15 am",
       "artist": "Built to Spill",
@@ -167,12 +173,6 @@
       "artist": "Bruno Mars",
       "title": "Just the Way You Are",
       "album": "Doo-Wops & Hooligans • 2010"
-    },
-    {
-      "time": "10:52 pm",
-      "artist": "The Beatles",
-      "title": "Because",
-      "album": "Abbey Road • 1969"
     }
   ]
 }
