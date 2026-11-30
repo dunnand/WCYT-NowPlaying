@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-30T17:47:48",
+  "updatedAt": "2026-11-30T17:51:20",
   "now": {
-    "artist": "Extreme",
-    "title": "More Than Words",
-    "album": "Extreme II • 1991",
-    "category": "AUDIO"
+    "artist": "The Flaming Lips",
+    "title": "This Here Giraffe",
+    "album": "Clouds Taste Metallic • 1995",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "5:51 pm",
-      "artist": "The Flaming Lips",
-      "title": "This Here Giraffe"
-    },
     {
       "time": "5:55 pm",
       "artist": "Townes Van Zandt",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "5:51 pm",
+      "artist": "The Flaming Lips",
+      "title": "This Here Giraffe",
+      "album": "Clouds Taste Metallic • 1995"
+    },
     {
       "time": "5:47 pm",
       "artist": "Extreme",
@@ -160,11 +161,6 @@
       "time": "3:53 pm",
       "artist": "Beat Happening",
       "title": "Godsend"
-    },
-    {
-      "time": "3:48 pm",
-      "artist": "Aphex Twin",
-      "title": "Ageispolis"
     }
   ]
 }
