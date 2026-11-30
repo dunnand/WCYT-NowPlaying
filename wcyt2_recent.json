@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-30T08:54:44",
+  "updatedAt": "2026-11-30T08:57:55",
   "now": {
-    "artist": "PJ Harvey",
-    "title": "Sheela-Na-Gig",
-    "album": "Dry • 1992",
-    "category": "TUNES"
+    "artist": "Chuck Berry",
+    "title": "Roll Over Beethoven",
+    "album": "Berry Is on Top • 1959",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:58 am",
-      "artist": "Chuck Berry",
-      "title": "Roll Over Beethoven"
-    },
     {
       "time": "9:00 am",
       "artist": "Eels",
@@ -26,9 +21,20 @@
       "time": "9:07 am",
       "artist": "Arthur Russell",
       "title": "That's Us / Wild Combination"
+    },
+    {
+      "time": "9:14 am",
+      "artist": "Prince",
+      "title": "Pink Cashmere"
     }
   ],
   "recent": [
+    {
+      "time": "8:57 am",
+      "artist": "Chuck Berry",
+      "title": "Roll Over Beethoven",
+      "album": "Berry Is on Top • 1959"
+    },
     {
       "time": "8:54 am",
       "artist": "PJ Harvey",
@@ -172,12 +178,6 @@
       "artist": "Hall & Oates",
       "title": "Kiss On My List",
       "album": "Voices • 1981"
-    },
-    {
-      "time": "7:10 am",
-      "artist": "Cat Power",
-      "title": "Top Expert",
-      "album": "Myra Lee • 1996"
     }
   ]
 }
