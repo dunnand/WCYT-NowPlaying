@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-30T05:05:35",
+  "updatedAt": "2026-11-30T05:10:19",
   "now": {
-    "artist": "Beck",
-    "title": "The Golden Age",
-    "album": "Sea Change • 2002",
-    "category": "TUNES"
+    "artist": "The Beatles",
+    "title": "I Should Have known Better",
+    "album": "A Hard Day's Night • 1964",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:10 am",
-      "artist": "The Beatles",
-      "title": "I Should Have known Better"
-    },
     {
       "time": "5:13 am",
       "artist": "Arcade Fire",
@@ -21,9 +16,25 @@
       "time": "5:18 am",
       "artist": "Modest Mouse",
       "title": "Polar Opposites"
+    },
+    {
+      "time": "5:21 am",
+      "artist": "Neutral Milk Hotel",
+      "title": "Two-Headed Boy, Part Two"
+    },
+    {
+      "time": "5:26 am",
+      "artist": "Spinners",
+      "title": "Working My Way Back To You"
     }
   ],
   "recent": [
+    {
+      "time": "5:10 am",
+      "artist": "The Beatles",
+      "title": "I Should Have known Better",
+      "album": "A Hard Day's Night • 1964"
+    },
     {
       "time": "5:05 am",
       "artist": "Beck",
@@ -167,12 +178,6 @@
       "artist": "Kazumi Totaka",
       "title": "Kaeru no Tame ni Kane wa Naru (Staff Roll)",
       "album": "Nintendo Music •"
-    },
-    {
-      "time": "3:32 am",
-      "artist": "Madonna",
-      "title": "Into The Groove",
-      "album": "single • 1985"
     }
   ]
 }
