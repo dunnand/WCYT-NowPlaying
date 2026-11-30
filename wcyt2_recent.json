@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-30T15:14:12",
+  "updatedAt": "2026-11-30T15:14:23",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Barry Manilow",
+    "title": "Mandy",
+    "album": "Barry Manilow II • 1974",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:14 pm",
-      "artist": "Barry Manilow",
-      "title": "Mandy"
-    },
     {
       "time": "3:17 pm",
       "artist": "The Beatles",
@@ -26,9 +21,20 @@
       "time": "3:23 pm",
       "artist": "The Beatles",
       "title": "If I Fell"
+    },
+    {
+      "time": "3:25 pm",
+      "artist": "Eric Clapton",
+      "title": "After Midnight"
     }
   ],
   "recent": [
+    {
+      "time": "3:14 pm",
+      "artist": "Barry Manilow",
+      "title": "Mandy",
+      "album": "Barry Manilow II • 1974"
+    },
     {
       "time": "3:10 pm",
       "artist": "Olivia Rodrigo",
@@ -172,12 +178,6 @@
       "artist": "Manu Dibango",
       "title": "Soul Makossa",
       "album": "Soul Makossa • 1972"
-    },
-    {
-      "time": "1:37 pm",
-      "artist": "The Beatles",
-      "title": "Back In The U.S.S.R.",
-      "album": "The Beatles • 1968"
     }
   ]
 }
