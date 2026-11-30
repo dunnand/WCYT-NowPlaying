@@ -1,19 +1,14 @@
 {
-  "updatedAt": "2026-11-30T16:24:58",
+  "updatedAt": "2026-11-30T16:30:24",
   "now": {
-    "artist": "The Black Keys",
-    "title": "Everywhere I Go",
-    "album": "Thickfreakness • 2003",
-    "category": "TUNES"
+    "artist": "The Beatles",
+    "title": "Devil In Her Heart",
+    "album": "With the Beatles • 1963",
+    "category": "AUDIO"
   },
   "comingUp": [
     {
-      "time": "4:30 pm",
-      "artist": "The Beatles",
-      "title": "Devil In Her Heart"
-    },
-    {
-      "time": "4:33 pm",
+      "time": "4:32 pm",
       "artist": "John Denver",
       "title": "Thank God I'm A Country Boy"
     },
@@ -34,6 +29,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "4:30 pm",
+      "artist": "The Beatles",
+      "title": "Devil In Her Heart",
+      "album": "With the Beatles • 1963"
+    },
     {
       "time": "4:24 pm",
       "artist": "The Black Keys",
@@ -154,11 +155,6 @@
       "time": "2:31 pm",
       "artist": "ABBA",
       "title": "SOS"
-    },
-    {
-      "time": "2:29 pm",
-      "artist": "The Beatles",
-      "title": "Glass Onion"
     }
   ]
 }
