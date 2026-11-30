@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-30T02:54:06",
+  "updatedAt": "2026-11-30T02:55:59",
   "now": {
-    "artist": "The Beatles",
-    "title": "I Will",
-    "album": "The Beatles • 1968",
+    "artist": "War",
+    "title": "Cisco Kid",
+    "album": "The World Is a Ghetto • 1973",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:56 am",
-      "artist": "War",
-      "title": "Cisco Kid"
-    },
     {
       "time": "2:59 am",
       "artist": "Mariah Carey",
@@ -26,9 +21,20 @@
       "time": "3:06 am",
       "artist": "Arcade Fire",
       "title": "Haiti"
+    },
+    {
+      "time": "3:10 am",
+      "artist": "The Beatles",
+      "title": "Yest It Is with Billy Preston"
     }
   ],
   "recent": [
+    {
+      "time": "2:55 am",
+      "artist": "War",
+      "title": "Cisco Kid",
+      "album": "The World Is a Ghetto • 1973"
+    },
     {
       "time": "2:54 am",
       "artist": "The Beatles",
@@ -172,12 +178,6 @@
       "artist": "FKA twigs",
       "title": "Video Girl",
       "album": "LP1 • 2014"
-    },
-    {
-      "time": "1:09 am",
-      "artist": "The Beatles",
-      "title": "Bad Boy",
-      "album": "single • 1965"
     }
   ]
 }
