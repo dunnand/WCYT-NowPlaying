@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-29T22:51:53",
+  "updatedAt": "2026-11-29T22:52:05",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "The Beatles",
+    "title": "Because",
+    "album": "Abbey Road • 1969",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:52 pm",
-      "artist": "The Beatles",
-      "title": "Because"
-    },
     {
       "time": "10:54 pm",
       "artist": "Bruno Mars",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "10:52 pm",
+      "artist": "The Beatles",
+      "title": "Because",
+      "album": "Abbey Road • 1969"
+    },
     {
       "time": "10:49 pm",
       "artist": "Arctic Monkeys",
@@ -165,11 +166,6 @@
       "time": "8:50 pm",
       "artist": "R.E.M.",
       "title": "Low"
-    },
-    {
-      "time": "8:47 pm",
-      "artist": "The O'Jays",
-      "title": "Love Train"
     }
   ]
 }
