@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-30T08:57:55",
+  "updatedAt": "2026-11-30T09:00:17",
   "now": {
-    "artist": "Chuck Berry",
-    "title": "Roll Over Beethoven",
-    "album": "Berry Is on Top • 1959",
-    "category": "AUDIO"
+    "artist": "Eels",
+    "title": "Fresh Feeling",
+    "album": "Souljacker • 2001",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "9:00 am",
-      "artist": "Eels",
-      "title": "Fresh Feeling"
-    },
     {
       "time": "9:04 am",
       "artist": "The Beatles",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "9:00 am",
+      "artist": "Eels",
+      "title": "Fresh Feeling",
+      "album": "Souljacker • 2001"
+    },
     {
       "time": "8:57 am",
       "artist": "Chuck Berry",
@@ -172,12 +173,6 @@
       "artist": "Kate Bush",
       "title": "The Big Sky",
       "album": "Hounds of Love • 1985"
-    },
-    {
-      "time": "7:14 am",
-      "artist": "Hall & Oates",
-      "title": "Kiss On My List",
-      "album": "Voices • 1981"
     }
   ]
 }
