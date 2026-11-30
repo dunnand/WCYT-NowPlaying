@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-30T12:26:43",
+  "updatedAt": "2026-11-30T12:31:00",
   "now": {
-    "artist": "Steely Dan",
-    "title": "Josie",
-    "album": "Aja • 1978",
+    "artist": "The Beatles",
+    "title": "Dear Prudence",
+    "album": "The Beatles • 1968",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:31 pm",
-      "artist": "The Beatles",
-      "title": "Dear Prudence"
-    },
     {
       "time": "12:40 pm",
       "artist": "The Beatles",
@@ -21,9 +16,20 @@
       "time": "12:43 pm",
       "artist": "M",
       "title": "Pop Muzik"
+    },
+    {
+      "time": "12:46 pm",
+      "artist": "Elliott Smith",
+      "title": "Needle In The Hay"
     }
   ],
   "recent": [
+    {
+      "time": "12:30 pm",
+      "artist": "The Beatles",
+      "title": "Dear Prudence",
+      "album": "The Beatles • 1968"
+    },
     {
       "time": "12:26 pm",
       "artist": "Steely Dan",
@@ -167,12 +173,6 @@
       "artist": "Erykah Badu",
       "title": "Penitentiary Philosophy",
       "album": "Mama's Gun • 2000"
-    },
-    {
-      "time": "10:56 am",
-      "artist": "Kingston Trio",
-      "title": "Tom Dooley",
-      "album": "Tom Dooley • 1958"
     }
   ]
 }
