@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-01T01:49:45",
+  "updatedAt": "2026-12-01T01:53:45",
   "now": {
-    "artist": "Blues Traveler",
-    "title": "Run-Around",
-    "album": "Four • 1995",
+    "artist": "Little Richard",
+    "title": "Keep a Knockin'",
+    "album": "Little Richard • 1958",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:53 am",
-      "artist": "Little Richard",
-      "title": "Keep a Knockin'"
-    },
     {
       "time": "1:56 am",
       "artist": "Elton John",
@@ -26,9 +21,20 @@
       "time": "2:04 am",
       "artist": "Pitbull",
       "title": "Hey Baby"
+    },
+    {
+      "time": "2:07 am",
+      "artist": "Blur",
+      "title": "Country House"
     }
   ],
   "recent": [
+    {
+      "time": "1:53 am",
+      "artist": "Little Richard",
+      "title": "Keep a Knockin'",
+      "album": "Little Richard • 1958"
+    },
     {
       "time": "1:49 am",
       "artist": "Blues Traveler",
@@ -172,12 +178,6 @@
       "artist": "Ric Ocasek",
       "title": "Emotion In Motion",
       "album": "This Side of Paradise • 1986"
-    },
-    {
-      "time": "12:20 am",
-      "artist": "Brian McKnight",
-      "title": "Back At One",
-      "album": "Back at One • 1999"
     }
   ]
 }
