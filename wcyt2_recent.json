@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-01T01:33:37",
+  "updatedAt": "2026-12-01T01:37:42",
   "now": {
-    "artist": "Fleetwood Mac",
-    "title": "Say You Love Me",
-    "album": "Fleetwood Mac • 1975",
+    "artist": "The Beatles",
+    "title": "I Need You",
+    "album": "Help! • 1965",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:37 am",
-      "artist": "The Beatles",
-      "title": "I Need You"
-    },
     {
       "time": "1:40 am",
       "artist": "Paul Davis",
@@ -26,9 +21,20 @@
       "time": "1:46 am",
       "artist": "Elton John",
       "title": "Goodbye Yellow Brick Road"
+    },
+    {
+      "time": "1:50 am",
+      "artist": "Blues Traveler",
+      "title": "Run-Around"
     }
   ],
   "recent": [
+    {
+      "time": "1:37 am",
+      "artist": "The Beatles",
+      "title": "I Need You",
+      "album": "Help! • 1965"
+    },
     {
       "time": "1:33 am",
       "artist": "Fleetwood Mac",
@@ -172,12 +178,6 @@
       "artist": "Audioslave",
       "title": "Show Me How to Live",
       "album": "Audioslave • 2002"
-    },
-    {
-      "time": "12:03 am",
-      "artist": "Nat King Cole",
-      "title": "It's Only A Paper Moon",
-      "album": "single • 1943"
     }
   ]
 }
