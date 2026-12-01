@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-30T21:18:08",
+  "updatedAt": "2026-11-30T21:22:10",
   "now": {
-    "artist": "DJ Jazzy Jeff & The Fresh Prince",
-    "title": "Summertime",
-    "album": "Homebase • 1991",
+    "artist": "Little Richard",
+    "title": "Rip It Up",
+    "album": "Here's Little Richard • 1957",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:22 pm",
-      "artist": "Little Richard",
-      "title": "Rip It Up"
-    },
     {
       "time": "9:24 pm",
       "artist": "DJ Shadow",
@@ -21,9 +16,20 @@
       "time": "9:29 pm",
       "artist": "The Beatles",
       "title": "Flying"
+    },
+    {
+      "time": "9:31 pm",
+      "artist": "Capital Cities",
+      "title": "Safe & Sound"
     }
   ],
   "recent": [
+    {
+      "time": "9:22 pm",
+      "artist": "Little Richard",
+      "title": "Rip It Up",
+      "album": "Here's Little Richard • 1957"
+    },
     {
       "time": "9:18 pm",
       "artist": "DJ Jazzy Jeff & The Fresh Prince",
@@ -167,12 +173,6 @@
       "artist": "Bruno Mars",
       "title": "I Just Might",
       "album": ""
-    },
-    {
-      "time": "7:41 pm",
-      "artist": "Prince and The Revolution",
-      "title": "Take Me With U",
-      "album": "Purple Rain • 1984"
     }
   ]
 }
