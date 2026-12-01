@@ -1,13 +1,35 @@
 {
-  "updatedAt": "2026-12-01T11:42:21",
+  "updatedAt": "2026-12-01T11:47:14",
   "now": {
-    "artist": "",
-    "title": "",
-    "album": "",
-    "category": ""
+    "artist": "The Beatles",
+    "title": "Wild Honey Pie",
+    "album": "The Beatles • 1968",
+    "category": "AUDIO"
   },
-  "comingUp": [],
+  "comingUp": [
+    {
+      "time": "11:48 am",
+      "artist": "Pink",
+      "title": "Just Give Me A Reason"
+    },
+    {
+      "time": "11:52 am",
+      "artist": "Ride",
+      "title": "Taste"
+    },
+    {
+      "time": "11:55 am",
+      "artist": "Sebadoh",
+      "title": "Skull"
+    }
+  ],
   "recent": [
+    {
+      "time": "11:47 am",
+      "artist": "The Beatles",
+      "title": "Wild Honey Pie",
+      "album": "The Beatles • 1968"
+    },
     {
       "time": "11:39 am",
       "artist": "Dell-Vikings",
@@ -151,12 +173,6 @@
       "artist": "OK Go",
       "title": "The Writing's On the Wall",
       "album": "Hungry Ghosts • 2014"
-    },
-    {
-      "time": "10:15 am",
-      "artist": "Counting Crows",
-      "title": "Big Yellow Taxi",
-      "album": "Hard Candy • 2002"
     }
   ]
 }
