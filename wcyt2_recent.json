@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-01T03:38:18",
+  "updatedAt": "2026-12-01T03:41:20",
   "now": {
-    "artist": "Jorge Ben Jor",
-    "title": "Taj Mahal",
-    "album": "Africa Brazil • 1976",
+    "artist": "Eric Clapton",
+    "title": "Tears In Heaven",
+    "album": "Rush {soundtrack} • 1992",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:41 am",
-      "artist": "Eric Clapton",
-      "title": "Tears In Heaven"
-    },
     {
       "time": "3:45 am",
       "artist": "Frankie Lymon & The Teenagers",
@@ -26,9 +21,20 @@
       "time": "3:52 am",
       "artist": "The Beatles",
       "title": "Nowhere Man"
+    },
+    {
+      "time": "3:55 am",
+      "artist": "Mac DeMarco",
+      "title": "Chamber of Reflection"
     }
   ],
   "recent": [
+    {
+      "time": "3:41 am",
+      "artist": "Eric Clapton",
+      "title": "Tears In Heaven",
+      "album": "Rush {soundtrack} • 1992"
+    },
     {
       "time": "3:38 am",
       "artist": "Jorge Ben Jor",
@@ -172,12 +178,6 @@
       "artist": "Bruce Springsteen",
       "title": "Streets Of Philadelphia",
       "album": "Philadelphia Soundtrack • 1994"
-    },
-    {
-      "time": "2:07 am",
-      "artist": "Blur",
-      "title": "Country House",
-      "album": "The Great Escape • 1995"
     }
   ]
 }
