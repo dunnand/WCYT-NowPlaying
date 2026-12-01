@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-01T13:55:40",
+  "updatedAt": "2026-12-01T13:57:53",
   "now": {
-    "artist": "The Beatles",
-    "title": "Ask Me Why",
-    "album": "Please Please Me • 1963",
+    "artist": "Justin Bieber",
+    "title": "All Around The World",
+    "album": "Believe • 2012",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:58 pm",
-      "artist": "Justin Bieber",
-      "title": "All Around The World"
-    },
     {
       "time": "2:02 pm",
       "artist": "Cece Peniston",
@@ -21,9 +16,20 @@
       "time": "2:06 pm",
       "artist": "Pavement",
       "title": "Cut Your Hair"
+    },
+    {
+      "time": "2:09 pm",
+      "artist": "Genesis",
+      "title": "That's All"
     }
   ],
   "recent": [
+    {
+      "time": "1:57 pm",
+      "artist": "Justin Bieber",
+      "title": "All Around The World",
+      "album": "Believe • 2012"
+    },
     {
       "time": "1:55 pm",
       "artist": "The Beatles",
@@ -166,11 +172,6 @@
       "time": "11:48 am",
       "artist": "Pink",
       "title": "J"
-    },
-    {
-      "time": "11:47 am",
-      "artist": "The Beatles",
-      "title": "Wild Honey Pie"
     }
   ]
 }
