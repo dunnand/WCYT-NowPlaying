@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-30T21:13:35",
+  "updatedAt": "2026-11-30T21:15:37",
   "now": {
-    "artist": "The Beatles",
-    "title": "Baby's In Black",
-    "album": "Beatles for Sale • 1964",
+    "artist": "Fleetwood Mac",
+    "title": "Second Hand News",
+    "album": "Rumours • 1977",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:15 pm",
-      "artist": "Fleetwood Mac",
-      "title": "Second Hand News"
-    },
     {
       "time": "9:18 pm",
       "artist": "DJ Jazzy Jeff & The Fresh Prince",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "9:15 pm",
+      "artist": "Fleetwood Mac",
+      "title": "Second Hand News",
+      "album": "Rumours • 1977"
+    },
     {
       "time": "9:13 pm",
       "artist": "The Beatles",
@@ -172,12 +173,6 @@
       "artist": "Supertramp",
       "title": "Breakfast In America",
       "album": "Breakfast in America • 1980"
-    },
-    {
-      "time": "7:33 pm",
-      "artist": "Bjork",
-      "title": "Bachelorette",
-      "album": "Homogenic • 1997"
     }
   ]
 }
