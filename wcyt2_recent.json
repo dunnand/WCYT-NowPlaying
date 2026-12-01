@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-01T08:12:06",
+  "updatedAt": "2026-12-01T08:12:16",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Avril Lavigne",
+    "title": "Complicated",
+    "album": "Let Go • 2002",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:12 am",
-      "artist": "Avril Lavigne",
-      "title": "Complicated"
-    },
     {
       "time": "8:16 am",
       "artist": "The Beatles",
@@ -26,9 +21,20 @@
       "time": "8:22 am",
       "artist": "Fleetwood Mac",
       "title": "Silver Springs"
+    },
+    {
+      "time": "8:27 am",
+      "artist": "Connie Francis",
+      "title": "Who's Sorry Now"
     }
   ],
   "recent": [
+    {
+      "time": "8:12 am",
+      "artist": "Avril Lavigne",
+      "title": "Complicated",
+      "album": "Let Go • 2002"
+    },
     {
       "time": "8:07 am",
       "artist": "Gladys Knight & The Pips",
@@ -172,12 +178,6 @@
       "artist": "The Beatles",
       "title": "Another Girl",
       "album": "Help! • 1965"
-    },
-    {
-      "time": "6:36 am",
-      "artist": "Arctic Monkeys",
-      "title": "I Bet You Look Good On The Dance Floor",
-      "album": "Whatever People Say I Am, That's What I'm Not • 2006"
     }
   ]
 }
