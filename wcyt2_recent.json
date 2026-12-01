@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-01T13:49:18",
+  "updatedAt": "2026-12-01T13:49:29",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Ricky Nelson",
+    "title": "I'm Walkin'",
+    "album": "Ricky • 1957",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:49 pm",
-      "artist": "Ricky Nelson",
-      "title": "I'm Walkin'"
-    },
     {
       "time": "1:51 pm",
       "artist": "Boards of Canada",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "1:49 pm",
+      "artist": "Ricky Nelson",
+      "title": "I'm Walkin'",
+      "album": "Ricky • 1957"
+    },
     {
       "time": "1:44 pm",
       "artist": "Madonna",
@@ -168,11 +169,6 @@
       "time": "11:39 am",
       "artist": "Dell",
       "title": "Vikings - Come Go With Me"
-    },
-    {
-      "time": "11:37 am",
-      "artist": "The Beatles",
-      "title": "Lady Madonna"
     }
   ]
 }
