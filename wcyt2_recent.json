@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-01T16:01:34",
+  "updatedAt": "2026-12-01T16:01:54",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "The Beatles",
+    "title": "Helter Skelter",
+    "album": "The Beatles • 1968",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:01 pm",
-      "artist": "The Beatles",
-      "title": "Helter Skelter"
-    },
     {
       "time": "4:05 pm",
       "artist": "Joey Bad",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "4:01 pm",
+      "artist": "The Beatles",
+      "title": "Helter Skelter",
+      "album": "The Beatles • 1968"
+    },
     {
       "time": "3:57 pm",
       "artist": "Grandaddy",
@@ -172,12 +173,6 @@
       "artist": "Run The Jewels",
       "title": "walking in the snow",
       "album": "RTJ4 • 2020"
-    },
-    {
-      "time": "2:13 pm",
-      "artist": "Hall & Oates",
-      "title": "Out Of Touch",
-      "album": "Big Bam Boom • 1984"
     }
   ]
 }
