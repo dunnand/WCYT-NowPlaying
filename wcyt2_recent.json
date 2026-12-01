@@ -1,34 +1,35 @@
 {
-  "updatedAt": "2026-12-01T02:00:33",
+  "updatedAt": "2026-12-01T02:03:57",
   "now": {
-    "artist": "The Beatles",
-    "title": "Oh! Darling",
-    "album": "Abbey Road • 1969",
+    "artist": "Pitbull",
+    "title": "Hey Baby",
+    "album": "Planet Pit • 2011",
     "category": "AUDIO"
   },
   "comingUp": [
     {
-      "time": "2:04 am",
-      "artist": "The Beatles",
-      "title": "Oh! Darling"
-    },
-    {
       "time": "2:07 am",
-      "artist": "Pitbull",
-      "title": "Hey Baby"
-    },
-    {
-      "time": "2:10 am",
       "artist": "Blur",
       "title": "Country House"
     },
     {
-      "time": "2:14 am",
+      "time": "2:11 am",
       "artist": "Bruce Springsteen",
       "title": "Streets Of Philadelphia"
+    },
+    {
+      "time": "2:15 am",
+      "artist": "The Korgis",
+      "title": "Everybody's Got To Learn Sometime"
     }
   ],
   "recent": [
+    {
+      "time": "2:03 am",
+      "artist": "Pitbull",
+      "title": "Hey Baby",
+      "album": "Planet Pit • 2011"
+    },
     {
       "time": "2:00 am",
       "artist": "The Beatles",
@@ -172,12 +173,6 @@
       "artist": "Commodores",
       "title": "Just To Be Close To You",
       "album": "Hot on the Tracks • 1976"
-    },
-    {
-      "time": "12:32 am",
-      "artist": "Muna",
-      "title": "Silk Chiffon",
-      "album": "Muna • 2022"
     }
   ]
 }
