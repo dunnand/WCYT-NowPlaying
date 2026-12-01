@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-01T18:20:58",
+  "updatedAt": "2026-12-01T18:21:18",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Dave Clark Five",
+    "title": "Over And Over",
+    "album": "The Story of Dave Clark Five • 1979",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "6:21 pm",
-      "artist": "Dave Clark Five",
-      "title": "Over And Over"
-    },
     {
       "time": "6:23 pm",
       "artist": "Dionne Warwick",
@@ -26,9 +21,20 @@
       "time": "6:29 pm",
       "artist": "The Beatles",
       "title": "Tell Me Why"
+    },
+    {
+      "time": "6:31 pm",
+      "artist": "Dire Straits",
+      "title": "Sultans Of Swing"
     }
   ],
   "recent": [
+    {
+      "time": "6:21 pm",
+      "artist": "Dave Clark Five",
+      "title": "Over And Over",
+      "album": "The Story of Dave Clark Five • 1979"
+    },
     {
       "time": "6:16 pm",
       "artist": "Koji Kondo",
@@ -155,11 +161,6 @@
       "time": "4:26 pm",
       "artist": "Bruce Springsteen",
       "title": "Born To Run"
-    },
-    {
-      "time": "4:22 pm",
-      "artist": "Panda Bear & Sonic Boom",
-      "title": "Edge of the Edge"
     }
   ]
 }
