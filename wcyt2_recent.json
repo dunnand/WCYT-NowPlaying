@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-01T16:09:07",
+  "updatedAt": "2026-12-01T16:09:17",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
-    "category": "AUDIO"
+    "artist": "Elliott Smith",
+    "title": "The Biggest Lie",
+    "album": "Elliott Smith • 1995",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "4:09 pm",
-      "artist": "Elliott Smith",
-      "title": "The Biggest Lie"
-    },
     {
       "time": "4:12 pm",
       "artist": "The Apples in Stereo",
@@ -26,9 +21,20 @@
       "time": "4:19 pm",
       "artist": "The Feelies",
       "title": "Let's Go"
+    },
+    {
+      "time": "4:22 pm",
+      "artist": "Panda Bear & Sonic Boom",
+      "title": "Edge of the Edge"
     }
   ],
   "recent": [
+    {
+      "time": "4:09 pm",
+      "artist": "Elliott Smith",
+      "title": "The Biggest Lie",
+      "album": "Elliott Smith • 1995"
+    },
     {
       "time": "4:05 pm",
       "artist": "Joey Bad",
@@ -172,12 +178,6 @@
       "artist": "America",
       "title": "A Horse With No Name",
       "album": "America • 1971"
-    },
-    {
-      "time": "2:21 pm",
-      "artist": "ABBA",
-      "title": "Thank You for the Music",
-      "album": "ABBA: The Album • 1977"
     }
   ]
 }
