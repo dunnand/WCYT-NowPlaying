@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-30T21:22:10",
+  "updatedAt": "2026-11-30T21:24:23",
   "now": {
-    "artist": "Little Richard",
-    "title": "Rip It Up",
-    "album": "Here's Little Richard • 1957",
+    "artist": "DJ Shadow",
+    "title": "Six Days",
+    "album": "The Private Press • 2002",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:24 pm",
-      "artist": "DJ Shadow",
-      "title": "Six Days"
-    },
     {
       "time": "9:29 pm",
       "artist": "The Beatles",
@@ -21,9 +16,20 @@
       "time": "9:31 pm",
       "artist": "Capital Cities",
       "title": "Safe & Sound"
+    },
+    {
+      "time": "9:35 pm",
+      "artist": "Pavement",
+      "title": "Carrot Rope"
     }
   ],
   "recent": [
+    {
+      "time": "9:24 pm",
+      "artist": "DJ Shadow",
+      "title": "Six Days",
+      "album": "The Private Press • 2002"
+    },
     {
       "time": "9:22 pm",
       "artist": "Little Richard",
@@ -167,12 +173,6 @@
       "artist": "Neu!",
       "title": "Hallogallo",
       "album": "Neu! • 1972"
-    },
-    {
-      "time": "7:45 pm",
-      "artist": "Bruno Mars",
-      "title": "I Just Might",
-      "album": ""
     }
   ]
 }
