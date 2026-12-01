@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-01T12:44:41",
+  "updatedAt": "2026-12-01T12:44:53",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "James Blake",
+    "title": "The Wilhelm Scream",
+    "album": "James Blake • 2011",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:44 pm",
-      "artist": "James Blake",
-      "title": "The Wilhelm Scream"
-    },
     {
       "time": "12:49 pm",
       "artist": "R.E.M.",
@@ -26,9 +21,20 @@
       "time": "12:57 pm",
       "artist": "DEVO",
       "title": "Whip It"
+    },
+    {
+      "time": "1:00 pm",
+      "artist": "Fleetwood Mac",
+      "title": "Little Lies"
     }
   ],
   "recent": [
+    {
+      "time": "12:44 pm",
+      "artist": "James Blake",
+      "title": "The Wilhelm Scream",
+      "album": "James Blake • 2011"
+    },
     {
       "time": "12:39 pm",
       "artist": "The Decemberists",
@@ -156,11 +162,6 @@
       "time": "10:53 am",
       "artist": "Black Crowes",
       "title": "She Talks To Angels"
-    },
-    {
-      "time": "10:51 am",
-      "artist": "The Carpenters",
-      "title": "For All We Know"
     }
   ]
 }
