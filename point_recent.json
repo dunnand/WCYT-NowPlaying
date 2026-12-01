@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-01T12:34:15",
+  "updatedAt": "2026-12-01T12:34:32",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Big Thief",
+    "title": "Little Things",
+    "album": "Dragon New Warm Mountain I Believe in You • 2022",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:34 pm",
-      "artist": "Big Thief",
-      "title": "Little Things"
-    },
     {
       "time": "12:40 pm",
       "artist": "Turnstile",
@@ -26,9 +21,20 @@
       "time": "12:46 pm",
       "artist": "Arctic Monkeys",
       "title": "Mardy Bum"
+    },
+    {
+      "time": "12:49 pm",
+      "artist": "Dummy",
+      "title": "Full Spectrum Dominance"
     }
   ],
   "recent": [
+    {
+      "time": "12:34 pm",
+      "artist": "Big Thief",
+      "title": "Little Things",
+      "album": "Dragon New Warm Mountain I Believe in You • 2022"
+    },
     {
       "time": "12:30 pm",
       "artist": "Junior Pro",
@@ -172,12 +178,6 @@
       "artist": "Yo La Tengo",
       "title": "Stupid Things",
       "album": "Fade • 2013"
-    },
-    {
-      "time": "10:57 am",
-      "artist": "Car Seat Headrest",
-      "title": "Drunk Drivers",
-      "album": "Teens of Denial • 2016"
     }
   ]
 }
