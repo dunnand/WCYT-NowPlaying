@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-01T03:52:22",
+  "updatedAt": "2026-12-01T03:52:42",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "The Beatles",
+    "title": "Nowhere Man",
+    "album": "Rubber Soul • 1965",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:52 am",
-      "artist": "The Beatles",
-      "title": "Nowhere Man"
-    },
     {
       "time": "3:55 am",
       "artist": "Mac DeMarco",
@@ -26,9 +21,20 @@
       "time": "4:04 am",
       "artist": "Gin Blossoms",
       "title": "Follow You Down"
+    },
+    {
+      "time": "4:08 am",
+      "artist": "Split Enz",
+      "title": "I Got You"
     }
   ],
   "recent": [
+    {
+      "time": "3:52 am",
+      "artist": "The Beatles",
+      "title": "Nowhere Man",
+      "album": "Rubber Soul • 1965"
+    },
     {
       "time": "3:48 am",
       "artist": "The Avalanches",
@@ -172,12 +178,6 @@
       "artist": "The Weeknd",
       "title": "Can't Feel My Face",
       "album": ""
-    },
-    {
-      "time": "2:19 am",
-      "artist": "Kate Bush",
-      "title": "Breathing",
-      "album": "Never for Ever • 1980"
     }
   ]
 }
