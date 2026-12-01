@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-01T07:30:23",
+  "updatedAt": "2026-12-01T07:30:43",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Bill Haley and his Comets",
+    "title": "(We're Gonna) Rock Around the Clock",
+    "album": "Shake Rattle and Roll • 1955",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:30 am",
-      "artist": "Bill Haley and his Comets",
-      "title": "(We're Gonna) Rock Around the Clock"
-    },
     {
       "time": "7:32 am",
       "artist": "be your own PET",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "7:30 am",
+      "artist": "Bill Haley and his Comets",
+      "title": "(We're Gonna) Rock Around the Clock",
+      "album": "Shake Rattle and Roll • 1955"
+    },
     {
       "time": "7:26 am",
       "artist": "Wilson Phillips",
@@ -172,12 +173,6 @@
       "artist": "Was (Not Was)",
       "title": "Shake Your Head (Let's Go to Bed)",
       "album": "Born to Laugh at Tornadoes • 1983"
-    },
-    {
-      "time": "5:54 am",
-      "artist": "Portishead",
-      "title": "Wandering Star",
-      "album": "Dummy • 1994"
     }
   ]
 }
