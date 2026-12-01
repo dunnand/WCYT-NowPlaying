@@ -1,24 +1,19 @@
 {
-  "updatedAt": "2026-12-01T06:21:21",
+  "updatedAt": "2026-12-01T06:23:42",
   "now": {
-    "artist": "The Beatles",
-    "title": "Rock and Roll Music",
-    "album": "Beatles for Sale • 1964",
+    "artist": "Queen",
+    "title": "A Kind of Magic",
+    "album": "",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "6:23 am",
-      "artist": "Queen",
-      "title": "A Kind of Magic"
-    },
     {
       "time": "6:28 am",
       "artist": "Pulp",
       "title": "Common People"
     },
     {
-      "time": "6:34 am",
+      "time": "6:33 am",
       "artist": "Chuck Berry",
       "title": "Maybelene"
     },
@@ -26,9 +21,20 @@
       "time": "6:36 am",
       "artist": "Arctic Monkeys",
       "title": "I Bet You Look Good On The Dance Floor"
+    },
+    {
+      "time": "6:39 am",
+      "artist": "The Beatles",
+      "title": "Another Girl"
     }
   ],
   "recent": [
+    {
+      "time": "6:23 am",
+      "artist": "Queen",
+      "title": "A Kind of Magic",
+      "album": ""
+    },
     {
       "time": "6:21 am",
       "artist": "The Beatles",
@@ -172,12 +178,6 @@
       "artist": "Lenny Kravitz",
       "title": "Always on the Run",
       "album": "Mama Said • 1991"
-    },
-    {
-      "time": "4:49 am",
-      "artist": "Katy Perry",
-      "title": "Last Friday Night (TGIF)",
-      "album": "Teenage Dream • 2010"
     }
   ]
 }
