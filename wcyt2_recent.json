@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-01T09:50:13",
+  "updatedAt": "2026-12-01T09:50:25",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Journey",
+    "title": "Lights",
+    "album": "Infinity • 1978",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:50 am",
-      "artist": "Journey",
-      "title": "Lights"
-    },
     {
       "time": "9:53 am",
       "artist": "Eagles",
@@ -26,9 +21,20 @@
       "time": "10:02 am",
       "artist": "The Beatles",
       "title": "I'll Follow The Sun"
+    },
+    {
+      "time": "10:03 am",
+      "artist": "Paul Anka",
+      "title": "(You're) Having My Baby"
     }
   ],
   "recent": [
+    {
+      "time": "9:50 am",
+      "artist": "Journey",
+      "title": "Lights",
+      "album": "Infinity • 1978"
+    },
     {
       "time": "9:46 am",
       "artist": "Koji Kondo",
@@ -172,12 +178,6 @@
       "artist": "Connie Francis",
       "title": "Who's Sorry Now",
       "album": "Who's Sorry Now? • 1958"
-    },
-    {
-      "time": "8:22 am",
-      "artist": "Fleetwood Mac",
-      "title": "Silver Springs",
-      "album": "The Dance (1997) • 1997"
     }
   ]
 }
