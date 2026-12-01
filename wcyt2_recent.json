@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-01T10:45:46",
+  "updatedAt": "2026-12-01T10:48:56",
   "now": {
-    "artist": "Bob Seger & The Silver Bullet Band",
-    "title": "Old Time Rock & Roll",
-    "album": "Stranger in Town • 1979",
+    "artist": "The Beatles",
+    "title": "Here, There & Everywhere",
+    "album": "Revolver • 1966",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:49 am",
-      "artist": "The Beatles",
-      "title": "Here, There & Everywhere"
-    },
     {
       "time": "10:51 am",
       "artist": "The Carpenters",
@@ -26,9 +21,20 @@
       "time": "10:59 am",
       "artist": "Paramore",
       "title": "Still into You"
+    },
+    {
+      "time": "11:03 am",
+      "artist": "Eels",
+      "title": "I Like Birds"
     }
   ],
   "recent": [
+    {
+      "time": "10:48 am",
+      "artist": "The Beatles",
+      "title": "Here, There & Everywhere",
+      "album": "Revolver • 1966"
+    },
     {
       "time": "10:45 am",
       "artist": "Bob Seger & The Silver Bullet Band",
@@ -172,12 +178,6 @@
       "artist": "Hot Chelle Rae",
       "title": "Tonight Tonight",
       "album": "Whatever • 2011"
-    },
-    {
-      "time": "9:28 am",
-      "artist": "The Beatles",
-      "title": "I'll Get You",
-      "album": "single • 1963"
     }
   ]
 }
