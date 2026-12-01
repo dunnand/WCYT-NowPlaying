@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-01T02:07:20",
+  "updatedAt": "2026-12-01T02:11:06",
   "now": {
-    "artist": "Blur",
-    "title": "Country House",
-    "album": "The Great Escape • 1995",
-    "category": "TUNES"
+    "artist": "Bruce Springsteen",
+    "title": "Streets Of Philadelphia",
+    "album": "Philadelphia Soundtrack • 1994",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:11 am",
-      "artist": "Bruce Springsteen",
-      "title": "Streets Of Philadelphia"
-    },
     {
       "time": "2:15 am",
       "artist": "The Korgis",
@@ -21,9 +16,25 @@
       "time": "2:19 am",
       "artist": "Kate Bush",
       "title": "Breathing"
+    },
+    {
+      "time": "2:24 am",
+      "artist": "The Weeknd",
+      "title": "Can't Feel My Face"
+    },
+    {
+      "time": "2:28 am",
+      "artist": "Dave Matthews",
+      "title": "Save Me"
     }
   ],
   "recent": [
+    {
+      "time": "2:11 am",
+      "artist": "Bruce Springsteen",
+      "title": "Streets Of Philadelphia",
+      "album": "Philadelphia Soundtrack • 1994"
+    },
     {
       "time": "2:07 am",
       "artist": "Blur",
@@ -167,12 +178,6 @@
       "artist": "Elliott Smith",
       "title": "Son of Sam",
       "album": "Figure 8 • 2000"
-    },
-    {
-      "time": "12:41 am",
-      "artist": "Electric Light Orchestra",
-      "title": "Livin' Thing",
-      "album": "A New World Record • 1976"
     }
   ]
 }
