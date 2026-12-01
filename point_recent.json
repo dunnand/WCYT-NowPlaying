@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-01T07:22:47",
+  "updatedAt": "2026-12-01T07:22:59",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Sports Team",
+    "title": "Moving Together",
+    "album": "Boys These Days • 2025",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:23 am",
-      "artist": "Sports Team",
-      "title": "Moving Together"
-    },
     {
       "time": "7:25 am",
       "artist": "Cassandra Jenkins",
@@ -26,9 +21,20 @@
       "time": "7:35 am",
       "artist": "Frankie Cosmos",
       "title": "Young"
+    },
+    {
+      "time": "7:37 am",
+      "artist": "Wilco",
+      "title": "The Joke Explained"
     }
   ],
   "recent": [
+    {
+      "time": "7:22 am",
+      "artist": "Sports Team",
+      "title": "Moving Together",
+      "album": "Boys These Days • 2025"
+    },
     {
       "time": "7:18 am",
       "artist": "Eric Slick",
@@ -172,12 +178,6 @@
       "artist": "King Gizzard & The Lizard Wizard",
       "title": "Vegemite",
       "album": "Oddments • 2014"
-    },
-    {
-      "time": "5:46 am",
-      "artist": "DEVO",
-      "title": "Gates of Steel",
-      "album": "Freedom of Choice • 1980"
     }
   ]
 }
