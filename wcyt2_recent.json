@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-30T22:26:35",
+  "updatedAt": "2026-11-30T22:31:05",
   "now": {
-    "artist": "Justin Timberlake",
-    "title": "Suit & Tie",
-    "album": "The 20/20 Experience • 2013",
-    "category": "AUDIO"
+    "artist": "Damien Jurado",
+    "title": "Bad Dreams",
+    "album": "Where Shall You Take Me? • 2003",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "10:31 pm",
-      "artist": "Damien Jurado",
-      "title": "Bad Dreams"
-    },
     {
       "time": "10:35 pm",
       "artist": "Flo Rida",
@@ -21,9 +16,25 @@
       "time": "10:39 pm",
       "artist": "Frank Ocean",
       "title": "Self Control"
+    },
+    {
+      "time": "10:43 pm",
+      "artist": "Elliott Smith",
+      "title": "Punch and Judy"
+    },
+    {
+      "time": "10:45 pm",
+      "artist": "Pavement",
+      "title": "Zurich Is Stained"
     }
   ],
   "recent": [
+    {
+      "time": "10:31 pm",
+      "artist": "Damien Jurado",
+      "title": "Bad Dreams",
+      "album": "Where Shall You Take Me? • 2003"
+    },
     {
       "time": "10:26 pm",
       "artist": "Justin Timberlake",
@@ -167,12 +178,6 @@
       "artist": "Minutemen",
       "title": "West Germany",
       "album": "Double Nickels on the Dime • 1984"
-    },
-    {
-      "time": "8:52 pm",
-      "artist": "Lionel Richie",
-      "title": "Say You, Say Me",
-      "album": "Dancing on the Ceiling • 1985"
     }
   ]
 }
