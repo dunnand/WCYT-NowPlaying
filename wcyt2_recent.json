@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-01T00:45:03",
+  "updatedAt": "2026-12-01T00:45:13",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
-    "category": "AUDIO"
+    "artist": "Elliott Smith",
+    "title": "Son of Sam",
+    "album": "Figure 8 • 2000",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "12:45 am",
-      "artist": "Elliott Smith",
-      "title": "Son of Sam"
-    },
     {
       "time": "12:48 am",
       "artist": "The Beatles",
@@ -34,6 +29,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "12:45 am",
+      "artist": "Elliott Smith",
+      "title": "Son of Sam",
+      "album": "Figure 8 • 2000"
+    },
     {
       "time": "12:41 am",
       "artist": "Electric Light Orchestra",
@@ -177,12 +178,6 @@
       "artist": "Flo Rida",
       "title": "Low feat. T-Pain",
       "album": "Mail on Sunday • 2007"
-    },
-    {
-      "time": "10:31 pm",
-      "artist": "Damien Jurado",
-      "title": "Bad Dreams",
-      "album": "Where Shall You Take Me? • 2003"
     }
   ]
 }
