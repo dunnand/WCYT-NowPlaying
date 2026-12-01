@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-01T05:42:10",
+  "updatedAt": "2026-12-01T05:42:20",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "The Beatles",
+    "title": "She Loves You",
+    "album": "single • 1963",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:42 am",
-      "artist": "The Beatles",
-      "title": "She Loves You"
-    },
     {
       "time": "5:44 am",
       "artist": "Jamila Woods",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "5:42 am",
+      "artist": "The Beatles",
+      "title": "She Loves You",
+      "album": "single • 1963"
+    },
     {
       "time": "5:37 am",
       "artist": "Fatboy Slim",
@@ -172,12 +173,6 @@
       "artist": "BTS",
       "title": "Dynamite",
       "album": ""
-    },
-    {
-      "time": "4:12 am",
-      "artist": "Prince",
-      "title": "Delirious",
-      "album": "1999 • 1982"
     }
   ]
 }
