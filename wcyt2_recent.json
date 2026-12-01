@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-01T10:11:32",
+  "updatedAt": "2026-12-01T10:11:42",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
-    "category": "AUDIO"
+    "artist": "The Decemberists",
+    "title": "Red Right Ankle",
+    "album": "Her Majesty the Decemberists • 2003",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "10:11 am",
-      "artist": "The Decemberists",
-      "title": "Red Right Ankle"
-    },
     {
       "time": "10:15 am",
       "artist": "Counting Crows",
@@ -26,9 +21,20 @@
       "time": "10:22 am",
       "artist": "Sleater",
       "title": "Kinney - Good Things"
+    },
+    {
+      "time": "10:25 am",
+      "artist": "Yo La Tengo",
+      "title": "Speeding Motorcycle"
     }
   ],
   "recent": [
+    {
+      "time": "10:11 am",
+      "artist": "The Decemberists",
+      "title": "Red Right Ankle",
+      "album": "Her Majesty the Decemberists • 2003"
+    },
     {
       "time": "10:07 am",
       "artist": "M83",
@@ -172,12 +178,6 @@
       "artist": "Ratt",
       "title": "Round And Round",
       "album": "Out of the Cellar • 1984"
-    },
-    {
-      "time": "8:46 am",
-      "artist": "Tommy Tutone",
-      "title": "867-5309/Jenny",
-      "album": "Tommy Tutone 2 • 1982"
     }
   ]
 }
