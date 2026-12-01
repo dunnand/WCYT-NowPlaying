@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-30T21:15:37",
+  "updatedAt": "2026-11-30T21:18:08",
   "now": {
-    "artist": "Fleetwood Mac",
-    "title": "Second Hand News",
-    "album": "Rumours • 1977",
+    "artist": "DJ Jazzy Jeff & The Fresh Prince",
+    "title": "Summertime",
+    "album": "Homebase • 1991",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:18 pm",
-      "artist": "DJ Jazzy Jeff & The Fresh Prince",
-      "title": "Summertime"
-    },
     {
       "time": "9:22 pm",
       "artist": "Little Richard",
@@ -21,9 +16,20 @@
       "time": "9:24 pm",
       "artist": "DJ Shadow",
       "title": "Six Days"
+    },
+    {
+      "time": "9:29 pm",
+      "artist": "The Beatles",
+      "title": "Flying"
     }
   ],
   "recent": [
+    {
+      "time": "9:18 pm",
+      "artist": "DJ Jazzy Jeff & The Fresh Prince",
+      "title": "Summertime",
+      "album": "Homebase • 1991"
+    },
     {
       "time": "9:15 pm",
       "artist": "Fleetwood Mac",
@@ -167,12 +173,6 @@
       "artist": "Prince and The Revolution",
       "title": "Take Me With U",
       "album": "Purple Rain • 1984"
-    },
-    {
-      "time": "7:38 pm",
-      "artist": "Supertramp",
-      "title": "Breakfast In America",
-      "album": "Breakfast in America • 1980"
     }
   ]
 }
