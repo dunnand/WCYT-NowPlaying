@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-01T01:46:31",
+  "updatedAt": "2026-12-01T01:49:45",
   "now": {
-    "artist": "Elton John",
-    "title": "Goodbye Yellow Brick Road",
-    "album": "Goodbye Yellow Brick Road • 1973",
+    "artist": "Blues Traveler",
+    "title": "Run-Around",
+    "album": "Four • 1995",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:49 am",
-      "artist": "Blues Traveler",
-      "title": "Run-Around"
-    },
     {
       "time": "1:53 am",
       "artist": "Little Richard",
@@ -26,9 +21,20 @@
       "time": "2:00 am",
       "artist": "The Beatles",
       "title": "Oh! Darling"
+    },
+    {
+      "time": "2:04 am",
+      "artist": "Pitbull",
+      "title": "Hey Baby"
     }
   ],
   "recent": [
+    {
+      "time": "1:49 am",
+      "artist": "Blues Traveler",
+      "title": "Run-Around",
+      "album": "Four • 1995"
+    },
     {
       "time": "1:46 am",
       "artist": "Elton John",
@@ -172,12 +178,6 @@
       "artist": "Brian McKnight",
       "title": "Back At One",
       "album": "Back at One • 1999"
-    },
-    {
-      "time": "12:17 am",
-      "artist": "Neutral Milk Hotel",
-      "title": "In the Aeroplane Over the Sea",
-      "album": "In The Aeroplane Over The Sea • 1998"
     }
   ]
 }
