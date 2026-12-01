@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-01T15:25:10",
+  "updatedAt": "2026-12-01T15:25:30",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Foxing",
+    "title": "Greyhound",
+    "album": "Foxing • 2024",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:25 pm",
-      "artist": "Foxing",
-      "title": "Greyhound"
-    },
     {
       "time": "3:33 pm",
       "artist": "Fantasy Camp",
@@ -26,9 +21,20 @@
       "time": "3:40 pm",
       "artist": "The National",
       "title": "The Alcott (feat. Taylor Swift)"
+    },
+    {
+      "time": "3:45 pm",
+      "artist": "Lucid Express",
+      "title": "Promise Me"
     }
   ],
   "recent": [
+    {
+      "time": "3:25 pm",
+      "artist": "Foxing",
+      "title": "Greyhound",
+      "album": "Foxing • 2024"
+    },
     {
       "time": "3:22 pm",
       "artist": "The Avalanches",
@@ -172,12 +178,6 @@
       "artist": "Japanese Breakfast",
       "title": "Kokomo, IN",
       "album": "Jubilee • 2021"
-    },
-    {
-      "time": "1:33 pm",
-      "artist": "The Decemberists",
-      "title": "Burial Ground",
-      "album": "As It Ever Was, So It Will Be Again • 2024"
     }
   ]
 }
