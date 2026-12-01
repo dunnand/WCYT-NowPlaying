@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-01T01:03:04",
+  "updatedAt": "2026-12-01T01:03:14",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Audioslave",
+    "title": "Like a Stone",
+    "album": "Audioslave • 2002",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:03 am",
-      "artist": "Audioslave",
-      "title": "Like a Stone"
-    },
     {
       "time": "1:08 am",
       "artist": "Arctic Monkeys",
@@ -26,9 +21,20 @@
       "time": "1:14 am",
       "artist": "Bone Thugs",
       "title": "N-Harmony - Tha Crossroads"
+    },
+    {
+      "time": "1:18 am",
+      "artist": "Everclear",
+      "title": "So Much For The Afterglow"
     }
   ],
   "recent": [
+    {
+      "time": "1:03 am",
+      "artist": "Audioslave",
+      "title": "Like a Stone",
+      "album": "Audioslave • 2002"
+    },
     {
       "time": "12:59 am",
       "artist": "Justin Bieber",
@@ -172,12 +178,6 @@
       "artist": "T'Pau",
       "title": "Heart And Soul",
       "album": "Bridge of Spies • 1987"
-    },
-    {
-      "time": "10:47 pm",
-      "artist": "The Human League",
-      "title": "Don't You Want Me",
-      "album": "Dare • 1981"
     }
   ]
 }
