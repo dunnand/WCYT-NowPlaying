@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-01T15:18:00",
+  "updatedAt": "2026-12-01T15:18:30",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Diana Ross",
+    "title": "I'm Coming Out",
+    "album": "Diana • 1980",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:18 pm",
-      "artist": "Diana Ross",
-      "title": "I'm Coming Out"
-    },
     {
       "time": "3:23 pm",
       "artist": "Asuka Ito, Daisuke Matsuoka",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "3:18 pm",
+      "artist": "Diana Ross",
+      "title": "I'm Coming Out",
+      "album": "Diana • 1980"
+    },
     {
       "time": "3:14 pm",
       "artist": "Boogie Down Productions",
@@ -172,12 +173,6 @@
       "artist": "Wire",
       "title": "Ex Lion Tamer",
       "album": "Pink Flag • 1977"
-    },
-    {
-      "time": "1:39 pm",
-      "artist": "The Beatles",
-      "title": "Your Mother Should Know",
-      "album": "Magical Mystery Tour • 1967"
     }
   ]
 }
