@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-01T00:45:13",
+  "updatedAt": "2026-12-01T00:48:13",
   "now": {
-    "artist": "Elliott Smith",
-    "title": "Son of Sam",
-    "album": "Figure 8 • 2000",
-    "category": "TUNES"
+    "artist": "The Beatles",
+    "title": "Come Together",
+    "album": "Abbey Road • 1969",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:48 am",
-      "artist": "The Beatles",
-      "title": "Come Together"
-    },
     {
       "time": "12:52 am",
       "artist": "Sparks",
@@ -26,9 +21,20 @@
       "time": "1:00 am",
       "artist": "Justin Bieber",
       "title": "Sorry"
+    },
+    {
+      "time": "1:03 am",
+      "artist": "Audioslave",
+      "title": "Like a Stone"
     }
   ],
   "recent": [
+    {
+      "time": "12:48 am",
+      "artist": "The Beatles",
+      "title": "Come Together",
+      "album": "Abbey Road • 1969"
+    },
     {
       "time": "12:45 am",
       "artist": "Elliott Smith",
@@ -172,12 +178,6 @@
       "artist": "Frank Ocean",
       "title": "Self Control",
       "album": "Blonde • 2016"
-    },
-    {
-      "time": "10:35 pm",
-      "artist": "Flo Rida",
-      "title": "Low feat. T-Pain",
-      "album": "Mail on Sunday • 2007"
     }
   ]
 }
