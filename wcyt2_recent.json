@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-01T15:55:51",
+  "updatedAt": "2026-12-01T15:57:52",
   "now": {
-    "artist": "Ray Charles",
-    "title": "Tell All the World About You",
-    "album": "single • 1958",
-    "category": "AUDIO"
+    "artist": "Grandaddy",
+    "title": "Now It's On",
+    "album": "Sumday • 2003",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "3:58 pm",
-      "artist": "Grandaddy",
-      "title": "Now It's On"
-    },
     {
       "time": "4:01 pm",
       "artist": "The Beatles",
@@ -21,9 +16,20 @@
       "time": "4:05 pm",
       "artist": "Joey Bad",
       "title": "For My People"
+    },
+    {
+      "time": "4:09 pm",
+      "artist": "Elliott Smith",
+      "title": "The Biggest Lie"
     }
   ],
   "recent": [
+    {
+      "time": "3:57 pm",
+      "artist": "Grandaddy",
+      "title": "Now It's On",
+      "album": "Sumday • 2003"
+    },
     {
       "time": "3:55 pm",
       "artist": "Ray Charles",
@@ -167,12 +173,6 @@
       "artist": "Hall & Oates",
       "title": "Out Of Touch",
       "album": "Big Bam Boom • 1984"
-    },
-    {
-      "time": "2:09 pm",
-      "artist": "Genesis",
-      "title": "That's All",
-      "album": "Genesis • 1984"
     }
   ]
 }
