@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-01T10:05:56",
+  "updatedAt": "2026-12-01T10:07:38",
   "now": {
-    "artist": "Green Day",
-    "title": "In the End",
-    "album": "Dookie • 1994",
+    "artist": "M83",
+    "title": "Steve McQueen",
+    "album": "Hurry Up, Were Dreaming • 2011",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:07 am",
-      "artist": "M83",
-      "title": "Steve McQueen"
-    },
     {
       "time": "10:11 am",
       "artist": "The Decemberists",
@@ -21,9 +16,20 @@
       "time": "10:15 am",
       "artist": "Counting Crows",
       "title": "Big Yellow Taxi"
+    },
+    {
+      "time": "10:19 am",
+      "artist": "OK Go",
+      "title": "The Writing's On the Wall"
     }
   ],
   "recent": [
+    {
+      "time": "10:07 am",
+      "artist": "M83",
+      "title": "Steve McQueen",
+      "album": "Hurry Up, Were Dreaming • 2011"
+    },
     {
       "time": "10:05 am",
       "artist": "Green Day",
@@ -167,12 +173,6 @@
       "artist": "Tommy Tutone",
       "title": "867-5309/Jenny",
       "album": "Tommy Tutone 2 • 1982"
-    },
-    {
-      "time": "8:42 am",
-      "artist": "Concrete Blonde",
-      "title": "Joey",
-      "album": "Bloodletting • 1990"
     }
   ]
 }
