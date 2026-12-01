@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-30T21:02:28",
+  "updatedAt": "2026-11-30T21:05:41",
   "now": {
-    "artist": "The Normal",
-    "title": "Warm Leatherette",
-    "album": "ALBUM: Warm Leatherette • 1978",
+    "artist": "The Beatles",
+    "title": "Yer Blues",
+    "album": "The Beatles • 1968",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:05 pm",
-      "artist": "The Beatles",
-      "title": "Yer Blues"
-    },
     {
       "time": "9:10 pm",
       "artist": "The Guess Who",
@@ -23,12 +18,23 @@
       "title": "Baby's In Black"
     },
     {
-      "time": "9:15 pm",
+      "time": "9:16 pm",
       "artist": "Fleetwood Mac",
       "title": "Second Hand News"
+    },
+    {
+      "time": "9:18 pm",
+      "artist": "DJ Jazzy Jeff & The Fresh Prince",
+      "title": "Summertime"
     }
   ],
   "recent": [
+    {
+      "time": "9:05 pm",
+      "artist": "The Beatles",
+      "title": "Yer Blues",
+      "album": "The Beatles • 1968"
+    },
     {
       "time": "9:02 pm",
       "artist": "The Normal",
@@ -172,12 +178,6 @@
       "artist": "Beach House",
       "title": "Norway",
       "album": "Teen Dream • 2010"
-    },
-    {
-      "time": "7:22 pm",
-      "artist": "Death Cab for Cutie",
-      "title": "The Sound of Settling",
-      "album": "Transatlanticism • 2003"
     }
   ]
 }
