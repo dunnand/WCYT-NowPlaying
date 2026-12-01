@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-01T14:09:07",
+  "updatedAt": "2026-12-01T14:09:20",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Genesis",
+    "title": "That's All",
+    "album": "Genesis • 1984",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:09 pm",
-      "artist": "Genesis",
-      "title": "That's All"
-    },
     {
       "time": "2:13 pm",
       "artist": "Hall & Oates",
@@ -26,9 +21,20 @@
       "time": "2:22 pm",
       "artist": "ABBA",
       "title": "Thank You for the Music"
+    },
+    {
+      "time": "2:25 pm",
+      "artist": "America",
+      "title": "A Horse With No Name"
     }
   ],
   "recent": [
+    {
+      "time": "2:09 pm",
+      "artist": "Genesis",
+      "title": "That's All",
+      "album": "Genesis • 1984"
+    },
     {
       "time": "2:06 pm",
       "artist": "Pavement",
@@ -172,12 +178,6 @@
       "artist": "The Beatles",
       "title": "Sexy Sadie",
       "album": "The Beatles • 1968"
-    },
-    {
-      "time": "12:17 pm",
-      "artist": "Feist",
-      "title": "My Moon My Man",
-      "album": "The Reminder • 2007"
     }
   ]
 }
