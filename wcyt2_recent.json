@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-01T07:00:01",
+  "updatedAt": "2026-12-01T07:00:21",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Bruce Springsteen",
+    "title": "Dancing In The Dark",
+    "album": "Born in the U.S.A. • 1984",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:00 am",
-      "artist": "Bruce Springsteen",
-      "title": "Dancing In The Dark"
-    },
     {
       "time": "7:04 am",
       "artist": "Kazumi Totaka",
@@ -26,9 +21,20 @@
       "time": "7:10 am",
       "artist": "The Knack",
       "title": "My Sharona"
+    },
+    {
+      "time": "7:15 am",
+      "artist": "Bright Eyes",
+      "title": "The Calendar Hung Itself"
     }
   ],
   "recent": [
+    {
+      "time": "7:00 am",
+      "artist": "Bruce Springsteen",
+      "title": "Dancing In The Dark",
+      "album": "Born in the U.S.A. • 1984"
+    },
     {
       "time": "6:54 am",
       "artist": "Madonna",
@@ -172,12 +178,6 @@
       "artist": "Rolling Stones",
       "title": "It's Only Rock 'N Roll (But I Like It)",
       "album": "Its Only Rock n Roll • 1974"
-    },
-    {
-      "time": "5:24 am",
-      "artist": "The Beatles",
-      "title": "Rain",
-      "album": "single • 1966"
     }
   ]
 }
