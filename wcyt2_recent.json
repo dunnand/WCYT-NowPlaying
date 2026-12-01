@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-01T06:33:49",
+  "updatedAt": "2026-12-01T06:36:12",
   "now": {
-    "artist": "Chuck Berry",
-    "title": "Maybelene",
-    "album": "After School Session • 1957",
-    "category": "AUDIO"
+    "artist": "Arctic Monkeys",
+    "title": "I Bet You Look Good On The Dance Floor",
+    "album": "Whatever People Say I Am, That's What I'm Not • 2006",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "6:36 am",
-      "artist": "Arctic Monkeys",
-      "title": "I Bet You Look Good On The Dance Floor"
-    },
     {
       "time": "6:39 am",
       "artist": "The Beatles",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "6:36 am",
+      "artist": "Arctic Monkeys",
+      "title": "I Bet You Look Good On The Dance Floor",
+      "album": "Whatever People Say I Am, That's What I'm Not • 2006"
+    },
     {
       "time": "6:33 am",
       "artist": "Chuck Berry",
@@ -172,12 +173,6 @@
       "artist": "The Egyptian Lover",
       "title": "I Cry (Night after Night)",
       "album": "On the Nile • 1984"
-    },
-    {
-      "time": "5:01 am",
-      "artist": "The Bodysnatchers",
-      "title": "Let's Do Rock Steady",
-      "album": "single • 1980"
     }
   ]
 }
