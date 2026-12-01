@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-01T10:01:54",
+  "updatedAt": "2026-12-01T10:03:35",
   "now": {
-    "artist": "The Beatles",
-    "title": "I'll Follow The Sun",
-    "album": "Beatles for Sale • 1964",
+    "artist": "Paul Anka",
+    "title": "(You're) Having My Baby",
+    "album": "Anka • 1974",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:03 am",
-      "artist": "Paul Anka",
-      "title": "(You're) Having My Baby"
-    },
     {
       "time": "10:06 am",
       "artist": "Green Day",
@@ -26,9 +21,20 @@
       "time": "10:11 am",
       "artist": "The Decemberists",
       "title": "Red Right Ankle"
+    },
+    {
+      "time": "10:15 am",
+      "artist": "Counting Crows",
+      "title": "Big Yellow Taxi"
     }
   ],
   "recent": [
+    {
+      "time": "10:03 am",
+      "artist": "Paul Anka",
+      "title": "(You're) Having My Baby",
+      "album": "Anka • 1974"
+    },
     {
       "time": "10:01 am",
       "artist": "The Beatles",
@@ -172,12 +178,6 @@
       "artist": "Busta Rhymes",
       "title": "Put Your Hands Where My Eyes Could See",
       "album": "When Disaster Strikes... • 1997"
-    },
-    {
-      "time": "8:35 am",
-      "artist": "One Direction",
-      "title": "Live While We're Young",
-      "album": "Take Me Home • 2012"
     }
   ]
 }
