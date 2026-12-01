@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-01T13:31:03",
+  "updatedAt": "2026-12-01T13:33:58",
   "now": {
-    "artist": "Styx",
-    "title": "Lady",
-    "album": "Styx II • 1975",
+    "artist": "The Beatles",
+    "title": "Think For Yourself",
+    "album": "Rubber Soul • 1965",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:34 pm",
-      "artist": "The Beatles",
-      "title": "Think For Yourself"
-    },
     {
       "time": "1:36 pm",
       "artist": "Talking Heads",
@@ -26,9 +21,20 @@
       "time": "1:42 pm",
       "artist": "Wire",
       "title": "Ex Lion Tamer"
+    },
+    {
+      "time": "1:44 pm",
+      "artist": "Madonna",
+      "title": "Frozen"
     }
   ],
   "recent": [
+    {
+      "time": "1:33 pm",
+      "artist": "The Beatles",
+      "title": "Think For Yourself",
+      "album": "Rubber Soul • 1965"
+    },
     {
       "time": "1:31 pm",
       "artist": "Styx",
@@ -163,11 +169,6 @@
       "time": "11:21 am",
       "artist": "Paul Simon",
       "title": "Late In The Evening"
-    },
-    {
-      "time": "11:15 am",
-      "artist": "Boyz II Men",
-      "title": "End Of The Road"
     }
   ]
 }
