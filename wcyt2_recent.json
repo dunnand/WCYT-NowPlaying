@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-01T01:22:21",
+  "updatedAt": "2026-12-01T01:25:53",
   "now": {
-    "artist": "Shannon",
-    "title": "Let The Music Play",
-    "album": "Let the Music Play • 1984",
+    "artist": "Sammy Hagar",
+    "title": "I Can't Drive 55",
+    "album": "VOA • 1984",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:26 am",
-      "artist": "Sammy Hagar",
-      "title": "I Can't Drive 55"
-    },
     {
       "time": "1:30 am",
       "artist": "The Weeknd",
@@ -21,9 +16,20 @@
       "time": "1:33 am",
       "artist": "Fleetwood Mac",
       "title": "Say You Love Me"
+    },
+    {
+      "time": "1:37 am",
+      "artist": "The Beatles",
+      "title": "I Need You"
     }
   ],
   "recent": [
+    {
+      "time": "1:25 am",
+      "artist": "Sammy Hagar",
+      "title": "I Can't Drive 55",
+      "album": "VOA • 1984"
+    },
     {
       "time": "1:22 am",
       "artist": "Shannon",
@@ -167,12 +173,6 @@
       "artist": "The Cars",
       "title": "Let's Go",
       "album": "Candy-O • 1979"
-    },
-    {
-      "time": "11:07 pm",
-      "artist": "The Beatles",
-      "title": "Everybody's Got Something to Hide Except Me and My Monkey",
-      "album": "The Beatles • 1968"
     }
   ]
 }
