@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-01T16:01:54",
+  "updatedAt": "2026-12-01T16:05:27",
   "now": {
-    "artist": "The Beatles",
-    "title": "Helter Skelter",
-    "album": "The Beatles • 1968",
+    "artist": "Joey Bad",
+    "title": "For My People",
+    "album": "All-Amerikkkan • 2017",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:05 pm",
-      "artist": "Joey Bad",
-      "title": "For My People"
-    },
     {
       "time": "4:09 pm",
       "artist": "Elliott Smith",
@@ -21,9 +16,20 @@
       "time": "4:12 pm",
       "artist": "The Apples in Stereo",
       "title": "Tidal Wave"
+    },
+    {
+      "time": "4:15 pm",
+      "artist": "Diana Ross & Lionel Richie",
+      "title": "Endless Love"
     }
   ],
   "recent": [
+    {
+      "time": "4:05 pm",
+      "artist": "Joey Bad",
+      "title": "For My People",
+      "album": "All-Amerikkkan • 2017"
+    },
     {
       "time": "4:01 pm",
       "artist": "The Beatles",
@@ -167,12 +173,6 @@
       "artist": "ABBA",
       "title": "Thank You for the Music",
       "album": "ABBA: The Album • 1977"
-    },
-    {
-      "time": "2:17 pm",
-      "artist": "Run The Jewels",
-      "title": "walking in the snow",
-      "album": "RTJ4 • 2020"
     }
   ]
 }
