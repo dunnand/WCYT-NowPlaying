@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-01T11:02:35",
+  "updatedAt": "2026-12-01T11:02:56",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
-    "category": "AUDIO"
+    "artist": "Eels",
+    "title": "I Like Birds",
+    "album": "Daisies of the Galaxy • 2000",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "11:03 am",
-      "artist": "Eels",
-      "title": "I Like Birds"
-    },
     {
       "time": "11:05 am",
       "artist": "The Black Keys",
@@ -26,9 +21,20 @@
       "time": "11:12 am",
       "artist": "The Magnetic Fields",
       "title": "The Book of Love"
+    },
+    {
+      "time": "11:15 am",
+      "artist": "Boyz II Men",
+      "title": "End Of The Road"
     }
   ],
   "recent": [
+    {
+      "time": "11:02 am",
+      "artist": "Eels",
+      "title": "I Like Birds",
+      "album": "Daisies of the Galaxy • 2000"
+    },
     {
       "time": "10:59 am",
       "artist": "Paramore",
@@ -172,12 +178,6 @@
       "artist": "Depeche Mode",
       "title": "Just Can't Get Enough",
       "album": "Speak & Spell • 1981"
-    },
-    {
-      "time": "9:39 am",
-      "artist": "Cocteau Twins",
-      "title": "Pearly-Dewdrops' Drops",
-      "album": "The Spangle Maker • 1984"
     }
   ]
 }
