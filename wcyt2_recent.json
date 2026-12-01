@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-01T17:25:51",
+  "updatedAt": "2026-12-01T17:28:54",
   "now": {
-    "artist": "Cheap Trick",
-    "title": "I Want You to Want Me",
-    "album": "In Color • 1977",
+    "artist": "The Beatles",
+    "title": "Help",
+    "album": "Help! • 1965",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:29 pm",
-      "artist": "The Beatles",
-      "title": "Help"
-    },
     {
       "time": "5:31 pm",
       "artist": "Cher",
@@ -26,9 +21,20 @@
       "time": "5:36 pm",
       "artist": "Christopher Cross",
       "title": "Sailing"
+    },
+    {
+      "time": "5:40 pm",
+      "artist": "Superchunk",
+      "title": "The First Part"
     }
   ],
   "recent": [
+    {
+      "time": "5:28 pm",
+      "artist": "The Beatles",
+      "title": "Help",
+      "album": "Help! • 1965"
+    },
     {
       "time": "5:25 pm",
       "artist": "Cheap Trick",
@@ -172,12 +178,6 @@
       "artist": "Grandaddy",
       "title": "Now It's On",
       "album": "Sumday • 2003"
-    },
-    {
-      "time": "3:55 pm",
-      "artist": "Ray Charles",
-      "title": "Tell All the World About You",
-      "album": "single • 1958"
     }
   ]
 }
