@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-01T10:25:30",
+  "updatedAt": "2026-12-01T10:28:42",
   "now": {
-    "artist": "Yo La Tengo",
-    "title": "Speeding Motorcycle",
-    "album": "Fakebook • 1990",
-    "category": "TUNES"
+    "artist": "Huey Lewis & The News",
+    "title": "If This Is It",
+    "album": "Sports • 1984",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:28 am",
-      "artist": "Huey Lewis & The News",
-      "title": "If This Is It"
-    },
     {
       "time": "10:32 am",
       "artist": "Janet Jackson",
@@ -21,9 +16,20 @@
       "time": "10:36 am",
       "artist": "unknown",
       "title": "NES Remix Pack (Records Roll)"
+    },
+    {
+      "time": "10:40 am",
+      "artist": "Billy Joel",
+      "title": "Only The Good Die Young"
     }
   ],
   "recent": [
+    {
+      "time": "10:28 am",
+      "artist": "Huey Lewis & The News",
+      "title": "If This Is It",
+      "album": "Sports • 1984"
+    },
     {
       "time": "10:25 am",
       "artist": "Yo La Tengo",
@@ -167,12 +173,6 @@
       "artist": "The Beatles",
       "title": "Fixing A Hole",
       "album": "Sgt. Pepper's Lonely Hearts Club Band • 1967"
-    },
-    {
-      "time": "9:06 am",
-      "artist": "Britney Spears",
-      "title": "Toxic",
-      "album": "In the Zone • 2003"
     }
   ]
 }
