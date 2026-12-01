@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-30T22:58:19",
+  "updatedAt": "2026-11-30T22:58:35",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "The Beach Boys",
+    "title": "A Day in the Life of a Tree",
+    "album": "Surf's Up • 1971",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:58 pm",
-      "artist": "The Beach Boys",
-      "title": "A Day in the Life of a Tree"
-    },
     {
       "time": "11:01 pm",
       "artist": "The Beatles",
@@ -26,9 +21,20 @@
       "time": "11:07 pm",
       "artist": "The Beatles",
       "title": "Everybody's Got Something to Hide Except Me and My Monkey"
+    },
+    {
+      "time": "11:09 pm",
+      "artist": "The Cars",
+      "title": "Let's Go"
     }
   ],
   "recent": [
+    {
+      "time": "10:58 pm",
+      "artist": "The Beach Boys",
+      "title": "A Day in the Life of a Tree",
+      "album": "Surf's Up • 1971"
+    },
     {
       "time": "10:54 pm",
       "artist": "Harry Styles",
@@ -172,12 +178,6 @@
       "artist": "Little Richard",
       "title": "Rip It Up",
       "album": "Here's Little Richard • 1957"
-    },
-    {
-      "time": "9:18 pm",
-      "artist": "DJ Jazzy Jeff & The Fresh Prince",
-      "title": "Summertime",
-      "album": "Homebase • 1991"
     }
   ]
 }
