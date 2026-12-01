@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-01T06:23:42",
+  "updatedAt": "2026-12-01T06:28:06",
   "now": {
-    "artist": "Queen",
-    "title": "A Kind of Magic",
-    "album": "",
+    "artist": "Pulp",
+    "title": "Common People",
+    "album": "Different Class • 1995",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "6:28 am",
-      "artist": "Pulp",
-      "title": "Common People"
-    },
     {
       "time": "6:33 am",
       "artist": "Chuck Berry",
@@ -26,9 +21,20 @@
       "time": "6:39 am",
       "artist": "The Beatles",
       "title": "Another Girl"
+    },
+    {
+      "time": "6:41 am",
+      "artist": "John Prine",
+      "title": "When I Get to Heaven"
     }
   ],
   "recent": [
+    {
+      "time": "6:28 am",
+      "artist": "Pulp",
+      "title": "Common People",
+      "album": "Different Class • 1995"
+    },
     {
       "time": "6:23 am",
       "artist": "Queen",
@@ -172,12 +178,6 @@
       "artist": "Matchbox Twenty",
       "title": "Push",
       "album": "Yourself or Someone Like You • 1997"
-    },
-    {
-      "time": "4:53 am",
-      "artist": "Lenny Kravitz",
-      "title": "Always on the Run",
-      "album": "Mama Said • 1991"
     }
   ]
 }
