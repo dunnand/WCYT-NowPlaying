@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-30T20:01:02",
+  "updatedAt": "2026-11-30T20:04:26",
   "now": {
-    "artist": "Eagles",
-    "title": "Take It Easy",
-    "album": "Eagles • 1972",
+    "artist": "The Beatles",
+    "title": "You Won't See Me",
+    "album": "Rubber Soul • 1965",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:04 pm",
-      "artist": "The Beatles",
-      "title": "You Won't See Me"
-    },
     {
       "time": "8:07 pm",
       "artist": "Faust",
@@ -26,9 +21,20 @@
       "time": "8:20 pm",
       "artist": "The Isley Brothers",
       "title": "Shout, Pts. 1 & 2"
+    },
+    {
+      "time": "8:25 pm",
+      "artist": "Amy Winehouse",
+      "title": "You Know I'm No Good"
     }
   ],
   "recent": [
+    {
+      "time": "8:04 pm",
+      "artist": "The Beatles",
+      "title": "You Won't See Me",
+      "album": "Rubber Soul • 1965"
+    },
     {
       "time": "8:01 pm",
       "artist": "Eagles",
@@ -172,12 +178,6 @@
       "artist": "Baauer",
       "title": "Harlem Shake",
       "album": "single • 2012"
-    },
-    {
-      "time": "6:34 pm",
-      "artist": "The Beatles",
-      "title": "Paperback Writer",
-      "album": "single • 1966"
     }
   ]
 }
