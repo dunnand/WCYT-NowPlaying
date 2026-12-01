@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-01T14:21:47",
+  "updatedAt": "2026-12-01T14:25:34",
   "now": {
-    "artist": "ABBA",
-    "title": "Thank You for the Music",
-    "album": "ABBA: The Album • 1977",
+    "artist": "America",
+    "title": "A Horse With No Name",
+    "album": "America • 1971",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:25 pm",
-      "artist": "America",
-      "title": "A Horse With No Name"
-    },
     {
       "time": "2:30 pm",
       "artist": "Camera Obscura",
@@ -26,9 +21,20 @@
       "time": "2:37 pm",
       "artist": "Bachman",
       "title": "Turner Overdrive - You Ain't Seen Nothing Yet"
+    },
+    {
+      "time": "2:40 pm",
+      "artist": "Modest Mouse",
+      "title": "Cowboy Dan"
     }
   ],
   "recent": [
+    {
+      "time": "2:25 pm",
+      "artist": "America",
+      "title": "A Horse With No Name",
+      "album": "America • 1971"
+    },
     {
       "time": "2:21 pm",
       "artist": "ABBA",
@@ -172,12 +178,6 @@
       "artist": "Aphex Twin",
       "title": "Vordhosbn",
       "album": "Drukqs • 2001"
-    },
-    {
-      "time": "12:32 pm",
-      "artist": "Lil Nas X",
-      "title": "Old Town Road (feat. Billy Ray Cyrus)",
-      "album": "7 • 2019"
     }
   ]
 }
