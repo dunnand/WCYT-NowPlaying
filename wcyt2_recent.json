@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-01T11:52:07",
+  "updatedAt": "2026-12-01T11:52:17",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
-    "category": "AUDIO"
+    "artist": "Ride",
+    "title": "Taste",
+    "album": "Nowhere • 1990",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "11:52 am",
-      "artist": "Ride",
-      "title": "Taste"
-    },
     {
       "time": "11:55 am",
       "artist": "Sebadoh",
@@ -26,9 +21,20 @@
       "time": "12:01 pm",
       "artist": "Bruce Springsteen",
       "title": "Pink Cadillac"
+    },
+    {
+      "time": "12:04 pm",
+      "artist": "Silk Sonic",
+      "title": "Leave the Door Open"
     }
   ],
   "recent": [
+    {
+      "time": "11:52 am",
+      "artist": "Ride",
+      "title": "Taste",
+      "album": "Nowhere • 1990"
+    },
     {
       "time": "11:48 am",
       "artist": "Pink",
@@ -172,12 +178,6 @@
       "artist": "Yo La Tengo",
       "title": "Speeding Motorcycle",
       "album": "Fakebook • 1990"
-    },
-    {
-      "time": "10:22 am",
-      "artist": "Sleater-Kinney",
-      "title": "Good Things",
-      "album": "Call The Doctor • 1996"
     }
   ]
 }
