@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-11-30T20:00:51",
+  "updatedAt": "2026-11-30T20:01:02",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Eagles",
+    "title": "Take It Easy",
+    "album": "Eagles • 1972",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:01 pm",
-      "artist": "Eagles",
-      "title": "Take It Easy"
-    },
     {
       "time": "8:04 pm",
       "artist": "The Beatles",
@@ -26,9 +21,20 @@
       "time": "8:15 pm",
       "artist": "CAKE",
       "title": "I Will Survive"
+    },
+    {
+      "time": "8:20 pm",
+      "artist": "The Isley Brothers",
+      "title": "Shout, Pts. 1 & 2"
     }
   ],
   "recent": [
+    {
+      "time": "8:01 pm",
+      "artist": "Eagles",
+      "title": "Take It Easy",
+      "album": "Eagles • 1972"
+    },
     {
       "time": "7:58 pm",
       "artist": "The Beatles",
@@ -172,12 +178,6 @@
       "artist": "The Beatles",
       "title": "Paperback Writer",
       "album": "single • 1966"
-    },
-    {
-      "time": "6:30 pm",
-      "artist": "Camera Obscura",
-      "title": "Lloyd, I'm Ready To Be Heartbroken",
-      "album": "Let's Get Out of This Country • 2006"
     }
   ]
 }
