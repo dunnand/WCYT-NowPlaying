@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-01T13:55:29",
+  "updatedAt": "2026-12-01T13:55:40",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "The Beatles",
+    "title": "Ask Me Why",
+    "album": "Please Please Me • 1963",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:55 pm",
-      "artist": "The Beatles",
-      "title": "Ask Me Why"
-    },
     {
       "time": "1:58 pm",
       "artist": "Justin Bieber",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "1:55 pm",
+      "artist": "The Beatles",
+      "title": "Ask Me Why",
+      "album": "Please Please Me • 1963"
+    },
     {
       "time": "1:51 pm",
       "artist": "Boards of Canada",
@@ -170,11 +171,6 @@
       "time": "11:47 am",
       "artist": "The Beatles",
       "title": "Wild Honey Pie"
-    },
-    {
-      "time": "11:42 am",
-      "artist": "Death Cab for Cutie",
-      "title": "We Laugh Indoors"
     }
   ]
 }
