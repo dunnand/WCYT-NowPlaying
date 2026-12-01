@@ -1,24 +1,19 @@
 {
-  "updatedAt": "2026-12-01T01:43:39",
+  "updatedAt": "2026-12-01T01:46:31",
   "now": {
-    "artist": "The Beatles",
-    "title": "Love You To",
-    "album": "Revolver • 1966",
+    "artist": "Elton John",
+    "title": "Goodbye Yellow Brick Road",
+    "album": "Goodbye Yellow Brick Road • 1973",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:46 am",
-      "artist": "Elton John",
-      "title": "Goodbye Yellow Brick Road"
-    },
     {
       "time": "1:49 am",
       "artist": "Blues Traveler",
       "title": "Run-Around"
     },
     {
-      "time": "1:54 am",
+      "time": "1:53 am",
       "artist": "Little Richard",
       "title": "Keep a Knockin'"
     },
@@ -26,9 +21,20 @@
       "time": "1:56 am",
       "artist": "Elton John",
       "title": "This Train Don't Stop There Anymore"
+    },
+    {
+      "time": "2:00 am",
+      "artist": "The Beatles",
+      "title": "Oh! Darling"
     }
   ],
   "recent": [
+    {
+      "time": "1:46 am",
+      "artist": "Elton John",
+      "title": "Goodbye Yellow Brick Road",
+      "album": "Goodbye Yellow Brick Road • 1973"
+    },
     {
       "time": "1:43 am",
       "artist": "The Beatles",
@@ -172,12 +178,6 @@
       "artist": "Neutral Milk Hotel",
       "title": "In the Aeroplane Over the Sea",
       "album": "In The Aeroplane Over The Sea • 1998"
-    },
-    {
-      "time": "12:14 am",
-      "artist": "Lorde",
-      "title": "Royals",
-      "album": "Pure Heroine • 2013"
     }
   ]
 }
