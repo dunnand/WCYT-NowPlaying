@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-01T17:31:07",
+  "updatedAt": "2026-12-01T17:31:15",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Cher",
+    "title": "Half-Breed",
+    "album": "Half-Breed • 1973",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:31 pm",
-      "artist": "Cher",
-      "title": "Half-Breed"
-    },
     {
       "time": "5:34 pm",
       "artist": "The Beatles",
@@ -26,9 +21,20 @@
       "time": "5:40 pm",
       "artist": "Superchunk",
       "title": "The First Part"
+    },
+    {
+      "time": "5:45 pm",
+      "artist": "John Lee Hooker",
+      "title": "I'm in the Mood"
     }
   ],
   "recent": [
+    {
+      "time": "5:31 pm",
+      "artist": "Cher",
+      "title": "Half-Breed",
+      "album": "Half-Breed • 1973"
+    },
     {
       "time": "5:28 pm",
       "artist": "The Beatles",
@@ -172,12 +178,6 @@
       "artist": "The Beatles",
       "title": "Helter Skelter",
       "album": "The Beatles • 1968"
-    },
-    {
-      "time": "3:57 pm",
-      "artist": "Grandaddy",
-      "title": "Now It's On",
-      "album": "Sumday • 2003"
     }
   ]
 }
