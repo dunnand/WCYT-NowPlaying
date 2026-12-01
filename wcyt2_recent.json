@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-01T00:03:41",
+  "updatedAt": "2026-12-01T00:06:42",
   "now": {
-    "artist": "Nat King Cole",
-    "title": "It's Only A Paper Moon",
-    "album": "single • 1943",
+    "artist": "Audioslave",
+    "title": "Show Me How to Live",
+    "album": "Audioslave • 2002",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:06 am",
-      "artist": "Audioslave",
-      "title": "Show Me How to Live"
-    },
     {
       "time": "12:11 am",
       "artist": "The Beatles",
@@ -21,9 +16,20 @@
       "time": "12:14 am",
       "artist": "Lorde",
       "title": "Royals"
+    },
+    {
+      "time": "12:17 am",
+      "artist": "Neutral Milk Hotel",
+      "title": "In the Aeroplane Over the Sea"
     }
   ],
   "recent": [
+    {
+      "time": "12:06 am",
+      "artist": "Audioslave",
+      "title": "Show Me How to Live",
+      "album": "Audioslave • 2002"
+    },
     {
       "time": "12:03 am",
       "artist": "Nat King Cole",
@@ -167,12 +173,6 @@
       "artist": "Wall Of Voodoo",
       "title": "Mexican Radio",
       "album": "Call of the West • 1983"
-    },
-    {
-      "time": "9:42 pm",
-      "artist": "Rod Stewart",
-      "title": "My Heart Can't Tell You No",
-      "album": "Out of Order • 1989"
     }
   ]
 }
