@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-01T05:20:02",
+  "updatedAt": "2026-12-01T05:24:17",
   "now": {
-    "artist": "The Decemberists",
-    "title": "Los Angeles, I'm Yours",
-    "album": "Her Majesty the Decemberists • 2003",
-    "category": "TUNES"
+    "artist": "The Beatles",
+    "title": "Rain",
+    "album": "single • 1966",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:24 am",
-      "artist": "The Beatles",
-      "title": "Rain"
-    },
     {
       "time": "5:27 am",
       "artist": "Rolling Stones",
@@ -26,9 +21,20 @@
       "time": "5:35 am",
       "artist": "The Crickets",
       "title": "That'll Be the Day"
+    },
+    {
+      "time": "5:37 am",
+      "artist": "Fatboy Slim",
+      "title": "Weapon of Choice"
     }
   ],
   "recent": [
+    {
+      "time": "5:24 am",
+      "artist": "The Beatles",
+      "title": "Rain",
+      "album": "single • 1966"
+    },
     {
       "time": "5:20 am",
       "artist": "The Decemberists",
@@ -172,12 +178,6 @@
       "artist": "Mac DeMarco",
       "title": "Chamber of Reflection",
       "album": "Salad Days • 2014"
-    },
-    {
-      "time": "3:52 am",
-      "artist": "The Beatles",
-      "title": "Nowhere Man",
-      "album": "Rubber Soul • 1965"
     }
   ]
 }
