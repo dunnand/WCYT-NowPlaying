@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-01T02:03:57",
+  "updatedAt": "2026-12-01T02:07:20",
   "now": {
-    "artist": "Pitbull",
-    "title": "Hey Baby",
-    "album": "Planet Pit • 2011",
-    "category": "AUDIO"
+    "artist": "Blur",
+    "title": "Country House",
+    "album": "The Great Escape • 1995",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "2:07 am",
-      "artist": "Blur",
-      "title": "Country House"
-    },
     {
       "time": "2:11 am",
       "artist": "Bruce Springsteen",
@@ -21,9 +16,20 @@
       "time": "2:15 am",
       "artist": "The Korgis",
       "title": "Everybody's Got To Learn Sometime"
+    },
+    {
+      "time": "2:19 am",
+      "artist": "Kate Bush",
+      "title": "Breathing"
     }
   ],
   "recent": [
+    {
+      "time": "2:07 am",
+      "artist": "Blur",
+      "title": "Country House",
+      "album": "The Great Escape • 1995"
+    },
     {
       "time": "2:03 am",
       "artist": "Pitbull",
@@ -167,12 +173,6 @@
       "artist": "Electric Light Orchestra",
       "title": "Livin' Thing",
       "album": "A New World Record • 1976"
-    },
-    {
-      "time": "12:35 am",
-      "artist": "Commodores",
-      "title": "Just To Be Close To You",
-      "album": "Hot on the Tracks • 1976"
     }
   ]
 }
