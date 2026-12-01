@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-01T00:17:32",
+  "updatedAt": "2026-12-01T00:20:54",
   "now": {
-    "artist": "Neutral Milk Hotel",
-    "title": "In the Aeroplane Over the Sea",
-    "album": "In The Aeroplane Over The Sea • 1998",
-    "category": "TUNES"
+    "artist": "Brian McKnight",
+    "title": "Back At One",
+    "album": "Back at One • 1999",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:20 am",
-      "artist": "Brian McKnight",
-      "title": "Back At One"
-    },
     {
       "time": "12:24 am",
       "artist": "Ric Ocasek",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "12:20 am",
+      "artist": "Brian McKnight",
+      "title": "Back At One",
+      "album": "Back at One • 1999"
+    },
     {
       "time": "12:17 am",
       "artist": "Neutral Milk Hotel",
@@ -172,12 +173,6 @@
       "artist": "Amerie",
       "title": "1 Thing",
       "album": "Touch • 2005"
-    },
-    {
-      "time": "10:03 pm",
-      "artist": "The Clash",
-      "title": "Death or Glory",
-      "album": "London Calling • 1979"
     }
   ]
 }
