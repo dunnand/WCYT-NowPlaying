@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-02T08:30:24",
+  "updatedAt": "2026-12-02T08:35:07",
   "now": {
-    "artist": "Okkervil River",
-    "title": "For Real",
-    "album": "Black Sheep Boy • 2005",
+    "artist": "The Beatles",
+    "title": "Doctor Robert",
+    "album": "Revolver • 1966",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:35 am",
-      "artist": "The Beatles",
-      "title": "Doctor Robert"
-    },
     {
       "time": "8:37 am",
       "artist": "The Temptations",
@@ -34,6 +29,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "8:35 am",
+      "artist": "The Beatles",
+      "title": "Doctor Robert",
+      "album": "Revolver • 1966"
+    },
     {
       "time": "8:30 am",
       "artist": "Okkervil River",
@@ -154,11 +155,6 @@
       "time": "6:42 am",
       "artist": "Randy Newman",
       "title": "Sail Away"
-    },
-    {
-      "time": "6:38 am",
-      "artist": "Katy Perry",
-      "title": "Teenage Dream"
     }
   ]
 }
