@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-01T22:32:31",
+  "updatedAt": "2026-12-01T22:36:32",
   "now": {
-    "artist": "Sheryl Crow",
-    "title": "My Favorite Mistake",
-    "album": "The Globe Sessions • 1998",
-    "category": "AUDIO"
+    "artist": "Spiritualized",
+    "title": "Run",
+    "album": "Lazer Guided Melodies • 1992",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "10:36 pm",
-      "artist": "Spiritualized",
-      "title": "Run"
-    },
     {
       "time": "10:39 pm",
       "artist": "Siouxsie and the Banshees",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "10:36 pm",
+      "artist": "Spiritualized",
+      "title": "Run",
+      "album": "Lazer Guided Melodies • 1992"
+    },
     {
       "time": "10:32 pm",
       "artist": "Sheryl Crow",
@@ -157,11 +158,6 @@
       "time": "8:22 pm",
       "artist": "Lorde",
       "title": "The Louvre"
-    },
-    {
-      "time": "8:18 pm",
-      "artist": "Broadcast",
-      "title": "Valerie"
     }
   ]
 }
