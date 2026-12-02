@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-02T02:56:53",
+  "updatedAt": "2026-12-02T03:01:01",
   "now": {
-    "artist": "The Dismemberment Plan",
-    "title": "What Do You Want Me to Say?",
-    "album": "Emergency & I • 1999",
-    "category": "TUNES"
+    "artist": "Elvis Presley",
+    "title": "I Want You, I Need You, I Love You",
+    "album": "single • 1956",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:01 am",
-      "artist": "Elvis Presley",
-      "title": "I Want You, I Need You, I Love You"
-    },
     {
       "time": "3:03 am",
       "artist": "Joanna Newsom",
@@ -26,9 +21,20 @@
       "time": "3:11 am",
       "artist": "Mumford & Sons",
       "title": "I Will Wait"
+    },
+    {
+      "time": "3:15 am",
+      "artist": "Elastica",
+      "title": "Stutter"
     }
   ],
   "recent": [
+    {
+      "time": "3:00 am",
+      "artist": "Elvis Presley",
+      "title": "I Want You, I Need You, I Love You",
+      "album": "single • 1956"
+    },
     {
       "time": "2:56 am",
       "artist": "The Dismemberment Plan",
@@ -172,12 +178,6 @@
       "artist": "Siouxsie and the Banshees",
       "title": "Happy House",
       "album": "Kaleidoscope • 1980"
-    },
-    {
-      "time": "1:19 am",
-      "artist": "Bush",
-      "title": "Glycerine",
-      "album": "Sixteen Stone • 1994"
     }
   ]
 }
