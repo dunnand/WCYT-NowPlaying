@@ -1,19 +1,25 @@
 {
-  "updatedAt": "2026-12-01T23:00:05",
+  "updatedAt": "2026-12-01T23:02:14",
   "now": {
-    "artist": "The Beatles",
-    "title": "You're Going To Lose That Girl",
-    "album": "Help! • 1965",
+    "artist": "Harry Chapin",
+    "title": "Cat's In The Cradle",
+    "album": "Verities & Balderdash • 1974",
     "category": "AUDIO"
   },
   "comingUp": [
     {
-      "time": "11:02 pm",
+      "time": "11:06 pm",
       "artist": "Harry Chapin",
       "title": "Cat's In The Cradle"
     }
   ],
   "recent": [
+    {
+      "time": "11:02 pm",
+      "artist": "Harry Chapin",
+      "title": "Cat's In The Cradle",
+      "album": "Verities & Balderdash • 1974"
+    },
     {
       "time": "11:00 pm",
       "artist": "The Beatles",
@@ -150,11 +156,6 @@
       "time": "8:53 pm",
       "artist": "Elvis Presley",
       "title": "A Little Less Conversation"
-    },
-    {
-      "time": "8:50 pm",
-      "artist": "The Beatles",
-      "title": "Octopus's Garden"
     }
   ]
 }
