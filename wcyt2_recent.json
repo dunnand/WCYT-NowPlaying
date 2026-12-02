@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-02T06:18:48",
+  "updatedAt": "2026-12-02T06:18:58",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "The Smiths",
+    "title": "The Queen Is Dead",
+    "album": "The Queen is Dead • 1986",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "6:19 am",
-      "artist": "The Smiths",
-      "title": "The Queen Is Dead"
-    },
     {
       "time": "6:25 am",
       "artist": "Turnstile",
@@ -26,9 +21,20 @@
       "time": "6:32 am",
       "artist": "The Police",
       "title": "Roxanne"
+    },
+    {
+      "time": "6:35 am",
+      "artist": "Interpol",
+      "title": "Leif Erikson"
     }
   ],
   "recent": [
+    {
+      "time": "6:18 am",
+      "artist": "The Smiths",
+      "title": "The Queen Is Dead",
+      "album": "The Queen is Dead • 1986"
+    },
     {
       "time": "6:13 am",
       "artist": "The Smiths",
@@ -172,12 +178,6 @@
       "artist": "Ohio Players",
       "title": "Love Rollercoaster",
       "album": "Honey • 1975"
-    },
-    {
-      "time": "4:28 am",
-      "artist": "The Beatles",
-      "title": "Please Mister Postman",
-      "album": "With the Beatles • 1963"
     }
   ]
 }
