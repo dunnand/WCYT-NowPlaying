@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-02T07:18:19",
+  "updatedAt": "2026-12-02T07:23:43",
   "now": {
-    "artist": "The Smiths",
-    "title": "Paint a Vulgar Picture",
-    "album": "Strangeways, Here We Come • 1987",
+    "artist": "Weezer",
+    "title": "All My Favorite Songs",
+    "album": "OK Human • 2021",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:23 am",
-      "artist": "Weezer",
-      "title": "All My Favorite Songs"
-    },
     {
       "time": "7:27 am",
       "artist": "Rare Earth",
@@ -21,9 +16,20 @@
       "time": "7:30 am",
       "artist": "Rose Royce",
       "title": "Car Wash"
+    },
+    {
+      "time": "7:35 am",
+      "artist": "Modest Mouse",
+      "title": "Paper Thin Walls"
     }
   ],
   "recent": [
+    {
+      "time": "7:23 am",
+      "artist": "Weezer",
+      "title": "All My Favorite Songs",
+      "album": "OK Human • 2021"
+    },
     {
       "time": "7:18 am",
       "artist": "The Smiths",
@@ -167,12 +173,6 @@
       "artist": "Jeff Buckley",
       "title": "Grace",
       "album": "Grace • 1994"
-    },
-    {
-      "time": "5:40 am",
-      "artist": "Pere Ubu",
-      "title": "30 Seconds Over Tokyo",
-      "album": "single • 1975"
     }
   ]
 }
