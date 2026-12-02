@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-02T03:54:23",
+  "updatedAt": "2026-12-02T03:57:25",
   "now": {
-    "artist": "The Beatles",
-    "title": "Long, Long, Long",
-    "album": "The Beatles • 1968",
+    "artist": "James Blake",
+    "title": "Limit to Your Love",
+    "album": "James Blake • 2011",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:57 am",
-      "artist": "James Blake",
-      "title": "Limit to Your Love"
-    },
     {
       "time": "4:02 am",
       "artist": "Fugees",
@@ -21,9 +16,20 @@
       "time": "4:06 am",
       "artist": "Gang Starr",
       "title": "Mass Appeal"
+    },
+    {
+      "time": "4:10 am",
+      "artist": "The Smiths",
+      "title": "Bigmouth Strikes Again"
     }
   ],
   "recent": [
+    {
+      "time": "3:57 am",
+      "artist": "James Blake",
+      "title": "Limit to Your Love",
+      "album": "James Blake • 2011"
+    },
     {
       "time": "3:54 am",
       "artist": "The Beatles",
@@ -167,12 +173,6 @@
       "artist": "Nintendo",
       "title": "SNES Donut Plains (Super Mario Kart)",
       "album": "Nintendo Music •"
-    },
-    {
-      "time": "2:33 am",
-      "artist": "The Smiths",
-      "title": "The Boy With the Thorn in His Side",
-      "album": "single • 1985"
     }
   ]
 }
