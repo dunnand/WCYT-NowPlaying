@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-01T20:53:18",
+  "updatedAt": "2026-12-01T20:54:45",
   "now": {
-    "artist": "Elvis Presley",
-    "title": "A Little Less Conversation",
-    "album": "Almost in Love • 1970",
+    "artist": "The Beatles",
+    "title": "Drive My Car",
+    "album": "Rubber Soul • 1965",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:54 pm",
-      "artist": "The Beatles",
-      "title": "Drive My Car"
-    },
     {
       "time": "8:57 pm",
       "artist": "Funkadelic",
@@ -26,9 +21,20 @@
       "time": "9:16 pm",
       "artist": "J. Cole",
       "title": "Can't Get Enough feat. Trey Songz"
+    },
+    {
+      "time": "9:20 pm",
+      "artist": "Modest Mouse",
+      "title": "Tiny Cities Made of Ashes"
     }
   ],
   "recent": [
+    {
+      "time": "8:54 pm",
+      "artist": "The Beatles",
+      "title": "Drive My Car",
+      "album": "Rubber Soul • 1965"
+    },
     {
       "time": "8:53 pm",
       "artist": "Elvis Presley",
@@ -167,11 +173,6 @@
       "time": "6:52 pm",
       "artist": "Lizzo",
       "title": "Juice"
-    },
-    {
-      "time": "6:49 pm",
-      "artist": "The Beatles",
-      "title": "She's Leaving Home"
     }
   ]
 }
