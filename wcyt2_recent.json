@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-01T19:38:07",
+  "updatedAt": "2026-12-01T19:41:29",
   "now": {
-    "artist": "The Beatles",
-    "title": "Don't Pass Me By",
-    "album": "The Beatles • 1968",
+    "artist": "Earth, Wind & Fire",
+    "title": "Boogie Wonderland feat. The Emotions",
+    "album": "I Am • 1979",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:41 pm",
-      "artist": "Earth, Wind & Fire",
-      "title": "Boogie Wonderland feat. The Emotions"
-    },
     {
       "time": "7:46 pm",
       "artist": "Janet Jackson",
@@ -23,7 +18,7 @@
       "title": "Reeling In The Years"
     },
     {
-      "time": "7:55 pm",
+      "time": "7:54 pm",
       "artist": "The Beatles",
       "title": "Little Child"
     },
@@ -31,9 +26,20 @@
       "time": "7:56 pm",
       "artist": "Steve Miller Band",
       "title": "Fly Like An Eagle"
+    },
+    {
+      "time": "7:59 pm",
+      "artist": "The Flaming Lips",
+      "title": "The Spark That Bled"
     }
   ],
   "recent": [
+    {
+      "time": "7:41 pm",
+      "artist": "Earth, Wind & Fire",
+      "title": "Boogie Wonderland feat. The Emotions",
+      "album": "I Am • 1979"
+    },
     {
       "time": "7:38 pm",
       "artist": "The Beatles",
@@ -154,11 +160,6 @@
       "time": "5:45 pm",
       "artist": "John Lee Hooker",
       "title": "I'm in the Mood"
-    },
-    {
-      "time": "5:40 pm",
-      "artist": "Superchunk",
-      "title": "The First Part"
     }
   ]
 }
