@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-02T03:53:53",
+  "updatedAt": "2026-12-02T03:54:23",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "The Beatles",
+    "title": "Long, Long, Long",
+    "album": "The Beatles • 1968",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:54 am",
-      "artist": "The Beatles",
-      "title": "Long, Long, Long"
-    },
     {
       "time": "3:57 am",
       "artist": "James Blake",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "3:54 am",
+      "artist": "The Beatles",
+      "title": "Long, Long, Long",
+      "album": "The Beatles • 1968"
+    },
     {
       "time": "3:50 am",
       "artist": "Moonglows",
@@ -172,12 +173,6 @@
       "artist": "The Smiths",
       "title": "The Boy With the Thorn in His Side",
       "album": "single • 1985"
-    },
-    {
-      "time": "2:27 am",
-      "artist": "The Smiths",
-      "title": "Reel Around the Fountain",
-      "album": "The Smiths • 1984"
     }
   ]
 }
