@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-02T16:04:13",
+  "updatedAt": "2026-12-02T16:06:25",
   "now": {
-    "artist": "The Beatles",
-    "title": "I'm Looking Through You",
-    "album": "Rubber Soul • 1965",
+    "artist": "Doobie Brothers",
+    "title": "Takin' It To The Streets",
+    "album": "Takin' It to the Streets • 1976",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:06 pm",
-      "artist": "Doobie Brothers",
-      "title": "Takin' It To The Streets"
-    },
     {
       "time": "4:10 pm",
       "artist": "Linda Scott",
@@ -23,12 +18,23 @@
       "title": "Starships"
     },
     {
-      "time": "4:16 pm",
+      "time": "4:15 pm",
       "artist": "Johnny Cash",
       "title": "I'm Free From the Chain Gang Now"
+    },
+    {
+      "time": "4:18 pm",
+      "artist": "Justice",
+      "title": "Stress"
     }
   ],
   "recent": [
+    {
+      "time": "4:06 pm",
+      "artist": "Doobie Brothers",
+      "title": "Takin' It To The Streets",
+      "album": "Takin' It to the Streets • 1976"
+    },
     {
       "time": "4:04 pm",
       "artist": "The Beatles",
@@ -172,12 +178,6 @@
       "artist": "LCD Soundsystem",
       "title": "Movement",
       "album": "LCD Soundsystem • 2005"
-    },
-    {
-      "time": "2:32 pm",
-      "artist": "Lloyd Price",
-      "title": "Personality",
-      "album": "Mr. Personality • 1959"
     }
   ]
 }
