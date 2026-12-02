@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-01T20:46:22",
+  "updatedAt": "2026-12-01T20:46:32",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Chicago",
+    "title": "If You Leave Me Now",
+    "album": "Chicago X • 1976",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:46 pm",
-      "artist": "Chicago",
-      "title": "If You Leave Me Now"
-    },
     {
       "time": "8:50 pm",
       "artist": "The Beatles",
@@ -26,9 +21,20 @@
       "time": "8:55 pm",
       "artist": "The Beatles",
       "title": "Drive My Car"
+    },
+    {
+      "time": "8:57 pm",
+      "artist": "Funkadelic",
+      "title": "(Not Just) Knee Deep"
     }
   ],
   "recent": [
+    {
+      "time": "8:46 pm",
+      "artist": "Chicago",
+      "title": "If You Leave Me Now",
+      "album": "Chicago X • 1976"
+    },
     {
       "time": "8:42 pm",
       "artist": "David Wise",
@@ -164,11 +170,6 @@
       "time": "6:41 pm",
       "artist": "Muddy Waters",
       "title": "Got My Mojo Working"
-    },
-    {
-      "time": "6:37 pm",
-      "artist": "Cat Power",
-      "title": "Nude as the News"
     }
   ]
 }
