@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-02T11:42:32",
+  "updatedAt": "2026-12-02T11:42:44",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
-    "category": "AUDIO"
+    "artist": "Pavement",
+    "title": "The Hexx",
+    "album": "Twilight Terror • 1999",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "11:42 am",
-      "artist": "Pavement",
-      "title": "The Hexx"
-    },
     {
       "time": "11:48 am",
       "artist": "The Smiths",
@@ -26,9 +21,20 @@
       "time": "11:55 am",
       "artist": "Bleachers",
       "title": "I Wanna Get Better"
+    },
+    {
+      "time": "11:58 am",
+      "artist": "Joe",
+      "title": "I Wanna Know"
     }
   ],
   "recent": [
+    {
+      "time": "11:42 am",
+      "artist": "Pavement",
+      "title": "The Hexx",
+      "album": "Twilight Terror • 1999"
+    },
     {
       "time": "11:39 am",
       "artist": "Jimmy Cliff",
@@ -172,12 +178,6 @@
       "artist": "Spinners",
       "title": "Could It Be I'm Falling In Love",
       "album": "Spinners • 1973"
-    },
-    {
-      "time": "10:16 am",
-      "artist": "The Beatles",
-      "title": "Every Little Thing",
-      "album": "Beatles for Sale • 1964"
     }
   ]
 }
