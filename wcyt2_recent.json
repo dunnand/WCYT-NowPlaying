@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-02T14:16:43",
+  "updatedAt": "2026-12-02T14:16:55",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "The Beatles",
+    "title": "Honey Pie",
+    "album": "The Beatles • 1968",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:16 pm",
-      "artist": "The Beatles",
-      "title": "Honey Pie"
-    },
     {
       "time": "2:20 pm",
       "artist": "Ozark Mountain Daredevils",
@@ -26,9 +21,20 @@
       "time": "2:26 pm",
       "artist": "Norman Greenbaum",
       "title": "Spirit In The Sky"
+    },
+    {
+      "time": "2:30 pm",
+      "artist": "Yo La Tengo",
+      "title": "Upside-Down"
     }
   ],
   "recent": [
+    {
+      "time": "2:16 pm",
+      "artist": "The Beatles",
+      "title": "Honey Pie",
+      "album": "The Beatles • 1968"
+    },
     {
       "time": "2:13 pm",
       "artist": "Linkin Park",
@@ -172,12 +178,6 @@
       "artist": "Kendrick Lamar",
       "title": "Swimming Pools",
       "album": "Good Kid, M.A.A.D City • 2012"
-    },
-    {
-      "time": "12:06 pm",
-      "artist": "Interpol",
-      "title": "Roland",
-      "album": "Turn on the Bright Lights • 2002"
     }
   ]
 }
