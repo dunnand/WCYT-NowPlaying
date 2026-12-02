@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-02T00:50:18",
+  "updatedAt": "2026-12-02T00:55:13",
   "now": {
-    "artist": "Jackson Browne",
-    "title": "Running On Empty",
-    "album": "Running on Empty • 1978",
+    "artist": "Bryan Adams",
+    "title": "Please Forgive Me",
+    "album": "So Far So Good • 1993",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:55 am",
-      "artist": "Bryan Adams",
-      "title": "Please Forgive Me"
-    },
     {
       "time": "1:00 am",
       "artist": "Gary U.S. Bonds",
@@ -21,9 +16,20 @@
       "time": "1:02 am",
       "artist": "LCD Soundsystem",
       "title": "Someone Great"
+    },
+    {
+      "time": "1:09 am",
+      "artist": "The Beatles",
+      "title": "I Saw Her Standing There"
     }
   ],
   "recent": [
+    {
+      "time": "12:55 am",
+      "artist": "Bryan Adams",
+      "title": "Please Forgive Me",
+      "album": "So Far So Good • 1993"
+    },
     {
       "time": "12:50 am",
       "artist": "Jackson Browne",
@@ -167,12 +173,6 @@
       "artist": "Spiritualized",
       "title": "Run",
       "album": "Lazer Guided Melodies • 1992"
-    },
-    {
-      "time": "10:32 pm",
-      "artist": "Sheryl Crow",
-      "title": "My Favorite Mistake",
-      "album": "The Globe Sessions • 1998"
     }
   ]
 }
