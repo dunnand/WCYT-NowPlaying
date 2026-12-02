@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-01T22:08:15",
+  "updatedAt": "2026-12-01T22:10:46",
   "now": {
-    "artist": "The Beatles",
-    "title": "The Word",
-    "album": "Rubber Soul • 1965",
+    "artist": "Glen Campbell",
+    "title": "Southern Nights",
+    "album": "Southern Nights • 1977",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:11 pm",
-      "artist": "Glen Campbell",
-      "title": "Southern Nights"
-    },
     {
       "time": "10:13 pm",
       "artist": "Prince",
@@ -26,9 +21,20 @@
       "time": "10:21 pm",
       "artist": "Jimmy Eat World",
       "title": "Sweetness"
+    },
+    {
+      "time": "10:24 pm",
+      "artist": "M.I.A.",
+      "title": "Bucky Done Gun"
     }
   ],
   "recent": [
+    {
+      "time": "10:10 pm",
+      "artist": "Glen Campbell",
+      "title": "Southern Nights",
+      "album": "Southern Nights • 1977"
+    },
     {
       "time": "10:08 pm",
       "artist": "The Beatles",
@@ -150,11 +156,6 @@
       "time": "7:50 pm",
       "artist": "Steely Dan",
       "title": "Reeling In The Years"
-    },
-    {
-      "time": "7:46 pm",
-      "artist": "Janet Jackson",
-      "title": "Love Will Never Do Without You"
     }
   ]
 }
