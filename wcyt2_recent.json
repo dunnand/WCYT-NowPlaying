@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-02T17:56:57",
+  "updatedAt": "2026-12-02T17:59:38",
   "now": {
-    "artist": "Fleetwood Mac",
-    "title": "Monday Morning",
-    "album": "Fleetwood Mac • 1975",
+    "artist": "The Beatles",
+    "title": "In My Life",
+    "album": "Rubber Soul • 1965",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:59 pm",
-      "artist": "The Beatles",
-      "title": "In My Life"
-    },
     {
       "time": "6:02 pm",
       "artist": "Four Tops",
@@ -34,6 +29,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "5:59 pm",
+      "artist": "The Beatles",
+      "title": "In My Life",
+      "album": "Rubber Soul • 1965"
+    },
     {
       "time": "5:56 pm",
       "artist": "Fleetwood Mac",
@@ -156,11 +157,6 @@
       "time": "4:10 pm",
       "artist": "Linda Scott",
       "title": "I've Told Every Little Star"
-    },
-    {
-      "time": "4:06 pm",
-      "artist": "Doobie Brothers",
-      "title": "Takin' It To The Streets"
     }
   ]
 }
