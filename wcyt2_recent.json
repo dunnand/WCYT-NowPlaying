@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-02T00:48:17",
+  "updatedAt": "2026-12-02T00:50:18",
   "now": {
-    "artist": "The Beatles",
-    "title": "Can't Buy Me Love",
-    "album": "A Hard Day's Night • 1964",
+    "artist": "Jackson Browne",
+    "title": "Running On Empty",
+    "album": "Running on Empty • 1978",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:50 am",
-      "artist": "Jackson Browne",
-      "title": "Running On Empty"
-    },
     {
       "time": "12:55 am",
       "artist": "Bryan Adams",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "12:50 am",
+      "artist": "Jackson Browne",
+      "title": "Running On Empty",
+      "album": "Running on Empty • 1978"
+    },
     {
       "time": "12:48 am",
       "artist": "The Beatles",
@@ -172,12 +173,6 @@
       "artist": "Sheryl Crow",
       "title": "My Favorite Mistake",
       "album": "The Globe Sessions • 1998"
-    },
-    {
-      "time": "10:28 pm",
-      "artist": "Moses Sumney",
-      "title": "Cut Me",
-      "album": "Aromanticism • 2017"
     }
   ]
 }
