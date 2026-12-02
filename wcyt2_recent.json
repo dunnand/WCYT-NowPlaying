@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-02T07:27:05",
+  "updatedAt": "2026-12-02T07:27:25",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Rare Earth",
+    "title": "Get Ready",
+    "album": "Get Ready • 1970",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:27 am",
-      "artist": "Rare Earth",
-      "title": "Get Ready"
-    },
     {
       "time": "7:30 am",
       "artist": "Rose Royce",
@@ -26,9 +21,20 @@
       "time": "7:38 am",
       "artist": "The Beatles",
       "title": "Hey Jude"
+    },
+    {
+      "time": "7:45 am",
+      "artist": "Smokey Robinson",
+      "title": "Cruisin'"
     }
   ],
   "recent": [
+    {
+      "time": "7:27 am",
+      "artist": "Rare Earth",
+      "title": "Get Ready",
+      "album": "Get Ready • 1970"
+    },
     {
       "time": "7:23 am",
       "artist": "Weezer",
@@ -172,12 +178,6 @@
       "artist": "Fats Domino",
       "title": "The Fat Man",
       "album": "Rock and Rollin' With Fats Domino • 1956"
-    },
-    {
-      "time": "5:46 am",
-      "artist": "Jeff Buckley",
-      "title": "Grace",
-      "album": "Grace • 1994"
     }
   ]
 }
