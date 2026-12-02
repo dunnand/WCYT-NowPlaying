@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-02T05:58:10",
+  "updatedAt": "2026-12-02T05:58:30",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "The Beatles",
+    "title": "Here Comes The Sun",
+    "album": "Abbey Road • 1969",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:58 am",
-      "artist": "The Beatles",
-      "title": "Here Comes The Sun"
-    },
     {
       "time": "6:01 am",
       "artist": "Jessie J",
@@ -26,9 +21,20 @@
       "time": "6:09 am",
       "artist": "Low",
       "title": "Over the Ocean"
+    },
+    {
+      "time": "6:13 am",
+      "artist": "The Smiths",
+      "title": "I Know It's Over"
     }
   ],
   "recent": [
+    {
+      "time": "5:58 am",
+      "artist": "The Beatles",
+      "title": "Here Comes The Sun",
+      "album": "Abbey Road • 1969"
+    },
     {
       "time": "5:54 am",
       "artist": "Mew",
@@ -172,12 +178,6 @@
       "artist": "Grimes",
       "title": "You'll miss me when I'm not around",
       "album": "Miss Anthropocene • 2020"
-    },
-    {
-      "time": "4:13 am",
-      "artist": "The Smiths",
-      "title": "That Joke Isn't Funny Anymore",
-      "album": "Meat Is Murder • 1985"
     }
   ]
 }
