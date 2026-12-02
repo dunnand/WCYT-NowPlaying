@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-02T04:45:10",
+  "updatedAt": "2026-12-02T04:45:22",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "The Beatles",
+    "title": "Michelle",
+    "album": "Rubber Soul • 1965",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:45 am",
-      "artist": "The Beatles",
-      "title": "Michelle"
-    },
     {
       "time": "4:48 am",
       "artist": "Macklemore",
@@ -26,9 +21,20 @@
       "time": "4:55 am",
       "artist": "Jamiroquai",
       "title": "Alright"
+    },
+    {
+      "time": "4:59 am",
+      "artist": "The Smiths",
+      "title": "Cemetry Gates"
     }
   ],
   "recent": [
+    {
+      "time": "4:45 am",
+      "artist": "The Beatles",
+      "title": "Michelle",
+      "album": "Rubber Soul • 1965"
+    },
     {
       "time": "4:41 am",
       "artist": "The Magnetic Fields",
@@ -172,12 +178,6 @@
       "artist": "The Smiths",
       "title": "This Night Has Opened My Eyes",
       "album": "Hatful of Hollow • 1984"
-    },
-    {
-      "time": "3:22 am",
-      "artist": "The Smiths",
-      "title": "Panic",
-      "album": "single • 1986"
     }
   ]
 }
