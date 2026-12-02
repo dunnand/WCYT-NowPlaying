@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-02T14:38:28",
+  "updatedAt": "2026-12-02T14:40:20",
   "now": {
-    "artist": "The Beatles",
-    "title": "I Wanna Be Your Man",
-    "album": "With the Beatles • 1963",
+    "artist": "Justin Bieber",
+    "title": "Beauty And A Beat",
+    "album": "Believe • 2012",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:40 pm",
-      "artist": "Justin Bieber",
-      "title": "Beauty And A Beat"
-    },
     {
       "time": "2:44 pm",
       "artist": "Grandaddy",
@@ -21,9 +16,20 @@
       "time": "2:47 pm",
       "artist": "Liz Phair",
       "title": "Divorce Song"
+    },
+    {
+      "time": "2:51 pm",
+      "artist": "The Cure",
+      "title": "The Walk"
     }
   ],
   "recent": [
+    {
+      "time": "2:40 pm",
+      "artist": "Justin Bieber",
+      "title": "Beauty And A Beat",
+      "album": "Believe • 2012"
+    },
     {
       "time": "2:38 pm",
       "artist": "The Beatles",
@@ -167,12 +173,6 @@
       "artist": "Gram Parsons",
       "title": "She",
       "album": "GP • 1973"
-    },
-    {
-      "time": "12:44 pm",
-      "artist": "Peaches & Herb",
-      "title": "Reunited",
-      "album": "2 Hot! • 1978"
     }
   ]
 }
