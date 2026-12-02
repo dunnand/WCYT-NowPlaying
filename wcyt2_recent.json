@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-02T11:15:30",
+  "updatedAt": "2026-12-02T11:17:31",
   "now": {
-    "artist": "The Beatles",
-    "title": "Good Day Sunshine",
-    "album": "Revolver • 1966",
+    "artist": "Todd Rundgren",
+    "title": "Hello It's Me",
+    "album": "Something/Anything? • 1973",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "11:17 am",
-      "artist": "Todd Rundgren",
-      "title": "Hello It's Me"
-    },
     {
       "time": "11:21 am",
       "artist": "Luther Vandross",
@@ -26,9 +21,20 @@
       "time": "11:28 am",
       "artist": "King Creosote",
       "title": "My Favourite Girl"
+    },
+    {
+      "time": "11:33 am",
+      "artist": "The Beatles",
+      "title": "Good Morning Good Morning"
     }
   ],
   "recent": [
+    {
+      "time": "11:17 am",
+      "artist": "Todd Rundgren",
+      "title": "Hello It's Me",
+      "album": "Something/Anything? • 1973"
+    },
     {
       "time": "11:15 am",
       "artist": "The Beatles",
@@ -172,12 +178,6 @@
       "artist": "Sting",
       "title": "If I Ever Lose My Faith In You",
       "album": "Ten Summoners Tales • 1993"
-    },
-    {
-      "time": "9:53 am",
-      "artist": "Pharrell Williams",
-      "title": "Happy",
-      "album": "Despicable Me 2 soundtrack • 2013"
     }
   ]
 }
