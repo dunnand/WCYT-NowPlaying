@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-02T17:54:40",
+  "updatedAt": "2026-12-02T17:56:57",
   "now": {
-    "artist": "The Beatles",
-    "title": "If I Needed Someone",
-    "album": "Rubber Soul • 1965",
+    "artist": "Fleetwood Mac",
+    "title": "Monday Morning",
+    "album": "Fleetwood Mac • 1975",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:57 pm",
-      "artist": "Fleetwood Mac",
-      "title": "Monday Morning"
-    },
     {
       "time": "5:59 pm",
       "artist": "The Beatles",
@@ -31,9 +26,20 @@
       "time": "6:08 pm",
       "artist": "Eddie Cochran",
       "title": "C'mon Everybody"
+    },
+    {
+      "time": "6:10 pm",
+      "artist": "Justin Timberlake",
+      "title": "Sexyback"
     }
   ],
   "recent": [
+    {
+      "time": "5:56 pm",
+      "artist": "Fleetwood Mac",
+      "title": "Monday Morning",
+      "album": "Fleetwood Mac • 1975"
+    },
     {
       "time": "5:54 pm",
       "artist": "The Beatles",
@@ -155,11 +161,6 @@
       "time": "4:06 pm",
       "artist": "Doobie Brothers",
       "title": "Takin' It To The Streets"
-    },
-    {
-      "time": "4:04 pm",
-      "artist": "The Beatles",
-      "title": "I'm Looking Through You"
     }
   ]
 }
