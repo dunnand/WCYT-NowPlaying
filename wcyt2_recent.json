@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-01T20:54:45",
+  "updatedAt": "2026-12-01T20:56:58",
   "now": {
-    "artist": "The Beatles",
-    "title": "Drive My Car",
-    "album": "Rubber Soul • 1965",
+    "artist": "Funkadelic",
+    "title": "(Not Just) Knee Deep",
+    "album": "Uncle Jam Wants You • 1979",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:57 pm",
-      "artist": "Funkadelic",
-      "title": "(Not Just) Knee Deep"
-    },
     {
       "time": "9:12 pm",
       "artist": "Mariah Carey",
@@ -26,9 +21,20 @@
       "time": "9:20 pm",
       "artist": "Modest Mouse",
       "title": "Tiny Cities Made of Ashes"
+    },
+    {
+      "time": "9:23 pm",
+      "artist": "MGMT",
+      "title": "Electric Feel"
     }
   ],
   "recent": [
+    {
+      "time": "8:56 pm",
+      "artist": "Funkadelic",
+      "title": "(Not Just) Knee Deep",
+      "album": "Uncle Jam Wants You • 1979"
+    },
     {
       "time": "8:54 pm",
       "artist": "The Beatles",
@@ -168,11 +174,6 @@
       "time": "6:56 pm",
       "artist": "Dave Matthews Band",
       "title": "What Would You Say"
-    },
-    {
-      "time": "6:52 pm",
-      "artist": "Lizzo",
-      "title": "Juice"
     }
   ]
 }
