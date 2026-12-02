@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-02T03:10:43",
+  "updatedAt": "2026-12-02T03:15:16",
   "now": {
-    "artist": "Mumford & Sons",
-    "title": "I Will Wait",
-    "album": "HA201234 7 • 2012",
+    "artist": "Elastica",
+    "title": "Stutter",
+    "album": "Elastica • 1995",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:15 am",
-      "artist": "Elastica",
-      "title": "Stutter"
-    },
     {
       "time": "3:18 am",
       "artist": "Elton John",
@@ -21,9 +16,20 @@
       "time": "3:23 am",
       "artist": "The Smiths",
       "title": "Panic"
+    },
+    {
+      "time": "3:25 am",
+      "artist": "The Smiths",
+      "title": "This Night Has Opened My Eyes"
     }
   ],
   "recent": [
+    {
+      "time": "3:15 am",
+      "artist": "Elastica",
+      "title": "Stutter",
+      "album": "Elastica • 1995"
+    },
     {
       "time": "3:10 am",
       "artist": "Mumford & Sons",
@@ -167,12 +173,6 @@
       "artist": "Joan Baez",
       "title": "The Night They Drove Old Dixie Down",
       "album": "Blessed Are... • 1971"
-    },
-    {
-      "time": "1:38 am",
-      "artist": "James Taylor",
-      "title": "Shower The People",
-      "album": "In the Pocket • 1976"
     }
   ]
 }
