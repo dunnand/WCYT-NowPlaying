@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-02T04:26:15",
+  "updatedAt": "2026-12-02T04:28:12",
   "now": {
-    "artist": "The Microphones",
-    "title": "My Roots Are Strong and Deep",
-    "album": "The Glow, Part 2 • 2001",
-    "category": "TUNES"
+    "artist": "The Beatles",
+    "title": "Please Mister Postman",
+    "album": "With the Beatles • 1963",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:28 am",
-      "artist": "The Beatles",
-      "title": "Please Mister Postman"
-    },
     {
       "time": "4:30 am",
       "artist": "Ohio Players",
@@ -34,6 +29,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "4:28 am",
+      "artist": "The Beatles",
+      "title": "Please Mister Postman",
+      "album": "With the Beatles • 1963"
+    },
     {
       "time": "4:26 am",
       "artist": "The Microphones",
@@ -177,12 +178,6 @@
       "artist": "The Beatles",
       "title": "Kansas City, Hey-Hey-Hey-Hey!",
       "album": "Beatles for Sale • 1964"
-    },
-    {
-      "time": "3:03 am",
-      "artist": "Joanna Newsom",
-      "title": "Sprout and the Bean",
-      "album": "The Milk Eyed Mender • 2004"
     }
   ]
 }
