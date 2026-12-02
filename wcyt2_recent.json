@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-01T23:57:58",
+  "updatedAt": "2026-12-02T00:01:32",
   "now": {
-    "artist": "Ace Of Base",
-    "title": "Don't Turn Around",
-    "album": "Happy Nation • 1994",
+    "artist": "Paramore",
+    "title": "Ain't It Fun",
+    "album": "Paramore • 2013",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:01 am",
-      "artist": "Paramore",
-      "title": "Ain't It Fun"
-    },
     {
       "time": "12:06 am",
       "artist": "Nick Cave and the Bad Seeds",
@@ -21,9 +16,20 @@
       "time": "12:12 am",
       "artist": "Modest Mouse",
       "title": "The World At Large"
+    },
+    {
+      "time": "12:17 am",
+      "artist": "Maggie Rogers",
+      "title": "On + Off"
     }
   ],
   "recent": [
+    {
+      "time": "12:01 am",
+      "artist": "Paramore",
+      "title": "Ain't It Fun",
+      "album": "Paramore • 2013"
+    },
     {
       "time": "11:57 pm",
       "artist": "Ace Of Base",
@@ -162,11 +168,6 @@
       "time": "8:57 pm",
       "artist": "Funkadelic",
       "title": "(Not Just) Knee Deep"
-    },
-    {
-      "time": "8:54 pm",
-      "artist": "The Beatles",
-      "title": "Drive My Car"
     }
   ]
 }
