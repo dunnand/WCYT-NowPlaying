@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-01T22:49:37",
+  "updatedAt": "2026-12-01T22:52:19",
   "now": {
-    "artist": "Gordon Lightfoot",
-    "title": "Rainy Day People",
-    "album": "Cold on the Shoulder • 1975",
+    "artist": "The Beatles",
+    "title": "Yellow Submarine",
+    "album": "Yellow Submarine • 1969",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:52 pm",
-      "artist": "The Beatles",
-      "title": "Yellow Submarine"
-    },
     {
       "time": "10:55 pm",
       "artist": "Hall & Oates",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "10:52 pm",
+      "artist": "The Beatles",
+      "title": "Yellow Submarine",
+      "album": "Yellow Submarine • 1969"
+    },
     {
       "time": "10:49 pm",
       "artist": "Gordon Lightfoot",
@@ -162,11 +163,6 @@
       "time": "8:42 pm",
       "artist": "David Wise",
       "title": "Donkey Kong Country: Tropical Freeze (Staff Roll)"
-    },
-    {
-      "time": "8:38 pm",
-      "artist": "Talking Heads",
-      "title": "Burning Down The House"
     }
   ]
 }
