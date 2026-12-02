@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-01T22:13:48",
+  "updatedAt": "2026-12-01T22:17:17",
   "now": {
-    "artist": "Prince",
-    "title": "New Power Generation",
-    "album": "Graffiti Bridge • 1990",
+    "artist": "Katy Perry",
+    "title": "The One That Got Away",
+    "album": "Teenage Dream • 2010",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:17 pm",
-      "artist": "Katy Perry",
-      "title": "The One That Got Away"
-    },
     {
       "time": "10:21 pm",
       "artist": "Jimmy Eat World",
@@ -21,9 +16,20 @@
       "time": "10:24 pm",
       "artist": "M.I.A.",
       "title": "Bucky Done Gun"
+    },
+    {
+      "time": "10:28 pm",
+      "artist": "Moses Sumney",
+      "title": "Cut Me"
     }
   ],
   "recent": [
+    {
+      "time": "10:17 pm",
+      "artist": "Katy Perry",
+      "title": "The One That Got Away",
+      "album": "Teenage Dream • 2010"
+    },
     {
       "time": "10:13 pm",
       "artist": "Prince",
@@ -147,11 +153,6 @@
       "time": "7:56 pm",
       "artist": "Steve Miller Band",
       "title": "Fly Like An Eagle"
-    },
-    {
-      "time": "7:54 pm",
-      "artist": "The Beatles",
-      "title": "Little Child"
     }
   ]
 }
