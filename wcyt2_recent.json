@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-02T11:27:57",
+  "updatedAt": "2026-12-02T11:33:34",
   "now": {
-    "artist": "King Creosote",
-    "title": "My Favourite Girl",
-    "album": "KC Rules OK • 2006",
+    "artist": "The Beatles",
+    "title": "Good Morning Good Morning",
+    "album": "Sgt. Pepper's Lonely Hearts Club Band • 1967",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "11:33 am",
-      "artist": "The Beatles",
-      "title": "Good Morning Good Morning"
-    },
     {
       "time": "11:36 am",
       "artist": "Men I Trust",
@@ -21,9 +16,25 @@
       "time": "11:39 am",
       "artist": "Jimmy Cliff",
       "title": "I Can See Clearly Now"
+    },
+    {
+      "time": "11:42 am",
+      "artist": "Pavement",
+      "title": "The Hexx"
+    },
+    {
+      "time": "11:48 am",
+      "artist": "The Smiths",
+      "title": "Stop Me If You Think You've Heard This One Before"
     }
   ],
   "recent": [
+    {
+      "time": "11:33 am",
+      "artist": "The Beatles",
+      "title": "Good Morning Good Morning",
+      "album": "Sgt. Pepper's Lonely Hearts Club Band • 1967"
+    },
     {
       "time": "11:27 am",
       "artist": "King Creosote",
@@ -167,12 +178,6 @@
       "artist": "Taylor Swift",
       "title": "Mastermind",
       "album": "Midnights • 2022"
-    },
-    {
-      "time": "10:07 am",
-      "artist": "The Smiths",
-      "title": "Heaven Knows I'm Miserable Now",
-      "album": "Hatful of Hollow • 1984"
     }
   ]
 }
