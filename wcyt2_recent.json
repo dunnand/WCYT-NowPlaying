@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-02T03:01:01",
+  "updatedAt": "2026-12-02T03:03:35",
   "now": {
-    "artist": "Elvis Presley",
-    "title": "I Want You, I Need You, I Love You",
-    "album": "single • 1956",
-    "category": "AUDIO"
+    "artist": "Joanna Newsom",
+    "title": "Sprout and the Bean",
+    "album": "The Milk Eyed Mender • 2004",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "3:03 am",
-      "artist": "Joanna Newsom",
-      "title": "Sprout and the Bean"
-    },
     {
       "time": "3:08 am",
       "artist": "The Beatles",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "3:03 am",
+      "artist": "Joanna Newsom",
+      "title": "Sprout and the Bean",
+      "album": "The Milk Eyed Mender • 2004"
+    },
     {
       "time": "3:00 am",
       "artist": "Elvis Presley",
@@ -172,12 +173,6 @@
       "artist": "The Smiths",
       "title": "Barbarism Begins at Home",
       "album": "Meat Is Murder • 1985"
-    },
-    {
-      "time": "1:23 am",
-      "artist": "Siouxsie and the Banshees",
-      "title": "Happy House",
-      "album": "Kaleidoscope • 1980"
     }
   ]
 }
