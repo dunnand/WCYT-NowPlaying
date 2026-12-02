@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-02T10:14:13",
+  "updatedAt": "2026-12-02T10:16:15",
   "now": {
-    "artist": "The Nerves",
-    "title": "Hanging On The Telephone",
-    "album": "The Nerves • 1976",
+    "artist": "The Beatles",
+    "title": "Every Little Thing",
+    "album": "Beatles for Sale • 1964",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:16 am",
-      "artist": "The Beatles",
-      "title": "Every Little Thing"
-    },
     {
       "time": "10:18 am",
       "artist": "Spinners",
@@ -26,9 +21,20 @@
       "time": "10:24 am",
       "artist": "The Stooges",
       "title": "Down on the Street"
+    },
+    {
+      "time": "10:28 am",
+      "artist": "The Cardigans",
+      "title": "Lovefool"
     }
   ],
   "recent": [
+    {
+      "time": "10:16 am",
+      "artist": "The Beatles",
+      "title": "Every Little Thing",
+      "album": "Beatles for Sale • 1964"
+    },
     {
       "time": "10:14 am",
       "artist": "The Nerves",
@@ -172,12 +178,6 @@
       "artist": "Madvillain",
       "title": "All Caps",
       "album": "Madvillainy • 2004"
-    },
-    {
-      "time": "8:48 am",
-      "artist": "Santo & Johnny",
-      "title": "Sleepwalk",
-      "album": "Sleep Walk • 1959"
     }
   ]
 }
