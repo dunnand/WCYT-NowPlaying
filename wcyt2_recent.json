@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-02T04:28:12",
+  "updatedAt": "2026-12-02T04:30:33",
   "now": {
-    "artist": "The Beatles",
-    "title": "Please Mister Postman",
-    "album": "With the Beatles • 1963",
+    "artist": "Ohio Players",
+    "title": "Love Rollercoaster",
+    "album": "Honey • 1975",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:30 am",
-      "artist": "Ohio Players",
-      "title": "Love Rollercoaster"
-    },
     {
       "time": "4:35 am",
       "artist": "Genesis",
@@ -23,12 +18,23 @@
       "title": "Put Your Head On My Shoulder"
     },
     {
-      "time": "4:42 am",
+      "time": "4:41 am",
       "artist": "The Magnetic Fields",
       "title": "I Don't Believe You"
+    },
+    {
+      "time": "4:45 am",
+      "artist": "The Beatles",
+      "title": "Michelle"
     }
   ],
   "recent": [
+    {
+      "time": "4:30 am",
+      "artist": "Ohio Players",
+      "title": "Love Rollercoaster",
+      "album": "Honey • 1975"
+    },
     {
       "time": "4:28 am",
       "artist": "The Beatles",
@@ -172,12 +178,6 @@
       "artist": "Mumford & Sons",
       "title": "I Will Wait",
       "album": "HA201234 7 • 2012"
-    },
-    {
-      "time": "3:08 am",
-      "artist": "The Beatles",
-      "title": "Kansas City, Hey-Hey-Hey-Hey!",
-      "album": "Beatles for Sale • 1964"
     }
   ]
 }
