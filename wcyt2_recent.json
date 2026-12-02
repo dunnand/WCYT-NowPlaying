@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-02T16:01:21",
+  "updatedAt": "2026-12-02T16:04:13",
   "now": {
-    "artist": "Orange Juice",
-    "title": "Blue Boy",
-    "album": "The Glasgow School • 2005",
+    "artist": "The Beatles",
+    "title": "I'm Looking Through You",
+    "album": "Rubber Soul • 1965",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:04 pm",
-      "artist": "The Beatles",
-      "title": "I'm Looking Through You"
-    },
     {
       "time": "4:06 pm",
       "artist": "Doobie Brothers",
@@ -26,9 +21,20 @@
       "time": "4:12 pm",
       "artist": "Nicki Minaj",
       "title": "Starships"
+    },
+    {
+      "time": "4:16 pm",
+      "artist": "Johnny Cash",
+      "title": "I'm Free From the Chain Gang Now"
     }
   ],
   "recent": [
+    {
+      "time": "4:04 pm",
+      "artist": "The Beatles",
+      "title": "I'm Looking Through You",
+      "album": "Rubber Soul • 1965"
+    },
     {
       "time": "4:01 pm",
       "artist": "Orange Juice",
@@ -172,12 +178,6 @@
       "artist": "Lloyd Price",
       "title": "Personality",
       "album": "Mr. Personality • 1959"
-    },
-    {
-      "time": "2:29 pm",
-      "artist": "Yo La Tengo",
-      "title": "Upside-Down",
-      "album": "May I Sing with Me • 1992"
     }
   ]
 }
