@@ -1,19 +1,14 @@
 {
-  "updatedAt": "2026-12-02T11:42:44",
+  "updatedAt": "2026-12-02T11:48:08",
   "now": {
-    "artist": "Pavement",
-    "title": "The Hexx",
-    "album": "Twilight Terror • 1999",
-    "category": "TUNES"
+    "artist": "The Smiths",
+    "title": "Stop Me If You Think You've Heard This One Before",
+    "album": "Strangeways, Here We Come • 1987",
+    "category": "AUDIO"
   },
   "comingUp": [
     {
-      "time": "11:48 am",
-      "artist": "The Smiths",
-      "title": "Stop Me If You Think You've Heard This One Before"
-    },
-    {
-      "time": "11:52 am",
+      "time": "11:51 am",
       "artist": "The Cure",
       "title": "Just Like Heaven"
     },
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "11:48 am",
+      "artist": "The Smiths",
+      "title": "Stop Me If You Think You've Heard This One Before",
+      "album": "Strangeways, Here We Come • 1987"
+    },
     {
       "time": "11:42 am",
       "artist": "Pavement",
@@ -172,12 +173,6 @@
       "artist": "The Beatles",
       "title": "For No One",
       "album": "Revolver • 1966"
-    },
-    {
-      "time": "10:18 am",
-      "artist": "Spinners",
-      "title": "Could It Be I'm Falling In Love",
-      "album": "Spinners • 1973"
     }
   ]
 }
