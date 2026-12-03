@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T13:36:27",
+  "updatedAt": "2026-12-03T13:36:37",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "The Beatles",
+    "title": "Strawberry Fields Forever",
+    "album": "Magical Mystery Tour • 1967",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:36 pm",
-      "artist": "The Beatles",
-      "title": "Strawberry Fields Forever"
-    },
     {
       "time": "1:41 pm",
       "artist": "Stevie Wonder",
@@ -26,9 +21,20 @@
       "time": "1:46 pm",
       "artist": "Frankie Valli",
       "title": "My Eyes Adored You"
+    },
+    {
+      "time": "1:49 pm",
+      "artist": "Elliott Smith",
+      "title": "Alameda"
     }
   ],
   "recent": [
+    {
+      "time": "1:36 pm",
+      "artist": "The Beatles",
+      "title": "Strawberry Fields Forever",
+      "album": "Magical Mystery Tour • 1967"
+    },
     {
       "time": "1:31 pm",
       "artist": "EPMD",
@@ -157,11 +163,6 @@
       "time": "11:28 am",
       "artist": "Dire Straits",
       "title": "Money For Nothing"
-    },
-    {
-      "time": "11:24 am",
-      "artist": "Pavement",
-      "title": "Grounded"
     }
   ]
 }
