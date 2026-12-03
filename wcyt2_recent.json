@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-02T22:23:02",
+  "updatedAt": "2026-12-02T22:26:34",
   "now": {
-    "artist": "Linkin Park",
-    "title": "In The End",
-    "album": "Hybrid Theory • 2001",
+    "artist": "The Beatles",
+    "title": "I Want To Tell You",
+    "album": "Revolver • 1966",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:26 pm",
-      "artist": "The Beatles",
-      "title": "I Want To Tell You"
-    },
     {
       "time": "10:29 pm",
       "artist": "Rod Stewart",
@@ -26,9 +21,20 @@
       "time": "10:36 pm",
       "artist": "One Direction",
       "title": "Kiss You"
+    },
+    {
+      "time": "10:40 pm",
+      "artist": "Justin Timberlake",
+      "title": "My Love feat. T.I."
     }
   ],
   "recent": [
+    {
+      "time": "10:26 pm",
+      "artist": "The Beatles",
+      "title": "I Want To Tell You",
+      "album": "Revolver • 1966"
+    },
     {
       "time": "10:23 pm",
       "artist": "Linkin Park",
@@ -172,12 +178,6 @@
       "artist": "Sylvester",
       "title": "Over And Over (Special 12\" Disco Mix)",
       "album": "Sylvester • 1977"
-    },
-    {
-      "time": "8:42 pm",
-      "artist": "The Beatles",
-      "title": "Got To Get You Into My Life",
-      "album": "Revolver • 1966"
     }
   ]
 }
