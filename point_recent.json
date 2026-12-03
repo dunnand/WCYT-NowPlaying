@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T05:35:11",
+  "updatedAt": "2026-12-03T05:35:21",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Dummy",
+    "title": "Touch the Perfect Speed",
+    "album": "do you love the color of the sky? • 2026",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:35 am",
-      "artist": "Dummy",
-      "title": "Touch the Perfect Speed"
-    },
     {
       "time": "5:39 am",
       "artist": "The War on Drugs",
@@ -26,9 +21,20 @@
       "time": "5:48 am",
       "artist": "strongboi",
       "title": "dizzy"
+    },
+    {
+      "time": "5:52 am",
+      "artist": "Theoretical Girls",
+      "title": "You Got Me"
     }
   ],
   "recent": [
+    {
+      "time": "5:35 am",
+      "artist": "Dummy",
+      "title": "Touch the Perfect Speed",
+      "album": "do you love the color of the sky? • 2026"
+    },
     {
       "time": "5:31 am",
       "artist": "Radiohead",
@@ -172,12 +178,6 @@
       "artist": "Husker Du",
       "title": "Never Talking to You Again",
       "album": "Zen Arcade • 1984"
-    },
-    {
-      "time": "3:41 am",
-      "artist": "Sharp Pins",
-      "title": "Saturday Sun",
-      "album": "Electric My Icebox • 2027"
     }
   ]
 }
