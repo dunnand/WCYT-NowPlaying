@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T05:34:14",
+  "updatedAt": "2026-12-03T05:34:22",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "The Beatles",
+    "title": "P.S. I Love You",
+    "album": "Please Please Me • 1963",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:34 am",
-      "artist": "The Beatles",
-      "title": "P.S. I Love You"
-    },
     {
       "time": "5:36 am",
       "artist": "Pitbull",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "5:34 am",
+      "artist": "The Beatles",
+      "title": "P.S. I Love You",
+      "album": "Please Please Me • 1963"
+    },
     {
       "time": "5:31 am",
       "artist": "The Strokes",
@@ -155,11 +156,6 @@
       "time": "3:50 am",
       "artist": "Phoebe Bridgers",
       "title": "Motion Sickness"
-    },
-    {
-      "time": "3:48 am",
-      "artist": "The Beatles",
-      "title": "No Reply"
     }
   ]
 }
