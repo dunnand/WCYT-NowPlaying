@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T14:01:25",
+  "updatedAt": "2026-12-03T14:01:35",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "The Beatles",
+    "title": "Taxman",
+    "album": "Revolver • 1966",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:01 pm",
-      "artist": "The Beatles",
-      "title": "Taxman"
-    },
     {
       "time": "2:04 pm",
       "artist": "Robyn",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "2:01 pm",
+      "artist": "The Beatles",
+      "title": "Taxman",
+      "album": "Revolver • 1966"
+    },
     {
       "time": "1:58 pm",
       "artist": "Gorillaz",
@@ -164,11 +165,6 @@
       "time": "11:52 am",
       "artist": "The Carpenters",
       "title": "Only Yesterday"
-    },
-    {
-      "time": "11:51 am",
-      "artist": "The Beatles",
-      "title": "Sgt. Pepper's Lonely Hearts Club Band (Reprise)"
     }
   ]
 }
