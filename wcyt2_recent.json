@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T03:30:32",
+  "updatedAt": "2026-12-03T03:34:31",
   "now": {
-    "artist": "ABBA",
-    "title": "Fernando",
-    "album": "Greatest Hits • 1975",
-    "category": "AUDIO"
+    "artist": "The Flaming Lips",
+    "title": "Waitin' For a Superman",
+    "album": "The Soft Bulletin • 1999",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "3:34 am",
-      "artist": "The Flaming Lips",
-      "title": "Waitin' For a Superman"
-    },
     {
       "time": "3:38 am",
       "artist": "Coleman Hawkins",
@@ -26,9 +21,20 @@
       "time": "3:48 am",
       "artist": "The Beatles",
       "title": "No Reply"
+    },
+    {
+      "time": "3:50 am",
+      "artist": "Phoebe Bridgers",
+      "title": "Motion Sickness"
     }
   ],
   "recent": [
+    {
+      "time": "3:34 am",
+      "artist": "The Flaming Lips",
+      "title": "Waitin' For a Superman",
+      "album": "The Soft Bulletin • 1999"
+    },
     {
       "time": "3:30 am",
       "artist": "ABBA",
@@ -172,12 +178,6 @@
       "artist": "New Order",
       "title": "Regret",
       "album": "Republic • 1993"
-    },
-    {
-      "time": "2:07 am",
-      "artist": "Lonestar",
-      "title": "Amazed",
-      "album": "Lonely Grill • 1999"
     }
   ]
 }
