@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T12:07:25",
+  "updatedAt": "2026-12-03T12:09:25",
   "now": {
-    "artist": "The Beatles",
-    "title": "She Came In Through The Bathroom Window",
-    "album": "Abbey Road • 1969",
-    "category": "AUDIO"
+    "artist": "Vampire Weekend",
+    "title": "Diane Young",
+    "album": "Modern Vampires Of The City • 2013",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "12:09 pm",
-      "artist": "Vampire Weekend",
-      "title": "Diane Young"
-    },
     {
       "time": "12:12 pm",
       "artist": "Neutral Milk Hotel",
@@ -21,9 +16,20 @@
       "time": "12:17 pm",
       "artist": "Missy Elliott",
       "title": "The Rain (Supa Dupa Fly)"
+    },
+    {
+      "time": "12:21 pm",
+      "artist": "Elton John",
+      "title": "I'm Still Standing"
     }
   ],
   "recent": [
+    {
+      "time": "12:09 pm",
+      "artist": "Vampire Weekend",
+      "title": "Diane Young",
+      "album": "Modern Vampires Of The City • 2013"
+    },
     {
       "time": "12:07 pm",
       "artist": "The Beatles",
@@ -157,11 +163,6 @@
       "time": "10:14 am",
       "artist": "K",
       "title": "Ci & JoJo - All My Life"
-    },
-    {
-      "time": "10:10 am",
-      "artist": "Frank Ocean",
-      "title": "Thinkin Bout You"
     }
   ]
 }
