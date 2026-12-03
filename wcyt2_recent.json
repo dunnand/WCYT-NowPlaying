@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T15:20:50",
+  "updatedAt": "2026-12-03T15:23:32",
   "now": {
-    "artist": "Partridge Family",
-    "title": "I Think I Love You",
-    "album": "The Partridge Family Album • 1970",
+    "artist": "The Beatles",
+    "title": "There's A Place",
+    "album": "Please Please Me • 1963",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:23 pm",
-      "artist": "The Beatles",
-      "title": "There's A Place"
-    },
     {
       "time": "3:25 pm",
       "artist": "Genesis",
@@ -23,12 +18,23 @@
       "title": "Things We Said Today"
     },
     {
-      "time": "3:32 pm",
+      "time": "3:31 pm",
       "artist": "Fleetwood Mac",
       "title": "Dreams"
+    },
+    {
+      "time": "3:36 pm",
+      "artist": "Madonna",
+      "title": "I'll Remember"
     }
   ],
   "recent": [
+    {
+      "time": "3:23 pm",
+      "artist": "The Beatles",
+      "title": "There's A Place",
+      "album": "Please Please Me • 1963"
+    },
     {
       "time": "3:20 pm",
       "artist": "Partridge Family",
@@ -172,12 +178,6 @@
       "artist": "Gorillaz",
       "title": "19-2000",
       "album": "Gorillaz • 2001"
-    },
-    {
-      "time": "1:52 pm",
-      "artist": "Ray Charles",
-      "title": "What'd I Say, Pt. 1 & 2",
-      "album": "single • 1959"
     }
   ]
 }
