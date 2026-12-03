@@ -1,13 +1,40 @@
 {
-  "updatedAt": "2026-12-02T23:37:37",
+  "updatedAt": "2026-12-02T23:57:51",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Hootie & The Blowfish",
+    "title": "Let Her Cry",
+    "album": "Cracked Rear View • 1995",
     "category": "AUDIO"
   },
-  "comingUp": [],
+  "comingUp": [
+    {
+      "time": "12:02 am",
+      "artist": "Elvis Presley",
+      "title": "Don't"
+    },
+    {
+      "time": "12:04 am",
+      "artist": "The Strokes",
+      "title": "When It Started."
+    },
+    {
+      "time": "12:07 am",
+      "artist": "The Beatles",
+      "title": "Long Tall Sally"
+    },
+    {
+      "time": "12:09 am",
+      "artist": "Harry Styles",
+      "title": "Sign of the Times"
+    }
+  ],
   "recent": [
+    {
+      "time": "11:57 pm",
+      "artist": "Hootie & The Blowfish",
+      "title": "Let Her Cry",
+      "album": "Cracked Rear View • 1995"
+    },
     {
       "time": "11:34 pm",
       "artist": "Macy Gray",
@@ -151,12 +178,6 @@
       "artist": "My Morning Jacket",
       "title": "The Way That He Sings",
       "album": "At Dawn • 2001"
-    },
-    {
-      "time": "10:00 pm",
-      "artist": "Patsy Cline",
-      "title": "Walkin' After Midnight",
-      "album": "Patsy Cline • 1957"
     }
   ]
 }
