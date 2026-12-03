@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T00:20:18",
+  "updatedAt": "2026-12-03T00:20:43",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Modest Mouse",
+    "title": "Gravity Rides Everything",
+    "album": "The Moon & Antarctica • 2000",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:20 am",
-      "artist": "Modest Mouse",
-      "title": "Gravity Rides Everything"
-    },
     {
       "time": "12:25 am",
       "artist": "Rostam",
@@ -26,9 +21,20 @@
       "time": "12:31 am",
       "artist": "Beck",
       "title": "Tropicalia"
+    },
+    {
+      "time": "12:35 am",
+      "artist": "Foxwarren",
+      "title": "Sunset Canyon"
     }
   ],
   "recent": [
+    {
+      "time": "12:20 am",
+      "artist": "Modest Mouse",
+      "title": "Gravity Rides Everything",
+      "album": "The Moon & Antarctica • 2000"
+    },
     {
       "time": "12:17 am",
       "artist": "Dream, Ivory",
@@ -155,11 +161,6 @@
       "time": "10:17 pm",
       "artist": "Cut Worms",
       "title": "Long Weekend"
-    },
-    {
-      "time": "10:15 pm",
-      "artist": "Caroline Rose",
-      "title": "Chow Mein"
     }
   ]
 }
