@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T07:24:32",
+  "updatedAt": "2026-12-03T07:29:27",
   "now": {
-    "artist": "Interpol",
-    "title": "PDA",
-    "album": "Turn on the Bright Lights • 2002",
-    "category": "TUNES"
+    "artist": "The Beatles",
+    "title": "Polythene Pam",
+    "album": "Abbey Road • 1969",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:29 am",
-      "artist": "The Beatles",
-      "title": "Polythene Pam"
-    },
     {
       "time": "7:30 am",
       "artist": "Nicki Minaj",
@@ -21,9 +16,25 @@
       "time": "7:33 am",
       "artist": "Superchunk",
       "title": "Hyper Enough"
+    },
+    {
+      "time": "7:37 am",
+      "artist": "U2",
+      "title": "Even Better Than The Real Thing"
+    },
+    {
+      "time": "7:41 am",
+      "artist": "Bangles",
+      "title": "Eternal Flame"
     }
   ],
   "recent": [
+    {
+      "time": "7:29 am",
+      "artist": "The Beatles",
+      "title": "Polythene Pam",
+      "album": "Abbey Road • 1969"
+    },
     {
       "time": "7:24 am",
       "artist": "Interpol",
@@ -159,11 +170,6 @@
       "time": "5:36 am",
       "artist": "Pitbull",
       "title": "Feel This Moment"
-    },
-    {
-      "time": "5:34 am",
-      "artist": "The Beatles",
-      "title": "P.S. I Love You"
     }
   ]
 }
