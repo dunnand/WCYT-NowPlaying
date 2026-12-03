@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T06:29:01",
+  "updatedAt": "2026-12-03T06:31:01",
   "now": {
-    "artist": "The Beatles",
-    "title": "Piggies",
-    "album": "The Beatles • 1968",
+    "artist": "OK Go",
+    "title": "I Wont Let You Down",
+    "album": "Hungry Ghosts • 2014",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "6:31 am",
-      "artist": "OK Go",
-      "title": "I Wont Let You Down"
-    },
     {
       "time": "6:34 am",
       "artist": "Beck",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "6:31 am",
+      "artist": "OK Go",
+      "title": "I Wont Let You Down",
+      "album": "Hungry Ghosts • 2014"
+    },
     {
       "time": "6:28 am",
       "artist": "The Beatles",
@@ -150,11 +151,6 @@
       "time": "4:46 am",
       "artist": "Sebadoh",
       "title": "Flame"
-    },
-    {
-      "time": "4:43 am",
-      "artist": "Psy",
-      "title": "Gangnam Style"
     }
   ]
 }
