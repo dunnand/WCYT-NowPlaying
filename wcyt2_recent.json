@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T13:43:23",
+  "updatedAt": "2026-12-03T13:45:48",
   "now": {
-    "artist": "The Beatles",
-    "title": "Sun King",
-    "album": "Abbey Road • 1969",
+    "artist": "Frankie Valli",
+    "title": "My Eyes Adored You",
+    "album": "Closeup • 1975",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:45 pm",
-      "artist": "Frankie Valli",
-      "title": "My Eyes Adored You"
-    },
     {
       "time": "1:49 pm",
       "artist": "Elliott Smith",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "1:45 pm",
+      "artist": "Frankie Valli",
+      "title": "My Eyes Adored You",
+      "album": "Closeup • 1975"
+    },
     {
       "time": "1:43 pm",
       "artist": "The Beatles",
@@ -160,11 +161,6 @@
       "time": "11:41 am",
       "artist": "Billy Joel",
       "title": "Piano Man"
-    },
-    {
-      "time": "11:37 am",
-      "artist": "Toosii",
-      "title": "Favorite Song"
     }
   ]
 }
