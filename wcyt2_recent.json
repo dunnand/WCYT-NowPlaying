@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-02T23:14:14",
+  "updatedAt": "2026-12-02T23:18:24",
   "now": {
-    "artist": "Rolling Stones",
-    "title": "Angie",
-    "album": "Goats Head Soup • 1973",
+    "artist": "The Beatles",
+    "title": "I'll Be Back",
+    "album": "A Hard Day's Night • 1964",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "11:18 pm",
-      "artist": "The Beatles",
-      "title": "I'll Be Back"
-    },
     {
       "time": "11:20 pm",
       "artist": "Stevie Wonder",
@@ -26,9 +21,20 @@
       "time": "11:29 pm",
       "artist": "Elton John",
       "title": "Philadelphia Freedom"
+    },
+    {
+      "time": "11:34 pm",
+      "artist": "Macy Gray",
+      "title": "I Try"
     }
   ],
   "recent": [
+    {
+      "time": "11:18 pm",
+      "artist": "The Beatles",
+      "title": "I'll Be Back",
+      "album": "A Hard Day's Night • 1964"
+    },
     {
       "time": "11:14 pm",
       "artist": "Rolling Stones",
@@ -172,12 +178,6 @@
       "artist": "Meat Loaf",
       "title": "Bat Out of Hell",
       "album": "Bat Out of Hell • 1977"
-    },
-    {
-      "time": "9:35 pm",
-      "artist": "The Beatles",
-      "title": "Happiness Is A Warm Gun",
-      "album": "The Beatles • 1968"
     }
   ]
 }
