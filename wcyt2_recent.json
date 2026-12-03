@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T11:40:51",
+  "updatedAt": "2026-12-03T11:44:04",
   "now": {
-    "artist": "Billy Joel",
-    "title": "Piano Man",
-    "album": "Piano Man • 1973",
+    "artist": "The Beatles",
+    "title": "Sgt. Pepper's Lonely Hearts Club Band",
+    "album": "Sgt. Pepper's Lonely Hearts Club Band • 1967",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "11:44 am",
-      "artist": "The Beatles",
-      "title": "Sgt. Pepper's Lonely Hearts Club Band"
-    },
     {
       "time": "11:46 am",
       "artist": "Bob Seger & The Silver Bullet Band",
@@ -26,9 +21,20 @@
       "time": "11:52 am",
       "artist": "The Carpenters",
       "title": "Only Yesterday"
+    },
+    {
+      "time": "11:56 am",
+      "artist": "Modest Mouse",
+      "title": "Head South"
     }
   ],
   "recent": [
+    {
+      "time": "11:44 am",
+      "artist": "The Beatles",
+      "title": "Sgt. Pepper's Lonely Hearts Club Band",
+      "album": "Sgt. Pepper's Lonely Hearts Club Band • 1967"
+    },
     {
       "time": "11:40 am",
       "artist": "Billy Joel",
@@ -154,11 +160,6 @@
       "time": "9:50 am",
       "artist": "Minnie Riperton",
       "title": "Les Fleur"
-    },
-    {
-      "time": "9:46 am",
-      "artist": "The Beatles",
-      "title": "Rocky Racoon"
     }
   ]
 }
