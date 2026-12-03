@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T16:14:39",
+  "updatedAt": "2026-12-03T16:18:23",
   "now": {
-    "artist": "Michael Jackson",
-    "title": "Rock With You",
-    "album": "Off the Wall • 1979",
+    "artist": "Elton John",
+    "title": "Harmony",
+    "album": "Goodbye Yellow Brick Road • 1973",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:18 pm",
-      "artist": "Elton John",
-      "title": "Harmony"
-    },
     {
       "time": "4:21 pm",
       "artist": "Joanna Newsom",
@@ -26,9 +21,20 @@
       "time": "4:27 pm",
       "artist": "Eagles",
       "title": "Best Of My Love"
+    },
+    {
+      "time": "4:32 pm",
+      "artist": "Dave Matthews Band",
+      "title": "Satellite"
     }
   ],
   "recent": [
+    {
+      "time": "4:18 pm",
+      "artist": "Elton John",
+      "title": "Harmony",
+      "album": "Goodbye Yellow Brick Road • 1973"
+    },
     {
       "time": "4:14 pm",
       "artist": "Michael Jackson",
@@ -172,12 +178,6 @@
       "artist": "Miley Cyrus",
       "title": "Party in the USA",
       "album": "The Time of Our Lives • 2009"
-    },
-    {
-      "time": "2:48 pm",
-      "artist": "Slowdive",
-      "title": "Star Roving",
-      "album": "Slowdive • 2017"
     }
   ]
 }
