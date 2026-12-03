@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T06:34:38",
+  "updatedAt": "2026-12-03T06:40:02",
   "now": {
-    "artist": "Beck",
-    "title": "Where It's At",
-    "album": "Odelay • 1996",
-    "category": "AUDIO"
+    "artist": "Bjork",
+    "title": "I Miss You",
+    "album": "Post • 1995",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "6:40 am",
-      "artist": "Bjork",
-      "title": "I Miss You"
-    },
     {
       "time": "6:44 am",
       "artist": "AC/DC",
@@ -21,9 +16,25 @@
       "time": "6:49 am",
       "artist": "Aerosmith",
       "title": "Rag Doll"
+    },
+    {
+      "time": "6:52 am",
+      "artist": "Taylor Swift",
+      "title": "Glitch"
+    },
+    {
+      "time": "6:54 am",
+      "artist": "of Montreal",
+      "title": "Suffer for Fashion"
     }
   ],
   "recent": [
+    {
+      "time": "6:40 am",
+      "artist": "Bjork",
+      "title": "I Miss You",
+      "album": "Post • 1995"
+    },
     {
       "time": "6:34 am",
       "artist": "Beck",
@@ -147,11 +158,6 @@
       "time": "4:56 am",
       "artist": "Minutemen",
       "title": "I Felt Like"
-    },
-    {
-      "time": "4:50 am",
-      "artist": "Soundgarden",
-      "title": "Black Hole Sun"
     }
   ]
 }
