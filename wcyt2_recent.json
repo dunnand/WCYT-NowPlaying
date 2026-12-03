@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T09:42:59",
+  "updatedAt": "2026-12-03T09:46:43",
   "now": {
-    "artist": "Fleetwood Mac",
-    "title": "Warm Ways",
-    "album": "Fleetwood Mac • 1975",
+    "artist": "The Beatles",
+    "title": "Rocky Racoon",
+    "album": "The Beatles • 1968",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:46 am",
-      "artist": "The Beatles",
-      "title": "Rocky Racoon"
-    },
     {
       "time": "9:50 am",
       "artist": "Minnie Riperton",
@@ -26,9 +21,20 @@
       "time": "9:56 am",
       "artist": "King Floyd",
       "title": "Groove Me"
+    },
+    {
+      "time": "9:59 am",
+      "artist": "Green Day",
+      "title": "She"
     }
   ],
   "recent": [
+    {
+      "time": "9:46 am",
+      "artist": "The Beatles",
+      "title": "Rocky Racoon",
+      "album": "The Beatles • 1968"
+    },
     {
       "time": "9:42 am",
       "artist": "Fleetwood Mac",
@@ -172,12 +178,6 @@
       "artist": "The Hold Steady",
       "title": "Stuck Between Stations",
       "album": "Boys and Girls in America • 2006"
-    },
-    {
-      "time": "8:11 am",
-      "artist": "Karmin",
-      "title": "Broken Hearted",
-      "album": "Hello • 2012"
     }
   ]
 }
