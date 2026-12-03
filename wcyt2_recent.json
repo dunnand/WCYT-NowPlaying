@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T11:52:33",
+  "updatedAt": "2026-12-03T11:56:17",
   "now": {
-    "artist": "The Carpenters",
-    "title": "Only Yesterday",
-    "album": "Horizon • 1975",
-    "category": "AUDIO"
+    "artist": "Modest Mouse",
+    "title": "Head South",
+    "album": "This is a Long Drive for Someone with Nothing to Think About • 1996",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "11:56 am",
-      "artist": "Modest Mouse",
-      "title": "Head South"
-    },
     {
       "time": "12:00 pm",
       "artist": "Chuck Berry",
@@ -21,9 +16,20 @@
       "time": "12:03 pm",
       "artist": "Nine Inch Nails",
       "title": "The Hand That Feeds"
+    },
+    {
+      "time": "12:07 pm",
+      "artist": "The Beatles",
+      "title": "She Came In Through The Bathroom Window"
     }
   ],
   "recent": [
+    {
+      "time": "11:56 am",
+      "artist": "Modest Mouse",
+      "title": "Head South",
+      "album": "This is a Long Drive for Someone with Nothing to Think About • 1996"
+    },
     {
       "time": "11:52 am",
       "artist": "The Carpenters",
@@ -153,11 +159,6 @@
       "time": "10:01 am",
       "artist": "Elvis Presley",
       "title": "All Shook Up"
-    },
-    {
-      "time": "9:59 am",
-      "artist": "Green Day",
-      "title": "She"
     }
   ]
 }
