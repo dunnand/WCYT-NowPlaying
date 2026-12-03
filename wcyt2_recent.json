@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T14:15:23",
+  "updatedAt": "2026-12-03T14:15:34",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "George Michael",
+    "title": "One More Try",
+    "album": "Faith • 1988",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:15 pm",
-      "artist": "George Michael",
-      "title": "One More Try"
-    },
     {
       "time": "2:21 pm",
       "artist": "Guns N' Roses",
@@ -26,9 +21,20 @@
       "time": "2:29 pm",
       "artist": "Cat Stevens",
       "title": "Moonshadow"
+    },
+    {
+      "time": "2:31 pm",
+      "artist": "New York Dolls",
+      "title": "Personality Crisis"
     }
   ],
   "recent": [
+    {
+      "time": "2:15 pm",
+      "artist": "George Michael",
+      "title": "One More Try",
+      "album": "Faith • 1988"
+    },
     {
       "time": "2:11 pm",
       "artist": "Pavement",
@@ -168,11 +174,6 @@
       "time": "12:07 pm",
       "artist": "The Beatles",
       "title": "She Came In Through The Bathroom Window"
-    },
-    {
-      "time": "12:03 pm",
-      "artist": "Nine Inch Nails",
-      "title": "The Hand That Feeds"
     }
   ]
 }
