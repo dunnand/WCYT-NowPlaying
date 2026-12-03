@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T11:24:08",
+  "updatedAt": "2026-12-03T11:28:20",
   "now": {
-    "artist": "Pavement",
-    "title": "Grounded",
-    "album": "Wowee Zowee • 1995",
-    "category": "TUNES"
+    "artist": "Dire Straits",
+    "title": "Money For Nothing",
+    "album": "Brothers in Arms • 1985",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "11:28 am",
-      "artist": "Dire Straits",
-      "title": "Money For Nothing"
-    },
     {
       "time": "11:32 am",
       "artist": "Duran Duran",
@@ -21,9 +16,20 @@
       "time": "11:37 am",
       "artist": "Toosii",
       "title": "Favorite Song"
+    },
+    {
+      "time": "11:41 am",
+      "artist": "Billy Joel",
+      "title": "Piano Man"
     }
   ],
   "recent": [
+    {
+      "time": "11:28 am",
+      "artist": "Dire Straits",
+      "title": "Money For Nothing",
+      "album": "Brothers in Arms • 1985"
+    },
     {
       "time": "11:24 am",
       "artist": "Pavement",
@@ -145,11 +151,6 @@
       "time": "9:35 am",
       "artist": "Chicago",
       "title": "Hard To Say I'm Sorry"
-    },
-    {
-      "time": "9:31 am",
-      "artist": "The Cars",
-      "title": "Drive"
     }
   ]
 }
