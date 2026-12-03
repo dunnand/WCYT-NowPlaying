@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T02:01:32",
+  "updatedAt": "2026-12-03T02:01:52",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "The Beatles",
+    "title": "Magical Mystery Tour",
+    "album": "Magical Mystery Tour • 1967",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:01 am",
-      "artist": "The Beatles",
-      "title": "Magical Mystery Tour"
-    },
     {
       "time": "2:04 am",
       "artist": "Portugal The Man",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "2:01 am",
+      "artist": "The Beatles",
+      "title": "Magical Mystery Tour",
+      "album": "Magical Mystery Tour • 1967"
+    },
     {
       "time": "1:58 am",
       "artist": "The Strokes",
@@ -172,12 +173,6 @@
       "artist": "Taylor Swift",
       "title": "august",
       "album": "folklore • 2020"
-    },
-    {
-      "time": "12:28 am",
-      "artist": "The English Beat",
-      "title": "Ranking Full Stop",
-      "album": "I Just Can't Stop It • 1980"
     }
   ]
 }
