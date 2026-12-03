@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T01:04:03",
+  "updatedAt": "2026-12-03T01:04:23",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
-    "category": "AUDIO"
+    "artist": "The Strokes",
+    "title": "Soma.",
+    "album": "Is This It • 2001",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "1:04 am",
-      "artist": "The Strokes",
-      "title": "Soma."
-    },
     {
       "time": "1:07 am",
       "artist": "The Strokes",
@@ -26,9 +21,20 @@
       "time": "1:14 am",
       "artist": "Primus",
       "title": "Jerry Was A Race Car Driver"
+    },
+    {
+      "time": "1:17 am",
+      "artist": "Elliott Smith",
+      "title": "Cupid's Trick"
     }
   ],
   "recent": [
+    {
+      "time": "1:04 am",
+      "artist": "The Strokes",
+      "title": "Soma.",
+      "album": "Is This It • 2001"
+    },
     {
       "time": "12:57 am",
       "artist": "LCD Soundsystem",
@@ -172,12 +178,6 @@
       "artist": "Bleachers",
       "title": "dirty wedding dress",
       "album": ""
-    },
-    {
-      "time": "11:03 pm",
-      "artist": "The Cure",
-      "title": "The Figurehead",
-      "album": "Pornography • 1982"
     }
   ]
 }
