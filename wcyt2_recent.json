@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T00:01:57",
+  "updatedAt": "2026-12-03T00:04:50",
   "now": {
-    "artist": "Elvis Presley",
-    "title": "Don't",
-    "album": "single • 1958",
-    "category": "AUDIO"
+    "artist": "The Strokes",
+    "title": "When It Started.",
+    "album": "Is This It • 2001",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "12:04 am",
-      "artist": "The Strokes",
-      "title": "When It Started."
-    },
     {
       "time": "12:07 am",
       "artist": "The Beatles",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "12:04 am",
+      "artist": "The Strokes",
+      "title": "When It Started.",
+      "album": "Is This It • 2001"
+    },
     {
       "time": "12:01 am",
       "artist": "Elvis Presley",
@@ -172,12 +173,6 @@
       "artist": "Imagine Dragons",
       "title": "Radioactive",
       "album": "HA201306 3 • 2012"
-    },
-    {
-      "time": "10:09 pm",
-      "artist": "The Beatles",
-      "title": "Hold Me Tight",
-      "album": "With the Beatles • 1963"
     }
   ]
 }
