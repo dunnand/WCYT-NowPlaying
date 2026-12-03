@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T05:48:23",
+  "updatedAt": "2026-12-03T05:48:33",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "U2",
+    "title": "I Still Haven't Found What I'm Looking For",
+    "album": "The Joshua Tree • 1987",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:48 am",
-      "artist": "U2",
-      "title": "I Still Haven't Found What I'm Looking For"
-    },
     {
       "time": "5:53 am",
       "artist": "Whitney Houston",
@@ -26,9 +21,20 @@
       "time": "5:59 am",
       "artist": "Jim Croce",
       "title": "Bad, Bad Leroy Brown"
+    },
+    {
+      "time": "6:02 am",
+      "artist": "John Denver",
+      "title": "Sunshine On My Shoulders"
     }
   ],
   "recent": [
+    {
+      "time": "5:48 am",
+      "artist": "U2",
+      "title": "I Still Haven't Found What I'm Looking For",
+      "album": "The Joshua Tree • 1987"
+    },
     {
       "time": "5:44 am",
       "artist": "The Magnetic Fields",
@@ -149,11 +155,6 @@
       "time": "4:08 am",
       "artist": "Kassi Valazza",
       "title": "Weight of the Wheel"
-    },
-    {
-      "time": "4:04 am",
-      "artist": "Lionel Richie",
-      "title": "Deep River Woman feat. Alabama"
     }
   ]
 }
