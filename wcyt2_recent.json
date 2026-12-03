@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T05:04:44",
+  "updatedAt": "2026-12-03T05:04:56",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Eric Clapton",
+    "title": "Wonderful Tonight",
+    "album": "Slowhand • 1978",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:05 am",
-      "artist": "Eric Clapton",
-      "title": "Wonderful Tonight"
-    },
     {
       "time": "5:08 am",
       "artist": "James Brown",
@@ -26,9 +21,20 @@
       "time": "5:18 am",
       "artist": "The Beatles",
       "title": "Only A Northern Song"
+    },
+    {
+      "time": "5:21 am",
+      "artist": "James Taylor",
+      "title": "Up On The Roof"
     }
   ],
   "recent": [
+    {
+      "time": "5:04 am",
+      "artist": "Eric Clapton",
+      "title": "Wonderful Tonight",
+      "album": "Slowhand • 1978"
+    },
     {
       "time": "5:01 am",
       "artist": "Turnstile",
@@ -172,12 +178,6 @@
       "artist": "Coleman Hawkins",
       "title": "La Rosita",
       "album": "Coleman Hawkins Encounters Ben Webster • 1959"
-    },
-    {
-      "time": "3:34 am",
-      "artist": "The Flaming Lips",
-      "title": "Waitin' For a Superman",
-      "album": "The Soft Bulletin • 1999"
     }
   ]
 }
