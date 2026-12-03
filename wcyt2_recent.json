@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T04:19:36",
+  "updatedAt": "2026-12-03T04:22:40",
   "now": {
-    "artist": "The Strokes",
-    "title": "Someday.",
-    "album": "Is This It • 2001",
-    "category": "TUNES"
+    "artist": "Miley Cyrus",
+    "title": "Wrecking Ball",
+    "album": "Bangerz • 2013",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:22 am",
-      "artist": "Miley Cyrus",
-      "title": "Wrecking Ball"
-    },
     {
       "time": "4:26 am",
       "artist": "Eno",
@@ -26,9 +21,20 @@
       "time": "4:35 am",
       "artist": "Ray Charles",
       "title": "I Got a Woman"
+    },
+    {
+      "time": "4:38 am",
+      "artist": "The Strokes",
+      "title": "12:51"
     }
   ],
   "recent": [
+    {
+      "time": "4:22 am",
+      "artist": "Miley Cyrus",
+      "title": "Wrecking Ball",
+      "album": "Bangerz • 2013"
+    },
     {
       "time": "4:19 am",
       "artist": "The Strokes",
@@ -172,12 +178,6 @@
       "artist": "LCD Soundsystem",
       "title": "I Can Change",
       "album": "This Is Happening • 2010"
-    },
-    {
-      "time": "2:53 am",
-      "artist": "The Strokes",
-      "title": "Is This It.",
-      "album": "Is This It • 2001"
     }
   ]
 }
