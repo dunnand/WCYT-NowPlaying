@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T02:07:09",
+  "updatedAt": "2026-12-03T02:07:39",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Lonestar",
+    "title": "Amazed",
+    "album": "Lonely Grill • 1999",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:07 am",
-      "artist": "Lonestar",
-      "title": "Amazed"
-    },
     {
       "time": "2:11 am",
       "artist": "New Order",
@@ -26,9 +21,20 @@
       "time": "2:18 am",
       "artist": "The Jam",
       "title": "Town Called Malice"
+    },
+    {
+      "time": "2:21 am",
+      "artist": "Turnstile",
+      "title": "Blackout"
     }
   ],
   "recent": [
+    {
+      "time": "2:07 am",
+      "artist": "Lonestar",
+      "title": "Amazed",
+      "album": "Lonely Grill • 1999"
+    },
     {
       "time": "2:04 am",
       "artist": "Portugal The Man",
@@ -172,12 +178,6 @@
       "artist": "George Harrison",
       "title": "What Is Life",
       "album": "All Things Must Pass • 1971"
-    },
-    {
-      "time": "12:35 am",
-      "artist": "The Strokes",
-      "title": "Alone, Together.",
-      "album": "Is This It • 2001"
     }
   ]
 }
