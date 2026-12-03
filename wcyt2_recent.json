@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T15:31:32",
+  "updatedAt": "2026-12-03T15:35:45",
   "now": {
-    "artist": "Fleetwood Mac",
-    "title": "Dreams",
-    "album": "Rumours • 1977",
+    "artist": "Madonna",
+    "title": "I'll Remember",
+    "album": "Something to Remember • 1994",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:35 pm",
-      "artist": "Madonna",
-      "title": "I'll Remember"
-    },
     {
       "time": "3:40 pm",
       "artist": "Ray Charles",
@@ -21,9 +16,20 @@
       "time": "3:42 pm",
       "artist": "The Microphones",
       "title": "I Felt Your Shape"
+    },
+    {
+      "time": "3:45 pm",
+      "artist": "The Beatles",
+      "title": "This Boy"
     }
   ],
   "recent": [
+    {
+      "time": "3:35 pm",
+      "artist": "Madonna",
+      "title": "I'll Remember",
+      "album": "Something to Remember • 1994"
+    },
     {
       "time": "3:31 pm",
       "artist": "Fleetwood Mac",
@@ -167,12 +173,6 @@
       "artist": "Pavement",
       "title": "Rattled By The Rush",
       "album": "Wowee Zowee • 1995"
-    },
-    {
-      "time": "2:09 pm",
-      "artist": "The Magnetic Fields",
-      "title": "I Don't Want to Get Over You",
-      "album": "69 Love Songs • 1999"
     }
   ]
 }
