@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T03:06:06",
+  "updatedAt": "2026-12-03T03:09:48",
   "now": {
-    "artist": "Pavement",
-    "title": "In the Mouth a Desert",
-    "album": "Slanted & Enchanted • 1992",
-    "category": "TUNES"
+    "artist": "The Kinks",
+    "title": "Better Things",
+    "album": "Give the People What They Want • 1981",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:09 am",
-      "artist": "The Kinks",
-      "title": "Better Things"
-    },
     {
       "time": "3:12 am",
       "artist": "Joy Division",
@@ -21,9 +16,20 @@
       "time": "3:16 am",
       "artist": "Malcolm Todd",
       "title": "Roommates"
+    },
+    {
+      "time": "3:20 am",
+      "artist": "Kansas",
+      "title": "Dust In The Wind"
     }
   ],
   "recent": [
+    {
+      "time": "3:09 am",
+      "artist": "The Kinks",
+      "title": "Better Things",
+      "album": "Give the People What They Want • 1981"
+    },
     {
       "time": "3:06 am",
       "artist": "Pavement",
@@ -167,12 +173,6 @@
       "artist": "The Beatles",
       "title": "Lovely Rita",
       "album": "Sgt. Pepper's Lonely Hearts Club Band • 1967"
-    },
-    {
-      "time": "1:38 am",
-      "artist": "Free",
-      "title": "All Right Now",
-      "album": "Fire and Water • 1970"
     }
   ]
 }
