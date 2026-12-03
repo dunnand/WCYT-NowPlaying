@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-02T21:31:12",
+  "updatedAt": "2026-12-02T21:31:42",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Gary Wright",
+    "title": "Dream Weaver",
+    "album": "The Dream Weaver • 1976",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:31 pm",
-      "artist": "Gary Wright",
-      "title": "Dream Weaver"
-    },
     {
       "time": "9:36 pm",
       "artist": "The Beatles",
@@ -26,9 +21,20 @@
       "time": "9:48 pm",
       "artist": "The Beatles",
       "title": "Hey Bulldog"
+    },
+    {
+      "time": "9:51 pm",
+      "artist": "Marianne Faithfull",
+      "title": "Broken English"
     }
   ],
   "recent": [
+    {
+      "time": "9:31 pm",
+      "artist": "Gary Wright",
+      "title": "Dream Weaver",
+      "album": "The Dream Weaver • 1976"
+    },
     {
       "time": "9:27 pm",
       "artist": "Bleachers",
@@ -172,12 +178,6 @@
       "artist": "Electric Light Orchestra",
       "title": "Strange Magic",
       "album": "Face the Music • 1976"
-    },
-    {
-      "time": "7:51 pm",
-      "artist": "Qt",
-      "title": "Hey QT",
-      "album": "single • 2014"
     }
   ]
 }
