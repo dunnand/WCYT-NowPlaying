@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-02T21:38:48",
+  "updatedAt": "2026-12-02T21:48:36",
   "now": {
-    "artist": "Meat Loaf",
-    "title": "Bat Out of Hell",
-    "album": "Bat Out of Hell • 1977",
+    "artist": "The Beatles",
+    "title": "Hey Bulldog",
+    "album": "Yellow Submarine • 1969",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:48 pm",
-      "artist": "The Beatles",
-      "title": "Hey Bulldog"
-    },
     {
       "time": "9:51 pm",
       "artist": "Marianne Faithfull",
@@ -26,9 +21,20 @@
       "time": "10:01 pm",
       "artist": "Patsy Cline",
       "title": "Walkin' After Midnight"
+    },
+    {
+      "time": "10:03 pm",
+      "artist": "My Morning Jacket",
+      "title": "The Way That He Sings"
     }
   ],
   "recent": [
+    {
+      "time": "9:48 pm",
+      "artist": "The Beatles",
+      "title": "Hey Bulldog",
+      "album": "Yellow Submarine • 1969"
+    },
     {
       "time": "9:38 pm",
       "artist": "Meat Loaf",
@@ -172,12 +178,6 @@
       "artist": "Ke$ha",
       "title": "BlahBlahBlah Feat 3Oh3",
       "album": "Animal • 2010"
-    },
-    {
-      "time": "8:02 pm",
-      "artist": "Maroon 5",
-      "title": "This Love",
-      "album": "Songs About Jane • 2002"
     }
   ]
 }
