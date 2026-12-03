@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-02T23:20:48",
+  "updatedAt": "2026-12-02T23:27:21",
   "now": {
-    "artist": "Stevie Wonder",
-    "title": "Isn't She Lovely",
-    "album": "Songs in the Key of Life • 1976",
+    "artist": "The Beatles",
+    "title": "I'll Cry Instead",
+    "album": "A Hard Day's Night • 1964",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "11:27 pm",
-      "artist": "The Beatles",
-      "title": "I'll Cry Instead"
-    },
     {
       "time": "11:29 pm",
       "artist": "Elton John",
@@ -24,6 +19,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "11:27 pm",
+      "artist": "The Beatles",
+      "title": "I'll Cry Instead",
+      "album": "A Hard Day's Night • 1964"
+    },
     {
       "time": "11:20 pm",
       "artist": "Stevie Wonder",
@@ -167,12 +168,6 @@
       "artist": "Marianne Faithfull",
       "title": "Broken English",
       "album": "Broken English • 1979"
-    },
-    {
-      "time": "9:48 pm",
-      "artist": "The Beatles",
-      "title": "Hey Bulldog",
-      "album": "Yellow Submarine • 1969"
     }
   ]
 }
