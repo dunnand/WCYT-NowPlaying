@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-02T18:56:34",
+  "updatedAt": "2026-12-02T19:00:10",
   "now": {
-    "artist": "The Cars",
-    "title": "Just What I Needed",
-    "album": "The Cars • 1978",
+    "artist": "Aerosmith",
+    "title": "I Don't Want To Miss A Thing",
+    "album": "Armageddon: The Album • 1998",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:00 pm",
-      "artist": "Aerosmith",
-      "title": "I Don't Want To Miss A Thing"
-    },
     {
       "time": "7:04 pm",
       "artist": "Ricky Nelson",
@@ -26,9 +21,20 @@
       "time": "7:10 pm",
       "artist": "The Beatles",
       "title": "It's All Too Much"
+    },
+    {
+      "time": "7:17 pm",
+      "artist": "Lizzo",
+      "title": "Truth Hurts"
     }
   ],
   "recent": [
+    {
+      "time": "7:00 pm",
+      "artist": "Aerosmith",
+      "title": "I Don't Want To Miss A Thing",
+      "album": "Armageddon: The Album • 1998"
+    },
     {
       "time": "6:56 pm",
       "artist": "The Cars",
@@ -168,11 +174,6 @@
       "time": "5:18 pm",
       "artist": "Peter Bjorn and John",
       "title": "Young Folk"
-    },
-    {
-      "time": "5:14 pm",
-      "artist": "Justin Bieber",
-      "title": "Baby"
     }
   ]
 }
