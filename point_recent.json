@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T00:50:07",
+  "updatedAt": "2026-12-03T00:50:28",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Primal Scream",
+    "title": "Movin' on Up",
+    "album": "Screamadelica • 1991",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:50 am",
-      "artist": "Primal Scream",
-      "title": "Movin' on Up"
-    },
     {
       "time": "12:53 am",
       "artist": "Panda Bear",
@@ -26,9 +21,20 @@
       "time": "1:10 am",
       "artist": "Broadcast",
       "title": "Echo's Answer"
+    },
+    {
+      "time": "1:13 am",
+      "artist": "Okay Kaya",
+      "title": "Psych Ward"
     }
   ],
   "recent": [
+    {
+      "time": "12:50 am",
+      "artist": "Primal Scream",
+      "title": "Movin' on Up",
+      "album": "Screamadelica • 1991"
+    },
     {
       "time": "12:45 am",
       "artist": "Wishy",
@@ -163,11 +169,6 @@
       "time": "10:51 pm",
       "artist": "DIIV",
       "title": "Trillions"
-    },
-    {
-      "time": "10:47 pm",
-      "artist": "The White Stripes",
-      "title": "My Doorbell"
     }
   ]
 }
