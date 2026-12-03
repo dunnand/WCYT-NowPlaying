@@ -1,29 +1,35 @@
 {
-  "updatedAt": "2026-12-03T15:35:45",
+  "updatedAt": "2026-12-03T15:39:54",
   "now": {
-    "artist": "Madonna",
-    "title": "I'll Remember",
-    "album": "Something to Remember • 1994",
+    "artist": "Ray Charles",
+    "title": "Lonely Avenue",
+    "album": "single • 1956",
     "category": "AUDIO"
   },
   "comingUp": [
     {
-      "time": "3:40 pm",
+      "time": "3:42 pm",
+      "artist": "Madonna",
+      "title": "I'll Remember"
+    },
+    {
+      "time": "3:46 pm",
       "artist": "Ray Charles",
       "title": "Lonely Avenue"
     },
     {
-      "time": "3:42 pm",
+      "time": "3:49 pm",
       "artist": "The Microphones",
       "title": "I Felt Your Shape"
-    },
-    {
-      "time": "3:45 pm",
-      "artist": "The Beatles",
-      "title": "This Boy"
     }
   ],
   "recent": [
+    {
+      "time": "3:39 pm",
+      "artist": "Ray Charles",
+      "title": "Lonely Avenue",
+      "album": "single • 1956"
+    },
     {
       "time": "3:35 pm",
       "artist": "Madonna",
@@ -167,12 +173,6 @@
       "artist": "George Michael",
       "title": "One More Try",
       "album": "Faith • 1988"
-    },
-    {
-      "time": "2:11 pm",
-      "artist": "Pavement",
-      "title": "Rattled By The Rush",
-      "album": "Wowee Zowee • 1995"
     }
   ]
 }
