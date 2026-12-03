@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T06:55:39",
+  "updatedAt": "2026-12-03T06:59:55",
   "now": {
-    "artist": "St. Vincent",
-    "title": "Paris Is Burning",
-    "album": "Marry Me • 2007",
+    "artist": "New Order",
+    "title": "Blue Monday",
+    "album": "Single • 1983",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:00 am",
-      "artist": "New Order",
-      "title": "Blue Monday"
-    },
     {
       "time": "7:07 am",
       "artist": "The Linda Lindas",
@@ -26,9 +21,20 @@
       "time": "7:13 am",
       "artist": "Hiatus Kaiyote",
       "title": "Red Room"
+    },
+    {
+      "time": "7:17 am",
+      "artist": "Guided by Voices",
+      "title": "I Am a Scientist"
     }
   ],
   "recent": [
+    {
+      "time": "6:59 am",
+      "artist": "New Order",
+      "title": "Blue Monday",
+      "album": "Single • 1983"
+    },
     {
       "time": "6:55 am",
       "artist": "St. Vincent",
@@ -172,12 +178,6 @@
       "artist": "Future Islands",
       "title": "Before The Bridge",
       "album": "On The Water • 2011"
-    },
-    {
-      "time": "5:13 am",
-      "artist": "The Smiths",
-      "title": "Still Ill",
-      "album": "The Smiths • 1984"
     }
   ]
 }
