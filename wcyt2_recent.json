@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T14:52:51",
+  "updatedAt": "2026-12-03T14:56:13",
   "now": {
-    "artist": "Miley Cyrus",
-    "title": "Party in the USA",
-    "album": "The Time of Our Lives • 2009",
+    "artist": "John Mayer",
+    "title": "No Such Thing",
+    "album": "Room for Squares • 2001",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:56 pm",
-      "artist": "John Mayer",
-      "title": "No Such Thing"
-    },
     {
       "time": "3:00 pm",
       "artist": "MGMT",
@@ -26,9 +21,20 @@
       "time": "3:06 pm",
       "artist": "Hall & Oates",
       "title": "So Close"
+    },
+    {
+      "time": "3:10 pm",
+      "artist": "INXS",
+      "title": "New Sensation"
     }
   ],
   "recent": [
+    {
+      "time": "2:56 pm",
+      "artist": "John Mayer",
+      "title": "No Such Thing",
+      "album": "Room for Squares • 2001"
+    },
     {
       "time": "2:52 pm",
       "artist": "Miley Cyrus",
@@ -172,12 +178,6 @@
       "artist": "Lisa Loeb",
       "title": "I Do",
       "album": "Firecracker • 1997"
-    },
-    {
-      "time": "1:25 pm",
-      "artist": "Built to Spill",
-      "title": "Center of The Universe",
-      "album": "Keep It Like A Secret • 1999"
     }
   ]
 }
