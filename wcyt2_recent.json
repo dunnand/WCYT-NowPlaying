@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T13:52:58",
+  "updatedAt": "2026-12-03T13:58:03",
   "now": {
-    "artist": "Ray Charles",
-    "title": "What'd I Say, Pt. 1 & 2",
-    "album": "single • 1959",
+    "artist": "Gorillaz",
+    "title": "19-2000",
+    "album": "Gorillaz • 2001",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:58 pm",
-      "artist": "Gorillaz",
-      "title": "19-2000"
-    },
     {
       "time": "2:01 pm",
       "artist": "The Beatles",
@@ -21,9 +16,20 @@
       "time": "2:04 pm",
       "artist": "Robyn",
       "title": "Dancing On My Own"
+    },
+    {
+      "time": "2:09 pm",
+      "artist": "The Magnetic Fields",
+      "title": "I Don't Want to Get Over You"
     }
   ],
   "recent": [
+    {
+      "time": "1:58 pm",
+      "artist": "Gorillaz",
+      "title": "19-2000",
+      "album": "Gorillaz • 2001"
+    },
     {
       "time": "1:52 pm",
       "artist": "Ray Charles",
@@ -158,11 +164,6 @@
       "time": "11:51 am",
       "artist": "The Beatles",
       "title": "Sgt. Pepper's Lonely Hearts Club Band (Reprise)"
-    },
-    {
-      "time": "11:46 am",
-      "artist": "Bob Seger & The Silver Bullet Band",
-      "title": "We’ve Got Tonight"
     }
   ]
 }
