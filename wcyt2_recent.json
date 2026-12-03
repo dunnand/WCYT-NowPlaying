@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T08:55:15",
+  "updatedAt": "2026-12-03T09:00:07",
   "now": {
-    "artist": "Elton John",
-    "title": "Saturday Night's Alright for Fighting",
-    "album": "Goodbye Yellow Brick Road • 1973",
+    "artist": "The Beatles",
+    "title": "Revolution I",
+    "album": "The Beatles • 1968",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:00 am",
-      "artist": "The Beatles",
-      "title": "Revolution I"
-    },
     {
       "time": "9:04 am",
       "artist": "John Travolta & Olivia Newton",
@@ -26,9 +21,20 @@
       "time": "9:10 am",
       "artist": "Harry Styles",
       "title": "Adore You"
+    },
+    {
+      "time": "9:14 am",
+      "artist": "Lupe Fiasco",
+      "title": "Kick, Push"
     }
   ],
   "recent": [
+    {
+      "time": "9:00 am",
+      "artist": "The Beatles",
+      "title": "Revolution I",
+      "album": "The Beatles • 1968"
+    },
     {
       "time": "8:55 am",
       "artist": "Elton John",
@@ -172,12 +178,6 @@
       "artist": "Nicki Minaj",
       "title": "Va Va Voom",
       "album": "Pink Friday: Roman Reloaded • 2012"
-    },
-    {
-      "time": "7:29 am",
-      "artist": "The Beatles",
-      "title": "Polythene Pam",
-      "album": "Abbey Road • 1969"
     }
   ]
 }
