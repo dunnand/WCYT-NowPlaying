@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T13:19:09",
+  "updatedAt": "2026-12-03T13:19:19",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "The Beatles",
+    "title": "Slow Down",
+    "album": "Long Tall Sally • 1964",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:19 pm",
-      "artist": "The Beatles",
-      "title": "Slow Down"
-    },
     {
       "time": "1:22 pm",
       "artist": "Swedish House Mafia",
@@ -26,9 +21,20 @@
       "time": "1:28 pm",
       "artist": "Lisa Loeb",
       "title": "I Do"
+    },
+    {
+      "time": "1:32 pm",
+      "artist": "EPMD",
+      "title": "Strictly Business"
     }
   ],
   "recent": [
+    {
+      "time": "1:19 pm",
+      "artist": "The Beatles",
+      "title": "Slow Down",
+      "album": "Long Tall Sally • 1964"
+    },
     {
       "time": "1:15 pm",
       "artist": "Half Man Half Biscuit",
@@ -152,11 +158,6 @@
       "time": "11:10 am",
       "artist": "Guided by Voices",
       "title": "Everywhere With Helicopter"
-    },
-    {
-      "time": "11:06 am",
-      "artist": "Twenty One Pilots",
-      "title": "Holding On To You"
     }
   ]
 }
