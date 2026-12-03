@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T17:10:25",
+  "updatedAt": "2026-12-03T17:16:48",
   "now": {
-    "artist": "Fela Kuti",
-    "title": "Upside Down",
-    "album": "Upside Down • 1976",
+    "artist": "The Beatles",
+    "title": "Wait",
+    "album": "Rubber Soul • 1965",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:16 pm",
-      "artist": "The Beatles",
-      "title": "Wait"
-    },
     {
       "time": "5:19 pm",
       "artist": "Bee Gees",
@@ -26,9 +21,20 @@
       "time": "5:26 pm",
       "artist": "Doobie Brothers",
       "title": "Rockin' Down The Highway"
+    },
+    {
+      "time": "5:29 pm",
+      "artist": "Prince",
+      "title": "The Holy River"
     }
   ],
   "recent": [
+    {
+      "time": "5:16 pm",
+      "artist": "The Beatles",
+      "title": "Wait",
+      "album": "Rubber Soul • 1965"
+    },
     {
       "time": "5:10 pm",
       "artist": "Fela Kuti",
@@ -172,12 +178,6 @@
       "artist": "The Microphones",
       "title": "I Felt Your Shape",
       "album": "The Glow, Part 2 • 2001"
-    },
-    {
-      "time": "3:39 pm",
-      "artist": "Ray Charles",
-      "title": "Lonely Avenue",
-      "album": "single • 1956"
     }
   ]
 }
