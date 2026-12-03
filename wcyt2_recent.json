@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-02T19:00:10",
+  "updatedAt": "2026-12-02T19:04:23",
   "now": {
-    "artist": "Aerosmith",
-    "title": "I Don't Want To Miss A Thing",
-    "album": "Armageddon: The Album • 1998",
+    "artist": "Ricky Nelson",
+    "title": "Poor Little Fool",
+    "album": "single • 1958",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:04 pm",
-      "artist": "Ricky Nelson",
-      "title": "Poor Little Fool"
-    },
     {
       "time": "7:07 pm",
       "artist": "Sharon Jones and the Dap",
@@ -26,9 +21,20 @@
       "time": "7:17 pm",
       "artist": "Lizzo",
       "title": "Truth Hurts"
+    },
+    {
+      "time": "7:19 pm",
+      "artist": "Alice in Chains",
+      "title": "Down in a Hole"
     }
   ],
   "recent": [
+    {
+      "time": "7:04 pm",
+      "artist": "Ricky Nelson",
+      "title": "Poor Little Fool",
+      "album": "single • 1958"
+    },
     {
       "time": "7:00 pm",
       "artist": "Aerosmith",
@@ -169,11 +175,6 @@
       "time": "5:22 pm",
       "artist": "M83",
       "title": "Run Into Flowers"
-    },
-    {
-      "time": "5:18 pm",
-      "artist": "Peter Bjorn and John",
-      "title": "Young Folk"
     }
   ]
 }
