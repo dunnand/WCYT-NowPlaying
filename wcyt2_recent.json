@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-02T19:51:18",
+  "updatedAt": "2026-12-02T19:55:10",
   "now": {
-    "artist": "Qt",
-    "title": "Hey QT",
-    "album": "single • 2014",
+    "artist": "Electric Light Orchestra",
+    "title": "Strange Magic",
+    "album": "Face the Music • 1976",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:55 pm",
-      "artist": "Electric Light Orchestra",
-      "title": "Strange Magic"
-    },
     {
       "time": "7:59 pm",
       "artist": "John Mayer",
@@ -26,9 +21,20 @@
       "time": "8:06 pm",
       "artist": "Ke$ha",
       "title": "BlahBlahBlah Feat 3Oh3"
+    },
+    {
+      "time": "8:09 pm",
+      "artist": "Guns N' Roses",
+      "title": "November Rain"
     }
   ],
   "recent": [
+    {
+      "time": "7:55 pm",
+      "artist": "Electric Light Orchestra",
+      "title": "Strange Magic",
+      "album": "Face the Music • 1976"
+    },
     {
       "time": "7:51 pm",
       "artist": "Qt",
@@ -172,12 +178,6 @@
       "artist": "Madonna",
       "title": "Nothing Really Matters",
       "album": "Ray of Light • 1999"
-    },
-    {
-      "time": "6:16 pm",
-      "artist": "LCD Soundsystem",
-      "title": "American Dream",
-      "album": "American Dream • 2017"
     }
   ]
 }
