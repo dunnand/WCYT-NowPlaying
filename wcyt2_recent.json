@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T09:06:53",
+  "updatedAt": "2026-12-03T09:10:25",
   "now": {
-    "artist": "Elliott Smith",
-    "title": "Roman Candle",
-    "album": "Roman Candle • 1994",
-    "category": "TUNES"
+    "artist": "Harry Styles",
+    "title": "Adore You",
+    "album": "Fine Line • 2019",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:10 am",
-      "artist": "Harry Styles",
-      "title": "Adore You"
-    },
     {
       "time": "9:14 am",
       "artist": "Lupe Fiasco",
@@ -21,9 +16,20 @@
       "time": "9:18 am",
       "artist": "Jay Sean",
       "title": "Down feat. Lil' Wayne"
+    },
+    {
+      "time": "9:21 am",
+      "artist": "The Lumineers",
+      "title": "Ho Hey"
     }
   ],
   "recent": [
+    {
+      "time": "9:10 am",
+      "artist": "Harry Styles",
+      "title": "Adore You",
+      "album": "Fine Line • 2019"
+    },
     {
       "time": "9:06 am",
       "artist": "Elliott Smith",
@@ -167,12 +173,6 @@
       "artist": "Bangles",
       "title": "Eternal Flame",
       "album": "Everything • 1989"
-    },
-    {
-      "time": "7:37 am",
-      "artist": "U2",
-      "title": "Even Better Than The Real Thing",
-      "album": "Achtung Baby • 1992"
     }
   ]
 }
