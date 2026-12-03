@@ -1,24 +1,19 @@
 {
-  "updatedAt": "2026-12-03T05:17:46",
+  "updatedAt": "2026-12-03T05:21:04",
   "now": {
-    "artist": "The Beatles",
-    "title": "Only A Northern Song",
-    "album": "Yellow Submarine • 1969",
+    "artist": "James Taylor",
+    "title": "Up On The Roof",
+    "album": "Flag • 1979",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:21 am",
-      "artist": "James Taylor",
-      "title": "Up On The Roof"
-    },
     {
       "time": "5:25 am",
       "artist": "Mase",
       "title": "Feels So Good"
     },
     {
-      "time": "5:29 am",
+      "time": "5:28 am",
       "artist": "The Flamingos",
       "title": "I Only Have Eyes for You"
     },
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "5:21 am",
+      "artist": "James Taylor",
+      "title": "Up On The Roof",
+      "album": "Flag • 1979"
+    },
     {
       "time": "5:17 am",
       "artist": "The Beatles",
@@ -151,11 +152,6 @@
       "time": "3:34 am",
       "artist": "The Flaming Lips",
       "title": "Waitin' For a Superman"
-    },
-    {
-      "time": "3:30 am",
-      "artist": "ABBA",
-      "title": "Fernando"
     }
   ]
 }
