@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-02T19:10:34",
+  "updatedAt": "2026-12-02T19:10:44",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "The Beatles",
+    "title": "It's All Too Much",
+    "album": "Yellow Submarine • 1969",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:10 pm",
-      "artist": "The Beatles",
-      "title": "It's All Too Much"
-    },
     {
       "time": "7:17 pm",
       "artist": "Lizzo",
@@ -26,9 +21,20 @@
       "time": "7:25 pm",
       "artist": "Built to Spill",
       "title": "Bad Light"
+    },
+    {
+      "time": "7:28 pm",
+      "artist": "The Cure",
+      "title": "Close to Me"
     }
   ],
   "recent": [
+    {
+      "time": "7:10 pm",
+      "artist": "The Beatles",
+      "title": "It's All Too Much",
+      "album": "Yellow Submarine • 1969"
+    },
     {
       "time": "7:06 pm",
       "artist": "Sharon Jones and the Dap-Kings",
@@ -171,11 +177,6 @@
       "time": "5:30 pm",
       "artist": "Monica",
       "title": "For You I Will"
-    },
-    {
-      "time": "5:26 pm",
-      "artist": "Ke$ha",
-      "title": "Die Young"
     }
   ]
 }
