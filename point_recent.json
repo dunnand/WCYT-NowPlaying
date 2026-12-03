@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T00:04:13",
+  "updatedAt": "2026-12-03T00:09:14",
   "now": {
-    "artist": "Beach House",
-    "title": "Lover of Mine",
-    "album": "Teen Dream • 2010",
+    "artist": "Bjork",
+    "title": "Army of Me",
+    "album": "Post • 1995",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:09 am",
-      "artist": "Bjork",
-      "title": "Army of Me"
-    },
     {
       "time": "12:13 am",
       "artist": "Beatrix",
@@ -26,9 +21,20 @@
       "time": "12:20 am",
       "artist": "Modest Mouse",
       "title": "Gravity Rides Everything"
+    },
+    {
+      "time": "12:25 am",
+      "artist": "Rostam",
+      "title": "Back Of A Truck"
     }
   ],
   "recent": [
+    {
+      "time": "12:09 am",
+      "artist": "Bjork",
+      "title": "Army of Me",
+      "album": "Post • 1995"
+    },
     {
       "time": "12:04 am",
       "artist": "Beach House",
@@ -152,11 +158,6 @@
       "time": "10:07 pm",
       "artist": "Big Thief",
       "title": "Two Hands"
-    },
-    {
-      "time": "10:04 pm",
-      "artist": "Ibibio Sound Machine",
-      "title": "Concept Of Love"
     }
   ]
 }
