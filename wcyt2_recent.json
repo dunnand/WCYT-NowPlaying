@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T09:42:49",
+  "updatedAt": "2026-12-03T09:42:59",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Fleetwood Mac",
+    "title": "Warm Ways",
+    "album": "Fleetwood Mac • 1975",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:43 am",
-      "artist": "Fleetwood Mac",
-      "title": "Warm Ways"
-    },
     {
       "time": "9:46 am",
       "artist": "The Beatles",
@@ -26,9 +21,20 @@
       "time": "9:53 am",
       "artist": "The Beatles",
       "title": "Roll Over Beethoven"
+    },
+    {
+      "time": "9:56 am",
+      "artist": "King Floyd",
+      "title": "Groove Me"
     }
   ],
   "recent": [
+    {
+      "time": "9:42 am",
+      "artist": "Fleetwood Mac",
+      "title": "Warm Ways",
+      "album": "Fleetwood Mac • 1975"
+    },
     {
       "time": "9:39 am",
       "artist": "Turnstile",
@@ -172,12 +178,6 @@
       "artist": "Karmin",
       "title": "Broken Hearted",
       "album": "Hello • 2012"
-    },
-    {
-      "time": "8:08 am",
-      "artist": "Mudhoney",
-      "title": "Suck You Dry",
-      "album": "Piece of Cake • 1992"
     }
   ]
 }
