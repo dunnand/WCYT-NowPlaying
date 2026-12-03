@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-02T22:14:34",
+  "updatedAt": "2026-12-02T22:15:16",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
-    "category": "AUDIO"
+    "artist": "Elliott Smith",
+    "title": "Angeles",
+    "album": "Either Or • 1997",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "10:15 pm",
-      "artist": "Elliott Smith",
-      "title": "Angeles"
-    },
     {
       "time": "10:18 pm",
       "artist": "Leaders Of The New School",
@@ -26,9 +21,20 @@
       "time": "10:26 pm",
       "artist": "The Beatles",
       "title": "I Want To Tell You"
+    },
+    {
+      "time": "10:29 pm",
+      "artist": "Rod Stewart",
+      "title": "You're In My Heart (The Final Acclaim)"
     }
   ],
   "recent": [
+    {
+      "time": "10:15 pm",
+      "artist": "Elliott Smith",
+      "title": "Angeles",
+      "album": "Either Or • 1997"
+    },
     {
       "time": "10:11 pm",
       "artist": "Imagine Dragons",
@@ -172,12 +178,6 @@
       "artist": "The Beatles",
       "title": "Good Night",
       "album": "The Beatles • 1968"
-    },
-    {
-      "time": "8:32 pm",
-      "artist": "Willie Nelson",
-      "title": "My Heroes Have Always Been Cowboys",
-      "album": "The Sound in Your Mind • 1976"
     }
   ]
 }
