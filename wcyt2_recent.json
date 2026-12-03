@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T06:28:51",
+  "updatedAt": "2026-12-03T06:29:01",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "The Beatles",
+    "title": "Piggies",
+    "album": "The Beatles • 1968",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "6:29 am",
-      "artist": "The Beatles",
-      "title": "Piggies"
-    },
     {
       "time": "6:31 am",
       "artist": "OK Go",
@@ -26,9 +21,20 @@
       "time": "6:40 am",
       "artist": "Bjork",
       "title": "I Miss You"
+    },
+    {
+      "time": "6:44 am",
+      "artist": "AC/DC",
+      "title": "Shoot to Thrill"
     }
   ],
   "recent": [
+    {
+      "time": "6:28 am",
+      "artist": "The Beatles",
+      "title": "Piggies",
+      "album": "The Beatles • 1968"
+    },
     {
       "time": "6:25 am",
       "artist": "Phoenix",
@@ -149,11 +155,6 @@
       "time": "4:43 am",
       "artist": "Psy",
       "title": "Gangnam Style"
-    },
-    {
-      "time": "4:41 am",
-      "artist": "The Beatles",
-      "title": "Not A Second Time"
     }
   ]
 }
