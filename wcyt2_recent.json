@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-02T21:01:36",
+  "updatedAt": "2026-12-02T21:01:52",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
-    "category": "AUDIO"
+    "artist": "Phoenix",
+    "title": "If I Ever Feel Better",
+    "album": "United • 2000",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "9:02 pm",
-      "artist": "Phoenix",
-      "title": "If I Ever Feel Better"
-    },
     {
       "time": "9:06 pm",
       "artist": "My Morning Jacket",
@@ -26,9 +21,20 @@
       "time": "9:13 pm",
       "artist": "The Flaming Lips",
       "title": "The Spiderbite Song"
+    },
+    {
+      "time": "9:17 pm",
+      "artist": "Guided by Voices",
+      "title": "To Remake the Young Flyer"
     }
   ],
   "recent": [
+    {
+      "time": "9:01 pm",
+      "artist": "Phoenix",
+      "title": "If I Ever Feel Better",
+      "album": "United • 2000"
+    },
     {
       "time": "8:58 pm",
       "artist": "Joey Bad",
@@ -172,12 +178,6 @@
       "artist": "Built to Spill",
       "title": "Bad Light",
       "album": "Keep It Like A Secret • 1999"
-    },
-    {
-      "time": "7:19 pm",
-      "artist": "Alice in Chains",
-      "title": "Down in a Hole",
-      "album": "Dirt • 1992"
     }
   ]
 }
