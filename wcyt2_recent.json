@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T12:12:06",
+  "updatedAt": "2026-12-03T12:12:28",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
-    "category": "AUDIO"
+    "artist": "Neutral Milk Hotel",
+    "title": "Naomi",
+    "album": "On Avery Island • 1996",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "12:12 pm",
-      "artist": "Neutral Milk Hotel",
-      "title": "Naomi"
-    },
     {
       "time": "12:17 pm",
       "artist": "Missy Elliott",
@@ -26,9 +21,20 @@
       "time": "12:24 pm",
       "artist": "Elvis Costello & The Attractions",
       "title": "I Hope You're Happy Now"
+    },
+    {
+      "time": "12:27 pm",
+      "artist": "The Killers",
+      "title": "Bright Lights"
     }
   ],
   "recent": [
+    {
+      "time": "12:12 pm",
+      "artist": "Neutral Milk Hotel",
+      "title": "Naomi",
+      "album": "On Avery Island • 1996"
+    },
     {
       "time": "12:09 pm",
       "artist": "Vampire Weekend",
@@ -163,11 +169,6 @@
       "time": "10:18 am",
       "artist": "Sleater",
       "title": "Kinney - Anonymous"
-    },
-    {
-      "time": "10:14 am",
-      "artist": "K",
-      "title": "Ci & JoJo - All My Life"
     }
   ]
 }
