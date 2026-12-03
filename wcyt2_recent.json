@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T05:34:22",
+  "updatedAt": "2026-12-03T05:36:24",
   "now": {
-    "artist": "The Beatles",
-    "title": "P.S. I Love You",
-    "album": "Please Please Me • 1963",
+    "artist": "Pitbull",
+    "title": "Feel This Moment",
+    "album": "Global Warming • 2012",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:36 am",
-      "artist": "Pitbull",
-      "title": "Feel This Moment"
-    },
     {
       "time": "5:40 am",
       "artist": "Nine Inch Nails",
@@ -21,9 +16,20 @@
       "time": "5:44 am",
       "artist": "The Magnetic Fields",
       "title": "Born on a Train"
+    },
+    {
+      "time": "5:48 am",
+      "artist": "U2",
+      "title": "I Still Haven't Found What I'm Looking For"
     }
   ],
   "recent": [
+    {
+      "time": "5:36 am",
+      "artist": "Pitbull",
+      "title": "Feel This Moment",
+      "album": "Global Warming • 2012"
+    },
     {
       "time": "5:34 am",
       "artist": "The Beatles",
@@ -151,11 +157,6 @@
       "time": "3:53 am",
       "artist": "Guided by Voices",
       "title": "A Salty Salute"
-    },
-    {
-      "time": "3:50 am",
-      "artist": "Phoebe Bridgers",
-      "title": "Motion Sickness"
     }
   ]
 }
