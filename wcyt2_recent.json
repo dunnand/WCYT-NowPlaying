@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T06:08:03",
+  "updatedAt": "2026-12-03T06:11:31",
   "now": {
-    "artist": "Lenny Kravitz",
-    "title": "Stillness Of Heart",
-    "album": "Lenny • 2002",
+    "artist": "The Beatles",
+    "title": "Penny Lane",
+    "album": "Magical Mystery Tour • 1967",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "6:11 am",
-      "artist": "The Beatles",
-      "title": "Penny Lane"
-    },
     {
       "time": "6:14 am",
       "artist": "Joy Division",
@@ -28,12 +23,18 @@
       "title": "Le poinconneur des Lilas"
     },
     {
-      "time": "6:26 am",
+      "time": "6:25 am",
       "artist": "Phoenix",
       "title": "1901"
     }
   ],
   "recent": [
+    {
+      "time": "6:11 am",
+      "artist": "The Beatles",
+      "title": "Penny Lane",
+      "album": "Magical Mystery Tour • 1967"
+    },
     {
       "time": "6:08 am",
       "artist": "Lenny Kravitz",
@@ -160,11 +161,6 @@
       "time": "4:31 am",
       "artist": "Ride",
       "title": "Chrome  Waves"
-    },
-    {
-      "time": "4:26 am",
-      "artist": "Eno",
-      "title": "Baby's on Fire"
     }
   ]
 }
