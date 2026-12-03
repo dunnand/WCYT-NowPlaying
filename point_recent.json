@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T15:30:20",
+  "updatedAt": "2026-12-03T15:30:40",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Dummy",
+    "title": "Full Spectrum Dominance",
+    "album": "do you love the color of the sky? • 2026",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:30 pm",
-      "artist": "Dummy",
-      "title": "Full Spectrum Dominance"
-    },
     {
       "time": "3:34 pm",
       "artist": "Ty Segall",
@@ -26,9 +21,20 @@
       "time": "3:41 pm",
       "artist": "Meat Puppets",
       "title": "Up on the Sun"
+    },
+    {
+      "time": "3:45 pm",
+      "artist": "Queens of the Stone Age",
+      "title": "Run Away From the Mob"
     }
   ],
   "recent": [
+    {
+      "time": "3:30 pm",
+      "artist": "Dummy",
+      "title": "Full Spectrum Dominance",
+      "album": "do you love the color of the sky? • 2026"
+    },
     {
       "time": "3:26 pm",
       "artist": "Cherry Glazerr",
@@ -172,12 +178,6 @@
       "artist": "Silver Jews",
       "title": "Random Rules",
       "album": "American Water • 1998"
-    },
-    {
-      "time": "12:42 pm",
-      "artist": "The National",
-      "title": "Tropic Morning News",
-      "album": "First Two Pages Of Frankenstein • 2023"
     }
   ]
 }
