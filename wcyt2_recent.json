@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T17:23:03",
+  "updatedAt": "2026-12-03T17:25:38",
   "now": {
-    "artist": "The Beatles",
-    "title": "What Goes On",
-    "album": "single • 1965",
+    "artist": "Doobie Brothers",
+    "title": "Rockin' Down The Highway",
+    "album": "Toulouse Street • 1976",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:25 pm",
-      "artist": "Doobie Brothers",
-      "title": "Rockin' Down The Highway"
-    },
     {
       "time": "5:29 pm",
       "artist": "Prince",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "5:25 pm",
+      "artist": "Doobie Brothers",
+      "title": "Rockin' Down The Highway",
+      "album": "Toulouse Street • 1976"
+    },
     {
       "time": "5:23 pm",
       "artist": "The Beatles",
@@ -172,12 +173,6 @@
       "artist": "Alanis Morissette",
       "title": "Head Over Feet",
       "album": "Jagged Little Pill • 1996"
-    },
-    {
-      "time": "3:46 pm",
-      "artist": "Thom Yorke",
-      "title": "The Mother Lode",
-      "album": "Tomorrow's Modern Boxes • 2014"
     }
   ]
 }
