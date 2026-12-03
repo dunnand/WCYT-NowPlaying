@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T12:00:51",
+  "updatedAt": "2026-12-03T12:03:32",
   "now": {
-    "artist": "Chuck Berry",
-    "title": "School Days",
-    "album": "After School Session • 1957",
+    "artist": "Nine Inch Nails",
+    "title": "The Hand That Feeds",
+    "album": "With Teeth • 2005",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:03 pm",
-      "artist": "Nine Inch Nails",
-      "title": "The Hand That Feeds"
-    },
     {
       "time": "12:07 pm",
       "artist": "The Beatles",
@@ -21,9 +16,20 @@
       "time": "12:09 pm",
       "artist": "Vampire Weekend",
       "title": "Diane Young"
+    },
+    {
+      "time": "12:12 pm",
+      "artist": "Neutral Milk Hotel",
+      "title": "Naomi"
     }
   ],
   "recent": [
+    {
+      "time": "12:03 pm",
+      "artist": "Nine Inch Nails",
+      "title": "The Hand That Feeds",
+      "album": "With Teeth • 2005"
+    },
     {
       "time": "12:00 pm",
       "artist": "Chuck Berry",
@@ -155,11 +161,6 @@
       "time": "10:07 am",
       "artist": "The Beatles",
       "title": "Savoy Truffle"
-    },
-    {
-      "time": "10:03 am",
-      "artist": "Matchbox Twenty",
-      "title": "If You're Gone"
     }
   ]
 }
