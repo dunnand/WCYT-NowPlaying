@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-02T23:14:04",
+  "updatedAt": "2026-12-02T23:14:14",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Rolling Stones",
+    "title": "Angie",
+    "album": "Goats Head Soup • 1973",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "11:14 pm",
-      "artist": "Rolling Stones",
-      "title": "Angie"
-    },
     {
       "time": "11:18 pm",
       "artist": "The Beatles",
@@ -26,9 +21,20 @@
       "time": "11:27 pm",
       "artist": "The Beatles",
       "title": "I'll Cry Instead"
+    },
+    {
+      "time": "11:29 pm",
+      "artist": "Elton John",
+      "title": "Philadelphia Freedom"
     }
   ],
   "recent": [
+    {
+      "time": "11:14 pm",
+      "artist": "Rolling Stones",
+      "title": "Angie",
+      "album": "Goats Head Soup • 1973"
+    },
     {
       "time": "11:09 pm",
       "artist": "Bleachers",
@@ -172,12 +178,6 @@
       "artist": "The Beatles",
       "title": "Happiness Is A Warm Gun",
       "album": "The Beatles • 1968"
-    },
-    {
-      "time": "9:31 pm",
-      "artist": "Gary Wright",
-      "title": "Dream Weaver",
-      "album": "The Dream Weaver • 1976"
     }
   ]
 }
