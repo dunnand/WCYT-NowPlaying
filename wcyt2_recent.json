@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T06:31:01",
+  "updatedAt": "2026-12-03T06:34:38",
   "now": {
-    "artist": "OK Go",
-    "title": "I Wont Let You Down",
-    "album": "Hungry Ghosts • 2014",
+    "artist": "Beck",
+    "title": "Where It's At",
+    "album": "Odelay • 1996",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "6:34 am",
-      "artist": "Beck",
-      "title": "Where It's At"
-    },
     {
       "time": "6:40 am",
       "artist": "Bjork",
@@ -21,9 +16,20 @@
       "time": "6:44 am",
       "artist": "AC/DC",
       "title": "Shoot to Thrill"
+    },
+    {
+      "time": "6:49 am",
+      "artist": "Aerosmith",
+      "title": "Rag Doll"
     }
   ],
   "recent": [
+    {
+      "time": "6:34 am",
+      "artist": "Beck",
+      "title": "Where It's At",
+      "album": "Odelay • 1996"
+    },
     {
       "time": "6:31 am",
       "artist": "OK Go",
@@ -146,11 +152,6 @@
       "time": "4:50 am",
       "artist": "Soundgarden",
       "title": "Black Hole Sun"
-    },
-    {
-      "time": "4:46 am",
-      "artist": "Sebadoh",
-      "title": "Flame"
     }
   ]
 }
