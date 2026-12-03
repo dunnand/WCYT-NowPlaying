@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T06:57:28",
+  "updatedAt": "2026-12-03T06:57:38",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Kenny Rogers",
+    "title": "Lucille",
+    "album": "Kenny Rogers • 1977",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "6:57 am",
-      "artist": "Kenny Rogers",
-      "title": "Lucille"
-    },
     {
       "time": "7:01 am",
       "artist": "Kate Bush",
@@ -31,9 +26,20 @@
       "time": "7:17 am",
       "artist": "Red Hot Chili Peppers",
       "title": "Soul To Squeeze"
+    },
+    {
+      "time": "7:21 am",
+      "artist": "Five Satins",
+      "title": "In The Still Of The Nite"
     }
   ],
   "recent": [
+    {
+      "time": "6:57 am",
+      "artist": "Kenny Rogers",
+      "title": "Lucille",
+      "album": "Kenny Rogers • 1977"
+    },
     {
       "time": "6:54 am",
       "artist": "of Montreal",
@@ -162,11 +168,6 @@
       "time": "5:14 am",
       "artist": "The Strokes",
       "title": "Reptilia"
-    },
-    {
-      "time": "5:08 am",
-      "artist": "James Brown",
-      "title": "Mother Popcorn"
     }
   ]
 }
