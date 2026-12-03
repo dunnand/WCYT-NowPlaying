@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-02T22:48:13",
+  "updatedAt": "2026-12-02T22:52:13",
   "now": {
-    "artist": "Pink",
-    "title": "Try",
-    "album": "The Truth About Love • 2012",
-    "category": "AUDIO"
+    "artist": "Blur",
+    "title": "Parklife",
+    "album": "Parklife • 1994",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "10:52 pm",
-      "artist": "Blur",
-      "title": "Parklife"
-    },
     {
       "time": "10:55 pm",
       "artist": "Portishead",
@@ -26,9 +21,20 @@
       "time": "11:03 pm",
       "artist": "The Cure",
       "title": "The Figurehead"
+    },
+    {
+      "time": "11:09 pm",
+      "artist": "Bleachers",
+      "title": "dirty wedding dress"
     }
   ],
   "recent": [
+    {
+      "time": "10:52 pm",
+      "artist": "Blur",
+      "title": "Parklife",
+      "album": "Parklife • 1994"
+    },
     {
       "time": "10:48 pm",
       "artist": "Pink",
@@ -172,12 +178,6 @@
       "artist": "Guided by Voices",
       "title": "To Remake the Young Flyer",
       "album": "Under the Bushes Under the Stars • 1996"
-    },
-    {
-      "time": "9:13 pm",
-      "artist": "The Flaming Lips",
-      "title": "The Spiderbite Song",
-      "album": "The Soft Bulletin • 1999"
     }
   ]
 }
