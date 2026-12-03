@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T03:47:37",
+  "updatedAt": "2026-12-03T03:47:53",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "The Beatles",
+    "title": "No Reply",
+    "album": "Beatles for Sale • 1964",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:48 am",
-      "artist": "The Beatles",
-      "title": "No Reply"
-    },
     {
       "time": "3:50 am",
       "artist": "Phoebe Bridgers",
@@ -26,9 +21,20 @@
       "time": "3:55 am",
       "artist": "Mariah Carey",
       "title": "Dreamlover"
+    },
+    {
+      "time": "3:59 am",
+      "artist": "Kate Bush",
+      "title": "Running Up That Hill (A Deal With God)"
     }
   ],
   "recent": [
+    {
+      "time": "3:47 am",
+      "artist": "The Beatles",
+      "title": "No Reply",
+      "album": "Beatles for Sale • 1964"
+    },
     {
       "time": "3:43 am",
       "artist": "The Strokes",
@@ -172,12 +178,6 @@
       "artist": "Turnstile",
       "title": "Blackout",
       "album": "Glow On • 2021"
-    },
-    {
-      "time": "2:18 am",
-      "artist": "The Jam",
-      "title": "Town Called Malice",
-      "album": "The Gift • 1982"
     }
   ]
 }
