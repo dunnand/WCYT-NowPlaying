@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T11:40:21",
+  "updatedAt": "2026-12-03T11:40:51",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Billy Joel",
+    "title": "Piano Man",
+    "album": "Piano Man • 1973",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "11:41 am",
-      "artist": "Billy Joel",
-      "title": "Piano Man"
-    },
     {
       "time": "11:44 am",
       "artist": "The Beatles",
@@ -26,9 +21,20 @@
       "time": "11:51 am",
       "artist": "The Beatles",
       "title": "Sgt. Pepper's Lonely Hearts Club Band (Reprise)"
+    },
+    {
+      "time": "11:52 am",
+      "artist": "The Carpenters",
+      "title": "Only Yesterday"
     }
   ],
   "recent": [
+    {
+      "time": "11:40 am",
+      "artist": "Billy Joel",
+      "title": "Piano Man",
+      "album": "Piano Man • 1973"
+    },
     {
       "time": "11:37 am",
       "artist": "Toosii",
@@ -153,11 +159,6 @@
       "time": "9:46 am",
       "artist": "The Beatles",
       "title": "Rocky Racoon"
-    },
-    {
-      "time": "9:43 am",
-      "artist": "Fleetwood Mac",
-      "title": "Warm Ways"
     }
   ]
 }
