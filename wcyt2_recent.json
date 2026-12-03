@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T12:21:03",
+  "updatedAt": "2026-12-03T12:21:43",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Elton John",
+    "title": "I'm Still Standing",
+    "album": "Too Low for Zero • 1983",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:21 pm",
-      "artist": "Elton John",
-      "title": "I'm Still Standing"
-    },
     {
       "time": "12:24 pm",
       "artist": "Elvis Costello & The Attractions",
@@ -26,9 +21,20 @@
       "time": "12:32 pm",
       "artist": "Steely Dan",
       "title": "Peg"
+    },
+    {
+      "time": "12:36 pm",
+      "artist": "Steve Miller Band",
+      "title": "Swingtown"
     }
   ],
   "recent": [
+    {
+      "time": "12:21 pm",
+      "artist": "Elton John",
+      "title": "I'm Still Standing",
+      "album": "Too Low for Zero • 1983"
+    },
     {
       "time": "12:17 pm",
       "artist": "Missy Elliott",
@@ -165,11 +171,6 @@
       "time": "10:24 am",
       "artist": "Cyndi Lauper",
       "title": "All Through The Night"
-    },
-    {
-      "time": "10:20 am",
-      "artist": "Culture Club",
-      "title": "Do You Really Want To Hurt Me"
     }
   ]
 }
