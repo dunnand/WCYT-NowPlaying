@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T03:12:20",
+  "updatedAt": "2026-12-03T03:12:30",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Joy Division",
+    "title": "A Means to an End",
+    "album": "Still • 1981",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:12 am",
-      "artist": "Joy Division",
-      "title": "A Means to an End"
-    },
     {
       "time": "3:16 am",
       "artist": "Malcolm Todd",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "3:12 am",
+      "artist": "Joy Division",
+      "title": "A Means to an End",
+      "album": "Still • 1981"
+    },
     {
       "time": "3:09 am",
       "artist": "The Kinks",
@@ -172,12 +173,6 @@
       "artist": "Eagles",
       "title": "Witchy Woman",
       "album": "Eagles • 1972"
-    },
-    {
-      "time": "1:43 am",
-      "artist": "The Beatles",
-      "title": "Lovely Rita",
-      "album": "Sgt. Pepper's Lonely Hearts Club Band • 1967"
     }
   ]
 }
