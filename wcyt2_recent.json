@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-02T21:48:36",
+  "updatedAt": "2026-12-02T21:51:26",
   "now": {
-    "artist": "The Beatles",
-    "title": "Hey Bulldog",
-    "album": "Yellow Submarine • 1969",
+    "artist": "Marianne Faithfull",
+    "title": "Broken English",
+    "album": "Broken English • 1979",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:51 pm",
-      "artist": "Marianne Faithfull",
-      "title": "Broken English"
-    },
     {
       "time": "9:56 pm",
       "artist": "Goodie Mob",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "9:51 pm",
+      "artist": "Marianne Faithfull",
+      "title": "Broken English",
+      "album": "Broken English • 1979"
+    },
     {
       "time": "9:48 pm",
       "artist": "The Beatles",
@@ -172,12 +173,6 @@
       "artist": "Guns N' Roses",
       "title": "November Rain",
       "album": "Use Your Illusion I • 1991"
-    },
-    {
-      "time": "8:06 pm",
-      "artist": "Ke$ha",
-      "title": "BlahBlahBlah Feat 3Oh3",
-      "album": "Animal • 2010"
     }
   ]
 }
