@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T14:01:35",
+  "updatedAt": "2026-12-03T14:04:07",
   "now": {
-    "artist": "The Beatles",
-    "title": "Taxman",
-    "album": "Revolver • 1966",
+    "artist": "Robyn",
+    "title": "Dancing On My Own",
+    "album": "Body Talk, Pt. 1 - EP • 2010",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:04 pm",
-      "artist": "Robyn",
-      "title": "Dancing On My Own"
-    },
     {
       "time": "2:09 pm",
       "artist": "The Magnetic Fields",
@@ -21,9 +16,20 @@
       "time": "2:11 pm",
       "artist": "Pavement",
       "title": "Rattled By The Rush"
+    },
+    {
+      "time": "2:15 pm",
+      "artist": "George Michael",
+      "title": "One More Try"
     }
   ],
   "recent": [
+    {
+      "time": "2:04 pm",
+      "artist": "Robyn",
+      "title": "Dancing On My Own",
+      "album": "Body Talk, Pt. 1 - EP • 2010"
+    },
     {
       "time": "2:01 pm",
       "artist": "The Beatles",
@@ -160,11 +166,6 @@
       "time": "11:56 am",
       "artist": "Modest Mouse",
       "title": "Head South"
-    },
-    {
-      "time": "11:52 am",
-      "artist": "The Carpenters",
-      "title": "Only Yesterday"
     }
   ]
 }
