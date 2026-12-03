@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T17:35:40",
+  "updatedAt": "2026-12-03T17:39:42",
   "now": {
-    "artist": "of Montreal",
-    "title": "Lysergic Bliss",
-    "album": "Satanic Panic in the Attic • 2004",
-    "category": "TUNES"
+    "artist": "The Beatles",
+    "title": "What You're Doing",
+    "album": "Beatles for Sale • 1964",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:39 pm",
-      "artist": "The Beatles",
-      "title": "What You're Doing"
-    },
     {
       "time": "5:42 pm",
       "artist": "Taylor Swift",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "5:39 pm",
+      "artist": "The Beatles",
+      "title": "What You're Doing",
+      "album": "Beatles for Sale • 1964"
+    },
     {
       "time": "5:35 pm",
       "artist": "of Montreal",
@@ -172,12 +173,6 @@
       "artist": "Taylor Swift",
       "title": "Enchanted (Taylor's version)",
       "album": "Speak Now • 2023"
-    },
-    {
-      "time": "4:05 pm",
-      "artist": "Joan Jett & The Blackhearts",
-      "title": "Do You Wanna Touch Me (Oh Yeah)",
-      "album": "Bad Reputation • 1981"
     }
   ]
 }
