@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T16:14:29",
+  "updatedAt": "2026-12-03T16:14:39",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Michael Jackson",
+    "title": "Rock With You",
+    "album": "Off the Wall • 1979",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:14 pm",
-      "artist": "Michael Jackson",
-      "title": "Rock With You"
-    },
     {
       "time": "4:18 pm",
       "artist": "Elton John",
@@ -26,9 +21,20 @@
       "time": "4:24 pm",
       "artist": "The Beatles",
       "title": "Ticket To Ride"
+    },
+    {
+      "time": "4:27 pm",
+      "artist": "Eagles",
+      "title": "Best Of My Love"
     }
   ],
   "recent": [
+    {
+      "time": "4:14 pm",
+      "artist": "Michael Jackson",
+      "title": "Rock With You",
+      "album": "Off the Wall • 1979"
+    },
     {
       "time": "4:08 pm",
       "artist": "Taylor Swift",
@@ -172,12 +178,6 @@
       "artist": "Slowdive",
       "title": "Star Roving",
       "album": "Slowdive • 2017"
-    },
-    {
-      "time": "2:45 pm",
-      "artist": "The Flaming Lips",
-      "title": "Slow Motion",
-      "album": "The Soft Bulletin • 1999"
     }
   ]
 }
