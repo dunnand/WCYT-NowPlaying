@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T12:31:49",
+  "updatedAt": "2026-12-03T12:32:09",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Steely Dan",
+    "title": "Peg",
+    "album": "Aja • 1977",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:32 pm",
-      "artist": "Steely Dan",
-      "title": "Peg"
-    },
     {
       "time": "12:36 pm",
       "artist": "Steve Miller Band",
@@ -26,9 +21,20 @@
       "time": "12:43 pm",
       "artist": "The Beatles",
       "title": "She Said She Said"
+    },
+    {
+      "time": "12:45 pm",
+      "artist": "George Duke",
+      "title": "Dukey Stick"
     }
   ],
   "recent": [
+    {
+      "time": "12:32 pm",
+      "artist": "Steely Dan",
+      "title": "Peg",
+      "album": "Aja • 1977"
+    },
     {
       "time": "12:27 pm",
       "artist": "The Killers",
@@ -168,11 +174,6 @@
       "time": "10:37 am",
       "artist": "Faces",
       "title": "Ooh La La"
-    },
-    {
-      "time": "10:32 am",
-      "artist": "Lady Gaga",
-      "title": "Just Dance feat. Colby Odonis"
     }
   ]
 }
