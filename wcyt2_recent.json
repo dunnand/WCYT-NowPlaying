@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T16:21:06",
+  "updatedAt": "2026-12-03T16:24:34",
   "now": {
-    "artist": "Joanna Newsom",
-    "title": "Peach, Plum, Pear",
-    "album": "The Milk Eyed Mender • 2004",
-    "category": "TUNES"
+    "artist": "The Beatles",
+    "title": "Ticket To Ride",
+    "album": "Help! • 1965",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:24 pm",
-      "artist": "The Beatles",
-      "title": "Ticket To Ride"
-    },
     {
       "time": "4:27 pm",
       "artist": "Eagles",
@@ -26,9 +21,20 @@
       "time": "4:36 pm",
       "artist": "Tyler, the Creator",
       "title": "IGOR'S THEME"
+    },
+    {
+      "time": "4:40 pm",
+      "artist": "Joanna Newsom",
+      "title": "The Book of Right-on"
     }
   ],
   "recent": [
+    {
+      "time": "4:24 pm",
+      "artist": "The Beatles",
+      "title": "Ticket To Ride",
+      "album": "Help! • 1965"
+    },
     {
       "time": "4:21 pm",
       "artist": "Joanna Newsom",
@@ -172,12 +178,6 @@
       "artist": "MGMT",
       "title": "Little Dark Age",
       "album": "Little Dark Age • 2018"
-    },
-    {
-      "time": "2:56 pm",
-      "artist": "John Mayer",
-      "title": "No Such Thing",
-      "album": "Room for Squares • 2001"
     }
   ]
 }
