@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T02:01:52",
+  "updatedAt": "2026-12-03T02:04:26",
   "now": {
-    "artist": "The Beatles",
-    "title": "Magical Mystery Tour",
-    "album": "Magical Mystery Tour • 1967",
+    "artist": "Portugal The Man",
+    "title": "Feel It Still",
+    "album": "Woodstock • 2017",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:04 am",
-      "artist": "Portugal The Man",
-      "title": "Feel It Still"
-    },
     {
       "time": "2:07 am",
       "artist": "Lonestar",
@@ -21,9 +16,20 @@
       "time": "2:11 am",
       "artist": "New Order",
       "title": "Regret"
+    },
+    {
+      "time": "2:16 am",
+      "artist": "The Jam",
+      "title": "Going Underground"
     }
   ],
   "recent": [
+    {
+      "time": "2:04 am",
+      "artist": "Portugal The Man",
+      "title": "Feel It Still",
+      "album": "Woodstock • 2017"
+    },
     {
       "time": "2:01 am",
       "artist": "The Beatles",
@@ -167,12 +173,6 @@
       "artist": "The Strokes",
       "title": "Alone, Together.",
       "album": "Is This It • 2001"
-    },
-    {
-      "time": "12:31 am",
-      "artist": "Taylor Swift",
-      "title": "august",
-      "album": "folklore • 2020"
     }
   ]
 }
