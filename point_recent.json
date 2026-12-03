@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T12:57:09",
+  "updatedAt": "2026-12-03T12:57:24",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "The Microphones",
+    "title": "Something",
+    "album": "It Was Hot, We Stayed in the Water • 2000",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:57 pm",
-      "artist": "The Microphones",
-      "title": "Something"
-    },
     {
       "time": "1:01 pm",
       "artist": "bar italia",
@@ -26,9 +21,20 @@
       "time": "1:10 pm",
       "artist": "Mitski",
       "title": "Working for the Knife"
+    },
+    {
+      "time": "1:12 pm",
+      "artist": "Phosphorescent",
+      "title": "I Am A Full Grown Man (I Will Lay In The Grass All Day)"
     }
   ],
   "recent": [
+    {
+      "time": "12:57 pm",
+      "artist": "The Microphones",
+      "title": "Something",
+      "album": "It Was Hot, We Stayed in the Water • 2000"
+    },
     {
       "time": "12:51 pm",
       "artist": "Sadurn",
@@ -160,11 +166,6 @@
       "time": "11:11 am",
       "artist": "Kevin Morby",
       "title": "OMG Rock n Roll"
-    },
-    {
-      "time": "11:08 am",
-      "artist": "The Strokes",
-      "title": "Someday"
     }
   ]
 }
