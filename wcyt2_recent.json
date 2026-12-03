@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T18:17:09",
+  "updatedAt": "2026-12-03T18:21:12",
   "now": {
-    "artist": "Jimmy Eat World",
-    "title": "A Praise Chorus",
-    "album": "Bleed American • 2001",
+    "artist": "The Beatles",
+    "title": "When I Get Home",
+    "album": "A Hard Day's Night • 1964",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "6:21 pm",
-      "artist": "The Beatles",
-      "title": "When I Get Home"
-    },
     {
       "time": "6:23 pm",
       "artist": "Crosby, Stills, Nash & Young",
@@ -26,9 +21,20 @@
       "time": "6:30 pm",
       "artist": "Selena Gomez",
       "title": "Love You Like A Love Song"
+    },
+    {
+      "time": "6:34 pm",
+      "artist": "Nine Inch Nails",
+      "title": "The Beginning of the End"
     }
   ],
   "recent": [
+    {
+      "time": "6:21 pm",
+      "artist": "The Beatles",
+      "title": "When I Get Home",
+      "album": "A Hard Day's Night • 1964"
+    },
     {
       "time": "6:17 pm",
       "artist": "Jimmy Eat World",
@@ -149,11 +155,6 @@
       "time": "4:27 pm",
       "artist": "Eagles",
       "title": "Best Of My Love"
-    },
-    {
-      "time": "4:24 pm",
-      "artist": "The Beatles",
-      "title": "Ticket To Ride"
     }
   ]
 }
