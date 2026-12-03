@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T06:40:02",
+  "updatedAt": "2026-12-03T06:44:04",
   "now": {
-    "artist": "Bjork",
-    "title": "I Miss You",
-    "album": "Post • 1995",
-    "category": "TUNES"
+    "artist": "AC/DC",
+    "title": "Shoot to Thrill",
+    "album": "Back to Black • 1980",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "6:44 am",
-      "artist": "AC/DC",
-      "title": "Shoot to Thrill"
-    },
     {
       "time": "6:49 am",
       "artist": "Aerosmith",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "6:44 am",
+      "artist": "AC/DC",
+      "title": "Shoot to Thrill",
+      "album": "Back to Black • 1980"
+    },
     {
       "time": "6:40 am",
       "artist": "Bjork",
@@ -153,11 +154,6 @@
       "time": "4:57 am",
       "artist": "Rod Stewart",
       "title": "Some Guys Have All The Luck"
-    },
-    {
-      "time": "4:56 am",
-      "artist": "Minutemen",
-      "title": "I Felt Like"
     }
   ]
 }
