@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-02T22:00:55",
+  "updatedAt": "2026-12-02T22:03:26",
   "now": {
-    "artist": "Patsy Cline",
-    "title": "Walkin' After Midnight",
-    "album": "Patsy Cline • 1957",
-    "category": "AUDIO"
+    "artist": "My Morning Jacket",
+    "title": "The Way That He Sings",
+    "album": "At Dawn • 2001",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "10:03 pm",
-      "artist": "My Morning Jacket",
-      "title": "The Way That He Sings"
-    },
     {
       "time": "10:09 pm",
       "artist": "The Beatles",
@@ -21,9 +16,20 @@
       "time": "10:11 pm",
       "artist": "Imagine Dragons",
       "title": "Radioactive"
+    },
+    {
+      "time": "10:15 pm",
+      "artist": "Elliott Smith",
+      "title": "Angeles"
     }
   ],
   "recent": [
+    {
+      "time": "10:03 pm",
+      "artist": "My Morning Jacket",
+      "title": "The Way That He Sings",
+      "album": "At Dawn • 2001"
+    },
     {
       "time": "10:00 pm",
       "artist": "Patsy Cline",
@@ -167,12 +173,6 @@
       "artist": "The Cure",
       "title": "In Between Days",
       "album": "The Head on the Door • 1985"
-    },
-    {
-      "time": "8:22 pm",
-      "artist": "The Cure",
-      "title": "Closedown",
-      "album": "Disintegration • 1989"
     }
   ]
 }
