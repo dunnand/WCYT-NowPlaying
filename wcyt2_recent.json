@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T08:02:17",
+  "updatedAt": "2026-12-03T08:05:31",
   "now": {
-    "artist": "Nicki Minaj",
-    "title": "Super Bass",
-    "album": "Pink Friday • 2011",
+    "artist": "Three Dog Night",
+    "title": "An Old Fashioned Love Song",
+    "album": "Harmony • 1971",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:05 am",
-      "artist": "Three Dog Night",
-      "title": "An Old Fashioned Love Song"
-    },
     {
       "time": "8:08 am",
       "artist": "Mudhoney",
@@ -26,9 +21,20 @@
       "time": "8:15 am",
       "artist": "The Hold Steady",
       "title": "Stuck Between Stations"
+    },
+    {
+      "time": "8:19 am",
+      "artist": "Kaiser Chiefs",
+      "title": "I Predict a Riot"
     }
   ],
   "recent": [
+    {
+      "time": "8:05 am",
+      "artist": "Three Dog Night",
+      "title": "An Old Fashioned Love Song",
+      "album": "Harmony • 1971"
+    },
     {
       "time": "8:02 am",
       "artist": "Nicki Minaj",
@@ -172,12 +178,6 @@
       "artist": "Beck",
       "title": "Where It's At",
       "album": "Odelay • 1996"
-    },
-    {
-      "time": "6:31 am",
-      "artist": "OK Go",
-      "title": "I Wont Let You Down",
-      "album": "Hungry Ghosts • 2014"
     }
   ]
 }
