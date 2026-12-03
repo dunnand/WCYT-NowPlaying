@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T14:35:36",
+  "updatedAt": "2026-12-03T14:38:59",
   "now": {
-    "artist": "Iron & Wine",
-    "title": "Each Coming Night",
-    "album": "Our Endless Numbered Days • 2004",
-    "category": "TUNES"
+    "artist": "The Beatles",
+    "title": "Tell Me What You See",
+    "album": "Help! • 1965",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:39 pm",
-      "artist": "The Beatles",
-      "title": "Tell Me What You See"
-    },
     {
       "time": "2:41 pm",
       "artist": "Sparks",
@@ -26,9 +21,20 @@
       "time": "2:48 pm",
       "artist": "Slowdive",
       "title": "Star Roving"
+    },
+    {
+      "time": "2:53 pm",
+      "artist": "Miley Cyrus",
+      "title": "Party in the USA"
     }
   ],
   "recent": [
+    {
+      "time": "2:38 pm",
+      "artist": "The Beatles",
+      "title": "Tell Me What You See",
+      "album": "Help! • 1965"
+    },
     {
       "time": "2:35 pm",
       "artist": "Iron & Wine",
@@ -172,12 +178,6 @@
       "artist": "The Fleetwoods",
       "title": "Come Softly to Me",
       "album": "Mr. Blue • 1959"
-    },
-    {
-      "time": "12:51 pm",
-      "artist": "House of Pain",
-      "title": "Jump Around",
-      "album": "House of Pain • 1992"
     }
   ]
 }
