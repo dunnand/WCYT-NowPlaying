@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-02T20:39:05",
+  "updatedAt": "2026-12-02T20:42:39",
   "now": {
-    "artist": "ZZ Top",
-    "title": "La Grange",
-    "album": "Tres Hombres • 1974",
+    "artist": "The Beatles",
+    "title": "Got To Get You Into My Life",
+    "album": "Revolver • 1966",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:42 pm",
-      "artist": "The Beatles",
-      "title": "Got To Get You Into My Life"
-    },
     {
       "time": "8:45 pm",
       "artist": "Sylvester",
@@ -26,9 +21,20 @@
       "time": "8:58 pm",
       "artist": "Joey Bad",
       "title": "Waves"
+    },
+    {
+      "time": "9:02 pm",
+      "artist": "Phoenix",
+      "title": "If I Ever Feel Better"
     }
   ],
   "recent": [
+    {
+      "time": "8:42 pm",
+      "artist": "The Beatles",
+      "title": "Got To Get You Into My Life",
+      "album": "Revolver • 1966"
+    },
     {
       "time": "8:39 pm",
       "artist": "ZZ Top",
@@ -172,12 +178,6 @@
       "artist": "Sharon Jones and the Dap-Kings",
       "title": "100 Days, 100 Nights",
       "album": "100 Days, 100 Nights • 2007"
-    },
-    {
-      "time": "7:04 pm",
-      "artist": "Ricky Nelson",
-      "title": "Poor Little Fool",
-      "album": "single • 1958"
     }
   ]
 }
