@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T02:32:25",
+  "updatedAt": "2026-12-03T02:35:49",
   "now": {
-    "artist": "The Strokes",
-    "title": "The Modern Age.",
-    "album": "Is This It • 2001",
-    "category": "TUNES"
+    "artist": "The Beatles",
+    "title": "Martha My Dear",
+    "album": "The Beatles • 1968",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:36 am",
-      "artist": "The Beatles",
-      "title": "Martha My Dear"
-    },
     {
       "time": "2:38 am",
       "artist": "Patrick Hernandez",
@@ -26,9 +21,20 @@
       "time": "2:46 am",
       "artist": "Lady Gaga",
       "title": "Born This Way"
+    },
+    {
+      "time": "2:50 am",
+      "artist": "The Strokes",
+      "title": "Take It or Leave It."
     }
   ],
   "recent": [
+    {
+      "time": "2:35 am",
+      "artist": "The Beatles",
+      "title": "Martha My Dear",
+      "album": "The Beatles • 1968"
+    },
     {
       "time": "2:32 am",
       "artist": "The Strokes",
@@ -172,12 +178,6 @@
       "artist": "John Prine",
       "title": "Summer's End",
       "album": "The Tree of Forgiveness • 2018"
-    },
-    {
-      "time": "1:06 am",
-      "artist": "The Strokes",
-      "title": "Trying Your Luck.",
-      "album": "Is This It • 2001"
     }
   ]
 }
