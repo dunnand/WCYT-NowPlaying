@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T10:17:52",
+  "updatedAt": "2026-12-03T10:20:23",
   "now": {
-    "artist": "Sleater-Kinney",
-    "title": "Anonymous",
-    "album": "Call The Doctor • 1996",
-    "category": "TUNES"
+    "artist": "Culture Club",
+    "title": "Do You Really Want To Hurt Me",
+    "album": "Kissing to Be Clever • 1982",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:20 am",
-      "artist": "Culture Club",
-      "title": "Do You Really Want To Hurt Me"
-    },
     {
       "time": "10:24 am",
       "artist": "Cyndi Lauper",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "10:20 am",
+      "artist": "Culture Club",
+      "title": "Do You Really Want To Hurt Me",
+      "album": "Kissing to Be Clever • 1982"
+    },
     {
       "time": "10:17 am",
       "artist": "Sleater-Kinney",
@@ -172,12 +173,6 @@
       "artist": "The Beatles",
       "title": "Revolution I",
       "album": "The Beatles • 1968"
-    },
-    {
-      "time": "8:55 am",
-      "artist": "Elton John",
-      "title": "Saturday Night's Alright for Fighting",
-      "album": "Goodbye Yellow Brick Road • 1973"
     }
   ]
 }
