@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T17:07:45",
+  "updatedAt": "2026-12-03T17:10:02",
   "now": {
-    "artist": "Kim Gordon",
-    "title": "Play Me",
-    "album": "Play Me • 2026",
+    "artist": "Elbow",
+    "title": "Any Day Now",
+    "album": "Asleep in the Back • 2001",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:10 pm",
-      "artist": "Elbow",
-      "title": "Any Day Now"
-    },
     {
       "time": "5:16 pm",
       "artist": "Vampire Weekend",
@@ -21,9 +16,20 @@
       "time": "5:17 pm",
       "artist": "My Morning Jacket",
       "title": "The Devil's Peanut Butter"
+    },
+    {
+      "time": "5:22 pm",
+      "artist": "Christine and the Queens",
+      "title": "Rendez-vous in your arms"
     }
   ],
   "recent": [
+    {
+      "time": "5:10 pm",
+      "artist": "Elbow",
+      "title": "Any Day Now",
+      "album": "Asleep in the Back • 2001"
+    },
     {
       "time": "5:07 pm",
       "artist": "Kim Gordon",
@@ -148,11 +154,6 @@
       "time": "3:23 pm",
       "artist": "Iron & Wine",
       "title": "Lovesong Of The Buzzard"
-    },
-    {
-      "time": "3:19 pm",
-      "artist": "Khruangbin",
-      "title": "Maria también"
     }
   ]
 }
