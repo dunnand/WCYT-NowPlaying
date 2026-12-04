@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-04T12:06:46",
+  "updatedAt": "2026-12-04T12:06:57",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "The Doors",
+    "title": "The End",
+    "album": "The Doors • 1967",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:07 pm",
-      "artist": "The Doors",
-      "title": "The End"
-    },
     {
       "time": "12:18 pm",
       "artist": "Charles Bradley",
@@ -26,9 +21,20 @@
       "time": "12:25 pm",
       "artist": "Natalie Merchant",
       "title": "Wonder"
+    },
+    {
+      "time": "12:29 pm",
+      "artist": "The B",
+      "title": "52's - Private Idaho"
     }
   ],
   "recent": [
+    {
+      "time": "12:06 pm",
+      "artist": "The Doors",
+      "title": "The End",
+      "album": "The Doors • 1967"
+    },
     {
       "time": "12:01 pm",
       "artist": "LCD Soundsystem",
@@ -155,11 +161,6 @@
       "time": "10:02 am",
       "artist": "Kasabian",
       "title": "Club Foot"
-    },
-    {
-      "time": "10:00 am",
-      "artist": "Fats Domino",
-      "title": "Ain't That A Shame?"
     }
   ]
 }
