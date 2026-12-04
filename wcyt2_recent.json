@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T19:16:38",
+  "updatedAt": "2026-12-03T19:16:53",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Elvis Presley",
+    "title": "An American Trilogy",
+    "album": "single • 1972",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:17 pm",
-      "artist": "Elvis Presley",
-      "title": "An American Trilogy"
-    },
     {
       "time": "7:21 pm",
       "artist": "The Beatles",
@@ -26,9 +21,20 @@
       "time": "7:27 pm",
       "artist": "The Beatles",
       "title": "While My Guitar Gently Weeps"
+    },
+    {
+      "time": "7:32 pm",
+      "artist": "Paul McCartney",
+      "title": "Maybe I'm Amazed"
     }
   ],
   "recent": [
+    {
+      "time": "7:16 pm",
+      "artist": "Elvis Presley",
+      "title": "An American Trilogy",
+      "album": "single • 1972"
+    },
     {
       "time": "7:07 pm",
       "artist": "Taylor Swift",
@@ -161,11 +167,6 @@
       "time": "5:16 pm",
       "artist": "The Beatles",
       "title": "Wait"
-    },
-    {
-      "time": "5:10 pm",
-      "artist": "Fela Kuti",
-      "title": "Upside Down"
     }
   ]
 }
