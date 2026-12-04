@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T20:02:56",
+  "updatedAt": "2026-12-03T20:03:08",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
-    "category": "AUDIO"
+    "artist": "My Bloody Valentine",
+    "title": "Soon",
+    "album": "Loveless • 1991",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "8:03 pm",
-      "artist": "My Bloody Valentine",
-      "title": "Soon"
-    },
     {
       "time": "8:10 pm",
       "artist": "Madness",
@@ -26,9 +21,20 @@
       "time": "8:17 pm",
       "artist": "Weezer",
       "title": "A Little Bit Of Love"
+    },
+    {
+      "time": "8:19 pm",
+      "artist": "Lightning Bolt",
+      "title": "Dracula Mountain"
     }
   ],
   "recent": [
+    {
+      "time": "8:03 pm",
+      "artist": "My Bloody Valentine",
+      "title": "Soon",
+      "album": "Loveless • 1991"
+    },
     {
       "time": "7:58 pm",
       "artist": "My Bloody Valentine",
@@ -172,11 +178,6 @@
       "artist": "Jimmy Eat World",
       "title": "A Praise Chorus",
       "album": "Bleed American • 2001"
-    },
-    {
-      "time": "5:50 pm",
-      "artist": "Spiritualized",
-      "title": "Ladies and Gentlemen We Are Floating in Space"
     }
   ]
 }
