@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-04T06:10:11",
+  "updatedAt": "2026-12-04T06:14:35",
   "now": {
-    "artist": "Eric Clapton",
-    "title": "Layla",
-    "album": "Unplugged • 1992",
+    "artist": "Jamies",
+    "title": "Summertime, Summertime",
+    "album": "Single • 1958",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "6:14 am",
-      "artist": "Jamies",
-      "title": "Summertime, Summertime"
-    },
     {
       "time": "6:16 am",
       "artist": "Kelly Clarkson",
@@ -26,9 +21,20 @@
       "time": "6:21 am",
       "artist": "Billie Eilish",
       "title": "bury a friend"
+    },
+    {
+      "time": "6:24 am",
+      "artist": "Fastball",
+      "title": "Out Of My Head"
     }
   ],
   "recent": [
+    {
+      "time": "6:14 am",
+      "artist": "Jamies",
+      "title": "Summertime, Summertime",
+      "album": "Single • 1958"
+    },
     {
       "time": "6:10 am",
       "artist": "Eric Clapton",
@@ -172,12 +178,6 @@
       "artist": "Steve Winwood",
       "title": "Higher Love",
       "album": "Back in the High Life • 1986"
-    },
-    {
-      "time": "4:15 am",
-      "artist": "DJ Shadow",
-      "title": "Building Steam With A Grain Of Salt",
-      "album": "Endtroducing • 1996"
     }
   ]
 }
