@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-04T11:48:45",
+  "updatedAt": "2026-12-04T11:51:17",
   "now": {
-    "artist": "The Doors",
-    "title": "The Crystal Ship",
-    "album": "The Doors • 1967",
+    "artist": "ABBA",
+    "title": "Dancing Queen",
+    "album": "Arrival • 1977",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "11:51 am",
-      "artist": "ABBA",
-      "title": "Dancing Queen"
-    },
     {
       "time": "11:55 am",
       "artist": "Ned's Atomic Dustbin",
@@ -26,9 +21,20 @@
       "time": "12:01 pm",
       "artist": "LCD Soundsystem",
       "title": "Daft Punk Is Playing At My House"
+    },
+    {
+      "time": "12:07 pm",
+      "artist": "The Doors",
+      "title": "The End"
     }
   ],
   "recent": [
+    {
+      "time": "11:51 am",
+      "artist": "ABBA",
+      "title": "Dancing Queen",
+      "album": "Arrival • 1977"
+    },
     {
       "time": "11:48 am",
       "artist": "The Doors",
@@ -151,11 +157,6 @@
       "time": "9:44 am",
       "artist": "The Doors",
       "title": "Light My Fire"
-    },
-    {
-      "time": "9:36 am",
-      "artist": "Serge Gainsbourg",
-      "title": "Melody"
     }
   ]
 }
