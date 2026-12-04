@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-04T05:30:42",
+  "updatedAt": "2026-12-04T05:36:35",
   "now": {
-    "artist": "Stevie Wonder",
-    "title": "Happy Birthday",
-    "album": "Hotter Than July • 1980",
+    "artist": "Tears For Fears",
+    "title": "Everybody Wants To Rule The World",
+    "album": "Songs from the Big Chair • 1985",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:36 am",
-      "artist": "Tears For Fears",
-      "title": "Everybody Wants To Rule The World"
-    },
     {
       "time": "5:40 am",
       "artist": "Little Simz",
@@ -21,9 +16,25 @@
       "time": "5:46 am",
       "artist": "Nine Inch Nails",
       "title": "Survivalism"
+    },
+    {
+      "time": "5:51 am",
+      "artist": "Shuggie Otis",
+      "title": "Inspiration/Information"
+    },
+    {
+      "time": "5:55 am",
+      "artist": "Nick Cave and the Bad Seeds",
+      "title": "Supernaturally"
     }
   ],
   "recent": [
+    {
+      "time": "5:36 am",
+      "artist": "Tears For Fears",
+      "title": "Everybody Wants To Rule The World",
+      "album": "Songs from the Big Chair • 1985"
+    },
     {
       "time": "5:30 am",
       "artist": "Stevie Wonder",
@@ -167,12 +178,6 @@
       "artist": "Neil Diamond",
       "title": "Song Sung Blue",
       "album": "Moods • 1972"
-    },
-    {
-      "time": "3:48 am",
-      "artist": "The Byrds",
-      "title": "Eight Miles High",
-      "album": "Fifth Dimension • 1966"
     }
   ]
 }
