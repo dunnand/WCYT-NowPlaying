@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-04T16:48:36",
+  "updatedAt": "2026-12-04T16:48:44",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Billy Joel",
+    "title": "Just The Way You Are",
+    "album": "The Stranger • 1977",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:48 pm",
-      "artist": "Billy Joel",
-      "title": "Just The Way You Are"
-    },
     {
       "time": "4:52 pm",
       "artist": "The Kinks",
@@ -26,9 +21,20 @@
       "time": "4:58 pm",
       "artist": "The Kinks",
       "title": "Tired of Waiting for You"
+    },
+    {
+      "time": "5:00 pm",
+      "artist": "The Carpenters",
+      "title": "Yesterday Once More"
     }
   ],
   "recent": [
+    {
+      "time": "4:48 pm",
+      "artist": "Billy Joel",
+      "title": "Just The Way You Are",
+      "album": "The Stranger • 1977"
+    },
     {
       "time": "4:44 pm",
       "artist": "Beyonce",
@@ -172,12 +178,6 @@
       "artist": "Bobby Darin",
       "title": "Splish Splash",
       "album": "Bobby Darin • 1958"
-    },
-    {
-      "time": "2:55 pm",
-      "artist": "Spoon",
-      "title": "The Agony of Laffitte",
-      "album": "The Agony of Laffitte • 1999"
     }
   ]
 }
