@@ -1,24 +1,19 @@
 {
-  "updatedAt": "2026-12-03T21:27:26",
+  "updatedAt": "2026-12-03T21:29:23",
   "now": {
-    "artist": "The Beatles",
-    "title": "Yesterday",
-    "album": "Help! • 1965",
+    "artist": "The Allman Brothers Band",
+    "title": "Ramblin' Man",
+    "album": "Brothers and Sisters • 1973",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:29 pm",
-      "artist": "The Allman Brothers Band",
-      "title": "Ramblin' Man"
-    },
     {
       "time": "9:34 pm",
       "artist": "The Fixx",
       "title": "The Sign Of Fire"
     },
     {
-      "time": "9:38 pm",
+      "time": "9:37 pm",
       "artist": "Taylor Swift",
       "title": "cardigan"
     },
@@ -26,9 +21,20 @@
       "time": "9:41 pm",
       "artist": "Nine Inch Nails",
       "title": "Every Day Is Exactly the Same"
+    },
+    {
+      "time": "9:46 pm",
+      "artist": "Johnny Williams",
+      "title": "Slow Motion (Part 1)"
     }
   ],
   "recent": [
+    {
+      "time": "9:29 pm",
+      "artist": "The Allman Brothers Band",
+      "title": "Ramblin' Man",
+      "album": "Brothers and Sisters • 1973"
+    },
     {
       "time": "9:27 pm",
       "artist": "The Beatles",
@@ -172,12 +178,6 @@
       "artist": "My Bloody Valentine",
       "title": "Only Shallow",
       "album": "Loveless • 1991"
-    },
-    {
-      "time": "7:55 pm",
-      "artist": "Vampire Weekend",
-      "title": "Unbelievers",
-      "album": "Modern Vampires Of The City • 2013"
     }
   ]
 }
