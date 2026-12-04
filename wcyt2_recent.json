@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-04T03:55:07",
+  "updatedAt": "2026-12-04T03:59:10",
   "now": {
-    "artist": "Deftones",
-    "title": "Bored",
-    "album": "Adrenaline • 1995",
+    "artist": "Bill Haley & His Comets",
+    "title": "See You Later, Alligator",
+    "album": "Rockin' the Joint • 1958",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:59 am",
-      "artist": "Bill Haley & His Comets",
-      "title": "See You Later, Alligator"
-    },
     {
       "time": "4:02 am",
       "artist": "The Mountain Goats",
@@ -26,9 +21,20 @@
       "time": "4:08 am",
       "artist": "Alexandra Stan",
       "title": "Mr. Saxobeat"
+    },
+    {
+      "time": "4:11 am",
+      "artist": "Dinosaur Jr.",
+      "title": "I Don't Think So"
     }
   ],
   "recent": [
+    {
+      "time": "3:59 am",
+      "artist": "Bill Haley & His Comets",
+      "title": "See You Later, Alligator",
+      "album": "Rockin' the Joint • 1958"
+    },
     {
       "time": "3:55 am",
       "artist": "Deftones",
@@ -172,12 +178,6 @@
       "artist": "Prince",
       "title": "Batdance",
       "album": "Batman • 1989"
-    },
-    {
-      "time": "2:21 am",
-      "artist": "Cocteau Twins",
-      "title": "Crushed",
-      "album": "The Box Set • 1991"
     }
   ]
 }
