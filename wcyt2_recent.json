@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-04T03:44:07",
+  "updatedAt": "2026-12-04T03:44:18",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "John Mayer",
+    "title": "Why Georgia",
+    "album": "Room for Squares • 2003",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:44 am",
-      "artist": "John Mayer",
-      "title": "Why Georgia"
-    },
     {
       "time": "3:48 am",
       "artist": "The Byrds",
@@ -31,9 +26,20 @@
       "time": "3:59 am",
       "artist": "Bill Haley & His Comets",
       "title": "See You Later, Alligator"
+    },
+    {
+      "time": "4:02 am",
+      "artist": "The Mountain Goats",
+      "title": "Letter From Belgium"
     }
   ],
   "recent": [
+    {
+      "time": "3:44 am",
+      "artist": "John Mayer",
+      "title": "Why Georgia",
+      "album": "Room for Squares • 2003"
+    },
     {
       "time": "3:40 am",
       "artist": "Little River Band",
@@ -177,12 +183,6 @@
       "artist": "M83",
       "title": "We Own The Sky",
       "album": "Saturdays = Youth • 2008"
-    },
-    {
-      "time": "2:07 am",
-      "artist": "Modest Mouse",
-      "title": "One Chance",
-      "album": "Good News for People Who Love Bad News • 2004"
     }
   ]
 }
