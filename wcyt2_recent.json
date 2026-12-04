@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-04T11:58:43",
+  "updatedAt": "2026-12-04T12:01:32",
   "now": {
-    "artist": "Chuck Berry",
-    "title": "Too Much Monkey Business",
-    "album": "After School Session • 1957",
-    "category": "AUDIO"
+    "artist": "LCD Soundsystem",
+    "title": "Daft Punk Is Playing At My House",
+    "album": "LCD Soundsystem • 2005",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "12:01 pm",
-      "artist": "LCD Soundsystem",
-      "title": "Daft Punk Is Playing At My House"
-    },
     {
       "time": "12:07 pm",
       "artist": "The Doors",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "12:01 pm",
+      "artist": "LCD Soundsystem",
+      "title": "Daft Punk Is Playing At My House",
+      "album": "LCD Soundsystem • 2005"
+    },
     {
       "time": "11:58 am",
       "artist": "Chuck Berry",
@@ -154,11 +155,6 @@
       "time": "10:00 am",
       "artist": "Fats Domino",
       "title": "Ain't That A Shame?"
-    },
-    {
-      "time": "9:55 am",
-      "artist": "Mad Season",
-      "title": "I Don't Know Anything"
     }
   ]
 }
