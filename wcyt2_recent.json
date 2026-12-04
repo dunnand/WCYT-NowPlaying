@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-04T10:06:11",
+  "updatedAt": "2026-12-04T10:06:31",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "The Doors",
+    "title": "Love Me Two Times",
+    "album": "Strange Days • 1967",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:06 am",
-      "artist": "The Doors",
-      "title": "Love Me Two Times"
-    },
     {
       "time": "10:09 am",
       "artist": "Charles Bradley",
@@ -26,9 +21,20 @@
       "time": "10:17 am",
       "artist": "Megadeth",
       "title": "Holy Wars... The Punishment Due"
+    },
+    {
+      "time": "10:24 am",
+      "artist": "ABC",
+      "title": "The Look Of Love, Pt.1"
     }
   ],
   "recent": [
+    {
+      "time": "10:06 am",
+      "artist": "The Doors",
+      "title": "Love Me Two Times",
+      "album": "Strange Days • 1967"
+    },
     {
       "time": "10:02 am",
       "artist": "Kasabian",
@@ -172,12 +178,6 @@
       "artist": "Alice Merton",
       "title": "run away girl",
       "album": "Heron II • 2024"
-    },
-    {
-      "time": "8:32 am",
-      "artist": "Van Halen",
-      "title": "Panama",
-      "album": "1984 • 1984"
     }
   ]
 }
