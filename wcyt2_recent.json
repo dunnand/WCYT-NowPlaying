@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T21:16:02",
+  "updatedAt": "2026-12-03T21:19:13",
   "now": {
-    "artist": "Gloria Gaynor",
-    "title": "I Will Survive",
-    "album": "Love Tracks • 1978",
+    "artist": "AC/DC",
+    "title": "Highway to Hell",
+    "album": "Highway to Hell • 1979",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:19 pm",
-      "artist": "AC/DC",
-      "title": "Highway to Hell"
-    },
     {
       "time": "9:23 pm",
       "artist": "JAY",
@@ -26,9 +21,20 @@
       "time": "9:29 pm",
       "artist": "The Allman Brothers Band",
       "title": "Ramblin' Man"
+    },
+    {
+      "time": "9:34 pm",
+      "artist": "The Fixx",
+      "title": "The Sign Of Fire"
     }
   ],
   "recent": [
+    {
+      "time": "9:19 pm",
+      "artist": "AC/DC",
+      "title": "Highway to Hell",
+      "album": "Highway to Hell • 1979"
+    },
     {
       "time": "9:16 pm",
       "artist": "Gloria Gaynor",
@@ -172,12 +178,6 @@
       "artist": "Jesu",
       "title": "Silver",
       "album": "Silver • 2006"
-    },
-    {
-      "time": "7:40 pm",
-      "artist": "Bobby Darin",
-      "title": "Mack The Knife",
-      "album": "That's All • 1959"
     }
   ]
 }
