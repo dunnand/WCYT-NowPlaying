@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-04T13:52:09",
+  "updatedAt": "2026-12-04T13:55:02",
   "now": {
-    "artist": "Lizzo",
-    "title": "Special",
-    "album": "Special • 2022",
+    "artist": "Owl City",
+    "title": "Fireflies",
+    "album": "Ocean Eyes • 2009",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:55 pm",
-      "artist": "Owl City",
-      "title": "Fireflies"
-    },
     {
       "time": "1:59 pm",
       "artist": "The Weirdos",
@@ -26,9 +21,20 @@
       "time": "2:04 pm",
       "artist": "Coldplay",
       "title": "Paradise"
+    },
+    {
+      "time": "2:09 pm",
+      "artist": "Elton John",
+      "title": "Daniel"
     }
   ],
   "recent": [
+    {
+      "time": "1:55 pm",
+      "artist": "Owl City",
+      "title": "Fireflies",
+      "album": "Ocean Eyes • 2009"
+    },
     {
       "time": "1:52 pm",
       "artist": "Lizzo",
@@ -172,12 +178,6 @@
       "artist": "The Dramatics",
       "title": "Whatcha See Is Whatcha Get",
       "album": "Whatcha See Is Whatcha Get • 1971"
-    },
-    {
-      "time": "11:42 am",
-      "artist": "The Doors",
-      "title": "People Are Strange",
-      "album": "Strange Days • 1967"
     }
   ]
 }
