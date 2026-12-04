@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-04T00:12:16",
+  "updatedAt": "2026-12-04T00:15:38",
   "now": {
-    "artist": "The Beach Boys",
-    "title": "Cabin Essence",
-    "album": "The Smile Sessions • 2011",
+    "artist": "The Chambers Brothers",
+    "title": "Time Has Come Today",
+    "album": "",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:15 am",
-      "artist": "The Chambers Brothers",
-      "title": "Time Has Come Today"
-    },
     {
       "time": "12:26 am",
       "artist": "Another Sunny Day",
@@ -26,9 +21,20 @@
       "time": "12:32 am",
       "artist": "Pet Shop Boys",
       "title": "King's Cross"
+    },
+    {
+      "time": "12:37 am",
+      "artist": "Taylor Swift",
+      "title": "Anti-Hero"
     }
   ],
   "recent": [
+    {
+      "time": "12:15 am",
+      "artist": "The Chambers Brothers",
+      "title": "Time Has Come Today",
+      "album": ""
+    },
     {
       "time": "12:12 am",
       "artist": "The Beach Boys",
@@ -172,12 +178,6 @@
       "artist": "The Allman Brothers Band",
       "title": "Ramblin' Man",
       "album": "Brothers and Sisters • 1973"
-    },
-    {
-      "time": "9:27 pm",
-      "artist": "The Beatles",
-      "title": "Yesterday",
-      "album": "Help! • 1965"
     }
   ]
 }
