@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-04T14:32:18",
+  "updatedAt": "2026-12-04T14:37:35",
   "now": {
-    "artist": "Rolling Stones",
-    "title": "Out Of Tears",
-    "album": "Voodoo Lounge • 1994",
+    "artist": "Sarah McLachlan",
+    "title": "Adia",
+    "album": "Surfacing • 1998",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:37 pm",
-      "artist": "Sarah McLachlan",
-      "title": "Adia"
-    },
     {
       "time": "2:41 pm",
       "artist": "Commodores",
@@ -26,9 +21,20 @@
       "time": "2:48 pm",
       "artist": "Chappell Roan",
       "title": "Red Wine Supernova"
+    },
+    {
+      "time": "2:52 pm",
+      "artist": "Sugarloaf",
+      "title": "Green-Eyed Lady"
     }
   ],
   "recent": [
+    {
+      "time": "2:37 pm",
+      "artist": "Sarah McLachlan",
+      "title": "Adia",
+      "album": "Surfacing • 1998"
+    },
     {
       "time": "2:32 pm",
       "artist": "Rolling Stones",
@@ -150,11 +156,6 @@
       "time": "11:55 am",
       "artist": "Ned's Atomic Dustbin",
       "title": "Happy"
-    },
-    {
-      "time": "11:51 am",
-      "artist": "ABBA",
-      "title": "Dancing Queen"
     }
   ]
 }
