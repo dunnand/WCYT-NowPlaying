@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-04T03:51:23",
+  "updatedAt": "2026-12-04T03:55:28",
   "now": {
     "artist": "My Morning Jacket",
-    "title": "Lay Low",
-    "album": "Z • 2005",
+    "title": "Lowdown",
+    "album": "At Dawn • 2001",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:55 am",
-      "artist": "My Morning Jacket",
-      "title": "Lowdown"
-    },
     {
       "time": "3:59 am",
       "artist": "The Clash",
@@ -26,9 +21,20 @@
       "time": "4:04 am",
       "artist": "Ed O'Brien",
       "title": "Obrigado"
+    },
+    {
+      "time": "4:13 am",
+      "artist": "Kim Deal",
+      "title": "Nobody Loves You More"
     }
   ],
   "recent": [
+    {
+      "time": "3:55 am",
+      "artist": "My Morning Jacket",
+      "title": "Lowdown",
+      "album": "At Dawn • 2001"
+    },
     {
       "time": "3:51 am",
       "artist": "My Morning Jacket",
@@ -167,11 +173,6 @@
       "time": "1:58 am",
       "artist": "Hiatus Kaiyote",
       "title": "Telescope"
-    },
-    {
-      "time": "1:56 am",
-      "artist": "Bartees Strange",
-      "title": "Lie 95"
     }
   ]
 }
