@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T19:16:53",
+  "updatedAt": "2026-12-03T19:21:15",
   "now": {
-    "artist": "Elvis Presley",
-    "title": "An American Trilogy",
-    "album": "single • 1972",
+    "artist": "The Beatles",
+    "title": "When I'm Sixty-Four",
+    "album": "Sgt. Pepper's Lonely Hearts Club Band • 1967",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:21 pm",
-      "artist": "The Beatles",
-      "title": "When I'm Sixty-Four"
-    },
     {
       "time": "7:24 pm",
       "artist": "Olivia Newton",
@@ -26,9 +21,20 @@
       "time": "7:32 pm",
       "artist": "Paul McCartney",
       "title": "Maybe I'm Amazed"
+    },
+    {
+      "time": "7:35 pm",
+      "artist": "My Bloody Valentine",
+      "title": "Sometimes"
     }
   ],
   "recent": [
+    {
+      "time": "7:21 pm",
+      "artist": "The Beatles",
+      "title": "When I'm Sixty-Four",
+      "album": "Sgt. Pepper's Lonely Hearts Club Band • 1967"
+    },
     {
       "time": "7:16 pm",
       "artist": "Elvis Presley",
@@ -162,11 +168,6 @@
       "time": "5:19 pm",
       "artist": "Bee Gees",
       "title": "You Should Be Dancing"
-    },
-    {
-      "time": "5:16 pm",
-      "artist": "The Beatles",
-      "title": "Wait"
     }
   ]
 }
