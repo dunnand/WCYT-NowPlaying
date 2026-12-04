@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-04T16:55:00",
+  "updatedAt": "2026-12-04T16:58:13",
   "now": {
-    "artist": "Bob Seger & The Silver Bullet Band",
-    "title": "Still The Same",
-    "album": "Stranger in Town • 1978",
+    "artist": "The Kinks",
+    "title": "Tired of Waiting for You",
+    "album": "Kinda Kinks • 1965",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:58 pm",
-      "artist": "The Kinks",
-      "title": "Tired of Waiting for You"
-    },
     {
       "time": "5:00 pm",
       "artist": "The Carpenters",
@@ -34,6 +29,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "4:58 pm",
+      "artist": "The Kinks",
+      "title": "Tired of Waiting for You",
+      "album": "Kinda Kinks • 1965"
+    },
     {
       "time": "4:54 pm",
       "artist": "Bob Seger & The Silver Bullet Band",
@@ -177,12 +178,6 @@
       "artist": "David Bowie",
       "title": "I Can't Give Everything Away",
       "album": "Blackstar • 2016"
-    },
-    {
-      "time": "3:05 pm",
-      "artist": "The Kinks",
-      "title": "Shangri-La",
-      "album": "Arthur • 1969"
     }
   ]
 }
