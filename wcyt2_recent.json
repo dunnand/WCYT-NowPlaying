@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-04T18:28:02",
+  "updatedAt": "2026-12-04T18:28:22",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Whitney Houston",
+    "title": "I Will Always Love You",
+    "album": "The Bodyguard • 1992",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "6:28 pm",
-      "artist": "Whitney Houston",
-      "title": "I Will Always Love You"
-    },
     {
       "time": "6:32 pm",
       "artist": "Wilson Phillips",
@@ -26,9 +21,20 @@
       "time": "6:41 pm",
       "artist": "Faith No More",
       "title": "We Care A Lot"
+    },
+    {
+      "time": "6:45 pm",
+      "artist": "Aaron Frazer",
+      "title": "Over You"
     }
   ],
   "recent": [
+    {
+      "time": "6:28 pm",
+      "artist": "Whitney Houston",
+      "title": "I Will Always Love You",
+      "album": "The Bodyguard • 1992"
+    },
     {
       "time": "6:23 pm",
       "artist": "Florence + The Machine",
@@ -172,12 +178,6 @@
       "artist": "The Kinks",
       "title": "The Village Green Preservation Society",
       "album": "The Kinks Are the Village Green Preservation Society • 1968"
-    },
-    {
-      "time": "4:48 pm",
-      "artist": "Billy Joel",
-      "title": "Just The Way You Are",
-      "album": "The Stranger • 1977"
     }
   ]
 }
