@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-04T13:35:00",
+  "updatedAt": "2026-12-04T13:35:12",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Johnny Cash",
+    "title": "I Walk The Line",
+    "album": "I Walk The Line • 1956",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:35 pm",
-      "artist": "Johnny Cash",
-      "title": "I Walk The Line"
-    },
     {
       "time": "1:38 pm",
       "artist": "Pulp",
@@ -26,9 +21,20 @@
       "time": "1:47 pm",
       "artist": "Boogie Down Productions",
       "title": "Stop the Violence"
+    },
+    {
+      "time": "1:52 pm",
+      "artist": "Lizzo",
+      "title": "Special"
     }
   ],
   "recent": [
+    {
+      "time": "1:35 pm",
+      "artist": "Johnny Cash",
+      "title": "I Walk The Line",
+      "album": "I Walk The Line • 1956"
+    },
     {
       "time": "1:30 pm",
       "artist": "Naughty by Nature",
@@ -168,11 +174,6 @@
       "time": "10:55 am",
       "artist": "Melissa Etheridge",
       "title": "Come To My Window"
-    },
-    {
-      "time": "10:51 am",
-      "artist": "The Stills",
-      "title": "Young Band - Long May You Run"
     }
   ]
 }
