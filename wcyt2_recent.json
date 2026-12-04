@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-04T11:02:26",
+  "updatedAt": "2026-12-04T11:02:46",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
-    "category": "AUDIO"
+    "artist": "My Morning Jacket",
+    "title": "Dancefloors",
+    "album": "It Still Moves • 2003",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "11:02 am",
-      "artist": "My Morning Jacket",
-      "title": "Dancefloors"
-    },
     {
       "time": "11:08 am",
       "artist": "MGMT",
@@ -26,9 +21,20 @@
       "time": "11:16 am",
       "artist": "Mojave 3",
       "title": "Love Songs on the Radio"
+    },
+    {
+      "time": "11:22 am",
+      "artist": "Morrissey",
+      "title": "The More You Ignore Me, the Closer I Get"
     }
   ],
   "recent": [
+    {
+      "time": "11:02 am",
+      "artist": "My Morning Jacket",
+      "title": "Dancefloors",
+      "album": "It Still Moves • 2003"
+    },
     {
       "time": "10:58 am",
       "artist": "Charles Bradley",
@@ -172,12 +178,6 @@
       "artist": "Pretenders",
       "title": "Stop Your Sobbing",
       "album": "Pretenders • 1980"
-    },
-    {
-      "time": "9:20 am",
-      "artist": "Wipers",
-      "title": "Doom Town",
-      "album": "Over the Edge • 1983"
     }
   ]
 }
