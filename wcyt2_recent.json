@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-04T00:32:37",
+  "updatedAt": "2026-12-04T00:37:42",
   "now": {
-    "artist": "Pet Shop Boys",
-    "title": "King's Cross",
-    "album": "Actually • 1987",
+    "artist": "Taylor Swift",
+    "title": "Anti-Hero",
+    "album": "Midnights • 2022",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:37 am",
-      "artist": "Taylor Swift",
-      "title": "Anti-Hero"
-    },
     {
       "time": "12:41 am",
       "artist": "Boney M.",
@@ -21,9 +16,20 @@
       "time": "12:47 am",
       "artist": "The Beatles",
       "title": "You Can't Do That"
+    },
+    {
+      "time": "12:49 am",
+      "artist": "Bread",
+      "title": "If"
     }
   ],
   "recent": [
+    {
+      "time": "12:37 am",
+      "artist": "Taylor Swift",
+      "title": "Anti-Hero",
+      "album": "Midnights • 2022"
+    },
     {
       "time": "12:32 am",
       "artist": "Pet Shop Boys",
@@ -167,12 +173,6 @@
       "artist": "Johnny Williams",
       "title": "Slow Motion (Part 1)",
       "album": "Slow Motion • 1972"
-    },
-    {
-      "time": "9:41 pm",
-      "artist": "Nine Inch Nails",
-      "title": "Every Day Is Exactly the Same",
-      "album": "With Teeth • 2005"
     }
   ]
 }
