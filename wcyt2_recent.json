@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-04T05:07:52",
+  "updatedAt": "2026-12-04T05:10:04",
   "now": {
-    "artist": "The Everly Brothers",
-    "title": "All I Have To Do Is Dream",
-    "album": "single • 1958",
-    "category": "AUDIO"
+    "artist": "My Morning Jacket",
+    "title": "Lowdown",
+    "album": "At Dawn • 2001",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "5:10 am",
-      "artist": "My Morning Jacket",
-      "title": "Lowdown"
-    },
     {
       "time": "5:14 am",
       "artist": "The Byrds",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "5:10 am",
+      "artist": "My Morning Jacket",
+      "title": "Lowdown",
+      "album": "At Dawn • 2001"
+    },
     {
       "time": "5:07 am",
       "artist": "The Everly Brothers",
@@ -172,12 +173,6 @@
       "artist": "Rolling Stones",
       "title": "One Hit (To The Body)",
       "album": "Dirty Work • 1986"
-    },
-    {
-      "time": "3:25 am",
-      "artist": "Rick Springfield",
-      "title": "Don't Talk To Strangers",
-      "album": "Working Class Dog • 1982"
     }
   ]
 }
