@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-04T13:35:12",
+  "updatedAt": "2026-12-04T13:37:49",
   "now": {
-    "artist": "Johnny Cash",
-    "title": "I Walk The Line",
-    "album": "I Walk The Line • 1956",
+    "artist": "Pulp",
+    "title": "Babies",
+    "album": "His N Hers • 1994",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:38 pm",
-      "artist": "Pulp",
-      "title": "Babies"
-    },
     {
       "time": "1:42 pm",
       "artist": "Bon Jovi",
@@ -26,9 +21,20 @@
       "time": "1:52 pm",
       "artist": "Lizzo",
       "title": "Special"
+    },
+    {
+      "time": "1:55 pm",
+      "artist": "Owl City",
+      "title": "Fireflies"
     }
   ],
   "recent": [
+    {
+      "time": "1:37 pm",
+      "artist": "Pulp",
+      "title": "Babies",
+      "album": "His N Hers • 1994"
+    },
     {
       "time": "1:35 pm",
       "artist": "Johnny Cash",
@@ -169,11 +175,6 @@
       "time": "10:59 am",
       "artist": "Charles Bradley",
       "title": "Strictly Reserved For You"
-    },
-    {
-      "time": "10:55 am",
-      "artist": "Melissa Etheridge",
-      "title": "Come To My Window"
     }
   ]
 }
