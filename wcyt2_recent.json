@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-04T03:48:30",
+  "updatedAt": "2026-12-04T03:52:05",
   "now": {
-    "artist": "The Byrds",
-    "title": "Eight Miles High",
-    "album": "Fifth Dimension • 1966",
+    "artist": "Neil Diamond",
+    "title": "Song Sung Blue",
+    "album": "Moods • 1972",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:52 am",
-      "artist": "Neil Diamond",
-      "title": "Song Sung Blue"
-    },
     {
       "time": "3:55 am",
       "artist": "Deftones",
@@ -26,9 +21,20 @@
       "time": "4:02 am",
       "artist": "The Mountain Goats",
       "title": "Letter From Belgium"
+    },
+    {
+      "time": "4:05 am",
+      "artist": "The Byrds",
+      "title": "Hickory Wind"
     }
   ],
   "recent": [
+    {
+      "time": "3:52 am",
+      "artist": "Neil Diamond",
+      "title": "Song Sung Blue",
+      "album": "Moods • 1972"
+    },
     {
       "time": "3:48 am",
       "artist": "The Byrds",
@@ -172,12 +178,6 @@
       "artist": "Celine Dion",
       "title": "Because You Loved Me",
       "album": "Falling Into You • 1996"
-    },
-    {
-      "time": "2:13 am",
-      "artist": "Against Me!",
-      "title": "I Was a Teenage Anarchist",
-      "album": "White Crosses • 2010"
     }
   ]
 }
