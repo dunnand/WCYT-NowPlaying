@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-04T09:17:00",
+  "updatedAt": "2026-12-04T09:20:02",
   "now": {
-    "artist": "Le Tigre",
-    "title": "Deceptacon",
-    "album": "Le Tigre • 1999",
-    "category": "TUNES"
+    "artist": "Wipers",
+    "title": "Doom Town",
+    "album": "Over the Edge • 1983",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:20 am",
-      "artist": "Wipers",
-      "title": "Doom Town"
-    },
     {
       "time": "9:24 am",
       "artist": "Pretenders",
@@ -21,9 +16,20 @@
       "time": "9:26 am",
       "artist": "Arctic Monkeys",
       "title": "Body Paint"
+    },
+    {
+      "time": "9:31 am",
+      "artist": "The Only Ones",
+      "title": "Another Girl, Another Planet"
     }
   ],
   "recent": [
+    {
+      "time": "9:20 am",
+      "artist": "Wipers",
+      "title": "Doom Town",
+      "album": "Over the Edge • 1983"
+    },
     {
       "time": "9:16 am",
       "artist": "Le Tigre",
@@ -167,12 +173,6 @@
       "artist": "The Byrds",
       "title": "You Ain't Going Nowhere",
       "album": "Sweetheart of the Rodeo • 1968"
-    },
-    {
-      "time": "7:49 am",
-      "artist": "Phoenix",
-      "title": "Long Distance Call",
-      "album": "It's Never Been Like That • 2006"
     }
   ]
 }
