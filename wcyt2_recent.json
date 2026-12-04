@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-04T00:15:38",
+  "updatedAt": "2026-12-04T00:26:42",
   "now": {
-    "artist": "The Chambers Brothers",
-    "title": "Time Has Come Today",
-    "album": "",
+    "artist": "Another Sunny Day",
+    "title": "I'm In Love With A Girl Who Doesn't Know I Exist",
+    "album": "London Weekend • 1992",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:26 am",
-      "artist": "Another Sunny Day",
-      "title": "I'm In Love With A Girl Who Doesn't Know I Exist"
-    },
     {
       "time": "12:28 am",
       "artist": "Orchestral Manoeuvres in the Dark",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "12:26 am",
+      "artist": "Another Sunny Day",
+      "title": "I'm In Love With A Girl Who Doesn't Know I Exist",
+      "album": "London Weekend • 1992"
+    },
     {
       "time": "12:15 am",
       "artist": "The Chambers Brothers",
@@ -172,12 +173,6 @@
       "artist": "The Fixx",
       "title": "The Sign Of Fire",
       "album": "Reach the Beach • 1983"
-    },
-    {
-      "time": "9:29 pm",
-      "artist": "The Allman Brothers Band",
-      "title": "Ramblin' Man",
-      "album": "Brothers and Sisters • 1973"
     }
   ]
 }
