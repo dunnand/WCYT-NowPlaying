@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T20:47:43",
+  "updatedAt": "2026-12-03T20:49:57",
   "now": {
-    "artist": "The Everly Brothers",
-    "title": "Bye, Bye Love",
-    "album": "The Everly Brothers • 1958",
-    "category": "AUDIO"
+    "artist": "Modest Mouse",
+    "title": "Alone Down There",
+    "album": "The Moon & Antarctica • 2000",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "8:50 pm",
-      "artist": "Modest Mouse",
-      "title": "Alone Down There"
-    },
     {
       "time": "8:52 pm",
       "artist": "The Beatles",
@@ -21,9 +16,20 @@
       "time": "8:55 pm",
       "artist": "The Afghan Whigs",
       "title": "Algiers"
+    },
+    {
+      "time": "8:59 pm",
+      "artist": "The Cure",
+      "title": "Friday I'm in Love"
     }
   ],
   "recent": [
+    {
+      "time": "8:49 pm",
+      "artist": "Modest Mouse",
+      "title": "Alone Down There",
+      "album": "The Moon & Antarctica • 2000"
+    },
     {
       "time": "8:47 pm",
       "artist": "The Everly Brothers",
@@ -167,12 +173,6 @@
       "artist": "Laurie Anderson",
       "title": "O Superman",
       "album": "Big Science • 1982"
-    },
-    {
-      "time": "6:55 pm",
-      "artist": "Kool & The Gang",
-      "title": "Cherish",
-      "album": "Emergency • 1985"
     }
   ]
 }
