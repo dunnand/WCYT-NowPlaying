@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-04T09:43:56",
+  "updatedAt": "2026-12-04T09:51:00",
   "now": {
-    "artist": "The Doors",
-    "title": "Light My Fire",
-    "album": "The Doors • 1967",
+    "artist": "Pink Floyd",
+    "title": "Run Like Hell",
+    "album": "The Wall • 1979",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:51 am",
-      "artist": "Pink Floyd",
-      "title": "Run Like Hell"
-    },
     {
       "time": "9:55 am",
       "artist": "Mad Season",
@@ -26,9 +21,20 @@
       "time": "10:02 am",
       "artist": "Kasabian",
       "title": "Club Foot"
+    },
+    {
+      "time": "10:06 am",
+      "artist": "The Doors",
+      "title": "Love Me Two Times"
     }
   ],
   "recent": [
+    {
+      "time": "9:51 am",
+      "artist": "Pink Floyd",
+      "title": "Run Like Hell",
+      "album": "The Wall • 1979"
+    },
     {
       "time": "9:43 am",
       "artist": "The Doors",
@@ -172,12 +178,6 @@
       "artist": "Jewel",
       "title": "Foolish Games",
       "album": "Pieces of You • 1997"
-    },
-    {
-      "time": "8:16 am",
-      "artist": "Chance the Rapper feat. Lil Wayne & 2 Chainz",
-      "title": "No Problem",
-      "album": "Coloring Book • 2016"
     }
   ]
 }
