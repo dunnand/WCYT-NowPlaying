@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T19:50:16",
+  "updatedAt": "2026-12-03T19:55:22",
   "now": {
-    "artist": "The Beatles",
-    "title": "Within You Without You",
-    "album": "Sgt. Pepper's Lonely Hearts Club Band • 1967",
-    "category": "AUDIO"
+    "artist": "Vampire Weekend",
+    "title": "Unbelievers",
+    "album": "Modern Vampires Of The City • 2013",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "7:55 pm",
-      "artist": "Vampire Weekend",
-      "title": "Unbelievers"
-    },
     {
       "time": "7:58 pm",
       "artist": "My Bloody Valentine",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "7:55 pm",
+      "artist": "Vampire Weekend",
+      "title": "Unbelievers",
+      "album": "Modern Vampires Of The City • 2013"
+    },
     {
       "time": "7:50 pm",
       "artist": "The Beatles",
@@ -170,11 +171,6 @@
       "time": "5:45 pm",
       "artist": "Sheryl Crow",
       "title": "All I Wanna Do"
-    },
-    {
-      "time": "5:42 pm",
-      "artist": "Taylor Swift",
-      "title": "Lover"
     }
   ]
 }
