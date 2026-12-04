@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-04T14:37:35",
+  "updatedAt": "2026-12-04T14:41:32",
   "now": {
-    "artist": "Sarah McLachlan",
-    "title": "Adia",
-    "album": "Surfacing • 1998",
+    "artist": "Commodores",
+    "title": "Nightshift",
+    "album": "Nightshift • 1985",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:41 pm",
-      "artist": "Commodores",
-      "title": "Nightshift"
-    },
     {
       "time": "2:46 pm",
       "artist": "Crosby, Stills & Nash",
@@ -26,9 +21,20 @@
       "time": "2:52 pm",
       "artist": "Sugarloaf",
       "title": "Green-Eyed Lady"
+    },
+    {
+      "time": "2:55 pm",
+      "artist": "Spoon",
+      "title": "The Agony of Laffitte"
     }
   ],
   "recent": [
+    {
+      "time": "2:41 pm",
+      "artist": "Commodores",
+      "title": "Nightshift",
+      "album": "Nightshift • 1985"
+    },
     {
       "time": "2:37 pm",
       "artist": "Sarah McLachlan",
@@ -151,11 +157,6 @@
       "time": "11:58 am",
       "artist": "Chuck Berry",
       "title": "Too Much Monkey Business"
-    },
-    {
-      "time": "11:55 am",
-      "artist": "Ned's Atomic Dustbin",
-      "title": "Happy"
     }
   ]
 }
