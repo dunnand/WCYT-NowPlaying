@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-04T07:32:13",
+  "updatedAt": "2026-12-04T07:36:19",
   "now": {
-    "artist": "Tina Turner",
-    "title": "We Don't Need Another Hero",
-    "album": "Mad Max Beyond Thunderdome • 1985",
+    "artist": "Tom Petty",
+    "title": "Jammin' Me",
+    "album": "Let Me Up • 1987",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:36 am",
-      "artist": "Tom Petty",
-      "title": "Jammin' Me"
-    },
     {
       "time": "7:40 am",
       "artist": "Miley Cyrus",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "7:36 am",
+      "artist": "Tom Petty",
+      "title": "Jammin' Me",
+      "album": "Let Me Up • 1987"
+    },
     {
       "time": "7:32 am",
       "artist": "Tina Turner",
@@ -172,12 +173,6 @@
       "artist": "Simon & Garfunkel",
       "title": "Bridge Over Troubled Water",
       "album": "Bridge Over Troubled Water • 1970"
-    },
-    {
-      "time": "5:59 am",
-      "artist": "A Tribe Called Quest",
-      "title": "The Space Program",
-      "album": "We got it from Here... Thank You 4 Your service • 2016"
     }
   ]
 }
