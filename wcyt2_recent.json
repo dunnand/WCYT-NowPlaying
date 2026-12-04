@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-04T01:09:13",
+  "updatedAt": "2026-12-04T01:09:25",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "The Beatles",
+    "title": "You Never Give Me Your Money",
+    "album": "Abbey Road • 1969",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:09 am",
-      "artist": "The Beatles",
-      "title": "You Never Give Me Your Money"
-    },
     {
       "time": "1:13 am",
       "artist": "The Beach Boys",
@@ -26,9 +21,20 @@
       "time": "1:21 am",
       "artist": "Blur",
       "title": "For Tomorrow"
+    },
+    {
+      "time": "1:25 am",
+      "artist": "The Police",
+      "title": "Every Breath You Take"
     }
   ],
   "recent": [
+    {
+      "time": "1:09 am",
+      "artist": "The Beatles",
+      "title": "You Never Give Me Your Money",
+      "album": "Abbey Road • 1969"
+    },
     {
       "time": "1:03 am",
       "artist": "Joanna Newsom",
@@ -172,12 +178,6 @@
       "artist": "Marc Cohn",
       "title": "Walking In Memphis",
       "album": "Marc Cohn • 1991"
-    },
-    {
-      "time": "10:16 pm",
-      "artist": "Usher",
-      "title": "DJ Got Us Falling In Love",
-      "album": "Raymond v. Raymond • 2010"
     }
   ]
 }
