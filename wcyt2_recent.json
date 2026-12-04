@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-04T11:55:00",
+  "updatedAt": "2026-12-04T11:58:43",
   "now": {
-    "artist": "Ned's Atomic Dustbin",
-    "title": "Happy",
-    "album": "God Fodder • 1991",
-    "category": "TUNES"
+    "artist": "Chuck Berry",
+    "title": "Too Much Monkey Business",
+    "album": "After School Session • 1957",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "11:58 am",
-      "artist": "Chuck Berry",
-      "title": "Too Much Monkey Business"
-    },
     {
       "time": "12:01 pm",
       "artist": "LCD Soundsystem",
@@ -26,9 +21,20 @@
       "time": "12:18 pm",
       "artist": "Charles Bradley",
       "title": "Victim Of Loving"
+    },
+    {
+      "time": "12:22 pm",
+      "artist": "Nas",
+      "title": "It Ain't Hard to Tell"
     }
   ],
   "recent": [
+    {
+      "time": "11:58 am",
+      "artist": "Chuck Berry",
+      "title": "Too Much Monkey Business",
+      "album": "After School Session • 1957"
+    },
     {
       "time": "11:54 am",
       "artist": "Ned's Atomic Dustbin",
@@ -153,11 +159,6 @@
       "time": "9:55 am",
       "artist": "Mad Season",
       "title": "I Don't Know Anything"
-    },
-    {
-      "time": "9:51 am",
-      "artist": "Pink Floyd",
-      "title": "Run Like Hell"
     }
   ]
 }
