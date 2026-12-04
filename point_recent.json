@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-04T03:55:28",
+  "updatedAt": "2026-12-04T03:59:20",
   "now": {
-    "artist": "My Morning Jacket",
-    "title": "Lowdown",
-    "album": "At Dawn • 2001",
+    "artist": "The Clash",
+    "title": "London's Burning",
+    "album": "The Clash • 1977",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:59 am",
-      "artist": "The Clash",
-      "title": "London's Burning"
-    },
     {
       "time": "4:01 am",
       "artist": "Mamalarky",
@@ -26,9 +21,20 @@
       "time": "4:13 am",
       "artist": "Kim Deal",
       "title": "Nobody Loves You More"
+    },
+    {
+      "time": "4:16 am",
+      "artist": "The Strokes",
+      "title": "Going Shopping"
     }
   ],
   "recent": [
+    {
+      "time": "3:59 am",
+      "artist": "The Clash",
+      "title": "London's Burning",
+      "album": "The Clash • 1977"
+    },
     {
       "time": "3:55 am",
       "artist": "My Morning Jacket",
@@ -168,11 +174,6 @@
       "time": "2:03 am",
       "artist": "The National",
       "title": "Light Years"
-    },
-    {
-      "time": "1:58 am",
-      "artist": "Hiatus Kaiyote",
-      "title": "Telescope"
     }
   ]
 }
