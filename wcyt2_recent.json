@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T19:35:22",
+  "updatedAt": "2026-12-03T19:40:21",
   "now": {
-    "artist": "My Bloody Valentine",
-    "title": "Sometimes",
-    "album": "Loveless • 1991",
-    "category": "TUNES"
+    "artist": "Bobby Darin",
+    "title": "Mack The Knife",
+    "album": "That's All • 1959",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:40 pm",
-      "artist": "Bobby Darin",
-      "title": "Mack The Knife"
-    },
     {
       "time": "7:43 pm",
       "artist": "Jesu",
@@ -26,9 +21,20 @@
       "time": "7:55 pm",
       "artist": "Vampire Weekend",
       "title": "Unbelievers"
+    },
+    {
+      "time": "7:58 pm",
+      "artist": "My Bloody Valentine",
+      "title": "Only Shallow"
     }
   ],
   "recent": [
+    {
+      "time": "7:40 pm",
+      "artist": "Bobby Darin",
+      "title": "Mack The Knife",
+      "album": "That's All • 1959"
+    },
     {
       "time": "7:35 pm",
       "artist": "My Bloody Valentine",
@@ -167,11 +173,6 @@
       "time": "5:35 pm",
       "artist": "of Montreal",
       "title": "Lysergic Bliss"
-    },
-    {
-      "time": "5:33 pm",
-      "artist": "Sam Cooke",
-      "title": "You Send Me"
     }
   ]
 }
