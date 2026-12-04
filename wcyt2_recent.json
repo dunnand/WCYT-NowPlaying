@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-04T05:13:56",
+  "updatedAt": "2026-12-04T05:14:18",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "The Byrds",
+    "title": "My Back Pages",
+    "album": "Younger Than Yesterday • 1967",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:14 am",
-      "artist": "The Byrds",
-      "title": "My Back Pages"
-    },
     {
       "time": "5:17 am",
       "artist": "A Tribe Called Quest",
@@ -26,9 +21,20 @@
       "time": "5:28 am",
       "artist": "Eels",
       "title": "3 Speed"
+    },
+    {
+      "time": "5:31 am",
+      "artist": "Stevie Wonder",
+      "title": "Happy Birthday"
     }
   ],
   "recent": [
+    {
+      "time": "5:14 am",
+      "artist": "The Byrds",
+      "title": "My Back Pages",
+      "album": "Younger Than Yesterday • 1967"
+    },
     {
       "time": "5:10 am",
       "artist": "My Morning Jacket",
@@ -172,12 +178,6 @@
       "artist": "Weezer",
       "title": "Hero",
       "album": "Van Weezer • 2021"
-    },
-    {
-      "time": "3:28 am",
-      "artist": "Rolling Stones",
-      "title": "One Hit (To The Body)",
-      "album": "Dirty Work • 1986"
     }
   ]
 }
