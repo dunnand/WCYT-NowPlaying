@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-04T14:04:42",
+  "updatedAt": "2026-12-04T14:09:14",
   "now": {
-    "artist": "Coldplay",
-    "title": "Paradise",
-    "album": "Mylo Xyloto • 2011",
+    "artist": "Elton John",
+    "title": "Daniel",
+    "album": "Don't Shoot Me I'm Only the Piano Player • 1973",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:09 pm",
-      "artist": "Elton John",
-      "title": "Daniel"
-    },
     {
       "time": "2:13 pm",
       "artist": "Rage Against the Machine",
@@ -26,9 +21,20 @@
       "time": "2:20 pm",
       "artist": "Interpol",
       "title": "Take You On A Cruise"
+    },
+    {
+      "time": "2:25 pm",
+      "artist": "Panic At The Disco",
+      "title": "I Write Sins Not Tragedies"
     }
   ],
   "recent": [
+    {
+      "time": "2:09 pm",
+      "artist": "Elton John",
+      "title": "Daniel",
+      "album": "Don't Shoot Me I'm Only the Piano Player • 1973"
+    },
     {
       "time": "2:04 pm",
       "artist": "Coldplay",
@@ -172,12 +178,6 @@
       "artist": "Chuck Berry",
       "title": "Too Much Monkey Business",
       "album": "After School Session • 1957"
-    },
-    {
-      "time": "11:54 am",
-      "artist": "Ned's Atomic Dustbin",
-      "title": "Happy",
-      "album": "God Fodder • 1991"
     }
   ]
 }
