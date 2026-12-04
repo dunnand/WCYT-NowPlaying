@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-04T15:05:15",
+  "updatedAt": "2026-12-04T15:10:28",
   "now": {
-    "artist": "The Kinks",
-    "title": "Shangri-La",
-    "album": "Arthur • 1969",
+    "artist": "David Bowie",
+    "title": "I Can't Give Everything Away",
+    "album": "Blackstar • 2016",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:10 pm",
-      "artist": "David Bowie",
-      "title": "I Can't Give Everything Away"
-    },
     {
       "time": "3:16 pm",
       "artist": "Stereolab",
@@ -21,9 +16,20 @@
       "time": "3:19 pm",
       "artist": "Suede",
       "title": "Beautiful Ones (Remastered)"
+    },
+    {
+      "time": "3:23 pm",
+      "artist": "Descendents",
+      "title": "Suburban Home"
     }
   ],
   "recent": [
+    {
+      "time": "3:10 pm",
+      "artist": "David Bowie",
+      "title": "I Can't Give Everything Away",
+      "album": "Blackstar • 2016"
+    },
     {
       "time": "3:05 pm",
       "artist": "The Kinks",
@@ -154,11 +160,6 @@
       "time": "12:35 pm",
       "artist": "Beyonce",
       "title": "BREAK MY SOUL"
-    },
-    {
-      "time": "12:33 pm",
-      "artist": "Bad Brains",
-      "title": "Sailin' On"
     }
   ]
 }
