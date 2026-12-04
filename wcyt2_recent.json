@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-03T19:24:06",
+  "updatedAt": "2026-12-03T19:27:22",
   "now": {
-    "artist": "Olivia Newton-John",
-    "title": "Please Mr. Please",
-    "album": "Have You Never Been Mellow • 1975",
+    "artist": "The Beatles",
+    "title": "While My Guitar Gently Weeps",
+    "album": "The Beatles • 1968",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:27 pm",
-      "artist": "The Beatles",
-      "title": "While My Guitar Gently Weeps"
-    },
     {
       "time": "7:32 pm",
       "artist": "Paul McCartney",
@@ -23,7 +18,7 @@
       "title": "Sometimes"
     },
     {
-      "time": "7:41 pm",
+      "time": "7:40 pm",
       "artist": "Bobby Darin",
       "title": "Mack The Knife"
     },
@@ -34,6 +29,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "7:27 pm",
+      "artist": "The Beatles",
+      "title": "While My Guitar Gently Weeps",
+      "album": "The Beatles • 1968"
+    },
     {
       "time": "7:24 pm",
       "artist": "Olivia Newton-John",
@@ -169,11 +170,6 @@
       "time": "5:25 pm",
       "artist": "Doobie Brothers",
       "title": "Rockin' Down The Highway"
-    },
-    {
-      "time": "5:23 pm",
-      "artist": "The Beatles",
-      "title": "What Goes On"
     }
   ]
 }
