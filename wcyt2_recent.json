@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-04T18:37:14",
+  "updatedAt": "2026-12-04T18:37:45",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Eurythmics",
+    "title": "Sweet Dreams (Are Made Of This)",
+    "album": "Sweet Dreams • 1983",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "6:37 pm",
-      "artist": "Eurythmics",
-      "title": "Sweet Dreams (Are Made Of This)"
-    },
     {
       "time": "6:41 pm",
       "artist": "Faith No More",
@@ -26,9 +21,20 @@
       "time": "6:48 pm",
       "artist": "Steve Miller Band",
       "title": "Take The Money And Run"
+    },
+    {
+      "time": "6:51 pm",
+      "artist": "Black Sabbath",
+      "title": "N.I.B."
     }
   ],
   "recent": [
+    {
+      "time": "6:37 pm",
+      "artist": "Eurythmics",
+      "title": "Sweet Dreams (Are Made Of This)",
+      "album": "Sweet Dreams • 1983"
+    },
     {
       "time": "6:32 pm",
       "artist": "Wilson Phillips",
@@ -172,12 +178,6 @@
       "artist": "The Kinks",
       "title": "Tired of Waiting for You",
       "album": "Kinda Kinks • 1965"
-    },
-    {
-      "time": "4:54 pm",
-      "artist": "Bob Seger & The Silver Bullet Band",
-      "title": "Still The Same",
-      "album": "Stranger in Town • 1978"
     }
   ]
 }
