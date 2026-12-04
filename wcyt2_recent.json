@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-04T09:51:00",
+  "updatedAt": "2026-12-04T09:55:19",
   "now": {
-    "artist": "Pink Floyd",
-    "title": "Run Like Hell",
-    "album": "The Wall • 1979",
+    "artist": "Mad Season",
+    "title": "I Don't Know Anything",
+    "album": "Above • 1995",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:55 am",
-      "artist": "Mad Season",
-      "title": "I Don't Know Anything"
-    },
     {
       "time": "10:00 am",
       "artist": "Fats Domino",
@@ -26,9 +21,20 @@
       "time": "10:06 am",
       "artist": "The Doors",
       "title": "Love Me Two Times"
+    },
+    {
+      "time": "10:09 am",
+      "artist": "Charles Bradley",
+      "title": "Ain't It a Sin"
     }
   ],
   "recent": [
+    {
+      "time": "9:55 am",
+      "artist": "Mad Season",
+      "title": "I Don't Know Anything",
+      "album": "Above • 1995"
+    },
     {
       "time": "9:51 am",
       "artist": "Pink Floyd",
@@ -172,12 +178,6 @@
       "artist": "KRS-One",
       "title": "Sound of da Police",
       "album": "Return of the Boom Bap • 1993"
-    },
-    {
-      "time": "8:20 am",
-      "artist": "Jewel",
-      "title": "Foolish Games",
-      "album": "Pieces of You • 1997"
     }
   ]
 }
