@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-04T19:18:14",
+  "updatedAt": "2026-12-04T19:20:23",
   "now": {
-    "artist": "The Kinks",
-    "title": "You Really Got Me",
-    "album": "Kinks • 1964",
+    "artist": "Foo Fighters",
+    "title": "Rope",
+    "album": "Wasting Light • 2011",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:20 pm",
-      "artist": "Foo Fighters",
-      "title": "Rope"
-    },
     {
       "time": "7:24 pm",
       "artist": "Montell Jordan",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "7:20 pm",
+      "artist": "Foo Fighters",
+      "title": "Rope",
+      "album": "Wasting Light • 2011"
+    },
     {
       "time": "7:18 pm",
       "artist": "The Kinks",
@@ -172,12 +173,6 @@
       "artist": "The Mountain Goats",
       "title": "Palmcorder Yajna",
       "album": "We Shall All Be Healed • 2004"
-    },
-    {
-      "time": "5:43 pm",
-      "artist": "Billie Eilish",
-      "title": "LUNCH",
-      "album": "Hit Me Hard and Soft • 2024"
     }
   ]
 }
