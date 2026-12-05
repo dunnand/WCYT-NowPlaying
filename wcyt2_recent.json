@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-05T15:17:54",
+  "updatedAt": "2026-12-05T15:22:17",
   "now": {
-    "artist": "Coldplay",
-    "title": "Trouble",
-    "album": "Parachutes • 2000",
+    "artist": "Leon Bridges",
+    "title": "Beyond",
+    "album": "Good Thing • 2018",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:22 pm",
-      "artist": "Leon Bridges",
-      "title": "Beyond"
-    },
     {
       "time": "3:26 pm",
       "artist": "Rolling Stones",
@@ -26,9 +21,20 @@
       "time": "3:33 pm",
       "artist": "Leon Bridges",
       "title": "Coming Home"
+    },
+    {
+      "time": "3:37 pm",
+      "artist": "Coldplay",
+      "title": "Yellow"
     }
   ],
   "recent": [
+    {
+      "time": "3:22 pm",
+      "artist": "Leon Bridges",
+      "title": "Beyond",
+      "album": "Good Thing • 2018"
+    },
     {
       "time": "3:17 pm",
       "artist": "Coldplay",
@@ -172,12 +178,6 @@
       "artist": "Leonard Cohen",
       "title": "I Want It Darker",
       "album": "You Want It Darker • 2016"
-    },
-    {
-      "time": "1:43 pm",
-      "artist": "Coldplay",
-      "title": "Speed of Sound",
-      "album": "X&Y • 2005"
     }
   ]
 }
