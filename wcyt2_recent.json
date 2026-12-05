@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-04T19:20:23",
+  "updatedAt": "2026-12-04T19:24:45",
   "now": {
-    "artist": "Foo Fighters",
-    "title": "Rope",
-    "album": "Wasting Light • 2011",
+    "artist": "Montell Jordan",
+    "title": "This Is How We Do It",
+    "album": "This Is How We Do It • 1995",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:24 pm",
-      "artist": "Montell Jordan",
-      "title": "This Is How We Do It"
-    },
     {
       "time": "7:28 pm",
       "artist": "k.d. lang",
@@ -21,9 +16,20 @@
       "time": "7:33 pm",
       "artist": "Falco",
       "title": "Rock Me Amadeus"
+    },
+    {
+      "time": "7:36 pm",
+      "artist": "Gang of Four",
+      "title": "I Love A Man In Uniform"
     }
   ],
   "recent": [
+    {
+      "time": "7:24 pm",
+      "artist": "Montell Jordan",
+      "title": "This Is How We Do It",
+      "album": "This Is How We Do It • 1995"
+    },
     {
       "time": "7:20 pm",
       "artist": "Foo Fighters",
@@ -167,12 +173,6 @@
       "artist": "Paul McCartney and Wings",
       "title": "Silly Love Songs",
       "album": "Wings at the Speed of Sound • 1976"
-    },
-    {
-      "time": "5:46 pm",
-      "artist": "The Mountain Goats",
-      "title": "Palmcorder Yajna",
-      "album": "We Shall All Be Healed • 2004"
     }
   ]
 }
