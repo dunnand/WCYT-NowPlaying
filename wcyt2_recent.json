@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-04T20:26:13",
+  "updatedAt": "2026-12-04T20:26:23",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Bananarama",
+    "title": "Venus",
+    "album": "True Confessions • 1986",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:26 pm",
-      "artist": "Bananarama",
-      "title": "Venus"
-    },
     {
       "time": "8:30 pm",
       "artist": "Barbra Streisand",
@@ -26,9 +21,20 @@
       "time": "8:39 pm",
       "artist": "The Saints",
       "title": "(I'M) Stranded"
+    },
+    {
+      "time": "8:42 pm",
+      "artist": "Blondie",
+      "title": "Heart of Glass"
     }
   ],
   "recent": [
+    {
+      "time": "8:26 pm",
+      "artist": "Bananarama",
+      "title": "Venus",
+      "album": "True Confessions • 1986"
+    },
     {
       "time": "8:22 pm",
       "artist": "Ozzy Osbourne",
@@ -172,12 +178,6 @@
       "artist": "Black Sabbath",
       "title": "N.I.B.",
       "album": "Black Sabbath • 1970"
-    },
-    {
-      "time": "6:48 pm",
-      "artist": "Steve Miller Band",
-      "title": "Take The Money And Run",
-      "album": "Fly Like an Eagle • 1976"
     }
   ]
 }
