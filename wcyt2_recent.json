@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-04T19:03:13",
+  "updatedAt": "2026-12-04T19:06:23",
   "now": {
-    "artist": "Carly Simon",
-    "title": "You Belong To Me",
-    "album": "Boys in the Trees • 1978",
+    "artist": "Jesus Jones",
+    "title": "Right Here, Right Now",
+    "album": "Doubt • 1991",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:06 pm",
-      "artist": "Jesus Jones",
-      "title": "Right Here, Right Now"
-    },
     {
       "time": "7:09 pm",
       "artist": "The Fleetwoods",
@@ -26,9 +21,20 @@
       "time": "7:18 pm",
       "artist": "The Kinks",
       "title": "You Really Got Me"
+    },
+    {
+      "time": "7:20 pm",
+      "artist": "Foo Fighters",
+      "title": "Rope"
     }
   ],
   "recent": [
+    {
+      "time": "7:06 pm",
+      "artist": "Jesus Jones",
+      "title": "Right Here, Right Now",
+      "album": "Doubt • 1991"
+    },
     {
       "time": "7:03 pm",
       "artist": "Carly Simon",
@@ -172,12 +178,6 @@
       "artist": "Vanessa Williams",
       "title": "Colors Of The Wind",
       "album": "The Sweetest Days • 1995"
-    },
-    {
-      "time": "5:25 pm",
-      "artist": "Uncle Tupelo",
-      "title": "Gun",
-      "album": "Still Feel Gone • 1991"
     }
   ]
 }
