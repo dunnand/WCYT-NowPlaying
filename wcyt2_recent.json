@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-05T12:36:49",
+  "updatedAt": "2026-12-05T12:42:02",
   "now": {
-    "artist": "Townes Van Zandt",
-    "title": "For the Sake of the Song",
-    "album": "Townes Van Zandt • 1969",
+    "artist": "Jim Croce",
+    "title": "Time In A Bottle",
+    "album": "You Dont Mess Around with Jim • 1972",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:42 pm",
-      "artist": "Jim Croce",
-      "title": "Time In A Bottle"
-    },
     {
       "time": "12:44 pm",
       "artist": "Archers of Loaf",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "12:42 pm",
+      "artist": "Jim Croce",
+      "title": "Time In A Bottle",
+      "album": "You Dont Mess Around with Jim • 1972"
+    },
     {
       "time": "12:36 pm",
       "artist": "Townes Van Zandt",
@@ -172,12 +173,6 @@
       "artist": "Slowdive",
       "title": "Slowdive",
       "album": "Just for a Day • 1991"
-    },
-    {
-      "time": "11:02 am",
-      "artist": "Kendrick Lamar",
-      "title": "King Kunta",
-      "album": "To Pimp a Butterfly • 2015"
     }
   ]
 }
