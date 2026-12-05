@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-05T01:09:04",
+  "updatedAt": "2026-12-05T01:12:07",
   "now": {
     "artist": "OK Go",
-    "title": "Do What You Want",
-    "album": "Oh No • 2005",
+    "title": "Get Over It",
+    "album": "OK Go • 2002",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:12 am",
-      "artist": "OK Go",
-      "title": "Get Over It"
-    },
     {
       "time": "1:15 am",
       "artist": "Gorillaz",
@@ -26,9 +21,20 @@
       "time": "1:26 am",
       "artist": "Paula Cole",
       "title": "I Don't Want To Wait"
+    },
+    {
+      "time": "1:30 am",
+      "artist": "Human League",
+      "title": "(Keep Feeling) Fascination"
     }
   ],
   "recent": [
+    {
+      "time": "1:12 am",
+      "artist": "OK Go",
+      "title": "Get Over It",
+      "album": "OK Go • 2002"
+    },
     {
       "time": "1:09 am",
       "artist": "OK Go",
@@ -172,12 +178,6 @@
       "artist": "The Kinks",
       "title": "Picture Book",
       "album": "The Kinks Are the Village Green Preservation Society • 1968"
-    },
-    {
-      "time": "11:30 pm",
-      "artist": "T. Rex",
-      "title": "Bang A Gong (Get It On)",
-      "album": "Electric Warrior • 1972"
     }
   ]
 }
