@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-05T13:39:45",
+  "updatedAt": "2026-12-05T13:43:27",
   "now": {
     "artist": "Coldplay",
-    "title": "In My Place",
-    "album": "A Rush of Blood to the Head • 2002",
+    "title": "Speed of Sound",
+    "album": "X&Y • 2005",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:43 pm",
-      "artist": "Coldplay",
-      "title": "Speed of Sound"
-    },
     {
       "time": "1:48 pm",
       "artist": "Leonard Cohen",
@@ -26,9 +21,20 @@
       "time": "1:57 pm",
       "artist": "A Tribe Called Quest",
       "title": "Excursions"
+    },
+    {
+      "time": "2:01 pm",
+      "artist": "Sheila E.",
+      "title": "The Glamorous Life"
     }
   ],
   "recent": [
+    {
+      "time": "1:43 pm",
+      "artist": "Coldplay",
+      "title": "Speed of Sound",
+      "album": "X&Y • 2005"
+    },
     {
       "time": "1:39 pm",
       "artist": "Coldplay",
@@ -172,12 +178,6 @@
       "artist": "Robert Palmer",
       "title": "Addicted To Love",
       "album": "Riptide • 1986"
-    },
-    {
-      "time": "12:10 pm",
-      "artist": "Aphex Twin",
-      "title": "Windowlicker",
-      "album": "single • 1999"
     }
   ]
 }
