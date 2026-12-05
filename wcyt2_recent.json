@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-05T01:59:13",
+  "updatedAt": "2026-12-05T01:59:25",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "The Meters",
+    "title": "Cissy Strut",
+    "album": "The Meters • 1969",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:59 am",
-      "artist": "The Meters",
-      "title": "Cissy Strut"
-    },
     {
       "time": "2:02 am",
       "artist": "Gorillaz",
@@ -26,9 +21,20 @@
       "time": "2:10 am",
       "artist": "Modest Mouse",
       "title": "Doin' the Cockroach"
+    },
+    {
+      "time": "2:15 am",
+      "artist": "John Cougar",
+      "title": "Hand To Hold On To"
     }
   ],
   "recent": [
+    {
+      "time": "1:59 am",
+      "artist": "The Meters",
+      "title": "Cissy Strut",
+      "album": "The Meters • 1969"
+    },
     {
       "time": "1:56 am",
       "artist": "Chantels",
@@ -172,12 +178,6 @@
       "artist": "Grandmaster Flash & The Furious Five",
       "title": "The Message",
       "album": "The Message • 1982"
-    },
-    {
-      "time": "12:24 am",
-      "artist": "Glenn Frey",
-      "title": "You Belong To The City",
-      "album": "Miami Vice soundtrack • 1985"
     }
   ]
 }
