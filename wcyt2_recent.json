@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-05T10:41:25",
+  "updatedAt": "2026-12-05T10:44:28",
   "now": {
-    "artist": "The Who",
-    "title": "The Kids Are Alright",
-    "album": "My Generation • 1965",
+    "artist": "Queen",
+    "title": "One Vision",
+    "album": "",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:44 am",
-      "artist": "Queen",
-      "title": "One Vision"
-    },
     {
       "time": "10:49 am",
       "artist": "Slowdive",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "10:44 am",
+      "artist": "Queen",
+      "title": "One Vision",
+      "album": ""
+    },
     {
       "time": "10:41 am",
       "artist": "The Who",
@@ -172,12 +173,6 @@
       "artist": "Matthew Sweet",
       "title": "Girlfriend",
       "album": ""
-    },
-    {
-      "time": "8:57 am",
-      "artist": "Kamasi Washington",
-      "title": "Street Fighter Mas",
-      "album": "Heaven and Earth • 2018"
     }
   ]
 }
