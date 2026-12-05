@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-05T09:30:04",
+  "updatedAt": "2026-12-05T09:35:23",
   "now": {
-    "artist": "The Congos",
-    "title": "Fisherman",
-    "album": "Heart of the Congos • 1977",
+    "artist": "Bob Dylan",
+    "title": "Mississippi",
+    "album": "Love and Theft • 2001",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:35 am",
-      "artist": "Bob Dylan",
-      "title": "Mississippi"
-    },
     {
       "time": "9:40 am",
       "artist": "Kendrick Lamar",
@@ -34,6 +29,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "9:35 am",
+      "artist": "Bob Dylan",
+      "title": "Mississippi",
+      "album": "Love and Theft • 2001"
+    },
     {
       "time": "9:30 am",
       "artist": "The Congos",
@@ -177,12 +178,6 @@
       "artist": "blink-182",
       "title": "Always",
       "album": "blink-182 • 2003"
-    },
-    {
-      "time": "7:41 am",
-      "artist": "Black Pumas",
-      "title": "I'm Ready",
-      "album": "Black Pumas • 2021"
     }
   ]
 }
