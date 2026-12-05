@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-05T14:39:01",
+  "updatedAt": "2026-12-05T14:44:03",
   "now": {
-    "artist": "Coldplay",
-    "title": "Talk",
-    "album": "X&Y • 2005",
+    "artist": "The Velvet Underground",
+    "title": "Candy Says",
+    "album": "The Velvet Underground • 1969",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:44 pm",
-      "artist": "The Velvet Underground",
-      "title": "Candy Says"
-    },
     {
       "time": "2:48 pm",
       "artist": "Leon Bridges",
@@ -26,9 +21,20 @@
       "time": "2:55 pm",
       "artist": "Beastie Boys",
       "title": "Gratitude"
+    },
+    {
+      "time": "2:57 pm",
+      "artist": "The Smithereens",
+      "title": "Blood And Roses"
     }
   ],
   "recent": [
+    {
+      "time": "2:44 pm",
+      "artist": "The Velvet Underground",
+      "title": "Candy Says",
+      "album": "The Velvet Underground • 1969"
+    },
     {
       "time": "2:39 pm",
       "artist": "Coldplay",
@@ -172,12 +178,6 @@
       "artist": "Romeo Void",
       "title": "Never Say Never",
       "album": "Benefactor • 1982"
-    },
-    {
-      "time": "1:04 pm",
-      "artist": "Archers of Loaf",
-      "title": "Web In Front",
-      "album": "The Speed of Cattle • 1996"
     }
   ]
 }
