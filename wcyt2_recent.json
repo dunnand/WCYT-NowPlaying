@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-05T14:14:00",
+  "updatedAt": "2026-12-05T14:20:03",
   "now": {
-    "artist": "The Velvet Underground",
-    "title": "All Tomorrow's Parties",
-    "album": "The Velvet Underground & Nico • 1967",
+    "artist": "Roberta Flack",
+    "title": "Killing Me Softly With His Song",
+    "album": "Killing Me Softly • 1973",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:20 pm",
-      "artist": "Roberta Flack",
-      "title": "Killing Me Softly With His Song"
-    },
     {
       "time": "2:24 pm",
       "artist": "The Velvet Underground",
@@ -26,9 +21,25 @@
       "time": "2:32 pm",
       "artist": "A Tribe Called Quest",
       "title": "Scenario"
+    },
+    {
+      "time": "2:36 pm",
+      "artist": "Muddy Waters",
+      "title": "Hoochie Coochie Man"
+    },
+    {
+      "time": "2:39 pm",
+      "artist": "Coldplay",
+      "title": "Talk"
     }
   ],
   "recent": [
+    {
+      "time": "2:20 pm",
+      "artist": "Roberta Flack",
+      "title": "Killing Me Softly With His Song",
+      "album": "Killing Me Softly • 1973"
+    },
     {
       "time": "2:14 pm",
       "artist": "The Velvet Underground",
@@ -172,12 +183,6 @@
       "artist": "Danny & The Juniors",
       "title": "At The Hop",
       "album": "single • 1957"
-    },
-    {
-      "time": "12:44 pm",
-      "artist": "Archers of Loaf",
-      "title": "Chumming the Ocean",
-      "album": "All the Nations Airports • 1996"
     }
   ]
 }
