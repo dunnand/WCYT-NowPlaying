@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-05T18:29:11",
+  "updatedAt": "2026-12-05T18:32:05",
   "now": {
-    "artist": "Elvis Presley",
-    "title": "Moody Blue",
-    "album": "Moody Blue • 1977",
-    "category": "AUDIO"
+    "artist": "Belle and Sebastian",
+    "title": "A Summer Wasting",
+    "album": "The Boy with the Arab Strap • 1998",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "6:32 pm",
-      "artist": "Belle and Sebastian",
-      "title": "A Summer Wasting"
-    },
     {
       "time": "6:34 pm",
       "artist": "Jack Scott",
@@ -26,9 +21,20 @@
       "time": "6:42 pm",
       "artist": "The Velvet Underground",
       "title": "There She Goes Again"
+    },
+    {
+      "time": "6:44 pm",
+      "artist": "M.I.A.",
+      "title": "Go Off"
     }
   ],
   "recent": [
+    {
+      "time": "6:32 pm",
+      "artist": "Belle and Sebastian",
+      "title": "A Summer Wasting",
+      "album": "The Boy with the Arab Strap • 1998"
+    },
     {
       "time": "6:29 pm",
       "artist": "Elvis Presley",
@@ -164,11 +170,6 @@
       "time": "4:26 pm",
       "artist": "Platters",
       "title": "Only You (And You Alone)"
-    },
-    {
-      "time": "4:23 pm",
-      "artist": "Beastie Boys",
-      "title": "Sabotage"
     }
   ]
 }
