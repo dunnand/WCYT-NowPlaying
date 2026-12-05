@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-05T01:03:02",
+  "updatedAt": "2026-12-05T01:03:24",
   "now": {
-    "artist": "Sponsor",
-    "title": "Sponsor",
-    "album": "",
-    "category": "IDS"
+    "artist": "@",
+    "title": "Autosmile",
+    "album": "Autosmile • 2026",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:03 am",
-      "artist": "@",
-      "title": "Autosmile"
-    },
     {
       "time": "1:07 am",
       "artist": "MILLY",
@@ -26,9 +21,20 @@
       "time": "1:13 am",
       "artist": "Panda Bear",
       "title": "Praise"
+    },
+    {
+      "time": "1:17 am",
+      "artist": "Phosphorescent",
+      "title": "Revelator"
     }
   ],
   "recent": [
+    {
+      "time": "1:03 am",
+      "artist": "@",
+      "title": "Autosmile",
+      "album": "Autosmile • 2026"
+    },
     {
       "time": "12:57 am",
       "artist": "Animal Collective",
@@ -167,11 +173,6 @@
       "time": "11:15 pm",
       "artist": "The Flaming Lips",
       "title": "God Will Control The Werewolves"
-    },
-    {
-      "time": "11:11 pm",
-      "artist": "The Black Keys",
-      "title": "When The Lights Go Out"
     }
   ]
 }
