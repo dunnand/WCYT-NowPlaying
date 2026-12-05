@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-05T09:56:30",
+  "updatedAt": "2026-12-05T09:56:49",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Bob Dylan",
+    "title": "Summer Days",
+    "album": "Love and Theft • 2001",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:56 am",
-      "artist": "Bob Dylan",
-      "title": "Summer Days"
-    },
     {
       "time": "10:01 am",
       "artist": "Bob Dylan",
@@ -26,9 +21,20 @@
       "time": "10:10 am",
       "artist": "The Afghan Whigs",
       "title": "Gentlemen"
+    },
+    {
+      "time": "10:14 am",
+      "artist": "The Afghan Whigs",
+      "title": "Uptown Again"
     }
   ],
   "recent": [
+    {
+      "time": "9:56 am",
+      "artist": "Bob Dylan",
+      "title": "Summer Days",
+      "album": "Love and Theft • 2001"
+    },
     {
       "time": "9:53 am",
       "artist": "Kendrick Lamar",
@@ -172,12 +178,6 @@
       "artist": "Oingo Boingo",
       "title": "Weird Science",
       "album": "Weird Science soundtrack • 1985"
-    },
-    {
-      "time": "8:08 am",
-      "artist": "Nine Inch Nails",
-      "title": "Head Like a Hole",
-      "album": "Pretty Hate Machine • 1989"
     }
   ]
 }
