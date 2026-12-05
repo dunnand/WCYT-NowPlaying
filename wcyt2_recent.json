@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-04T22:22:40",
+  "updatedAt": "2026-12-04T22:22:50",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
-    "category": "AUDIO"
+    "artist": "My Morning Jacket",
+    "title": "I Will Sing You Songs",
+    "album": "It Still Moves • 2003",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "10:22 pm",
-      "artist": "My Morning Jacket",
-      "title": "I Will Sing You Songs"
-    },
     {
       "time": "10:32 pm",
       "artist": "The Kinks",
@@ -34,6 +29,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "10:22 pm",
+      "artist": "My Morning Jacket",
+      "title": "I Will Sing You Songs",
+      "album": "It Still Moves • 2003"
+    },
     {
       "time": "10:17 pm",
       "artist": "Rod Stewart",
@@ -177,12 +178,6 @@
       "artist": "Lemon Jelly",
       "title": "Ramblin' Man",
       "album": "Lost Horizons • 2002"
-    },
-    {
-      "time": "8:42 pm",
-      "artist": "Blondie",
-      "title": "Heart of Glass",
-      "album": "Parallel Lines • 1978"
     }
   ]
 }
