@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-05T15:00:46",
+  "updatedAt": "2026-12-05T15:00:58",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "The Smiths",
+    "title": "William, It Was Really Nothing",
+    "album": "single • 1984",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:01 pm",
-      "artist": "The Smiths",
-      "title": "William, It Was Really Nothing"
-    },
     {
       "time": "3:03 pm",
       "artist": "H.E.R.",
@@ -26,9 +21,20 @@
       "time": "3:13 pm",
       "artist": "Rod Stewart",
       "title": "Maggie May"
+    },
+    {
+      "time": "3:18 pm",
+      "artist": "Coldplay",
+      "title": "Trouble"
     }
   ],
   "recent": [
+    {
+      "time": "3:00 pm",
+      "artist": "The Smiths",
+      "title": "William, It Was Really Nothing",
+      "album": "single • 1984"
+    },
     {
       "time": "2:57 pm",
       "artist": "The Smithereens",
@@ -172,12 +178,6 @@
       "artist": "Coldplay",
       "title": "Clocks",
       "album": "A Rush of Blood to the Head • 2002"
-    },
-    {
-      "time": "1:24 pm",
-      "artist": "Joy Division",
-      "title": "Disorder",
-      "album": "Unknown Pleasures • 1979"
     }
   ]
 }
