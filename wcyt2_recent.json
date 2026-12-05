@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-04T20:53:50",
+  "updatedAt": "2026-12-04T20:56:21",
   "now": {
-    "artist": "The Impressions",
-    "title": "People Get Ready",
-    "album": "People Get Ready • 1965",
+    "artist": "The Cars",
+    "title": "You're All I've Got Tonight",
+    "album": "The Cars • 1978",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:56 pm",
-      "artist": "The Cars",
-      "title": "You're All I've Got Tonight"
-    },
     {
       "time": "9:00 pm",
       "artist": "Pantera",
@@ -26,9 +21,20 @@
       "time": "9:09 pm",
       "artist": "LCD Soundsystem",
       "title": "All My Friends"
+    },
+    {
+      "time": "9:16 pm",
+      "artist": "M83",
+      "title": "Don't Save Us From The Flames"
     }
   ],
   "recent": [
+    {
+      "time": "8:56 pm",
+      "artist": "The Cars",
+      "title": "You're All I've Got Tonight",
+      "album": "The Cars • 1978"
+    },
     {
       "time": "8:53 pm",
       "artist": "The Impressions",
@@ -172,12 +178,6 @@
       "artist": "The Kinks",
       "title": "You Really Got Me",
       "album": "Kinks • 1964"
-    },
-    {
-      "time": "7:11 pm",
-      "artist": "Kings of Leon",
-      "title": "Knocked Up",
-      "album": "Because of the Times • 2007"
     }
   ]
 }
