@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-05T17:29:39",
+  "updatedAt": "2026-12-05T17:34:31",
   "now": {
     "artist": "Daft Punk",
-    "title": "Digital Love",
-    "album": "Discovery • 2001",
+    "title": "Robot Rock",
+    "album": "Human After All • 2005",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:34 pm",
-      "artist": "Daft Punk",
-      "title": "Robot Rock"
-    },
     {
       "time": "5:39 pm",
       "artist": "M.I.A.",
@@ -26,9 +21,20 @@
       "time": "5:48 pm",
       "artist": "Beat Happening",
       "title": "Tiger Trap"
+    },
+    {
+      "time": "5:55 pm",
+      "artist": "Steve Perry",
+      "title": "Foolish Heart"
     }
   ],
   "recent": [
+    {
+      "time": "5:34 pm",
+      "artist": "Daft Punk",
+      "title": "Robot Rock",
+      "album": "Human After All • 2005"
+    },
     {
       "time": "5:29 pm",
       "artist": "Daft Punk",
@@ -152,11 +158,6 @@
       "time": "3:45 pm",
       "artist": "Leon Bridges",
       "title": "River"
-    },
-    {
-      "time": "3:41 pm",
-      "artist": "Common",
-      "title": "GO!"
     }
   ]
 }
