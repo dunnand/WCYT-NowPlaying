@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-05T14:10:38",
+  "updatedAt": "2026-12-05T14:14:00",
   "now": {
-    "artist": "Van Morrison",
-    "title": "Wild Night",
-    "album": "Tupelo Honey • 1971",
+    "artist": "The Velvet Underground",
+    "title": "All Tomorrow's Parties",
+    "album": "The Velvet Underground & Nico • 1967",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:14 pm",
-      "artist": "The Velvet Underground",
-      "title": "All Tomorrow's Parties"
-    },
     {
       "time": "2:20 pm",
       "artist": "Roberta Flack",
@@ -26,9 +21,20 @@
       "time": "2:29 pm",
       "artist": "Paul Simon",
       "title": "Mother And Child Reunion"
+    },
+    {
+      "time": "2:32 pm",
+      "artist": "A Tribe Called Quest",
+      "title": "Scenario"
     }
   ],
   "recent": [
+    {
+      "time": "2:14 pm",
+      "artist": "The Velvet Underground",
+      "title": "All Tomorrow's Parties",
+      "album": "The Velvet Underground & Nico • 1967"
+    },
     {
       "time": "2:10 pm",
       "artist": "Van Morrison",
@@ -172,12 +178,6 @@
       "artist": "Archers of Loaf",
       "title": "Chumming the Ocean",
       "album": "All the Nations Airports • 1996"
-    },
-    {
-      "time": "12:42 pm",
-      "artist": "Jim Croce",
-      "title": "Time In A Bottle",
-      "album": "You Dont Mess Around with Jim • 1972"
     }
   ]
 }
