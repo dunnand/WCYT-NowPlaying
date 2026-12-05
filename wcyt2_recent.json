@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-05T08:29:24",
+  "updatedAt": "2026-12-05T08:32:47",
   "now": {
-    "artist": "Fleetwood Mac",
-    "title": "Over My Head",
-    "album": "Fleetwood Mac • 1975",
+    "artist": "The Who",
+    "title": "My Generation",
+    "album": "My Generation • 1965",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:32 am",
-      "artist": "The Who",
-      "title": "My Generation"
-    },
     {
       "time": "8:36 am",
       "artist": "The Honey Drippers",
@@ -34,6 +29,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "8:32 am",
+      "artist": "The Who",
+      "title": "My Generation",
+      "album": "My Generation • 1965"
+    },
     {
       "time": "8:29 am",
       "artist": "Fleetwood Mac",
@@ -177,12 +178,6 @@
       "artist": "Kamasi Washington",
       "title": "Final Thought",
       "album": "The Epic • 2015"
-    },
-    {
-      "time": "6:42 am",
-      "artist": "Belle and Sebastian",
-      "title": "Waiting for the Moon to Rise",
-      "album": "Fold Your Hands Child You Walk Like A Peasant • 2000"
     }
   ]
 }
