@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-05T09:56:49",
+  "updatedAt": "2026-12-05T10:01:43",
   "now": {
     "artist": "Bob Dylan",
-    "title": "Summer Days",
-    "album": "Love and Theft • 2001",
+    "title": "Thunder on the Mountain",
+    "album": "Modern Times • 2006",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:01 am",
-      "artist": "Bob Dylan",
-      "title": "Thunder on the Mountain"
-    },
     {
       "time": "10:07 am",
       "artist": "Kendrick Lamar",
@@ -26,9 +21,20 @@
       "time": "10:14 am",
       "artist": "The Afghan Whigs",
       "title": "Uptown Again"
+    },
+    {
+      "time": "10:17 am",
+      "artist": "Poison",
+      "title": "Nothin' But A Good Time"
     }
   ],
   "recent": [
+    {
+      "time": "10:01 am",
+      "artist": "Bob Dylan",
+      "title": "Thunder on the Mountain",
+      "album": "Modern Times • 2006"
+    },
     {
       "time": "9:56 am",
       "artist": "Bob Dylan",
@@ -172,12 +178,6 @@
       "artist": "Beyonce",
       "title": "BODYGUARD",
       "album": "Cowboy Carter • 2024"
-    },
-    {
-      "time": "8:14 am",
-      "artist": "Oingo Boingo",
-      "title": "Weird Science",
-      "album": "Weird Science soundtrack • 1985"
     }
   ]
 }
