@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-05T14:24:45",
+  "updatedAt": "2026-12-05T14:29:28",
   "now": {
-    "artist": "The Velvet Underground",
-    "title": "Beginning to See the Light",
-    "album": "The Velvet Underground • 1969",
+    "artist": "Paul Simon",
+    "title": "Mother And Child Reunion",
+    "album": "Paul Simon • 1972",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:29 pm",
-      "artist": "Paul Simon",
-      "title": "Mother And Child Reunion"
-    },
     {
       "time": "2:32 pm",
       "artist": "A Tribe Called Quest",
@@ -26,9 +21,20 @@
       "time": "2:39 pm",
       "artist": "Coldplay",
       "title": "Talk"
+    },
+    {
+      "time": "2:44 pm",
+      "artist": "The Velvet Underground",
+      "title": "Candy Says"
     }
   ],
   "recent": [
+    {
+      "time": "2:29 pm",
+      "artist": "Paul Simon",
+      "title": "Mother And Child Reunion",
+      "album": "Paul Simon • 1972"
+    },
     {
       "time": "2:24 pm",
       "artist": "The Velvet Underground",
@@ -172,12 +178,6 @@
       "artist": "Townes Van Zandt",
       "title": "I'll Be Here in the Morning",
       "album": "Townes Van Zandt • 1969"
-    },
-    {
-      "time": "12:51 pm",
-      "artist": "Carrie Underwood",
-      "title": "Undo It",
-      "album": "Play On • 2009"
     }
   ]
 }
