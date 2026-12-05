@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-04T22:52:45",
+  "updatedAt": "2026-12-04T22:56:06",
   "now": {
-    "artist": "PJ Harvey",
-    "title": "The Letter",
-    "album": "Uh Huh Her • 2004",
-    "category": "TUNES"
+    "artist": "David Bowie",
+    "title": "Blackstar",
+    "album": "Blackstar • 2016",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:56 pm",
-      "artist": "David Bowie",
-      "title": "Blackstar"
-    },
     {
       "time": "11:06 pm",
       "artist": "Spice Girls",
@@ -26,9 +21,20 @@
       "time": "11:12 pm",
       "artist": "Dead Kennedys",
       "title": "California Uber alles"
+    },
+    {
+      "time": "11:16 pm",
+      "artist": "Dead Or Alive",
+      "title": "Brand New Lover"
     }
   ],
   "recent": [
+    {
+      "time": "10:56 pm",
+      "artist": "David Bowie",
+      "title": "Blackstar",
+      "album": "Blackstar • 2016"
+    },
     {
       "time": "10:52 pm",
       "artist": "PJ Harvey",
@@ -172,12 +178,6 @@
       "artist": "The Pointer Sisters",
       "title": "Yes We Can Can",
       "album": "The Pointer Sisters • 1973"
-    },
-    {
-      "time": "9:16 pm",
-      "artist": "M83",
-      "title": "Don't Save Us From The Flames",
-      "album": "Before The Dawn Heals Us • 2005"
     }
   ]
 }
