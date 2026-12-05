@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-05T00:11:51",
+  "updatedAt": "2026-12-05T00:12:02",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "The Lovin' Spoonful",
+    "title": "Daydream",
+    "album": "Daydream • 1966",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:12 am",
-      "artist": "The Lovin' Spoonful",
-      "title": "Daydream"
-    },
     {
       "time": "12:14 am",
       "artist": "Gorillaz",
@@ -26,9 +21,20 @@
       "time": "12:20 am",
       "artist": "R.E.M.",
       "title": "Texarkana"
+    },
+    {
+      "time": "12:24 am",
+      "artist": "Glenn Frey",
+      "title": "You Belong To The City"
     }
   ],
   "recent": [
+    {
+      "time": "12:12 am",
+      "artist": "The Lovin' Spoonful",
+      "title": "Daydream",
+      "album": "Daydream • 1966"
+    },
     {
       "time": "12:08 am",
       "artist": "Kings of Leon",
@@ -172,12 +178,6 @@
       "artist": "The Kinks",
       "title": "Death of a Clown",
       "album": "Something Else by the Kinks • 1967"
-    },
-    {
-      "time": "10:22 pm",
-      "artist": "My Morning Jacket",
-      "title": "I Will Sing You Songs",
-      "album": "It Still Moves • 2003"
     }
   ]
 }
