@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-05T17:29:09",
+  "updatedAt": "2026-12-05T17:29:39",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Daft Punk",
+    "title": "Digital Love",
+    "album": "Discovery • 2001",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:29 pm",
-      "artist": "Daft Punk",
-      "title": "Digital Love"
-    },
     {
       "time": "5:34 pm",
       "artist": "Daft Punk",
@@ -26,9 +21,20 @@
       "time": "5:44 pm",
       "artist": "Beat Happening",
       "title": "Teenage Caveman"
+    },
+    {
+      "time": "5:48 pm",
+      "artist": "Beat Happening",
+      "title": "Tiger Trap"
     }
   ],
   "recent": [
+    {
+      "time": "5:29 pm",
+      "artist": "Daft Punk",
+      "title": "Digital Love",
+      "album": "Discovery • 2001"
+    },
     {
       "time": "5:25 pm",
       "artist": "M.I.A.",
@@ -151,11 +157,6 @@
       "time": "3:41 pm",
       "artist": "Common",
       "title": "GO!"
-    },
-    {
-      "time": "3:37 pm",
-      "artist": "Coldplay",
-      "title": "Yellow"
     }
   ]
 }
