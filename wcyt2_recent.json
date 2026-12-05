@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-05T09:35:23",
+  "updatedAt": "2026-12-05T09:40:40",
   "now": {
-    "artist": "Bob Dylan",
-    "title": "Mississippi",
-    "album": "Love and Theft • 2001",
+    "artist": "Kendrick Lamar",
+    "title": "Alright",
+    "album": "To Pimp a Butterfly • 2015",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:40 am",
-      "artist": "Kendrick Lamar",
-      "title": "Alright"
-    },
     {
       "time": "9:44 am",
       "artist": "Sparks",
@@ -26,9 +21,20 @@
       "time": "9:53 am",
       "artist": "Kendrick Lamar",
       "title": "HUMBLE."
+    },
+    {
+      "time": "9:56 am",
+      "artist": "Bob Dylan",
+      "title": "Summer Days"
     }
   ],
   "recent": [
+    {
+      "time": "9:40 am",
+      "artist": "Kendrick Lamar",
+      "title": "Alright",
+      "album": "To Pimp a Butterfly • 2015"
+    },
     {
       "time": "9:35 am",
       "artist": "Bob Dylan",
@@ -172,12 +178,6 @@
       "artist": "Kamasi Washington",
       "title": "Show Us the Way",
       "album": "Heaven and Earth • 2018"
-    },
-    {
-      "time": "7:44 am",
-      "artist": "blink-182",
-      "title": "Always",
-      "album": "blink-182 • 2003"
     }
   ]
 }
