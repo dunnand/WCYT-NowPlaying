@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-05T00:51:55",
+  "updatedAt": "2026-12-05T00:55:36",
   "now": {
-    "artist": "Gorillaz",
-    "title": "On Melancholy Hill",
-    "album": "Plastic Beach • 2010",
+    "artist": "Lou Reed",
+    "title": "Sad Song",
+    "album": "Berlin • 1973",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:55 am",
-      "artist": "Lou Reed",
-      "title": "Sad Song"
-    },
     {
       "time": "1:02 am",
       "artist": "Pavement",
@@ -26,9 +21,20 @@
       "time": "1:09 am",
       "artist": "OK Go",
       "title": "Do What You Want"
+    },
+    {
+      "time": "1:12 am",
+      "artist": "OK Go",
+      "title": "Get Over It"
     }
   ],
   "recent": [
+    {
+      "time": "12:55 am",
+      "artist": "Lou Reed",
+      "title": "Sad Song",
+      "album": "Berlin • 1973"
+    },
     {
       "time": "12:51 am",
       "artist": "Gorillaz",
@@ -172,12 +178,6 @@
       "artist": "Lil Nas X",
       "title": "INDUSTRY BABY",
       "album": "Montero • 2021"
-    },
-    {
-      "time": "11:15 pm",
-      "artist": "Dead Or Alive",
-      "title": "Brand New Lover",
-      "album": "Mad, Bad, and Dangerous to Know. • 1987"
     }
   ]
 }
