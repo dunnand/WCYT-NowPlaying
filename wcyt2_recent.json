@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-06T03:48:01",
+  "updatedAt": "2026-12-06T03:53:07",
   "now": {
-    "artist": "Radiohead",
-    "title": "Bloom",
-    "album": "The King of Limbs • 2011",
+    "artist": "Electric Light Orchestra",
+    "title": "Mr. Blue Sky",
+    "album": "Out of the Blue • 1977",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:53 am",
-      "artist": "Electric Light Orchestra",
-      "title": "Mr. Blue Sky"
-    },
     {
       "time": "3:58 am",
       "artist": "Bruce Springsteen",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "3:53 am",
+      "artist": "Electric Light Orchestra",
+      "title": "Mr. Blue Sky",
+      "album": "Out of the Blue • 1977"
+    },
     {
       "time": "3:47 am",
       "artist": "Radiohead",
@@ -172,12 +173,6 @@
       "artist": "Bob Dylan",
       "title": "Make You Feel My Love",
       "album": "Make You Feel My Love • 1997"
-    },
-    {
-      "time": "2:17 am",
-      "artist": "Paul McCartney",
-      "title": "New",
-      "album": "New • 2013"
     }
   ]
 }
