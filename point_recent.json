@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-06T02:10:27",
+  "updatedAt": "2026-12-06T02:10:41",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Dummy",
+    "title": "Full Spectrum Dominance",
+    "album": "do you love the color of the sky? • 2026",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:10 am",
-      "artist": "Dummy",
-      "title": "Full Spectrum Dominance"
-    },
     {
       "time": "2:14 am",
       "artist": "Pom Pom Squad",
@@ -26,9 +21,20 @@
       "time": "2:21 am",
       "artist": "Buck Meek",
       "title": "Can I Mend It?"
+    },
+    {
+      "time": "2:25 am",
+      "artist": "Sharp Pins",
+      "title": "Saturday Sun"
     }
   ],
   "recent": [
+    {
+      "time": "2:10 am",
+      "artist": "Dummy",
+      "title": "Full Spectrum Dominance",
+      "album": "do you love the color of the sky? • 2026"
+    },
     {
       "time": "2:06 am",
       "artist": "The Passions",
@@ -172,12 +178,6 @@
       "artist": "Phoebe Bridgers",
       "title": "I Can't Wait",
       "album": "Lost Weekend • 2026"
-    },
-    {
-      "time": "12:31 am",
-      "artist": "This is Lorelei",
-      "title": "Oh No Now My",
-      "album": "Oh No Now My • 2026"
     }
   ]
 }
