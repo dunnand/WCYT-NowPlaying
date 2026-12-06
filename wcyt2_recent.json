@@ -1,24 +1,19 @@
 {
-  "updatedAt": "2026-12-06T05:38:55",
+  "updatedAt": "2026-12-06T05:43:19",
   "now": {
-    "artist": "Foo Fighters",
-    "title": "Times Like These",
-    "album": "One by One • 2002",
+    "artist": "Statler Brothers",
+    "title": "Flowers On The Wall",
+    "album": "Flowers on the Wall • 1966",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:43 am",
-      "artist": "Statler Brothers",
-      "title": "Flowers On The Wall"
-    },
     {
       "time": "5:45 am",
       "artist": "Al Green",
       "title": "How Can You Mend a Broken Heart?"
     },
     {
-      "time": "5:52 am",
+      "time": "5:51 am",
       "artist": "CAKE",
       "title": "Sheep Go to Heaven"
     },
@@ -26,9 +21,20 @@
       "time": "5:56 am",
       "artist": "Radiohead",
       "title": "Daydreaming"
+    },
+    {
+      "time": "6:03 am",
+      "artist": "Fugazi",
+      "title": "Cashout"
     }
   ],
   "recent": [
+    {
+      "time": "5:43 am",
+      "artist": "Statler Brothers",
+      "title": "Flowers On The Wall",
+      "album": "Flowers on the Wall • 1966"
+    },
     {
       "time": "5:38 am",
       "artist": "Foo Fighters",
@@ -172,12 +178,6 @@
       "artist": "Radiohead",
       "title": "Burn the Witch",
       "album": "A Moon Shaped Pool • 2016"
-    },
-    {
-      "time": "4:09 am",
-      "artist": "Rolling Stones",
-      "title": "Jumpin' Jack Flash",
-      "album": "single • 1968"
     }
   ]
 }
