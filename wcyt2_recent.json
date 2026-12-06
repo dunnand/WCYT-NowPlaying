@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-06T07:55:35",
+  "updatedAt": "2026-12-06T08:01:36",
   "now": {
-    "artist": "David Bowie",
-    "title": "Little Wonder",
-    "album": "Earthling • 1997",
+    "artist": "Jimmie Rodgers",
+    "title": "Honeycomb",
+    "album": "Honeycomb • 1957",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:01 am",
-      "artist": "Jimmie Rodgers",
-      "title": "Honeycomb"
-    },
     {
       "time": "8:03 am",
       "artist": "Gorillaz",
@@ -26,9 +21,20 @@
       "time": "8:11 am",
       "artist": "Radiohead",
       "title": "Ful Stop"
+    },
+    {
+      "time": "8:17 am",
+      "artist": "De La Soul",
+      "title": "A Roller Skating Jam Named \"Saturdays\""
     }
   ],
   "recent": [
+    {
+      "time": "8:01 am",
+      "artist": "Jimmie Rodgers",
+      "title": "Honeycomb",
+      "album": "Honeycomb • 1957"
+    },
     {
       "time": "7:55 am",
       "artist": "David Bowie",
@@ -172,12 +178,6 @@
       "artist": "Prince",
       "title": "U Got The Look",
       "album": "Sign o the Times • 1987"
-    },
-    {
-      "time": "6:19 am",
-      "artist": "Cocteau Twins",
-      "title": "Heaven or Las Vegas",
-      "album": "Heaven or Las Vegas • 1990"
     }
   ]
 }
