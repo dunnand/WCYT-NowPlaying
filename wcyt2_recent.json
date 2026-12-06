@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-06T09:58:57",
+  "updatedAt": "2026-12-06T10:03:10",
   "now": {
-    "artist": "Depeche Mode",
-    "title": "Enjoy the Silence",
-    "album": "Violator • 1990",
+    "artist": "Elvis Presley",
+    "title": "Love Me",
+    "album": "Elvis • 1956",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:03 am",
-      "artist": "Elvis Presley",
-      "title": "Love Me"
-    },
     {
       "time": "10:06 am",
       "artist": "Johnny Cash",
@@ -26,9 +21,20 @@
       "time": "10:12 am",
       "artist": "Radiohead",
       "title": "Little by Little"
+    },
+    {
+      "time": "10:17 am",
+      "artist": "Depeche Mode",
+      "title": "It's No Good"
     }
   ],
   "recent": [
+    {
+      "time": "10:03 am",
+      "artist": "Elvis Presley",
+      "title": "Love Me",
+      "album": "Elvis • 1956"
+    },
     {
       "time": "9:58 am",
       "artist": "Depeche Mode",
@@ -172,12 +178,6 @@
       "artist": "Bobby McFerrin",
       "title": "Don't Worry, Be Happy",
       "album": "Simple Pleasures • 1988"
-    },
-    {
-      "time": "8:21 am",
-      "artist": "De La Soul",
-      "title": "Jenifa Taught Me (Derwin's Revenge)",
-      "album": "Buhloone Mindstate • 1993"
     }
   ]
 }
