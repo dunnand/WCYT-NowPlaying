@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-06T09:48:12",
+  "updatedAt": "2026-12-06T09:58:57",
   "now": {
-    "artist": "The Trammps",
-    "title": "Disco Inferno",
-    "album": "Disco Inferno • 1976",
+    "artist": "Depeche Mode",
+    "title": "Enjoy the Silence",
+    "album": "Violator • 1990",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:59 am",
-      "artist": "Depeche Mode",
-      "title": "Enjoy the Silence"
-    },
     {
       "time": "10:03 am",
       "artist": "Elvis Presley",
@@ -26,9 +21,20 @@
       "time": "10:09 am",
       "artist": "Kevin Ayers",
       "title": "The Clarietta Rag"
+    },
+    {
+      "time": "10:12 am",
+      "artist": "Radiohead",
+      "title": "Little by Little"
     }
   ],
   "recent": [
+    {
+      "time": "9:58 am",
+      "artist": "Depeche Mode",
+      "title": "Enjoy the Silence",
+      "album": "Violator • 1990"
+    },
     {
       "time": "9:48 am",
       "artist": "The Trammps",
@@ -172,12 +178,6 @@
       "artist": "De La Soul",
       "title": "Jenifa Taught Me (Derwin's Revenge)",
       "album": "Buhloone Mindstate • 1993"
-    },
-    {
-      "time": "8:17 am",
-      "artist": "De La Soul",
-      "title": "A Roller Skating Jam Named \"Saturdays\"",
-      "album": "De La Soul is Dead • 1991"
     }
   ]
 }
