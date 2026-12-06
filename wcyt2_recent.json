@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-06T01:44:30",
+  "updatedAt": "2026-12-06T01:47:41",
   "now": {
-    "artist": "Wild Cherry",
-    "title": "Play That Funky Music",
-    "album": "Wild Cherry • 1976",
+    "artist": "The Beach Boys",
+    "title": "Feel Flows",
+    "album": "Surf's Up • 1971",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:47 am",
-      "artist": "The Beach Boys",
-      "title": "Feel Flows"
-    },
     {
       "time": "1:52 am",
       "artist": "Elbow",
@@ -26,9 +21,20 @@
       "time": "2:01 am",
       "artist": "Blondie",
       "title": "Hanging on the Telephone"
+    },
+    {
+      "time": "2:03 am",
+      "artist": "Boards of Canada",
+      "title": "Olson"
     }
   ],
   "recent": [
+    {
+      "time": "1:47 am",
+      "artist": "The Beach Boys",
+      "title": "Feel Flows",
+      "album": "Surf's Up • 1971"
+    },
     {
       "time": "1:44 am",
       "artist": "Wild Cherry",
@@ -172,12 +178,6 @@
       "artist": "Elbow",
       "title": "Any Day Now",
       "album": "Asleep in the Back • 2001"
-    },
-    {
-      "time": "12:02 am",
-      "artist": "Fats Domino",
-      "title": "The Fat Man",
-      "album": "Rock and Rollin' With Fats Domino • 1956"
     }
   ]
 }
