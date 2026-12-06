@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-06T02:17:09",
+  "updatedAt": "2026-12-06T02:17:19",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Paul McCartney",
+    "title": "New",
+    "album": "New • 2013",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:17 am",
-      "artist": "Paul McCartney",
-      "title": "New"
-    },
     {
       "time": "2:20 am",
       "artist": "Bob Dylan",
@@ -26,9 +21,20 @@
       "time": "2:30 am",
       "artist": "Bruce Springsteen",
       "title": "Tunnel Of Love"
+    },
+    {
+      "time": "2:35 am",
+      "artist": "Au Pairs",
+      "title": "Come Again"
     }
   ],
   "recent": [
+    {
+      "time": "2:17 am",
+      "artist": "Paul McCartney",
+      "title": "New",
+      "album": "New • 2013"
+    },
     {
       "time": "2:13 am",
       "artist": "Erykah Badu",
@@ -172,12 +178,6 @@
       "artist": "Elbow",
       "title": "Asleep In The Back",
       "album": "Asleep In the Back • 2001"
-    },
-    {
-      "time": "12:40 am",
-      "artist": "Grimes",
-      "title": "We Appreciate Power (feat. Hana)",
-      "album": "Single •"
     }
   ]
 }
