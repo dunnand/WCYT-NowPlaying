@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-06T05:38:25",
+  "updatedAt": "2026-12-06T05:38:55",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Foo Fighters",
+    "title": "Times Like These",
+    "album": "One by One • 2002",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:39 am",
-      "artist": "Foo Fighters",
-      "title": "Times Like These"
-    },
     {
       "time": "5:43 am",
       "artist": "Statler Brothers",
@@ -23,7 +18,7 @@
       "title": "How Can You Mend a Broken Heart?"
     },
     {
-      "time": "5:51 am",
+      "time": "5:52 am",
       "artist": "CAKE",
       "title": "Sheep Go to Heaven"
     },
@@ -34,6 +29,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "5:38 am",
+      "artist": "Foo Fighters",
+      "title": "Times Like These",
+      "album": "One by One • 2002"
+    },
     {
       "time": "5:33 am",
       "artist": "Rufus",
@@ -177,12 +178,6 @@
       "artist": "Rolling Stones",
       "title": "Jumpin' Jack Flash",
       "album": "single • 1968"
-    },
-    {
-      "time": "4:04 am",
-      "artist": "Foo Fighters",
-      "title": "Best of You",
-      "album": "In Your Honor • 2005"
     }
   ]
 }
