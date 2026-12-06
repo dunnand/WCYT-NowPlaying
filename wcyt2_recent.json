@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-06T06:48:48",
+  "updatedAt": "2026-12-06T06:53:00",
   "now": {
-    "artist": "Serge Gainsbourg",
-    "title": "Bonnie and Clyde (with Brigitte Bardot)",
-    "album": "Initials B.B. • 1968",
+    "artist": "The Carpenters",
+    "title": "Superstar",
+    "album": "Carpenters • 1971",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "6:53 am",
-      "artist": "The Carpenters",
-      "title": "Superstar"
-    },
     {
       "time": "6:56 am",
       "artist": "Daft Punk",
@@ -26,9 +21,20 @@
       "time": "7:06 am",
       "artist": "Gorillaz",
       "title": "Dirty Harry"
+    },
+    {
+      "time": "7:10 am",
+      "artist": "Gorillaz",
+      "title": "Feel Good Inc."
     }
   ],
   "recent": [
+    {
+      "time": "6:52 am",
+      "artist": "The Carpenters",
+      "title": "Superstar",
+      "album": "Carpenters • 1971"
+    },
     {
       "time": "6:48 am",
       "artist": "Serge Gainsbourg",
@@ -172,12 +178,6 @@
       "artist": "CAKE",
       "title": "Perhaps, Perhaps, Perhaps",
       "album": "Fashion Nugget • 1996"
-    },
-    {
-      "time": "5:06 am",
-      "artist": "Radiohead",
-      "title": "Codex",
-      "album": "The King of Limbs • 2011"
     }
   ]
 }
