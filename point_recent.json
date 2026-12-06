@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-06T05:31:14",
+  "updatedAt": "2026-12-06T05:31:24",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Nothing",
+    "title": "a short history of decay",
+    "album": "a short history of decay • 2026",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:31 am",
-      "artist": "Nothing",
-      "title": "a short history of decay"
-    },
     {
       "time": "5:37 am",
       "artist": "The Avalanches",
@@ -26,9 +21,20 @@
       "time": "5:43 am",
       "artist": "Julia Jacklin",
       "title": "The Hardest Thing"
+    },
+    {
+      "time": "5:46 am",
+      "artist": "Beach House",
+      "title": "Used to Be"
     }
   ],
   "recent": [
+    {
+      "time": "5:31 am",
+      "artist": "Nothing",
+      "title": "a short history of decay",
+      "album": "a short history of decay • 2026"
+    },
     {
       "time": "5:27 am",
       "artist": "Gilla Band",
@@ -172,12 +178,6 @@
       "artist": "Beatrix",
       "title": "Class Reunion",
       "album": "We Swallowed The Sky • 2026"
-    },
-    {
-      "time": "3:58 am",
-      "artist": "Heavenward",
-      "title": "Wish",
-      "album": "Pyrophonics • 2023"
     }
   ]
 }
