@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-06T02:08:04",
+  "updatedAt": "2026-12-06T02:08:14",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
-    "category": "AUDIO"
+    "artist": "Elbow",
+    "title": "Red",
+    "album": "Asleep In the Back • 2001",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "2:08 am",
-      "artist": "Elbow",
-      "title": "Red"
-    },
     {
       "time": "2:13 am",
       "artist": "Erykah Badu",
@@ -26,9 +21,20 @@
       "time": "2:20 am",
       "artist": "Bob Dylan",
       "title": "Make You Feel My Love"
+    },
+    {
+      "time": "2:23 am",
+      "artist": "Bob Dylan",
+      "title": "Not Dark Yet"
     }
   ],
   "recent": [
+    {
+      "time": "2:08 am",
+      "artist": "Elbow",
+      "title": "Red",
+      "album": "Asleep In the Back • 2001"
+    },
     {
       "time": "2:04 am",
       "artist": "One Direction",
@@ -172,12 +178,6 @@
       "artist": "Bruce Hornsby & The Range",
       "title": "The Way It Is",
       "album": "The Way It Is • 1986"
-    },
-    {
-      "time": "12:32 am",
-      "artist": "3rd Bass",
-      "title": "The Gas Face",
-      "album": "The Cactus Album • 1989"
     }
   ]
 }
