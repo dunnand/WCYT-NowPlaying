@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-06T02:43:23",
+  "updatedAt": "2026-12-06T02:47:04",
   "now": {
-    "artist": "The Cars",
-    "title": "It's All I Can Do",
-    "album": "Candy-O • 1979",
+    "artist": "Roy Orbison",
+    "title": "In Dreams",
+    "album": "In Dreams • 1963",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:47 am",
-      "artist": "Roy Orbison",
-      "title": "In Dreams"
-    },
     {
       "time": "2:50 am",
       "artist": "Cat Stevens",
@@ -26,9 +21,20 @@
       "time": "2:54 am",
       "artist": "Commodores",
       "title": "Still"
+    },
+    {
+      "time": "2:58 am",
+      "artist": "The Boo Radleys",
+      "title": "Barney (...and Me)"
     }
   ],
   "recent": [
+    {
+      "time": "2:47 am",
+      "artist": "Roy Orbison",
+      "title": "In Dreams",
+      "album": "In Dreams • 1963"
+    },
     {
       "time": "2:43 am",
       "artist": "The Cars",
@@ -172,12 +178,6 @@
       "artist": "Elbow",
       "title": "Newborn",
       "album": "Asleep in the Back • 2001"
-    },
-    {
-      "time": "1:12 am",
-      "artist": "Coasters",
-      "title": "Charlie Brown",
-      "album": "single • 1959"
     }
   ]
 }
