@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-05T20:12:27",
+  "updatedAt": "2026-12-05T20:16:11",
   "now": {
-    "artist": "Daft Punk",
-    "title": "Something About Us",
-    "album": "Discovery • 2001",
+    "artist": "Muse",
+    "title": "Madness",
+    "album": "The 2nd Law • 2012",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:16 pm",
-      "artist": "Muse",
-      "title": "Madness"
-    },
     {
       "time": "8:20 pm",
       "artist": "Talking Heads",
@@ -26,9 +21,20 @@
       "time": "8:31 pm",
       "artist": "Joe Turner & His Blues Kings",
       "title": "Shake, Rattle And Roll"
+    },
+    {
+      "time": "8:34 pm",
+      "artist": "Daft Punk",
+      "title": "Technologic"
     }
   ],
   "recent": [
+    {
+      "time": "8:16 pm",
+      "artist": "Muse",
+      "title": "Madness",
+      "album": "The 2nd Law • 2012"
+    },
     {
       "time": "8:12 pm",
       "artist": "Daft Punk",
@@ -172,12 +178,6 @@
       "artist": "M.I.A.",
       "title": "Go Off",
       "album": "AIM • 2016"
-    },
-    {
-      "time": "6:41 pm",
-      "artist": "The Velvet Underground",
-      "title": "There She Goes Again",
-      "album": "The Velvet Underground & Nico • 1967"
     }
   ]
 }
