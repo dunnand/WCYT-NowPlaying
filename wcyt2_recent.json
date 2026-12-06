@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-06T00:02:39",
+  "updatedAt": "2026-12-06T00:05:20",
   "now": {
-    "artist": "Fats Domino",
-    "title": "The Fat Man",
-    "album": "Rock and Rollin' With Fats Domino • 1956",
-    "category": "AUDIO"
+    "artist": "Elbow",
+    "title": "Any Day Now",
+    "album": "Asleep in the Back • 2001",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "12:05 am",
-      "artist": "Elbow",
-      "title": "Any Day Now"
-    },
     {
       "time": "12:11 am",
       "artist": "Rolling Stones",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "12:05 am",
+      "artist": "Elbow",
+      "title": "Any Day Now",
+      "album": "Asleep in the Back • 2001"
+    },
     {
       "time": "12:02 am",
       "artist": "Fats Domino",
@@ -172,12 +173,6 @@
       "artist": "Pink Floyd",
       "title": "Have a Cigar",
       "album": "Wish You Were Here • 1975"
-    },
-    {
-      "time": "10:02 pm",
-      "artist": "Koji Kondo",
-      "title": "Super Mario Sunshine (Staff Roll)",
-      "album": "Nintendo Music •"
     }
   ]
 }
