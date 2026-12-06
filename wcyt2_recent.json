@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-05T20:54:02",
+  "updatedAt": "2026-12-05T20:56:33",
   "now": {
-    "artist": "Willie Nelson",
-    "title": "On the Road Again",
-    "album": "Honeysuckle Rose • 1980",
+    "artist": "John Lennon & Yoko Ono",
+    "title": "Walking on Thin Ice",
+    "album": "Walking on Thin Ice • 1981",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:56 pm",
-      "artist": "John Lennon & Yoko Ono",
-      "title": "Walking on Thin Ice"
-    },
     {
       "time": "9:02 pm",
       "artist": "Maggie Rogers",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "8:56 pm",
+      "artist": "John Lennon & Yoko Ono",
+      "title": "Walking on Thin Ice",
+      "album": "Walking on Thin Ice • 1981"
+    },
     {
       "time": "8:54 pm",
       "artist": "Willie Nelson",
@@ -172,12 +173,6 @@
       "artist": "Parliament",
       "title": "Up For The Down Stroke",
       "album": "Up for the Down Stroke • 1974"
-    },
-    {
-      "time": "7:15 pm",
-      "artist": "Moses Sumney",
-      "title": "Bless Me",
-      "album": "Aromanticism • 2017"
     }
   ]
 }
