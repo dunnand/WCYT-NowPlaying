@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-06T09:10:04",
+  "updatedAt": "2026-12-06T09:10:15",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Radiohead",
+    "title": "Identikit",
+    "album": "A Moon Shaped Pool • 2016",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:10 am",
-      "artist": "Radiohead",
-      "title": "Identikit"
-    },
     {
       "time": "9:14 am",
       "artist": "De La Soul",
@@ -26,9 +21,20 @@
       "time": "9:24 am",
       "artist": "Diana Ross",
       "title": "Upside Down"
+    },
+    {
+      "time": "9:28 am",
+      "artist": "Animotion",
+      "title": "Obsession"
     }
   ],
   "recent": [
+    {
+      "time": "9:10 am",
+      "artist": "Radiohead",
+      "title": "Identikit",
+      "album": "A Moon Shaped Pool • 2016"
+    },
     {
       "time": "9:06 am",
       "artist": "Johnny Cash",
@@ -172,12 +178,6 @@
       "artist": "Steely Dan",
       "title": "Rikki Don't Lose That Number",
       "album": "Pretzel Logic • 1974"
-    },
-    {
-      "time": "7:37 am",
-      "artist": "Haim",
-      "title": "The story of us",
-      "album": "i quit • 2025"
     }
   ]
 }
