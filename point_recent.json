@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-06T10:09:44",
+  "updatedAt": "2026-12-06T10:10:00",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Julien Baker",
+    "title": "Hound",
+    "album": "This World Or The Next • 2027",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:10 am",
-      "artist": "Julien Baker",
-      "title": "Hound"
-    },
     {
       "time": "10:14 am",
       "artist": "Iron & Wine",
@@ -26,9 +21,20 @@
       "time": "10:23 am",
       "artist": "Lucy Dacus",
       "title": "Most Wanted Man"
+    },
+    {
+      "time": "10:27 am",
+      "artist": "Queens of the Stone Age",
+      "title": "Run Away From the Mob"
     }
   ],
   "recent": [
+    {
+      "time": "10:09 am",
+      "artist": "Julien Baker",
+      "title": "Hound",
+      "album": "This World Or The Next • 2027"
+    },
     {
       "time": "10:05 am",
       "artist": "Phosphorescent",
@@ -153,11 +159,6 @@
       "time": "8:28 am",
       "artist": "Fontaines D.C.",
       "title": "Japan"
-    },
-    {
-      "time": "8:25 am",
-      "artist": "Sharon Van Etten & The Attachment Theory",
-      "title": "Afterlife"
     }
   ]
 }
