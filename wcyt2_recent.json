@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-06T02:23:34",
+  "updatedAt": "2026-12-06T02:30:01",
   "now": {
-    "artist": "Bob Dylan",
-    "title": "Not Dark Yet",
-    "album": "Time Out of Mind • 1997",
+    "artist": "Bruce Springsteen",
+    "title": "Tunnel Of Love",
+    "album": "Tunnel of Love • 1987",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:30 am",
-      "artist": "Bruce Springsteen",
-      "title": "Tunnel Of Love"
-    },
     {
       "time": "2:35 am",
       "artist": "Au Pairs",
@@ -21,9 +16,20 @@
       "time": "2:39 am",
       "artist": "Pearl Jam",
       "title": "Dance Of The Clairvoyants"
+    },
+    {
+      "time": "2:43 am",
+      "artist": "The Cars",
+      "title": "It's All I Can Do"
     }
   ],
   "recent": [
+    {
+      "time": "2:29 am",
+      "artist": "Bruce Springsteen",
+      "title": "Tunnel Of Love",
+      "album": "Tunnel of Love • 1987"
+    },
     {
       "time": "2:23 am",
       "artist": "Bob Dylan",
@@ -167,12 +173,6 @@
       "artist": "OK Go",
       "title": "This Too Shall Pass",
       "album": "Of the Blue Colour of the Sky • 2010"
-    },
-    {
-      "time": "12:57 am",
-      "artist": "Elbow",
-      "title": "Grace Under Pressure",
-      "album": "Cast of Thousands • 2003"
     }
   ]
 }
