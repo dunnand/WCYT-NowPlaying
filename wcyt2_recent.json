@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-06T00:05:20",
+  "updatedAt": "2026-12-06T00:11:23",
   "now": {
-    "artist": "Elbow",
-    "title": "Any Day Now",
-    "album": "Asleep in the Back • 2001",
-    "category": "TUNES"
+    "artist": "Rolling Stones",
+    "title": "Street Fighting Man",
+    "album": "Beggars Banquet • 1968",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:11 am",
-      "artist": "Rolling Stones",
-      "title": "Street Fighting Man"
-    },
     {
       "time": "12:14 am",
       "artist": "Nick Cave and the Bad Seeds",
@@ -21,9 +16,25 @@
       "time": "12:21 am",
       "artist": "Belle and Sebastian",
       "title": "This Is Just A Modern Rock Song"
+    },
+    {
+      "time": "12:28 am",
+      "artist": "blink",
+      "title": "182 - Adam's Song"
+    },
+    {
+      "time": "12:32 am",
+      "artist": "3rd Bass",
+      "title": "The Gas Face"
     }
   ],
   "recent": [
+    {
+      "time": "12:11 am",
+      "artist": "Rolling Stones",
+      "title": "Street Fighting Man",
+      "album": "Beggars Banquet • 1968"
+    },
     {
       "time": "12:05 am",
       "artist": "Elbow",
@@ -167,12 +178,6 @@
       "artist": "Grateful Dead",
       "title": "Eyes of the World",
       "album": "Wake of the Flood • 1973"
-    },
-    {
-      "time": "10:03 pm",
-      "artist": "Pink Floyd",
-      "title": "Have a Cigar",
-      "album": "Wish You Were Here • 1975"
     }
   ]
 }
