@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-06T01:02:17",
+  "updatedAt": "2026-12-06T01:05:18",
   "now": {
-    "artist": "OK Go",
-    "title": "This Too Shall Pass",
-    "album": "Of the Blue Colour of the Sky • 2010",
+    "artist": "Toto",
+    "title": "Hold The Line",
+    "album": "Toto • 1978",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:05 am",
-      "artist": "Toto",
-      "title": "Hold The Line"
-    },
     {
       "time": "1:09 am",
       "artist": "blink",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "1:05 am",
+      "artist": "Toto",
+      "title": "Hold The Line",
+      "album": "Toto • 1978"
+    },
     {
       "time": "1:02 am",
       "artist": "OK Go",
@@ -172,12 +173,6 @@
       "artist": "Arrested Development",
       "title": "Mr. Wendal",
       "album": "3 Years, 5 Months and 2 Days in the Life Of... • 1992"
-    },
-    {
-      "time": "10:48 pm",
-      "artist": "Archers of Loaf",
-      "title": "Wrong",
-      "album": "Icky Mettle • 1993"
     }
   ]
 }
