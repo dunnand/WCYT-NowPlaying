@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-05T19:29:04",
+  "updatedAt": "2026-12-05T19:31:25",
   "now": {
-    "artist": "Elvis Presley",
-    "title": "Mystery Train",
-    "album": "Rock N Roll • 1956",
+    "artist": "Daft Punk",
+    "title": "Harder, Better, Faster, Stronger",
+    "album": "Discovery • 2001",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:31 pm",
-      "artist": "Daft Punk",
-      "title": "Harder, Better, Faster, Stronger"
-    },
     {
       "time": "7:35 pm",
       "artist": "The Velvet Underground",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "7:31 pm",
+      "artist": "Daft Punk",
+      "title": "Harder, Better, Faster, Stronger",
+      "album": "Discovery • 2001"
+    },
     {
       "time": "7:29 pm",
       "artist": "Elvis Presley",
@@ -172,12 +173,6 @@
       "artist": "Styx",
       "title": "Too Much Time On My Hands",
       "album": "Pieces of Eight • 1980"
-    },
-    {
-      "time": "5:55 pm",
-      "artist": "Steve Perry",
-      "title": "Foolish Heart",
-      "album": "Foolish Heart • 1984"
     }
   ]
 }
