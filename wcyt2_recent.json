@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-06T02:20:10",
+  "updatedAt": "2026-12-06T02:23:34",
   "now": {
     "artist": "Bob Dylan",
-    "title": "Make You Feel My Love",
-    "album": "Make You Feel My Love • 1997",
+    "title": "Not Dark Yet",
+    "album": "Time Out of Mind • 1997",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:23 am",
-      "artist": "Bob Dylan",
-      "title": "Not Dark Yet"
-    },
     {
       "time": "2:30 am",
       "artist": "Bruce Springsteen",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "2:23 am",
+      "artist": "Bob Dylan",
+      "title": "Not Dark Yet",
+      "album": "Time Out of Mind • 1997"
+    },
     {
       "time": "2:20 am",
       "artist": "Bob Dylan",
@@ -172,12 +173,6 @@
       "artist": "Elbow",
       "title": "Grace Under Pressure",
       "album": "Cast of Thousands • 2003"
-    },
-    {
-      "time": "12:50 am",
-      "artist": "William DeVaughn",
-      "title": "Be Thankful for What You Got (Pt. 1 & Pt. 2)",
-      "album": "Be Thankful for What You Got • 1974"
     }
   ]
 }
