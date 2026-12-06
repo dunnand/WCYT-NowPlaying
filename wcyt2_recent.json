@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-06T06:36:03",
+  "updatedAt": "2026-12-06T06:39:45",
   "now": {
-    "artist": "Billy Joel",
-    "title": "Honesty",
-    "album": "52nd Street • 1978",
+    "artist": "Joe Cocker",
+    "title": "With A Little Help From My Friends",
+    "album": "With a Little Help from My Friends • 1968",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "6:40 am",
-      "artist": "Joe Cocker",
-      "title": "With A Little Help From My Friends"
-    },
     {
       "time": "6:45 am",
       "artist": "Bob Seger & The Silver Bullet Band",
@@ -26,9 +21,20 @@
       "time": "6:53 am",
       "artist": "The Carpenters",
       "title": "Superstar"
+    },
+    {
+      "time": "6:57 am",
+      "artist": "Daft Punk",
+      "title": "Da Funk"
     }
   ],
   "recent": [
+    {
+      "time": "6:39 am",
+      "artist": "Joe Cocker",
+      "title": "With A Little Help From My Friends",
+      "album": "With a Little Help from My Friends • 1968"
+    },
     {
       "time": "6:36 am",
       "artist": "Billy Joel",
@@ -172,12 +178,6 @@
       "artist": "Foo Fighters",
       "title": "The Pretender",
       "album": "Echoes, Silence, Patience & Grace • 2007"
-    },
-    {
-      "time": "4:56 am",
-      "artist": "Jimmy \"C\" Newman",
-      "title": "A Fallen Star",
-      "album": "A Fallen Star • 1958"
     }
   ]
 }
