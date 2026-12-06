@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-06T07:23:41",
+  "updatedAt": "2026-12-06T07:28:13",
   "now": {
-    "artist": "Daft Punk",
-    "title": "Revolution 909",
-    "album": "Homework • 1997",
+    "artist": "Danzig",
+    "title": "Mother",
+    "album": "Danzig • 1988",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:28 am",
-      "artist": "Danzig",
-      "title": "Mother"
-    },
     {
       "time": "7:31 am",
       "artist": "Big Audio Dynamite",
@@ -21,9 +16,20 @@
       "time": "7:37 am",
       "artist": "Haim",
       "title": "The story of us"
+    },
+    {
+      "time": "7:40 am",
+      "artist": "Steely Dan",
+      "title": "Rikki Don't Lose That Number"
     }
   ],
   "recent": [
+    {
+      "time": "7:28 am",
+      "artist": "Danzig",
+      "title": "Mother",
+      "album": "Danzig • 1988"
+    },
     {
       "time": "7:23 am",
       "artist": "Daft Punk",
@@ -167,12 +173,6 @@
       "artist": "Statler Brothers",
       "title": "Flowers On The Wall",
       "album": "Flowers on the Wall • 1966"
-    },
-    {
-      "time": "5:38 am",
-      "artist": "Foo Fighters",
-      "title": "Times Like These",
-      "album": "One by One • 2002"
     }
   ]
 }
