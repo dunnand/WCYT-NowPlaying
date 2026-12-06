@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-06T04:16:19",
+  "updatedAt": "2026-12-06T04:20:05",
   "now": {
     "artist": "CAKE",
-    "title": "Frank Sinatra",
+    "title": "Friend Is a Four Letter Word",
     "album": "Fashion Nugget • 1996",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:20 am",
-      "artist": "CAKE",
-      "title": "Friend Is a Four Letter Word"
-    },
     {
       "time": "4:23 am",
       "artist": "After The Fire",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "4:20 am",
+      "artist": "CAKE",
+      "title": "Friend Is a Four Letter Word",
+      "album": "Fashion Nugget • 1996"
+    },
     {
       "time": "4:16 am",
       "artist": "CAKE",
@@ -172,12 +173,6 @@
       "artist": "Cat Stevens",
       "title": "Another Saturday Night",
       "album": "Saturnight • 1974"
-    },
-    {
-      "time": "2:47 am",
-      "artist": "Roy Orbison",
-      "title": "In Dreams",
-      "album": "In Dreams • 1963"
     }
   ]
 }
