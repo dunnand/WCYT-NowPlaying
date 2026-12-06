@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-06T00:34:35",
+  "updatedAt": "2026-12-06T00:34:46",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Phoebe Bridgers",
+    "title": "I Can't Wait",
+    "album": "Lost Weekend • 2026",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:34 am",
-      "artist": "Phoebe Bridgers",
-      "title": "I Can't Wait"
-    },
     {
       "time": "12:38 am",
       "artist": "Atlas Sound",
@@ -26,9 +21,20 @@
       "time": "12:48 am",
       "artist": "Jack White",
       "title": "Derecho Demonico"
+    },
+    {
+      "time": "12:51 am",
+      "artist": "Animal Collective",
+      "title": "My Girls"
     }
   ],
   "recent": [
+    {
+      "time": "12:34 am",
+      "artist": "Phoebe Bridgers",
+      "title": "I Can't Wait",
+      "album": "Lost Weekend • 2026"
+    },
     {
       "time": "12:31 am",
       "artist": "This is Lorelei",
@@ -160,11 +166,6 @@
       "time": "10:44 pm",
       "artist": "Radiohead",
       "title": "Street Spirit"
-    },
-    {
-      "time": "10:38 pm",
-      "artist": "Lucy Dacus",
-      "title": "Yours & Mine"
     }
   ]
 }
