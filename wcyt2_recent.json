@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-06T08:01:36",
+  "updatedAt": "2026-12-06T08:03:49",
   "now": {
-    "artist": "Jimmie Rodgers",
-    "title": "Honeycomb",
-    "album": "Honeycomb • 1957",
+    "artist": "Gorillaz",
+    "title": "Rock the House",
+    "album": "Gorillaz • 2001",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:03 am",
-      "artist": "Gorillaz",
-      "title": "Rock the House"
-    },
     {
       "time": "8:08 am",
       "artist": "Neil Diamond",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "8:03 am",
+      "artist": "Gorillaz",
+      "title": "Rock the House",
+      "album": "Gorillaz • 2001"
+    },
     {
       "time": "8:01 am",
       "artist": "Jimmie Rodgers",
@@ -172,12 +173,6 @@
       "artist": "Corey Hart",
       "title": "Sunglasses At Night",
       "album": "First Offense • 1984"
-    },
-    {
-      "time": "6:24 am",
-      "artist": "Prince",
-      "title": "U Got The Look",
-      "album": "Sign o the Times • 1987"
     }
   ]
 }
