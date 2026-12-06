@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-06T07:16:41",
+  "updatedAt": "2026-12-06T07:23:41",
   "now": {
     "artist": "Daft Punk",
-    "title": "Around the World",
+    "title": "Revolution 909",
     "album": "Homework • 1997",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:23 am",
-      "artist": "Daft Punk",
-      "title": "Revolution 909"
-    },
     {
       "time": "7:28 am",
       "artist": "Danzig",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "7:23 am",
+      "artist": "Daft Punk",
+      "title": "Revolution 909",
+      "album": "Homework • 1997"
+    },
     {
       "time": "7:16 am",
       "artist": "Daft Punk",
@@ -172,12 +173,6 @@
       "artist": "Foo Fighters",
       "title": "Times Like These",
       "album": "One by One • 2002"
-    },
-    {
-      "time": "5:33 am",
-      "artist": "Rufus",
-      "title": "Tell Me Something Good",
-      "album": "Rags to Rufus • 1974"
     }
   ]
 }
