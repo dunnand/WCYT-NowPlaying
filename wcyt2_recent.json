@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-06T04:43:32",
+  "updatedAt": "2026-12-06T04:47:44",
   "now": {
-    "artist": "Foo Fighters",
-    "title": "Shame Shame",
-    "album": "Medicine at Midnight • 2021",
+    "artist": "Sam & Dave",
+    "title": "Hold On! I'm Comin'",
+    "album": "Hold On, Im Comin • 1966",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:47 am",
-      "artist": "Sam & Dave",
-      "title": "Hold On! I'm Comin'"
-    },
     {
       "time": "4:50 am",
       "artist": "Sister Sledge",
@@ -26,9 +21,20 @@
       "time": "4:56 am",
       "artist": "Jimmy \"C\" Newman",
       "title": "A Fallen Star"
+    },
+    {
+      "time": "4:58 am",
+      "artist": "Foo Fighters",
+      "title": "The Pretender"
     }
   ],
   "recent": [
+    {
+      "time": "4:47 am",
+      "artist": "Sam & Dave",
+      "title": "Hold On! I'm Comin'",
+      "album": "Hold On, Im Comin • 1966"
+    },
     {
       "time": "4:43 am",
       "artist": "Foo Fighters",
@@ -172,12 +178,6 @@
       "artist": "Prince",
       "title": "Manic Monday",
       "album": "Originals • 2019"
-    },
-    {
-      "time": "3:10 am",
-      "artist": "Marvin Gaye",
-      "title": "I'll Be Doggone",
-      "album": "How Sweet It Is to Be Loved by You • 1965"
     }
   ]
 }
