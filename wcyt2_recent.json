@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-06T04:43:22",
+  "updatedAt": "2026-12-06T04:43:32",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Foo Fighters",
+    "title": "Shame Shame",
+    "album": "Medicine at Midnight • 2021",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:43 am",
-      "artist": "Foo Fighters",
-      "title": "Shame Shame"
-    },
     {
       "time": "4:47 am",
       "artist": "Sam & Dave",
@@ -26,9 +21,20 @@
       "time": "4:53 am",
       "artist": "CAKE",
       "title": "Never There"
+    },
+    {
+      "time": "4:56 am",
+      "artist": "Jimmy \"C\" Newman",
+      "title": "A Fallen Star"
     }
   ],
   "recent": [
+    {
+      "time": "4:43 am",
+      "artist": "Foo Fighters",
+      "title": "Shame Shame",
+      "album": "Medicine at Midnight • 2021"
+    },
     {
       "time": "4:39 am",
       "artist": "Sparks",
@@ -172,12 +178,6 @@
       "artist": "Marvin Gaye",
       "title": "I'll Be Doggone",
       "album": "How Sweet It Is to Be Loved by You • 1965"
-    },
-    {
-      "time": "3:05 am",
-      "artist": "Erykah Badu",
-      "title": "Soldier",
-      "album": "New Amerykah Part One {4th World War} • 2008"
     }
   ]
 }
