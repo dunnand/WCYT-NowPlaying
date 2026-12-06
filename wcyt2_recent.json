@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-06T07:46:14",
+  "updatedAt": "2026-12-06T07:49:12",
   "now": {
-    "artist": "Steve Miller Band",
-    "title": "Rock'n Me",
-    "album": "Fly Like an Eagle • 1976",
+    "artist": "Martha Reeves & The Vandellas",
+    "title": "Nowhere To Run",
+    "album": "Dance Party • 1965",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:49 am",
-      "artist": "Martha Reeves & The Vandellas",
-      "title": "Nowhere To Run"
-    },
     {
       "time": "7:52 am",
       "artist": "Ray Charles",
@@ -28,12 +23,18 @@
       "title": "Honeycomb"
     },
     {
-      "time": "8:04 am",
+      "time": "8:03 am",
       "artist": "Gorillaz",
       "title": "Rock the House"
     }
   ],
   "recent": [
+    {
+      "time": "7:49 am",
+      "artist": "Martha Reeves & The Vandellas",
+      "title": "Nowhere To Run",
+      "album": "Dance Party • 1965"
+    },
     {
       "time": "7:46 am",
       "artist": "Steve Miller Band",
@@ -177,12 +178,6 @@
       "artist": "Radiohead",
       "title": "Decks Dark",
       "album": "A Moon Shaped Pool • 2016"
-    },
-    {
-      "time": "6:07 am",
-      "artist": "Gorillaz",
-      "title": "DARE",
-      "album": "Demon Days • 2005"
     }
   ]
 }
