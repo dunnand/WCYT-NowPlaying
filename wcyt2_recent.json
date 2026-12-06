@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-06T07:05:42",
+  "updatedAt": "2026-12-06T07:06:02",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Gorillaz",
+    "title": "Dirty Harry",
+    "album": "Demon Days • 2005",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:06 am",
-      "artist": "Gorillaz",
-      "title": "Dirty Harry"
-    },
     {
       "time": "7:09 am",
       "artist": "Gorillaz",
@@ -26,9 +21,20 @@
       "time": "7:16 am",
       "artist": "Daft Punk",
       "title": "Around the World"
+    },
+    {
+      "time": "7:24 am",
+      "artist": "Daft Punk",
+      "title": "Revolution 909"
     }
   ],
   "recent": [
+    {
+      "time": "7:06 am",
+      "artist": "Gorillaz",
+      "title": "Dirty Harry",
+      "album": "Demon Days • 2005"
+    },
     {
       "time": "7:02 am",
       "artist": "Radiohead",
@@ -172,12 +178,6 @@
       "artist": "Golden Earring",
       "title": "Twilight Zone",
       "album": "Cut • 1983"
-    },
-    {
-      "time": "5:14 am",
-      "artist": "Escape Club",
-      "title": "Wild Wild West",
-      "album": "Wild Wild West • 1988"
     }
   ]
 }
