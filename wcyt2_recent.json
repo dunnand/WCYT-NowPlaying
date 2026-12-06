@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-06T07:52:03",
+  "updatedAt": "2026-12-06T07:55:35",
   "now": {
-    "artist": "Ray Charles",
-    "title": "America The Beautiful",
-    "album": "A Message From the People • 1972",
+    "artist": "David Bowie",
+    "title": "Little Wonder",
+    "album": "Earthling • 1997",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:55 am",
-      "artist": "David Bowie",
-      "title": "Little Wonder"
-    },
     {
       "time": "8:01 am",
       "artist": "Jimmie Rodgers",
@@ -26,9 +21,20 @@
       "time": "8:08 am",
       "artist": "Neil Diamond",
       "title": "Thank The Lord For The Night Time"
+    },
+    {
+      "time": "8:11 am",
+      "artist": "Radiohead",
+      "title": "Ful Stop"
     }
   ],
   "recent": [
+    {
+      "time": "7:55 am",
+      "artist": "David Bowie",
+      "title": "Little Wonder",
+      "album": "Earthling • 1997"
+    },
     {
       "time": "7:52 am",
       "artist": "Ray Charles",
@@ -172,12 +178,6 @@
       "artist": "Cocteau Twins",
       "title": "Heaven or Las Vegas",
       "album": "Heaven or Las Vegas • 1990"
-    },
-    {
-      "time": "6:16 am",
-      "artist": "CAKE",
-      "title": "The Distance",
-      "album": "Fashion Nugget • 1996"
     }
   ]
 }
