@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-05T22:03:55",
+  "updatedAt": "2026-12-05T22:08:47",
   "now": {
-    "artist": "Pink Floyd",
-    "title": "Have a Cigar",
-    "album": "Wish You Were Here • 1975",
+    "artist": "Grateful Dead",
+    "title": "Eyes of the World",
+    "album": "Wake of the Flood • 1973",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:08 pm",
-      "artist": "Grateful Dead",
-      "title": "Eyes of the World"
-    },
     {
       "time": "10:14 pm",
       "artist": "Depeche Mode",
@@ -26,9 +21,20 @@
       "time": "10:21 pm",
       "artist": "Wreckless Eric",
       "title": "Whole Wide World"
+    },
+    {
+      "time": "10:24 pm",
+      "artist": "Kenny Rogers",
+      "title": "Coward Of The County"
     }
   ],
   "recent": [
+    {
+      "time": "10:08 pm",
+      "artist": "Grateful Dead",
+      "title": "Eyes of the World",
+      "album": "Wake of the Flood • 1973"
+    },
     {
       "time": "10:03 pm",
       "artist": "Pink Floyd",
@@ -172,12 +178,6 @@
       "artist": "Daft Punk",
       "title": "Technologic",
       "album": "Human After All • 2005"
-    },
-    {
-      "time": "8:30 pm",
-      "artist": "Joe Turner & His Blues Kings",
-      "title": "Shake, Rattle And Roll",
-      "album": "The Boss of the Blues • 1956"
     }
   ]
 }
