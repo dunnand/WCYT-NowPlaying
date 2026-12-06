@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-06T03:58:06",
+  "updatedAt": "2026-12-06T04:02:28",
   "now": {
-    "artist": "Bruce Springsteen",
-    "title": "The Ghost of Tom Joad",
-    "album": "The Ghost of Tom Joad • 1995",
+    "artist": "Elvis Presley",
+    "title": "Wear My Ring Around Your Neck",
+    "album": "single • 1958",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:02 am",
-      "artist": "Elvis Presley",
-      "title": "Wear My Ring Around Your Neck"
-    },
     {
       "time": "4:04 am",
       "artist": "Foo Fighters",
@@ -21,9 +16,20 @@
       "time": "4:09 am",
       "artist": "Rolling Stones",
       "title": "Jumpin' Jack Flash"
+    },
+    {
+      "time": "4:12 am",
+      "artist": "Radiohead",
+      "title": "Burn the Witch"
     }
   ],
   "recent": [
+    {
+      "time": "4:02 am",
+      "artist": "Elvis Presley",
+      "title": "Wear My Ring Around Your Neck",
+      "album": "single • 1958"
+    },
     {
       "time": "3:58 am",
       "artist": "Bruce Springsteen",
@@ -167,12 +173,6 @@
       "artist": "Bruce Springsteen",
       "title": "Tunnel Of Love",
       "album": "Tunnel of Love • 1987"
-    },
-    {
-      "time": "2:23 am",
-      "artist": "Bob Dylan",
-      "title": "Not Dark Yet",
-      "album": "Time Out of Mind • 1997"
     }
   ]
 }
