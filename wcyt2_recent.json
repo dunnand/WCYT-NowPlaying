@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-05T20:01:13",
+  "updatedAt": "2026-12-05T20:03:54",
   "now": {
-    "artist": "Harry Styles",
-    "title": "As It Was",
-    "album": "Harry's House • 2022",
+    "artist": "Daft Punk",
+    "title": "One More Time",
+    "album": "Discovery • 2001",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:04 pm",
-      "artist": "Daft Punk",
-      "title": "One More Time"
-    },
     {
       "time": "8:09 pm",
       "artist": "Styx",
@@ -26,9 +21,20 @@
       "time": "8:16 pm",
       "artist": "Muse",
       "title": "Madness"
+    },
+    {
+      "time": "8:20 pm",
+      "artist": "Talking Heads",
+      "title": "Life During Wartime"
     }
   ],
   "recent": [
+    {
+      "time": "8:03 pm",
+      "artist": "Daft Punk",
+      "title": "One More Time",
+      "album": "Discovery • 2001"
+    },
     {
       "time": "8:01 pm",
       "artist": "Harry Styles",
@@ -172,12 +178,6 @@
       "artist": "Jack Scott",
       "title": "What In The World's Come Over You",
       "album": "Single • 1959"
-    },
-    {
-      "time": "6:32 pm",
-      "artist": "Belle and Sebastian",
-      "title": "A Summer Wasting",
-      "album": "The Boy with the Arab Strap • 1998"
     }
   ]
 }
