@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-07T02:43:29",
+  "updatedAt": "2026-12-07T02:48:46",
   "now": {
-    "artist": "Metallica",
-    "title": "Enter Sandman",
-    "album": "Metallica • 1991",
+    "artist": "John Lee Hooker",
+    "title": "I'm in the Mood",
+    "album": "single • 1951",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:49 am",
-      "artist": "John Lee Hooker",
-      "title": "I'm in the Mood"
-    },
     {
       "time": "2:51 am",
       "artist": "OutKast",
@@ -26,9 +21,20 @@
       "time": "2:58 am",
       "artist": "Weezer",
       "title": "California Kids"
+    },
+    {
+      "time": "3:02 am",
+      "artist": "Metallica",
+      "title": "The Unforgiven"
     }
   ],
   "recent": [
+    {
+      "time": "2:48 am",
+      "artist": "John Lee Hooker",
+      "title": "I'm in the Mood",
+      "album": "single • 1951"
+    },
     {
       "time": "2:43 am",
       "artist": "Metallica",
@@ -172,12 +178,6 @@
       "artist": "Run-D.M.C.",
       "title": "It's Like That",
       "album": "Run-D.M.C. • 1984"
-    },
-    {
-      "time": "1:07 am",
-      "artist": "Massive Attack",
-      "title": "Teardrop",
-      "album": "Mezzanine • 1998"
     }
   ]
 }
