@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-06T20:22:56",
+  "updatedAt": "2026-12-06T20:26:38",
   "now": {
-    "artist": "Rolling Stones",
-    "title": "Shattered",
-    "album": "Some Girls • 1978",
+    "artist": "Loretta Lynn",
+    "title": "Van Lear Rose",
+    "album": "Van Lear Rose • 2004",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:26 pm",
-      "artist": "Loretta Lynn",
-      "title": "Van Lear Rose"
-    },
     {
       "time": "8:30 pm",
       "artist": "Radiohead",
@@ -31,9 +26,20 @@
       "time": "8:41 pm",
       "artist": "Ritchie Valens",
       "title": "Come on, Let's Go"
+    },
+    {
+      "time": "8:43 pm",
+      "artist": "Lucinda Williams",
+      "title": "Fruits of My Labor"
     }
   ],
   "recent": [
+    {
+      "time": "8:26 pm",
+      "artist": "Loretta Lynn",
+      "title": "Van Lear Rose",
+      "album": "Van Lear Rose • 2004"
+    },
     {
       "time": "8:22 pm",
       "artist": "Rolling Stones",
@@ -177,12 +183,6 @@
       "artist": "The Hollies",
       "title": "The Air That I Breathe",
       "album": "Hollies • 1974"
-    },
-    {
-      "time": "6:51 pm",
-      "artist": "The Temptations",
-      "title": "Ain't Too Proud To Beg",
-      "album": "Gettin Ready • 1966"
     }
   ]
 }
