@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-07T08:13:32",
+  "updatedAt": "2026-12-07T08:13:43",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Electric Light Orchestra",
+    "title": "Can't Get It Out Of My Head",
+    "album": "Eldorado • 1975",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:13 am",
-      "artist": "Electric Light Orchestra",
-      "title": "Can't Get It Out Of My Head"
-    },
     {
       "time": "8:18 am",
       "artist": "Radiohead",
@@ -31,9 +26,20 @@
       "time": "8:33 am",
       "artist": "Nirvana",
       "title": "Pennyroyal Tea"
+    },
+    {
+      "time": "8:36 am",
+      "artist": "Sam Cooke",
+      "title": "Only Sixteen"
     }
   ],
   "recent": [
+    {
+      "time": "8:13 am",
+      "artist": "Electric Light Orchestra",
+      "title": "Can't Get It Out Of My Head",
+      "album": "Eldorado • 1975"
+    },
     {
       "time": "8:08 am",
       "artist": "Radiohead",
@@ -177,12 +183,6 @@
       "artist": "Radiohead",
       "title": "All I Need",
       "album": "In Rainbows • 2007"
-    },
-    {
-      "time": "6:46 am",
-      "artist": "Elvis Presley",
-      "title": "Hound Dog",
-      "album": "single • 1956"
     }
   ]
 }
