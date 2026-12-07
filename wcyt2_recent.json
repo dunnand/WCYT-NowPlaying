@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-07T09:43:13",
+  "updatedAt": "2026-12-07T09:45:14",
   "now": {
-    "artist": "Beat Happening",
-    "title": "What's Important",
-    "album": "Beat Happening • 1985",
+    "artist": "Billy Joel",
+    "title": "Goodnight Saigon",
+    "album": "The Nylon Curtain • 1982",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:45 am",
-      "artist": "Billy Joel",
-      "title": "Goodnight Saigon"
-    },
     {
       "time": "9:51 am",
       "artist": "*NSYNC",
@@ -21,9 +16,25 @@
       "time": "9:54 am",
       "artist": "Radiohead",
       "title": "I Might Be Wrong"
+    },
+    {
+      "time": "9:59 am",
+      "artist": "Styx",
+      "title": "Renegade"
+    },
+    {
+      "time": "10:03 am",
+      "artist": "Radiohead",
+      "title": "I Will. (No Man's Land.)"
     }
   ],
   "recent": [
+    {
+      "time": "9:45 am",
+      "artist": "Billy Joel",
+      "title": "Goodnight Saigon",
+      "album": "The Nylon Curtain • 1982"
+    },
     {
       "time": "9:43 am",
       "artist": "Beat Happening",
@@ -167,12 +178,6 @@
       "artist": "Olivia Newton-John",
       "title": "Have You Never Been Mellow",
       "album": "Have You Never Been Mellow • 1975"
-    },
-    {
-      "time": "8:22 am",
-      "artist": "Wilco",
-      "title": "Art of Almost",
-      "album": "The Whole Love • 2011"
     }
   ]
 }
