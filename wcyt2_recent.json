@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-07T02:40:17",
+  "updatedAt": "2026-12-07T02:43:29",
   "now": {
-    "artist": "Doobie Brothers",
-    "title": "Long Train Runnin'",
-    "album": "The Captain and Me • 1973",
+    "artist": "Metallica",
+    "title": "Enter Sandman",
+    "album": "Metallica • 1991",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:43 am",
-      "artist": "Metallica",
-      "title": "Enter Sandman"
-    },
     {
       "time": "2:49 am",
       "artist": "John Lee Hooker",
@@ -23,12 +18,23 @@
       "title": "Ms. Jackson"
     },
     {
-      "time": "2:56 am",
+      "time": "2:55 am",
       "artist": "The Temptations",
       "title": "Since I Lost My Baby"
+    },
+    {
+      "time": "2:58 am",
+      "artist": "Weezer",
+      "title": "California Kids"
     }
   ],
   "recent": [
+    {
+      "time": "2:43 am",
+      "artist": "Metallica",
+      "title": "Enter Sandman",
+      "album": "Metallica • 1991"
+    },
     {
       "time": "2:40 am",
       "artist": "Doobie Brothers",
@@ -172,12 +178,6 @@
       "artist": "Massive Attack",
       "title": "Teardrop",
       "album": "Mezzanine • 1998"
-    },
-    {
-      "time": "1:03 am",
-      "artist": "Lucinda Williams",
-      "title": "Right in Time",
-      "album": "Car Wheels on a Gravel Road • 1998"
     }
   ]
 }
