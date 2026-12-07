@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-07T14:41:52",
+  "updatedAt": "2026-12-07T14:45:34",
   "now": {
-    "artist": "Eric Clapton",
-    "title": "Lay Down Sally",
-    "album": "Slowhand • 1978",
+    "artist": "Simon & Garfunkel",
+    "title": "I Am A Rock",
+    "album": "Sounds of Silence • 1966",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:45 pm",
-      "artist": "Simon & Garfunkel",
-      "title": "I Am A Rock"
-    },
     {
       "time": "2:48 pm",
       "artist": "Gerry Rafferty",
@@ -26,9 +21,20 @@
       "time": "2:54 pm",
       "artist": "Glen Campbell",
       "title": "Rhinestone Cowboy"
+    },
+    {
+      "time": "2:57 pm",
+      "artist": "Pearl Jam",
+      "title": "Dissident"
     }
   ],
   "recent": [
+    {
+      "time": "2:45 pm",
+      "artist": "Simon & Garfunkel",
+      "title": "I Am A Rock",
+      "album": "Sounds of Silence • 1966"
+    },
     {
       "time": "2:41 pm",
       "artist": "Eric Clapton",
@@ -172,12 +178,6 @@
       "artist": "Paul McCartney",
       "title": "Calico Skies",
       "album": "Flaming Pie • 1997"
-    },
-    {
-      "time": "1:01 pm",
-      "artist": "Cheap Trick",
-      "title": "Surrender",
-      "album": "Heaven Tonight • 1978"
     }
   ]
 }
