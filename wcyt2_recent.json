@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-06T22:21:06",
+  "updatedAt": "2026-12-06T22:23:47",
   "now": {
-    "artist": "Waylon Jennings",
-    "title": "Are You Sure Hank Done It This Way",
-    "album": "Dreaming My Dreams • 1975",
+    "artist": "Foo Fighters",
+    "title": "This Is a Call",
+    "album": "Foo Fighters • 1995",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:24 pm",
-      "artist": "Foo Fighters",
-      "title": "This Is a Call"
-    },
     {
       "time": "10:27 pm",
       "artist": "The Diamonds",
@@ -26,9 +21,20 @@
       "time": "10:33 pm",
       "artist": "Petula Clark",
       "title": "Don't Sleep In The Subway"
+    },
+    {
+      "time": "10:36 pm",
+      "artist": "SAULT",
+      "title": "Let Me Go"
     }
   ],
   "recent": [
+    {
+      "time": "10:23 pm",
+      "artist": "Foo Fighters",
+      "title": "This Is a Call",
+      "album": "Foo Fighters • 1995"
+    },
     {
       "time": "10:21 pm",
       "artist": "Waylon Jennings",
@@ -172,12 +178,6 @@
       "artist": "Foo Fighters",
       "title": "Everlong",
       "album": "The Colour and the Shape • 1997"
-    },
-    {
-      "time": "8:55 pm",
-      "artist": "Foo Fighters",
-      "title": "Breakout",
-      "album": "There Is Nothing Left to Lose • 1999"
     }
   ]
 }
