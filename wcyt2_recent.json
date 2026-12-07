@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-07T00:26:26",
+  "updatedAt": "2026-12-07T00:26:36",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Flipper",
+    "title": "Ever",
+    "album": "Generic Flipper • 1982",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:26 am",
-      "artist": "Flipper",
-      "title": "Ever"
-    },
     {
       "time": "12:29 am",
       "artist": "HAIM",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "12:26 am",
+      "artist": "Flipper",
+      "title": "Ever",
+      "album": "Generic Flipper • 1982"
+    },
     {
       "time": "12:23 am",
       "artist": "The Jesus and Mary Chain",
@@ -172,12 +173,6 @@
       "artist": "Waylon Jennings",
       "title": "Are You Sure Hank Done It This Way",
       "album": "Dreaming My Dreams • 1975"
-    },
-    {
-      "time": "10:18 pm",
-      "artist": "Monkees",
-      "title": "A Little Bit Me, A Little Bit You",
-      "album": "Single • 1967"
     }
   ]
 }
