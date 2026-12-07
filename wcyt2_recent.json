@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-06T21:49:19",
+  "updatedAt": "2026-12-06T21:53:12",
   "now": {
     "artist": "Foo Fighters",
-    "title": "Learn to Fly",
-    "album": "There Is Nothing Left to Lose • 1999",
+    "title": "My Hero",
+    "album": "The Colour and the Shape • 1997",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:53 pm",
-      "artist": "Foo Fighters",
-      "title": "My Hero"
-    },
     {
       "time": "9:57 pm",
       "artist": "Madonna",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "9:53 pm",
+      "artist": "Foo Fighters",
+      "title": "My Hero",
+      "album": "The Colour and the Shape • 1997"
+    },
     {
       "time": "9:49 pm",
       "artist": "Foo Fighters",
@@ -172,12 +173,6 @@
       "artist": "Loretta Lynn",
       "title": "Van Lear Rose",
       "album": "Van Lear Rose • 2004"
-    },
-    {
-      "time": "8:22 pm",
-      "artist": "Rolling Stones",
-      "title": "Shattered",
-      "album": "Some Girls • 1978"
     }
   ]
 }
