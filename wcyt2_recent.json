@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-07T07:37:49",
+  "updatedAt": "2026-12-07T07:41:25",
   "now": {
-    "artist": "Nirvana",
-    "title": "Drain You",
-    "album": "Nevermind • 1991",
+    "artist": "Little Richard and His Band",
+    "title": "Ready Teddy",
+    "album": "Heres Little Richard • 1957",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:41 am",
-      "artist": "Little Richard and His Band",
-      "title": "Ready Teddy"
-    },
     {
       "time": "7:43 am",
       "artist": "Radiohead",
@@ -26,9 +21,20 @@
       "time": "7:49 am",
       "artist": "Weezer",
       "title": "Turning Up the Radio"
+    },
+    {
+      "time": "7:53 am",
+      "artist": "Nirvana",
+      "title": "Heart-Shaped Box"
     }
   ],
   "recent": [
+    {
+      "time": "7:41 am",
+      "artist": "Little Richard and His Band",
+      "title": "Ready Teddy",
+      "album": "Heres Little Richard • 1957"
+    },
     {
       "time": "7:37 am",
       "artist": "Nirvana",
@@ -172,12 +178,6 @@
       "artist": "Beastie Boys",
       "title": "Egg Man",
       "album": "Paul's Boutique • 1989"
-    },
-    {
-      "time": "6:05 am",
-      "artist": "Nick Cave and the Bad Seeds",
-      "title": "The Ship Song",
-      "album": "The Good Son • 1990"
     }
   ]
 }
