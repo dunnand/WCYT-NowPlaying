@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-07T11:00:59",
+  "updatedAt": "2026-12-07T11:03:55",
   "now": {
-    "artist": "Ray Charles",
-    "title": "I Believe to My Soul",
-    "album": "The Genius Sings The Blues • 1961",
+    "artist": "Barry Manilow",
+    "title": "Looks Like We Made It",
+    "album": "This One's for You • 1976",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "11:04 am",
-      "artist": "Barry Manilow",
-      "title": "Looks Like We Made It"
-    },
     {
       "time": "11:07 am",
       "artist": "Nirvana.",
@@ -26,9 +21,20 @@
       "time": "11:14 am",
       "artist": "Radiohead",
       "title": "Jigsaw Falling Into Place"
+    },
+    {
+      "time": "11:18 am",
+      "artist": "Radiohead",
+      "title": "Kid A"
     }
   ],
   "recent": [
+    {
+      "time": "11:03 am",
+      "artist": "Barry Manilow",
+      "title": "Looks Like We Made It",
+      "album": "This One's for You • 1976"
+    },
     {
       "time": "11:00 am",
       "artist": "Ray Charles",
@@ -172,12 +178,6 @@
       "artist": "Nirvana.",
       "title": "Come as You Are",
       "album": "Nevermind • 1991"
-    },
-    {
-      "time": "9:32 am",
-      "artist": "Wilco",
-      "title": "Cold Slope",
-      "album": "Star Wars • 2015"
     }
   ]
 }
