@@ -1,19 +1,30 @@
 {
-  "updatedAt": "2026-12-06T23:21:50",
+  "updatedAt": "2026-12-06T23:24:27",
   "now": {
-    "artist": "SAULT",
-    "title": "Smile and Go",
-    "album": "7 • 2019",
+    "artist": "Iggy and The Stooges",
+    "title": "Search and Destroy",
+    "album": "Raw Power • 1973",
     "category": "AUDIO"
   },
   "comingUp": [
     {
-      "time": "11:24 pm",
+      "time": "11:28 pm",
+      "artist": "SAULT",
+      "title": "Smile and Go"
+    },
+    {
+      "time": "11:30 pm",
       "artist": "Iggy and The Stooges",
       "title": "Search and Destroy"
     }
   ],
   "recent": [
+    {
+      "time": "11:24 pm",
+      "artist": "Iggy and The Stooges",
+      "title": "Search and Destroy",
+      "album": "Raw Power • 1973"
+    },
     {
       "time": "11:21 pm",
       "artist": "SAULT",
@@ -157,12 +168,6 @@
       "artist": "Foo Fighters",
       "title": "Learn to Fly",
       "album": "There Is Nothing Left to Lose • 1999"
-    },
-    {
-      "time": "9:46 pm",
-      "artist": "SAULT",
-      "title": "Don't Waste My Time",
-      "album": "5 • 2019"
     }
   ]
 }
