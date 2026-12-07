@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-07T17:52:22",
+  "updatedAt": "2026-12-07T17:55:13",
   "now": {
-    "artist": "Ray Charles",
-    "title": "Take These Chains From My Heart",
-    "album": "single • 1955",
+    "artist": "Radiohead",
+    "title": "The National Anthem",
+    "album": "Kid A • 2000",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:55 pm",
-      "artist": "Radiohead",
-      "title": "The National Anthem"
-    },
     {
       "time": "6:01 pm",
       "artist": "Rolling Stones",
@@ -21,9 +16,20 @@
       "time": "6:04 pm",
       "artist": "Wilco",
       "title": "Whole Love"
+    },
+    {
+      "time": "6:08 pm",
+      "artist": "Pearl Jam",
+      "title": "Jeremy"
     }
   ],
   "recent": [
+    {
+      "time": "5:55 pm",
+      "artist": "Radiohead",
+      "title": "The National Anthem",
+      "album": "Kid A • 2000"
+    },
     {
       "time": "5:52 pm",
       "artist": "Ray Charles",
@@ -158,11 +164,6 @@
       "time": "4:04 pm",
       "artist": "Rolling Stones",
       "title": "Sympathy For The Devil"
-    },
-    {
-      "time": "3:59 pm",
-      "artist": "Radiohead",
-      "title": "Pyramid Song"
     }
   ]
 }
