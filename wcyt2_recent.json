@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-07T08:32:39",
+  "updatedAt": "2026-12-07T08:35:51",
   "now": {
-    "artist": "Nirvana",
-    "title": "Pennyroyal Tea",
-    "album": "In Utero • 1993",
+    "artist": "Sam Cooke",
+    "title": "Only Sixteen",
+    "album": "Hit Kit • 1959",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:36 am",
-      "artist": "Sam Cooke",
-      "title": "Only Sixteen"
-    },
     {
       "time": "8:37 am",
       "artist": "Radiohead",
@@ -26,9 +21,20 @@
       "time": "8:42 am",
       "artist": "Wilco",
       "title": "Born Alone"
+    },
+    {
+      "time": "8:46 am",
+      "artist": "Nirvana",
+      "title": "Sliver"
     }
   ],
   "recent": [
+    {
+      "time": "8:35 am",
+      "artist": "Sam Cooke",
+      "title": "Only Sixteen",
+      "album": "Hit Kit • 1959"
+    },
     {
       "time": "8:32 am",
       "artist": "Nirvana",
@@ -172,12 +178,6 @@
       "artist": "Beastie Boys",
       "title": "Shake Your Rump",
       "album": "Paul's Boutique • 1989"
-    },
-    {
-      "time": "7:04 am",
-      "artist": "Nirvana",
-      "title": "All Apologies",
-      "album": "In Utero • 1993"
     }
   ]
 }
