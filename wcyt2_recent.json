@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-07T15:43:21",
+  "updatedAt": "2026-12-07T15:45:52",
   "now": {
-    "artist": "Johnny Cash",
-    "title": "Ring of Fire",
-    "album": "Ring of Fire • 1963",
+    "artist": "Harry Chapin",
+    "title": "Taxi",
+    "album": "Heads & Tales • 1972",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:46 pm",
-      "artist": "Harry Chapin",
-      "title": "Taxi"
-    },
     {
       "time": "3:52 pm",
       "artist": "Pearl Jam",
@@ -26,9 +21,20 @@
       "time": "3:59 pm",
       "artist": "Radiohead",
       "title": "Pyramid Song"
+    },
+    {
+      "time": "4:05 pm",
+      "artist": "Rolling Stones",
+      "title": "Sympathy For The Devil"
     }
   ],
   "recent": [
+    {
+      "time": "3:45 pm",
+      "artist": "Harry Chapin",
+      "title": "Taxi",
+      "album": "Heads & Tales • 1972"
+    },
     {
       "time": "3:43 pm",
       "artist": "Johnny Cash",
@@ -172,12 +178,6 @@
       "artist": "Pearl Jam",
       "title": "Corduroy",
       "album": "Vitalogy • 1994"
-    },
-    {
-      "time": "2:17 pm",
-      "artist": "Wilco",
-      "title": "Random Name Generator",
-      "album": "Star Wars • 2015"
     }
   ]
 }
