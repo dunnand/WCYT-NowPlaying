@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-07T17:21:52",
+  "updatedAt": "2026-12-07T17:26:15",
   "now": {
-    "artist": "Bruce Springsteen",
-    "title": "Nebraska",
-    "album": "Nebraska • 1982",
+    "artist": "Olivia Rodrigo",
+    "title": "drop dead",
+    "album": "",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:26 pm",
-      "artist": "Olivia Rodrigo",
-      "title": "drop dead"
-    },
     {
       "time": "5:30 pm",
       "artist": "James Taylor",
@@ -21,9 +16,20 @@
       "time": "5:33 pm",
       "artist": "Jim Croce",
       "title": "Operator (That's Not The Way It Feels)"
+    },
+    {
+      "time": "5:37 pm",
+      "artist": "Radiohead",
+      "title": "The Gloaming. (Softly Open Our Mouths in the Cold.)"
     }
   ],
   "recent": [
+    {
+      "time": "5:26 pm",
+      "artist": "Olivia Rodrigo",
+      "title": "drop dead",
+      "album": ""
+    },
     {
       "time": "5:21 pm",
       "artist": "Bruce Springsteen",
@@ -150,11 +156,6 @@
       "time": "3:32 pm",
       "artist": "Gordon Lightfoot",
       "title": "Sundown"
-    },
-    {
-      "time": "3:28 pm",
-      "artist": "HAIM",
-      "title": "Honey & I"
     }
   ]
 }
