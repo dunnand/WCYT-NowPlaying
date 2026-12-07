@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-07T14:33:37",
+  "updatedAt": "2026-12-07T14:37:17",
   "now": {
-    "artist": "Bob Marley and the Wailers",
-    "title": "Redemption Song",
-    "album": "Uprising • 1980",
+    "artist": "HAIM",
+    "title": "The Wire",
+    "album": "",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:37 pm",
-      "artist": "HAIM",
-      "title": "The Wire"
-    },
     {
       "time": "2:42 pm",
       "artist": "Eric Clapton",
@@ -21,9 +16,20 @@
       "time": "2:45 pm",
       "artist": "Simon & Garfunkel",
       "title": "I Am A Rock"
+    },
+    {
+      "time": "2:48 pm",
+      "artist": "Gerry Rafferty",
+      "title": "Right Down The Line"
     }
   ],
   "recent": [
+    {
+      "time": "2:37 pm",
+      "artist": "HAIM",
+      "title": "The Wire",
+      "album": ""
+    },
     {
       "time": "2:33 pm",
       "artist": "Bob Marley and the Wailers",
@@ -167,12 +173,6 @@
       "artist": "Stevie Wonder",
       "title": "Fingertips - Pt. 2",
       "album": "Recorded Live: The 12 Year Old Genius • 1963"
-    },
-    {
-      "time": "12:54 pm",
-      "artist": "Radiohead",
-      "title": "Life in a Glasshouse",
-      "album": "Amnesiac • 2001"
     }
   ]
 }
