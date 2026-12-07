@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-06T21:31:20",
+  "updatedAt": "2026-12-06T21:35:11",
   "now": {
-    "artist": "Foo Fighters",
-    "title": "I'll Stick Around",
-    "album": "Foo Fighters • 1995",
+    "artist": "Run The Jewels",
+    "title": "Early",
+    "album": "Run the Jewels 2 • 2014",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:35 pm",
-      "artist": "Run The Jewels",
-      "title": "Early"
-    },
     {
       "time": "9:39 pm",
       "artist": "M.I.A.",
@@ -21,9 +16,20 @@
       "time": "9:42 pm",
       "artist": "M.I.A.",
       "title": "Jimmy"
+    },
+    {
+      "time": "9:46 pm",
+      "artist": "SAULT",
+      "title": "Don't Waste My Time"
     }
   ],
   "recent": [
+    {
+      "time": "9:35 pm",
+      "artist": "Run The Jewels",
+      "title": "Early",
+      "album": "Run the Jewels 2 • 2014"
+    },
     {
       "time": "9:31 pm",
       "artist": "Foo Fighters",
@@ -167,12 +173,6 @@
       "artist": "Cameo",
       "title": "Word Up",
       "album": "Word Up! • 1986"
-    },
-    {
-      "time": "8:02 pm",
-      "artist": "Faith No More",
-      "title": "Midlife Crisis",
-      "album": "Angel Dust • 1992"
     }
   ]
 }
