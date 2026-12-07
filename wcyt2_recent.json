@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-07T16:10:56",
+  "updatedAt": "2026-12-07T16:14:08",
   "now": {
-    "artist": "Wilco",
-    "title": "Taste the Ceiling",
-    "album": "Star Wars • 2015",
+    "artist": "Pearl Jam",
+    "title": "Given to Fly",
+    "album": "Yield • 1998",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:14 pm",
-      "artist": "Pearl Jam",
-      "title": "Given to Fly"
-    },
     {
       "time": "4:18 pm",
       "artist": "Pearl Jam",
@@ -21,9 +16,20 @@
       "time": "4:21 pm",
       "artist": "Bruce Springsteen",
       "title": "Cadillac Ranch"
+    },
+    {
+      "time": "4:25 pm",
+      "artist": "Bruce Springsteen",
+      "title": "I'm Goin' Down"
     }
   ],
   "recent": [
+    {
+      "time": "4:14 pm",
+      "artist": "Pearl Jam",
+      "title": "Given to Fly",
+      "album": "Yield • 1998"
+    },
     {
       "time": "4:10 pm",
       "artist": "Wilco",
@@ -167,12 +173,6 @@
       "artist": "Simon & Garfunkel",
       "title": "I Am A Rock",
       "album": "Sounds of Silence • 1966"
-    },
-    {
-      "time": "2:41 pm",
-      "artist": "Eric Clapton",
-      "title": "Lay Down Sally",
-      "album": "Slowhand • 1978"
     }
   ]
 }
