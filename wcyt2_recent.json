@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-07T00:46:56",
+  "updatedAt": "2026-12-07T00:50:38",
   "now": {
-    "artist": "Lucinda Williams",
-    "title": "Jackson",
-    "album": "Car Wheels on a Gravel Road • 1998",
+    "artist": "Buddy Holly",
+    "title": "Oh, Boy!",
+    "album": "The Chirping Crickets • 1957",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:50 am",
-      "artist": "Buddy Holly",
-      "title": "Oh, Boy!"
-    },
     {
       "time": "12:52 am",
       "artist": "Olivia Rodrigo",
@@ -26,9 +21,20 @@
       "time": "12:59 am",
       "artist": "Travis Scott",
       "title": "goosebumps"
+    },
+    {
+      "time": "1:03 am",
+      "artist": "Lucinda Williams",
+      "title": "Right in Time"
     }
   ],
   "recent": [
+    {
+      "time": "12:50 am",
+      "artist": "Buddy Holly",
+      "title": "Oh, Boy!",
+      "album": "The Chirping Crickets • 1957"
+    },
     {
       "time": "12:46 am",
       "artist": "Lucinda Williams",
@@ -172,12 +178,6 @@
       "artist": "Autograph",
       "title": "Turn Up The Radio",
       "album": "Sign In Please • 1985"
-    },
-    {
-      "time": "10:43 pm",
-      "artist": "Fugees",
-      "title": "Killing Me Softly",
-      "album": "The Score • 1996"
     }
   ]
 }
