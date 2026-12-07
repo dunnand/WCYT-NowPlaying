@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-07T18:20:55",
+  "updatedAt": "2026-12-07T18:24:00",
   "now": {
-    "artist": "Bruce Springsteen",
-    "title": "State Trooper",
-    "album": "Nebraska • 1982",
+    "artist": "Olivia Rodrigo",
+    "title": "stupid song",
+    "album": "",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "6:24 pm",
-      "artist": "Olivia Rodrigo",
-      "title": "stupid song"
-    },
     {
       "time": "6:27 pm",
       "artist": "Joe Cocker",
@@ -21,9 +16,20 @@
       "time": "6:31 pm",
       "artist": "Joe Jackson",
       "title": "Is She Really Going Out With Him?"
+    },
+    {
+      "time": "6:35 pm",
+      "artist": "Radiohead",
+      "title": "There There. (The Boney King of Nowhere.)"
     }
   ],
   "recent": [
+    {
+      "time": "6:24 pm",
+      "artist": "Olivia Rodrigo",
+      "title": "stupid song",
+      "album": ""
+    },
     {
       "time": "6:20 pm",
       "artist": "Bruce Springsteen",
@@ -165,11 +171,6 @@
       "time": "4:31 pm",
       "artist": "Radiohead",
       "title": "Reckoner"
-    },
-    {
-      "time": "4:28 pm",
-      "artist": "Weezer",
-      "title": "We Might as Well Be Strangers (feat. Wednesday)"
     }
   ]
 }
