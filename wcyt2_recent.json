@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-07T13:29:31",
+  "updatedAt": "2026-12-07T13:33:43",
   "now": {
-    "artist": "Bob Marley and the Wailers",
-    "title": "Buffalo Soldier",
-    "album": "Confrontation • 1983",
+    "artist": "HAIM",
+    "title": "Falling",
+    "album": "",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:33 pm",
-      "artist": "HAIM",
-      "title": "Falling"
-    },
     {
       "time": "1:38 pm",
       "artist": "Dionne Warwick",
@@ -21,9 +16,20 @@
       "time": "1:42 pm",
       "artist": "Don McLean",
       "title": "Vincent"
+    },
+    {
+      "time": "1:46 pm",
+      "artist": "Radiohead",
+      "title": "Motion Picture Soundtrack"
     }
   ],
   "recent": [
+    {
+      "time": "1:33 pm",
+      "artist": "HAIM",
+      "title": "Falling",
+      "album": ""
+    },
     {
       "time": "1:29 pm",
       "artist": "Bob Marley and the Wailers",
@@ -167,12 +173,6 @@
       "artist": "Moody Blues",
       "title": "Nights In White Satin",
       "album": "Days of Future Passed • 1967"
-    },
-    {
-      "time": "11:48 am",
-      "artist": "Black Sabbath",
-      "title": "Children of the Grave",
-      "album": "Master of Reality • 1971"
     }
   ]
 }
