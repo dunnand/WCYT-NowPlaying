@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-06T22:18:27",
+  "updatedAt": "2026-12-06T22:21:06",
   "now": {
-    "artist": "Monkees",
-    "title": "A Little Bit Me, A Little Bit You",
-    "album": "Single • 1967",
+    "artist": "Waylon Jennings",
+    "title": "Are You Sure Hank Done It This Way",
+    "album": "Dreaming My Dreams • 1975",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:21 pm",
-      "artist": "Waylon Jennings",
-      "title": "Are You Sure Hank Done It This Way"
-    },
     {
       "time": "10:24 pm",
       "artist": "Foo Fighters",
@@ -26,9 +21,20 @@
       "time": "10:29 pm",
       "artist": "M.I.A.",
       "title": "Paper Planes"
+    },
+    {
+      "time": "10:33 pm",
+      "artist": "Petula Clark",
+      "title": "Don't Sleep In The Subway"
     }
   ],
   "recent": [
+    {
+      "time": "10:21 pm",
+      "artist": "Waylon Jennings",
+      "title": "Are You Sure Hank Done It This Way",
+      "album": "Dreaming My Dreams • 1975"
+    },
     {
       "time": "10:18 pm",
       "artist": "Monkees",
@@ -172,12 +178,6 @@
       "artist": "Foo Fighters",
       "title": "Breakout",
       "album": "There Is Nothing Left to Lose • 1999"
-    },
-    {
-      "time": "8:50 pm",
-      "artist": "Red Hot Chili Peppers",
-      "title": "Dark Necessities",
-      "album": "The Getaway • 2016"
     }
   ]
 }
