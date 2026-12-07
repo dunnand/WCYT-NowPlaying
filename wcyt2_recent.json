@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-07T11:53:07",
+  "updatedAt": "2026-12-07T12:00:17",
   "now": {
-    "artist": "Moody Blues",
-    "title": "Nights In White Satin",
-    "album": "Days of Future Passed • 1967",
+    "artist": "Boston",
+    "title": "More Than A Feeling",
+    "album": "Boston • 1976",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:00 pm",
-      "artist": "Boston",
-      "title": "More Than A Feeling"
-    },
     {
       "time": "12:05 pm",
       "artist": "Oasis",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "12:00 pm",
+      "artist": "Boston",
+      "title": "More Than A Feeling",
+      "album": "Boston • 1976"
+    },
     {
       "time": "11:53 am",
       "artist": "Moody Blues",
@@ -172,12 +173,6 @@
       "artist": "Nirvana.",
       "title": "On a Plain",
       "album": "Nevermind • 1991"
-    },
-    {
-      "time": "10:28 am",
-      "artist": "Wilco",
-      "title": "I Might",
-      "album": "The Whole Love • 2011"
     }
   ]
 }
