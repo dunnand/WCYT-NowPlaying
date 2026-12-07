@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-06T20:34:52",
+  "updatedAt": "2026-12-06T20:39:04",
   "now": {
-    "artist": "Eagles",
-    "title": "Already Gone",
-    "album": "On the Border • 1974",
+    "artist": "Foo Fighters",
+    "title": "Big Me",
+    "album": "Foo Fighters • 1995",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:39 pm",
-      "artist": "Foo Fighters",
-      "title": "Big Me"
-    },
     {
       "time": "8:41 pm",
       "artist": "Ritchie Valens",
@@ -26,9 +21,20 @@
       "time": "8:48 pm",
       "artist": "Rolling Stones",
       "title": "Time Is On My Side"
+    },
+    {
+      "time": "8:50 pm",
+      "artist": "Red Hot Chili Peppers",
+      "title": "Dark Necessities"
     }
   ],
   "recent": [
+    {
+      "time": "8:39 pm",
+      "artist": "Foo Fighters",
+      "title": "Big Me",
+      "album": "Foo Fighters • 1995"
+    },
     {
       "time": "8:34 pm",
       "artist": "Eagles",
@@ -172,12 +178,6 @@
       "artist": "OK GO",
       "title": "All Together Now",
       "album": "single • 2020"
-    },
-    {
-      "time": "7:01 pm",
-      "artist": "Silhouettes",
-      "title": "Get A Job",
-      "album": "single • 1957"
     }
   ]
 }
