@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-07T05:26:01",
+  "updatedAt": "2026-12-07T05:33:26",
   "now": {
-    "artist": "Steely Dan",
-    "title": "Deacon Blues",
-    "album": "Aja • 1977",
+    "artist": "Prince",
+    "title": "Musicology",
+    "album": "Musicology • 2004",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:33 am",
-      "artist": "Prince",
-      "title": "Musicology"
-    },
     {
       "time": "5:38 am",
       "artist": "Weezer",
@@ -31,9 +26,20 @@
       "time": "5:48 am",
       "artist": "Shirley & Lee",
       "title": "Let The Good Times Roll"
+    },
+    {
+      "time": "5:50 am",
+      "artist": "Public Enemy",
+      "title": "Harder Than You Think"
     }
   ],
   "recent": [
+    {
+      "time": "5:33 am",
+      "artist": "Prince",
+      "title": "Musicology",
+      "album": "Musicology • 2004"
+    },
     {
       "time": "5:26 am",
       "artist": "Steely Dan",
@@ -177,12 +183,6 @@
       "artist": "Roger Miller",
       "title": "King Of The Road",
       "album": "The Return of Roger Miller • 1965"
-    },
-    {
-      "time": "3:44 am",
-      "artist": "Pearl Jam",
-      "title": "Just Breathe",
-      "album": "Backspacer • 2009"
     }
   ]
 }
