@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-07T04:39:07",
+  "updatedAt": "2026-12-07T04:42:08",
   "now": {
-    "artist": "This is Lorelei",
-    "title": "Billy Came Back",
-    "album": "The Singer Is My Band • 2026",
+    "artist": "Eric Slick",
+    "title": "Talking Too Much",
+    "album": "Bounce House • 2026",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:42 am",
-      "artist": "Eric Slick",
-      "title": "Talking Too Much"
-    },
     {
       "time": "4:46 am",
       "artist": "Stephen Malkmus",
@@ -26,9 +21,20 @@
       "time": "4:54 am",
       "artist": "Modest Mouse",
       "title": "Polar Opposites"
+    },
+    {
+      "time": "4:57 am",
+      "artist": "Modest Mouse",
+      "title": "Missed The Boat"
     }
   ],
   "recent": [
+    {
+      "time": "4:42 am",
+      "artist": "Eric Slick",
+      "title": "Talking Too Much",
+      "album": "Bounce House • 2026"
+    },
     {
       "time": "4:39 am",
       "artist": "This is Lorelei",
@@ -154,11 +160,6 @@
       "time": "2:54 am",
       "artist": "Babehoven",
       "title": "Blue Around You"
-    },
-    {
-      "time": "2:50 am",
-      "artist": "Angel Olsen",
-      "title": "All The Good Times"
     }
   ]
 }
