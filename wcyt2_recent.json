@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-07T09:35:24",
+  "updatedAt": "2026-12-07T09:39:01",
   "now": {
     "artist": "Nirvana.",
-    "title": "Come as You Are",
+    "title": "In Bloom",
     "album": "Nevermind • 1991",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:39 am",
-      "artist": "Nirvana.",
-      "title": "In Bloom"
-    },
     {
       "time": "9:43 am",
       "artist": "Beat Happening",
@@ -21,9 +16,25 @@
       "time": "9:45 am",
       "artist": "Billy Joel",
       "title": "Goodnight Saigon"
+    },
+    {
+      "time": "9:51 am",
+      "artist": "*NSYNC",
+      "title": "Better Place"
+    },
+    {
+      "time": "9:54 am",
+      "artist": "Radiohead",
+      "title": "I Might Be Wrong"
     }
   ],
   "recent": [
+    {
+      "time": "9:39 am",
+      "artist": "Nirvana.",
+      "title": "In Bloom",
+      "album": "Nevermind • 1991"
+    },
     {
       "time": "9:35 am",
       "artist": "Nirvana.",
@@ -167,12 +178,6 @@
       "artist": "Radiohead",
       "title": "Everything in Its Right Place",
       "album": "Kid A • 2000"
-    },
-    {
-      "time": "8:13 am",
-      "artist": "Electric Light Orchestra",
-      "title": "Can't Get It Out Of My Head",
-      "album": "Eldorado • 1975"
     }
   ]
 }
