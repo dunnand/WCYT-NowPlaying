@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-07T18:24:00",
+  "updatedAt": "2026-12-07T18:27:30",
   "now": {
-    "artist": "Olivia Rodrigo",
-    "title": "stupid song",
-    "album": "",
+    "artist": "Joe Cocker",
+    "title": "Feeling Alright",
+    "album": "With a Little Help from My Friends • 1972",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "6:27 pm",
-      "artist": "Joe Cocker",
-      "title": "Feeling Alright"
-    },
     {
       "time": "6:31 pm",
       "artist": "Joe Jackson",
@@ -21,9 +16,25 @@
       "time": "6:35 pm",
       "artist": "Radiohead",
       "title": "There There. (The Boney King of Nowhere.)"
+    },
+    {
+      "time": "6:40 pm",
+      "artist": "Rooftop Singers",
+      "title": "Walk Right In"
+    },
+    {
+      "time": "6:43 pm",
+      "artist": "John Denver",
+      "title": "Rocky Mountain High"
     }
   ],
   "recent": [
+    {
+      "time": "6:27 pm",
+      "artist": "Joe Cocker",
+      "title": "Feeling Alright",
+      "album": "With a Little Help from My Friends • 1972"
+    },
     {
       "time": "6:24 pm",
       "artist": "Olivia Rodrigo",
@@ -166,11 +177,6 @@
       "time": "4:36 pm",
       "artist": "Ian Dury",
       "title": "Hit M"
-    },
-    {
-      "time": "4:31 pm",
-      "artist": "Radiohead",
-      "title": "Reckoner"
     }
   ]
 }
