@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-07T16:04:14",
+  "updatedAt": "2026-12-07T16:04:44",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Rolling Stones",
+    "title": "Sympathy For The Devil",
+    "album": "Beggars Banquet • 1968",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:04 pm",
-      "artist": "Rolling Stones",
-      "title": "Sympathy For The Devil"
-    },
     {
       "time": "4:11 pm",
       "artist": "Wilco",
@@ -26,9 +21,20 @@
       "time": "4:18 pm",
       "artist": "Pearl Jam",
       "title": "Glorified G"
+    },
+    {
+      "time": "4:22 pm",
+      "artist": "Bruce Springsteen",
+      "title": "Cadillac Ranch"
     }
   ],
   "recent": [
+    {
+      "time": "4:04 pm",
+      "artist": "Rolling Stones",
+      "title": "Sympathy For The Devil",
+      "album": "Beggars Banquet • 1968"
+    },
     {
       "time": "3:59 pm",
       "artist": "Radiohead",
@@ -172,12 +178,6 @@
       "artist": "HAIM",
       "title": "The Wire",
       "album": ""
-    },
-    {
-      "time": "2:33 pm",
-      "artist": "Bob Marley and the Wailers",
-      "title": "Redemption Song",
-      "album": "Uprising • 1980"
     }
   ]
 }
