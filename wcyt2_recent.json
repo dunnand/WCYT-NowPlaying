@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-07T13:38:33",
+  "updatedAt": "2026-12-07T13:41:55",
   "now": {
-    "artist": "Dionne Warwick",
-    "title": "I'll Never Love This Way Again",
-    "album": "Dionne • 1979",
+    "artist": "Don McLean",
+    "title": "Vincent",
+    "album": "American Pie • 1971",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:42 pm",
-      "artist": "Don McLean",
-      "title": "Vincent"
-    },
     {
       "time": "1:46 pm",
       "artist": "Radiohead",
@@ -26,9 +21,20 @@
       "time": "1:54 pm",
       "artist": "Earth, Wind & Fire",
       "title": "Shining Star"
+    },
+    {
+      "time": "1:56 pm",
+      "artist": "Pearl Jam",
+      "title": "Black"
     }
   ],
   "recent": [
+    {
+      "time": "1:41 pm",
+      "artist": "Don McLean",
+      "title": "Vincent",
+      "album": "American Pie • 1971"
+    },
     {
       "time": "1:38 pm",
       "artist": "Dionne Warwick",
@@ -172,12 +178,6 @@
       "artist": "Oasis",
       "title": "Morning Glory",
       "album": "Whats the Story) Morning Glory? • 1995"
-    },
-    {
-      "time": "12:00 pm",
-      "artist": "Boston",
-      "title": "More Than A Feeling",
-      "album": "Boston • 1976"
     }
   ]
 }
