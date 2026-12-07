@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-07T14:17:25",
+  "updatedAt": "2026-12-07T14:17:56",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Wilco",
+    "title": "Random Name Generator",
+    "album": "Star Wars • 2015",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:18 pm",
-      "artist": "Wilco",
-      "title": "Random Name Generator"
-    },
     {
       "time": "2:21 pm",
       "artist": "Pearl Jam",
@@ -26,9 +21,20 @@
       "time": "2:29 pm",
       "artist": "Bob Marley and the Wailers",
       "title": "Could You Be Loved"
+    },
+    {
+      "time": "2:34 pm",
+      "artist": "Bob Marley and the Wailers",
+      "title": "Redemption Song"
     }
   ],
   "recent": [
+    {
+      "time": "2:17 pm",
+      "artist": "Wilco",
+      "title": "Random Name Generator",
+      "album": "Star Wars • 2015"
+    },
     {
       "time": "2:12 pm",
       "artist": "Radiohead",
@@ -172,12 +178,6 @@
       "artist": "Bob Dylan",
       "title": "Jokerman",
       "album": "Infidels • 1983"
-    },
-    {
-      "time": "12:34 pm",
-      "artist": "Bob Dylan",
-      "title": "I'll Keep It With Mine",
-      "album": "Biograph • 1985"
     }
   ]
 }
