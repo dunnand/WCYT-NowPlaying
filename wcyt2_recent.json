@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-07T11:07:27",
+  "updatedAt": "2026-12-07T11:11:10",
   "now": {
-    "artist": "Nirvana.",
-    "title": "Something in the Way",
-    "album": "Nevermind • 1991",
+    "artist": "Wilco",
+    "title": "If I Ever Was A Child",
+    "album": "Schmilco • 2016",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "11:11 am",
-      "artist": "Wilco",
-      "title": "If I Ever Was A Child"
-    },
     {
       "time": "11:14 am",
       "artist": "Radiohead",
@@ -21,9 +16,20 @@
       "time": "11:18 am",
       "artist": "Radiohead",
       "title": "Kid A"
+    },
+    {
+      "time": "11:23 am",
+      "artist": "Wilco",
+      "title": "Locator"
     }
   ],
   "recent": [
+    {
+      "time": "11:11 am",
+      "artist": "Wilco",
+      "title": "If I Ever Was A Child",
+      "album": "Schmilco • 2016"
+    },
     {
       "time": "11:07 am",
       "artist": "Nirvana.",
@@ -167,12 +173,6 @@
       "artist": "Beat Happening",
       "title": "What's Important",
       "album": "Beat Happening • 1985"
-    },
-    {
-      "time": "9:39 am",
-      "artist": "Nirvana.",
-      "title": "In Bloom",
-      "album": "Nevermind • 1991"
     }
   ]
 }
