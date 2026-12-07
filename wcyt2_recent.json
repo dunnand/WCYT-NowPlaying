@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-07T18:40:20",
+  "updatedAt": "2026-12-07T18:42:51",
   "now": {
-    "artist": "Rooftop Singers",
-    "title": "Walk Right In",
-    "album": "Walk Right In • 1963",
+    "artist": "John Denver",
+    "title": "Rocky Mountain High",
+    "album": "Rocky Mountain High • 1972",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "6:43 pm",
-      "artist": "John Denver",
-      "title": "Rocky Mountain High"
-    },
     {
       "time": "6:47 pm",
       "artist": "Pearl Jam",
@@ -26,9 +21,20 @@
       "time": "6:57 pm",
       "artist": "Radiohead",
       "title": "Videotape"
+    },
+    {
+      "time": "7:02 pm",
+      "artist": "Radiohead",
+      "title": "We Suck Young Blood. (Your Time Is Up.)"
     }
   ],
   "recent": [
+    {
+      "time": "6:42 pm",
+      "artist": "John Denver",
+      "title": "Rocky Mountain High",
+      "album": "Rocky Mountain High • 1972"
+    },
     {
       "time": "6:40 pm",
       "artist": "Rooftop Singers",
@@ -172,12 +178,6 @@
       "artist": "Pearl Jam",
       "title": "Immortality",
       "album": "Vitalogy • 1994"
-    },
-    {
-      "time": "5:03 pm",
-      "artist": "Wilco",
-      "title": "We Were Lucky",
-      "album": "Ode To Joy • 2019"
     }
   ]
 }
