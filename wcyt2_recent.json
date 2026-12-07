@@ -1,29 +1,35 @@
 {
-  "updatedAt": "2026-12-06T21:53:12",
+  "updatedAt": "2026-12-06T21:57:12",
   "now": {
-    "artist": "Foo Fighters",
-    "title": "My Hero",
-    "album": "The Colour and the Shape • 1997",
+    "artist": "Madonna",
+    "title": "Crazy For You",
+    "album": "single • 1985",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:57 pm",
-      "artist": "Madonna",
-      "title": "Crazy For You"
-    },
     {
       "time": "10:01 pm",
       "artist": "Billy Bragg",
       "title": "A New England"
     },
     {
-      "time": "10:04 pm",
+      "time": "10:03 pm",
       "artist": "Magdalena Bay",
       "title": "Image"
+    },
+    {
+      "time": "10:07 pm",
+      "artist": "Grateful Dead",
+      "title": "One More Saturday Night"
     }
   ],
   "recent": [
+    {
+      "time": "9:57 pm",
+      "artist": "Madonna",
+      "title": "Crazy For You",
+      "album": "single • 1985"
+    },
     {
       "time": "9:53 pm",
       "artist": "Foo Fighters",
@@ -167,12 +173,6 @@
       "artist": "Radiohead",
       "title": "True Love Waits",
       "album": "A Moon Shaped Pool • 2016"
-    },
-    {
-      "time": "8:26 pm",
-      "artist": "Loretta Lynn",
-      "title": "Van Lear Rose",
-      "album": "Van Lear Rose • 2004"
     }
   ]
 }
