@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-07T14:08:02",
+  "updatedAt": "2026-12-07T14:12:12",
   "now": {
     "artist": "Radiohead",
-    "title": "Nude",
-    "album": "In Rainbows • 2007",
+    "title": "Optimistic",
+    "album": "Kid A • 2000",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:12 pm",
-      "artist": "Radiohead",
-      "title": "Optimistic"
-    },
     {
       "time": "2:18 pm",
       "artist": "Wilco",
@@ -26,9 +21,20 @@
       "time": "2:26 pm",
       "artist": "Pearl Jam",
       "title": "Daughter"
+    },
+    {
+      "time": "2:29 pm",
+      "artist": "Bob Marley and the Wailers",
+      "title": "Could You Be Loved"
     }
   ],
   "recent": [
+    {
+      "time": "2:12 pm",
+      "artist": "Radiohead",
+      "title": "Optimistic",
+      "album": "Kid A • 2000"
+    },
     {
       "time": "2:08 pm",
       "artist": "Radiohead",
@@ -172,12 +178,6 @@
       "artist": "Bob Dylan",
       "title": "I'll Keep It With Mine",
       "album": "Biograph • 1985"
-    },
-    {
-      "time": "12:27 pm",
-      "artist": "Oasis",
-      "title": "Slide Away",
-      "album": "Definitely Maybe • 1994"
     }
   ]
 }
