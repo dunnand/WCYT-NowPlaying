@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-06T20:22:36",
+  "updatedAt": "2026-12-06T20:22:56",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Rolling Stones",
+    "title": "Shattered",
+    "album": "Some Girls • 1978",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:23 pm",
-      "artist": "Rolling Stones",
-      "title": "Shattered"
-    },
     {
       "time": "8:26 pm",
       "artist": "Loretta Lynn",
@@ -31,9 +26,20 @@
       "time": "8:39 pm",
       "artist": "Foo Fighters",
       "title": "Big Me"
+    },
+    {
+      "time": "8:41 pm",
+      "artist": "Ritchie Valens",
+      "title": "Come on, Let's Go"
     }
   ],
   "recent": [
+    {
+      "time": "8:22 pm",
+      "artist": "Rolling Stones",
+      "title": "Shattered",
+      "album": "Some Girls • 1978"
+    },
     {
       "time": "8:18 pm",
       "artist": "Loretta Lynn",
@@ -177,12 +183,6 @@
       "artist": "The Temptations",
       "title": "Ain't Too Proud To Beg",
       "album": "Gettin Ready • 1966"
-    },
-    {
-      "time": "6:46 pm",
-      "artist": "Oasis",
-      "title": "Stop Crying Your Heart Out",
-      "album": "Heathen Chemistry • 2002"
     }
   ]
 }
