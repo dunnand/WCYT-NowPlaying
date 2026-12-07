@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-06T22:23:47",
+  "updatedAt": "2026-12-06T22:27:39",
   "now": {
-    "artist": "Foo Fighters",
-    "title": "This Is a Call",
-    "album": "Foo Fighters • 1995",
+    "artist": "The Diamonds",
+    "title": "Little Darlin'",
+    "album": "single • 1957",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:27 pm",
-      "artist": "The Diamonds",
-      "title": "Little Darlin'"
-    },
     {
       "time": "10:29 pm",
       "artist": "M.I.A.",
@@ -26,9 +21,20 @@
       "time": "10:36 pm",
       "artist": "SAULT",
       "title": "Let Me Go"
+    },
+    {
+      "time": "10:39 pm",
+      "artist": "Fugazi",
+      "title": "Blueprint"
     }
   ],
   "recent": [
+    {
+      "time": "10:27 pm",
+      "artist": "The Diamonds",
+      "title": "Little Darlin'",
+      "album": "single • 1957"
+    },
     {
       "time": "10:23 pm",
       "artist": "Foo Fighters",
@@ -172,12 +178,6 @@
       "artist": "Prince and The Revolution",
       "title": "Let's Go Crazy",
       "album": "Purple Rain • 1984"
-    },
-    {
-      "time": "8:59 pm",
-      "artist": "Foo Fighters",
-      "title": "Everlong",
-      "album": "The Colour and the Shape • 1997"
     }
   ]
 }
