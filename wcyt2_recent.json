@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-07T11:22:43",
+  "updatedAt": "2026-12-07T11:22:53",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Wilco",
+    "title": "Locator",
+    "album": "Schmilco • 2016",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "11:23 am",
-      "artist": "Wilco",
-      "title": "Locator"
-    },
     {
       "time": "11:25 am",
       "artist": "Oasis",
@@ -26,9 +21,20 @@
       "time": "11:34 am",
       "artist": "Black Flag",
       "title": "Rise Above"
+    },
+    {
+      "time": "11:37 am",
+      "artist": "Black Flag",
+      "title": "TV Party"
     }
   ],
   "recent": [
+    {
+      "time": "11:22 am",
+      "artist": "Wilco",
+      "title": "Locator",
+      "album": "Schmilco • 2016"
+    },
     {
       "time": "11:18 am",
       "artist": "Radiohead",
@@ -172,12 +178,6 @@
       "artist": "Radiohead",
       "title": "I Might Be Wrong",
       "album": "Amnesiac • 2001"
-    },
-    {
-      "time": "9:50 am",
-      "artist": "*NSYNC",
-      "title": "Better Place",
-      "album": "TROLLS Band Together Soundtrack • 2023"
     }
   ]
 }
