@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-06T21:27:08",
+  "updatedAt": "2026-12-06T21:31:20",
   "now": {
-    "artist": "Fleetwood Mac",
-    "title": "The Chain",
-    "album": "Rumours • 1977",
+    "artist": "Foo Fighters",
+    "title": "I'll Stick Around",
+    "album": "Foo Fighters • 1995",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:31 pm",
-      "artist": "Foo Fighters",
-      "title": "I'll Stick Around"
-    },
     {
       "time": "9:35 pm",
       "artist": "Run The Jewels",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "9:31 pm",
+      "artist": "Foo Fighters",
+      "title": "I'll Stick Around",
+      "album": "Foo Fighters • 1995"
+    },
     {
       "time": "9:27 pm",
       "artist": "Fleetwood Mac",
@@ -172,12 +173,6 @@
       "artist": "Faith No More",
       "title": "Midlife Crisis",
       "album": "Angel Dust • 1992"
-    },
-    {
-      "time": "7:58 pm",
-      "artist": "Erykah Badu",
-      "title": "On & On",
-      "album": "Baduizm • 1997"
     }
   ]
 }
