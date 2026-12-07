@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-07T13:11:11",
+  "updatedAt": "2026-12-07T13:15:04",
   "now": {
     "artist": "Radiohead",
-    "title": "Like Spinning Plates",
-    "album": "Amnesiac • 2001",
+    "title": "Morning Bell",
+    "album": "Kid A • 2000",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:15 pm",
-      "artist": "Radiohead",
-      "title": "Morning Bell"
-    },
     {
       "time": "1:19 pm",
       "artist": "Pearl Jam",
@@ -21,9 +16,20 @@
       "time": "1:24 pm",
       "artist": "Bob Dylan",
       "title": "Tight Connection to My Heart"
+    },
+    {
+      "time": "1:29 pm",
+      "artist": "Bob Marley and the Wailers",
+      "title": "Buffalo Soldier"
     }
   ],
   "recent": [
+    {
+      "time": "1:15 pm",
+      "artist": "Radiohead",
+      "title": "Morning Bell",
+      "album": "Kid A • 2000"
+    },
     {
       "time": "1:11 pm",
       "artist": "Radiohead",
@@ -167,12 +173,6 @@
       "artist": "Akito Nakatsuka, Minako Hamano, Masaru Tajima, Toshiyuki Sudo",
       "title": "Daigassou! Band Brothers (Barbara the Bat's Theme)",
       "album": "Nintendo Music •"
-    },
-    {
-      "time": "11:36 am",
-      "artist": "Black Flag",
-      "title": "TV Party",
-      "album": "Damaged • 1981"
     }
   ]
 }
