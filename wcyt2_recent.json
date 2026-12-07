@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-07T02:48:46",
+  "updatedAt": "2026-12-07T02:51:21",
   "now": {
-    "artist": "John Lee Hooker",
-    "title": "I'm in the Mood",
-    "album": "single • 1951",
+    "artist": "OutKast",
+    "title": "Ms. Jackson",
+    "album": "Stankonia • 2000",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:51 am",
-      "artist": "OutKast",
-      "title": "Ms. Jackson"
-    },
     {
       "time": "2:55 am",
       "artist": "The Temptations",
@@ -23,12 +18,18 @@
       "title": "California Kids"
     },
     {
-      "time": "3:02 am",
+      "time": "3:01 am",
       "artist": "Metallica",
       "title": "The Unforgiven"
     }
   ],
   "recent": [
+    {
+      "time": "2:51 am",
+      "artist": "OutKast",
+      "title": "Ms. Jackson",
+      "album": "Stankonia • 2000"
+    },
     {
       "time": "2:48 am",
       "artist": "John Lee Hooker",
@@ -172,12 +173,6 @@
       "artist": "Bad Brains",
       "title": "Banned in D.C.",
       "album": "Bad Brains • 1982"
-    },
-    {
-      "time": "1:13 am",
-      "artist": "Run-D.M.C.",
-      "title": "It's Like That",
-      "album": "Run-D.M.C. • 1984"
     }
   ]
 }
