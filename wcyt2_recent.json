@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-07T15:32:44",
+  "updatedAt": "2026-12-07T15:36:12",
   "now": {
-    "artist": "Gordon Lightfoot",
-    "title": "Sundown",
-    "album": "Sundown • 1974",
+    "artist": "Hall & Oates",
+    "title": "Sara Smile",
+    "album": "Daryl Hall & John Oates • 1975",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:36 pm",
-      "artist": "Hall & Oates",
-      "title": "Sara Smile"
-    },
     {
       "time": "3:39 pm",
       "artist": "Radiohead",
@@ -26,9 +21,20 @@
       "time": "3:46 pm",
       "artist": "Harry Chapin",
       "title": "Taxi"
+    },
+    {
+      "time": "3:52 pm",
+      "artist": "Pearl Jam",
+      "title": "Even Flow"
     }
   ],
   "recent": [
+    {
+      "time": "3:36 pm",
+      "artist": "Hall & Oates",
+      "title": "Sara Smile",
+      "album": "Daryl Hall & John Oates • 1975"
+    },
     {
       "time": "3:32 pm",
       "artist": "Gordon Lightfoot",
@@ -172,12 +178,6 @@
       "artist": "Radiohead",
       "title": "Nude",
       "album": "In Rainbows • 2007"
-    },
-    {
-      "time": "2:02 pm",
-      "artist": "Wilco",
-      "title": "Quiet Amplifier",
-      "album": "Ode to Joy • 2019"
     }
   ]
 }
