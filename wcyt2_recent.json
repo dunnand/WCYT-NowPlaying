@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-07T12:34:03",
+  "updatedAt": "2026-12-07T12:34:23",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Bob Dylan",
+    "title": "I'll Keep It With Mine",
+    "album": "Biograph • 1985",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:34 pm",
-      "artist": "Bob Dylan",
-      "title": "I'll Keep It With Mine"
-    },
     {
       "time": "12:38 pm",
       "artist": "Bob Dylan",
@@ -26,9 +21,20 @@
       "time": "12:47 pm",
       "artist": "Carly Simon",
       "title": "You're So Vain"
+    },
+    {
+      "time": "12:51 pm",
+      "artist": "Charlie Rich",
+      "title": "The Most Beautiful Girl"
     }
   ],
   "recent": [
+    {
+      "time": "12:34 pm",
+      "artist": "Bob Dylan",
+      "title": "I'll Keep It With Mine",
+      "album": "Biograph • 1985"
+    },
     {
       "time": "12:27 pm",
       "artist": "Oasis",
@@ -172,12 +178,6 @@
       "artist": "Ray Charles",
       "title": "I Believe to My Soul",
       "album": "The Genius Sings The Blues • 1961"
-    },
-    {
-      "time": "10:57 am",
-      "artist": "Radiohead",
-      "title": "In Limbo",
-      "album": "Kid A • 2000"
     }
   ]
 }
