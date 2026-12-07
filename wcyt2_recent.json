@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-07T18:27:30",
+  "updatedAt": "2026-12-07T18:31:25",
   "now": {
-    "artist": "Joe Cocker",
-    "title": "Feeling Alright",
-    "album": "With a Little Help from My Friends • 1972",
+    "artist": "Joe Jackson",
+    "title": "Is She Really Going Out With Him?",
+    "album": "Look Sharp! • 1979",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "6:31 pm",
-      "artist": "Joe Jackson",
-      "title": "Is She Really Going Out With Him?"
-    },
     {
       "time": "6:35 pm",
       "artist": "Radiohead",
@@ -26,9 +21,20 @@
       "time": "6:43 pm",
       "artist": "John Denver",
       "title": "Rocky Mountain High"
+    },
+    {
+      "time": "6:47 pm",
+      "artist": "Pearl Jam",
+      "title": "Nothingman"
     }
   ],
   "recent": [
+    {
+      "time": "6:31 pm",
+      "artist": "Joe Jackson",
+      "title": "Is She Really Going Out With Him?",
+      "album": "Look Sharp! • 1979"
+    },
     {
       "time": "6:27 pm",
       "artist": "Joe Cocker",
@@ -172,11 +178,6 @@
       "artist": "Radiohead",
       "title": "Sit Down. Stand Up. (Snakes & Ladders.)",
       "album": "Hail to the Thief • 2003"
-    },
-    {
-      "time": "4:36 pm",
-      "artist": "Ian Dury",
-      "title": "Hit M"
     }
   ]
 }
