@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-06T22:07:11",
+  "updatedAt": "2026-12-06T22:11:53",
   "now": {
-    "artist": "Grateful Dead",
-    "title": "One More Saturday Night",
-    "album": "Europe '72 • 1972",
+    "artist": "Steppenwolf",
+    "title": "Born To Be Wild",
+    "album": "Steppenwolf • 1968",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:12 pm",
-      "artist": "Steppenwolf",
-      "title": "Born To Be Wild"
-    },
     {
       "time": "10:15 pm",
       "artist": "Plastic Bertrand",
@@ -26,9 +21,20 @@
       "time": "10:21 pm",
       "artist": "Waylon Jennings",
       "title": "Are You Sure Hank Done It This Way"
+    },
+    {
+      "time": "10:24 pm",
+      "artist": "Foo Fighters",
+      "title": "This Is a Call"
     }
   ],
   "recent": [
+    {
+      "time": "10:11 pm",
+      "artist": "Steppenwolf",
+      "title": "Born To Be Wild",
+      "album": "Steppenwolf • 1968"
+    },
     {
       "time": "10:07 pm",
       "artist": "Grateful Dead",
@@ -172,12 +178,6 @@
       "artist": "Lucinda Williams",
       "title": "Fruits of My Labor",
       "album": "World Without Tears • 2003"
-    },
-    {
-      "time": "8:41 pm",
-      "artist": "Ritchie Valens",
-      "title": "Come on, Let's Go",
-      "album": "Ritchie Valens • 1959"
     }
   ]
 }
