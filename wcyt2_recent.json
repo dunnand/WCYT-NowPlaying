@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-07T17:29:58",
+  "updatedAt": "2026-12-07T17:30:08",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "James Taylor",
+    "title": "Mexico",
+    "album": "Gorilla • 1975",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:30 pm",
-      "artist": "James Taylor",
-      "title": "Mexico"
-    },
     {
       "time": "5:33 pm",
       "artist": "Jim Croce",
@@ -26,9 +21,20 @@
       "time": "5:40 pm",
       "artist": "Strawberry Alarm Clock",
       "title": "Incense and Peppermints"
+    },
+    {
+      "time": "5:43 pm",
+      "artist": "Joan Baez",
+      "title": "Diamonds And Rust"
     }
   ],
   "recent": [
+    {
+      "time": "5:30 pm",
+      "artist": "James Taylor",
+      "title": "Mexico",
+      "album": "Gorilla • 1975"
+    },
     {
       "time": "5:26 pm",
       "artist": "Olivia Rodrigo",
@@ -156,11 +162,6 @@
       "time": "3:36 pm",
       "artist": "Hall & Oates",
       "title": "Sara Smile"
-    },
-    {
-      "time": "3:32 pm",
-      "artist": "Gordon Lightfoot",
-      "title": "Sundown"
     }
   ]
 }
