@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-08T09:26:17",
+  "updatedAt": "2026-12-08T09:31:19",
   "now": {
     "artist": "David Bowie",
-    "title": "Magic Dance",
-    "album": "Labyrinth • 1986",
+    "title": "Scary Monsters (and Super Creeps)",
+    "album": "Scary Monsters • 1980",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:31 am",
-      "artist": "David Bowie",
-      "title": "Scary Monsters (and Super Creeps)"
-    },
     {
       "time": "9:36 am",
       "artist": "Minako Hamano",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "9:31 am",
+      "artist": "David Bowie",
+      "title": "Scary Monsters (and Super Creeps)",
+      "album": "Scary Monsters • 1980"
+    },
     {
       "time": "9:26 am",
       "artist": "David Bowie",
@@ -161,11 +162,6 @@
       "time": "7:27 am",
       "artist": "Thin Lizzy",
       "title": "Jailbreak"
-    },
-    {
-      "time": "7:23 am",
-      "artist": "SAULT",
-      "title": "Wildfires"
     }
   ]
 }
