@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-07T21:30:25",
+  "updatedAt": "2026-12-07T21:33:27",
   "now": {
-    "artist": "Neil Sedaka",
-    "title": "Bad Blood",
-    "album": "The Hungry Years • 1975",
+    "artist": "Roger Miller",
+    "title": "Chug-A-Lug",
+    "album": "Roger and Out • 1964",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:33 pm",
-      "artist": "Roger Miller",
-      "title": "Chug-A-Lug"
-    },
     {
       "time": "9:35 pm",
       "artist": "Nina Simone",
@@ -31,9 +26,20 @@
       "time": "9:47 pm",
       "artist": "Paul Simon",
       "title": "The Obvious Child"
+    },
+    {
+      "time": "9:52 pm",
+      "artist": "Bob Dylan",
+      "title": "Most of the Time"
     }
   ],
   "recent": [
+    {
+      "time": "9:33 pm",
+      "artist": "Roger Miller",
+      "title": "Chug-A-Lug",
+      "album": "Roger and Out • 1964"
+    },
     {
       "time": "9:30 pm",
       "artist": "Neil Sedaka",
@@ -159,11 +165,6 @@
       "time": "7:42 pm",
       "artist": "Lou Christie",
       "title": "Lightnin' Strikes"
-    },
-    {
-      "time": "7:38 pm",
-      "artist": "Joy Division",
-      "title": "Shadowplay"
     }
   ]
 }
