@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-08T12:01:30",
+  "updatedAt": "2026-12-08T12:04:34",
   "now": {
-    "artist": "Bread",
-    "title": "Make It With You",
-    "album": "On the Waters • 1970",
+    "artist": "Red Hot Chili Peppers",
+    "title": "Californication",
+    "album": "Californication • 1999",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:04 pm",
-      "artist": "Red Hot Chili Peppers",
-      "title": "Californication"
-    },
     {
       "time": "12:10 pm",
       "artist": "Usher",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "12:04 pm",
+      "artist": "Red Hot Chili Peppers",
+      "title": "Californication",
+      "album": "Californication • 1999"
+    },
     {
       "time": "12:01 pm",
       "artist": "Bread",
@@ -172,12 +173,6 @@
       "artist": "Radiohead",
       "title": "The Tourist",
       "album": "OK Computer • 1997"
-    },
-    {
-      "time": "10:17 am",
-      "artist": "Radiohead",
-      "title": "The Bends",
-      "album": "The Bends • 1995"
     }
   ]
 }
