@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-07T21:18:52",
+  "updatedAt": "2026-12-07T21:22:10",
   "now": {
-    "artist": "Cocteau Twins",
-    "title": "Blue Bell Knoll",
-    "album": "Blue Bell Knoll • 1988",
+    "artist": "Sabrina Carpenter",
+    "title": "Espresso",
+    "album": "",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:22 pm",
-      "artist": "Sabrina Carpenter",
-      "title": "Espresso"
-    },
     {
       "time": "9:25 pm",
       "artist": "Loretta Lynn",
@@ -21,9 +16,20 @@
       "time": "9:28 pm",
       "artist": "Louis Armstrong",
       "title": "Hello, Dolly!"
+    },
+    {
+      "time": "9:30 pm",
+      "artist": "Neil Sedaka",
+      "title": "Bad Blood"
     }
   ],
   "recent": [
+    {
+      "time": "9:22 pm",
+      "artist": "Sabrina Carpenter",
+      "title": "Espresso",
+      "album": ""
+    },
     {
       "time": "9:18 pm",
       "artist": "Cocteau Twins",
@@ -145,11 +151,6 @@
       "time": "7:28 pm",
       "artist": "Olivia Rodrigo",
       "title": "the cure"
-    },
-    {
-      "time": "7:24 pm",
-      "artist": "Bruce Springsteen",
-      "title": "The Ties That Bind"
     }
   ]
 }
