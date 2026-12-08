@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-08T09:10:27",
+  "updatedAt": "2026-12-08T09:10:38",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Rolling Stones",
+    "title": "Honky Tonk Women",
+    "album": "single • 1969",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:10 am",
-      "artist": "Rolling Stones",
-      "title": "Honky Tonk Women"
-    },
     {
       "time": "9:13 am",
       "artist": "Thom Yorke",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "9:10 am",
+      "artist": "Rolling Stones",
+      "title": "Honky Tonk Women",
+      "album": "single • 1969"
+    },
     {
       "time": "9:05 am",
       "artist": "Sonic Youth",
@@ -156,11 +157,6 @@
       "time": "7:06 am",
       "artist": "Radiohead",
       "title": "Lucky"
-    },
-    {
-      "time": "7:01 am",
-      "artist": "Radiohead",
-      "title": "Let Down"
     }
   ]
 }
