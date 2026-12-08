@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-07T21:47:39",
+  "updatedAt": "2026-12-07T21:51:40",
   "now": {
-    "artist": "Paul Simon",
-    "title": "The Obvious Child",
-    "album": "The Rhythm of the Saints • 1990",
+    "artist": "Bob Dylan",
+    "title": "Most of the Time",
+    "album": "Oh Mercy • 1989",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:51 pm",
-      "artist": "Bob Dylan",
-      "title": "Most of the Time"
-    },
     {
       "time": "9:56 pm",
       "artist": "Bob Dylan",
@@ -21,9 +16,20 @@
       "time": "9:59 pm",
       "artist": "Nick Cave and the Bad Seeds",
       "title": "Dig, Lazarus, Dig!!!"
+    },
+    {
+      "time": "10:04 pm",
+      "artist": "Cher",
+      "title": "Gypsys, Tramps & Thieves"
     }
   ],
   "recent": [
+    {
+      "time": "9:51 pm",
+      "artist": "Bob Dylan",
+      "title": "Most of the Time",
+      "album": "Oh Mercy • 1989"
+    },
     {
       "time": "9:47 pm",
       "artist": "Paul Simon",
@@ -154,11 +160,6 @@
       "time": "8:01 pm",
       "artist": "Spiral Staircase",
       "title": "More Today Than Yesterday"
-    },
-    {
-      "time": "7:55 pm",
-      "artist": "Radiohead",
-      "title": "Weird Fishes/Arpeggi"
     }
   ]
 }
