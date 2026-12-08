@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-07T22:12:45",
+  "updatedAt": "2026-12-07T22:14:46",
   "now": {
-    "artist": "Peter, Paul & Mary",
-    "title": "If I Had A Hammer",
-    "album": "Peter, Paul and Mary • 1962",
+    "artist": "Dave Clark Five",
+    "title": "Catch Us If You Can",
+    "album": "The Story of Dave Clark Five • 1979",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:15 pm",
-      "artist": "Dave Clark Five",
-      "title": "Catch Us If You Can"
-    },
     {
       "time": "10:16 pm",
       "artist": "Peabo Bryson & Regina Belle",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "10:14 pm",
+      "artist": "Dave Clark Five",
+      "title": "Catch Us If You Can",
+      "album": "The Story of Dave Clark Five • 1979"
+    },
     {
       "time": "10:12 pm",
       "artist": "Peter, Paul & Mary",
@@ -166,11 +167,6 @@
       "time": "8:31 pm",
       "artist": "Kate Bush",
       "title": "Wuthering Heights"
-    },
-    {
-      "time": "8:28 pm",
-      "artist": "Olivia Rodrigo",
-      "title": "Can’t Catch Me Now"
     }
   ]
 }
