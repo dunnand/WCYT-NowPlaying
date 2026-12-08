@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-08T17:45:38",
+  "updatedAt": "2026-12-08T17:48:00",
   "now": {
-    "artist": "Tom Petty & The Heartbreakers",
-    "title": "I Need To Know",
-    "album": "You're Gonna Get It! • 1978",
+    "artist": "The Spinners",
+    "title": "I'll Always Love You",
+    "album": "The Original Spinners • 1967",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:48 pm",
-      "artist": "The Spinners",
-      "title": "I'll Always Love You"
-    },
     {
       "time": "5:51 pm",
       "artist": "Van Halen",
@@ -26,9 +21,20 @@
       "time": "5:59 pm",
       "artist": "The Wailers",
       "title": "Duppy Conqueror"
+    },
+    {
+      "time": "6:03 pm",
+      "artist": "The Smashing Pumpkins",
+      "title": "Untitled"
     }
   ],
   "recent": [
+    {
+      "time": "5:48 pm",
+      "artist": "The Spinners",
+      "title": "I'll Always Love You",
+      "album": "The Original Spinners • 1967"
+    },
     {
       "time": "5:45 pm",
       "artist": "Tom Petty & The Heartbreakers",
@@ -172,12 +178,6 @@
       "artist": "The Killers",
       "title": "Read My Mind",
       "album": "Sam's Town • 2006"
-    },
-    {
-      "time": "4:03 pm",
-      "artist": "The Everly Brothers",
-      "title": "Wake Up Little Susie",
-      "album": "The Everly Brothers • 1958"
     }
   ]
 }
