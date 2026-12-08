@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-08T07:06:39",
+  "updatedAt": "2026-12-08T07:10:51",
   "now": {
-    "artist": "Radiohead",
-    "title": "Lucky",
-    "album": "OK Computer • 1997",
+    "artist": "David Bowie",
+    "title": "Blue Jean",
+    "album": "Tonight • 1984",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:11 am",
-      "artist": "David Bowie",
-      "title": "Blue Jean"
-    },
     {
       "time": "7:14 am",
       "artist": "David Bowie",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "7:10 am",
+      "artist": "David Bowie",
+      "title": "Blue Jean",
+      "album": "Tonight • 1984"
+    },
     {
       "time": "7:06 am",
       "artist": "Radiohead",
@@ -172,12 +173,6 @@
       "artist": "Roger Miller",
       "title": "Dang Me",
       "album": "The Return of Roger Miller • 1965"
-    },
-    {
-      "time": "5:31 am",
-      "artist": "SAULT",
-      "title": "Fearless",
-      "album": "UNTITLED • 2020"
     }
   ]
 }
