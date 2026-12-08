@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-08T13:14:20",
+  "updatedAt": "2026-12-08T13:27:58",
   "now": {
-    "artist": "John Coltrane",
-    "title": "My Favorite Things",
-    "album": "My Favorite Things • 1961",
+    "artist": "Chic",
+    "title": "Le Freak",
+    "album": "C'est Chic • 1978",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:28 pm",
-      "artist": "Chic",
-      "title": "Le Freak"
-    },
     {
       "time": "1:31 pm",
       "artist": "Red Hot Chili Peppers",
@@ -26,9 +21,20 @@
       "time": "1:40 pm",
       "artist": "Supergrass",
       "title": "Grace"
+    },
+    {
+      "time": "1:42 pm",
+      "artist": "Supergrass",
+      "title": "Seen the Light"
     }
   ],
   "recent": [
+    {
+      "time": "1:27 pm",
+      "artist": "Chic",
+      "title": "Le Freak",
+      "album": "C'est Chic • 1978"
+    },
     {
       "time": "1:14 pm",
       "artist": "John Coltrane",
@@ -172,12 +178,6 @@
       "artist": "Rancid",
       "title": "Time Bomb",
       "album": "...And Out Come the Wolves • 1995"
-    },
-    {
-      "time": "11:23 am",
-      "artist": "Taylor Swift",
-      "title": "I Knew You Were Trouble",
-      "album": "Red • 2012"
     }
   ]
 }
