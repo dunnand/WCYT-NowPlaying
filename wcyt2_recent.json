@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-08T09:39:24",
+  "updatedAt": "2026-12-08T09:39:34",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Van Morrison",
+    "title": "Moondance",
+    "album": "Moondance • 1977",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:39 am",
-      "artist": "Van Morrison",
-      "title": "Moondance"
-    },
     {
       "time": "9:44 am",
       "artist": "William Onyeabor",
@@ -26,9 +21,20 @@
       "time": "9:58 am",
       "artist": "Rolling Stones",
       "title": "(I Can't Get No) Satisfaction"
+    },
+    {
+      "time": "10:02 am",
+      "artist": "Willie Nelson",
+      "title": "Time of the Preacher"
     }
   ],
   "recent": [
+    {
+      "time": "9:39 am",
+      "artist": "Van Morrison",
+      "title": "Moondance",
+      "album": "Moondance • 1977"
+    },
     {
       "time": "9:36 am",
       "artist": "Minako Hamano",
@@ -163,11 +169,6 @@
       "time": "7:37 am",
       "artist": "Grimes",
       "title": "Flesh Without Blood"
-    },
-    {
-      "time": "7:31 am",
-      "artist": "Sonic Youth",
-      "title": "Antenna"
     }
   ]
 }
