@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-08T07:55:11",
+  "updatedAt": "2026-12-08T07:58:13",
   "now": {
-    "artist": "Sonic Youth",
-    "title": "Do You Believe in Rapture?",
-    "album": "Rather Ripped • 2006",
-    "category": "TUNES"
+    "artist": "Roy Orbison",
+    "title": "Only The Lonely",
+    "album": "Lonely and Blue • 1960",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:58 am",
-      "artist": "Roy Orbison",
-      "title": "Only The Lonely"
-    },
     {
       "time": "8:00 am",
       "artist": "Vampire Weekend",
@@ -21,9 +16,20 @@
       "time": "8:04 am",
       "artist": "Radiohead",
       "title": "No Surprises"
+    },
+    {
+      "time": "8:08 am",
+      "artist": "Radiohead",
+      "title": "Paranoid Android"
     }
   ],
   "recent": [
+    {
+      "time": "7:58 am",
+      "artist": "Roy Orbison",
+      "title": "Only The Lonely",
+      "album": "Lonely and Blue • 1960"
+    },
     {
       "time": "7:55 am",
       "artist": "Sonic Youth",
@@ -167,12 +173,6 @@
       "artist": "The Weeknd",
       "title": "Can't Feel My Face",
       "album": ""
-    },
-    {
-      "time": "6:16 am",
-      "artist": "David Bowie",
-      "title": "Ashes to Ashes",
-      "album": "Scary Monsters • 1980"
     }
   ]
 }
