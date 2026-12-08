@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-07T22:09:03",
+  "updatedAt": "2026-12-07T22:12:45",
   "now": {
-    "artist": "Christopher Cross",
-    "title": "Ride Like The Wind",
-    "album": "Christopher Cross • 1979",
+    "artist": "Peter, Paul & Mary",
+    "title": "If I Had A Hammer",
+    "album": "Peter, Paul and Mary • 1962",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:12 pm",
-      "artist": "Peter, Paul & Mary",
-      "title": "If I Had A Hammer"
-    },
     {
       "time": "10:15 pm",
       "artist": "Dave Clark Five",
@@ -26,9 +21,20 @@
       "time": "10:21 pm",
       "artist": "The Crickets",
       "title": "That'll Be the Day"
+    },
+    {
+      "time": "10:23 pm",
+      "artist": "Radiohead",
+      "title": "Morning Bell/Amnesiac"
     }
   ],
   "recent": [
+    {
+      "time": "10:12 pm",
+      "artist": "Peter, Paul & Mary",
+      "title": "If I Had A Hammer",
+      "album": "Peter, Paul and Mary • 1962"
+    },
     {
       "time": "10:08 pm",
       "artist": "Christopher Cross",
@@ -165,11 +171,6 @@
       "time": "8:28 pm",
       "artist": "Olivia Rodrigo",
       "title": "Can’t Catch Me Now"
-    },
-    {
-      "time": "8:25 pm",
-      "artist": "Bruce Springsteen",
-      "title": "Two Hearts"
     }
   ]
 }
