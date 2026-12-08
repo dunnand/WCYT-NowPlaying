@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-07T21:25:22",
+  "updatedAt": "2026-12-07T21:27:53",
   "now": {
-    "artist": "Loretta Lynn",
-    "title": "The Pill",
-    "album": "Back to the Country • 1975",
+    "artist": "Louis Armstrong",
+    "title": "Hello, Dolly!",
+    "album": "Hello, Dolly! • 1964",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:28 pm",
-      "artist": "Louis Armstrong",
-      "title": "Hello, Dolly!"
-    },
     {
       "time": "9:30 pm",
       "artist": "Neil Sedaka",
@@ -26,9 +21,20 @@
       "time": "9:35 pm",
       "artist": "Nina Simone",
       "title": "Baltimore"
+    },
+    {
+      "time": "9:40 pm",
+      "artist": "Wilco",
+      "title": "North American Kids"
     }
   ],
   "recent": [
+    {
+      "time": "9:27 pm",
+      "artist": "Louis Armstrong",
+      "title": "Hello, Dolly!",
+      "album": "Hello, Dolly! • 1964"
+    },
     {
       "time": "9:25 pm",
       "artist": "Loretta Lynn",
@@ -152,11 +158,6 @@
       "time": "7:35 pm",
       "artist": "The Temptations",
       "title": "My Girl"
-    },
-    {
-      "time": "7:33 pm",
-      "artist": "Johnny Thunders & the Heartbreakers",
-      "title": "Chinese Rocks"
     }
   ]
 }
