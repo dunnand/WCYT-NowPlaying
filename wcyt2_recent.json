@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-08T10:17:53",
+  "updatedAt": "2026-12-08T10:21:41",
   "now": {
     "artist": "Radiohead",
-    "title": "The Bends",
-    "album": "The Bends • 1995",
+    "title": "The Tourist",
+    "album": "OK Computer • 1997",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:21 am",
-      "artist": "Radiohead",
-      "title": "The Tourist"
-    },
     {
       "time": "10:27 am",
       "artist": "David Bowie",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "10:21 am",
+      "artist": "Radiohead",
+      "title": "The Tourist",
+      "album": "OK Computer • 1997"
+    },
     {
       "time": "10:17 am",
       "artist": "Radiohead",
@@ -172,12 +173,6 @@
       "artist": "Sonic Youth",
       "title": "I Love You Golden Blue",
       "album": "Sonic Nurse • 2004"
-    },
-    {
-      "time": "8:38 am",
-      "artist": "Todd Rundgren",
-      "title": "I Saw The Light",
-      "album": "Something/Anything? • 1972"
     }
   ]
 }
