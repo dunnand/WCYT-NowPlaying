@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-08T10:10:55",
+  "updatedAt": "2026-12-08T10:13:06",
   "now": {
-    "artist": "Sonic Youth",
-    "title": "Sacred Trickster",
-    "album": "The Eternal • 2009",
-    "category": "TUNES"
+    "artist": "Mary Wells",
+    "title": "My Guy",
+    "album": "Mary Wells Sings My Guy • 1964",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:13 am",
-      "artist": "Mary Wells",
-      "title": "My Guy"
-    },
     {
       "time": "10:16 am",
       "artist": "Rihanna",
@@ -21,9 +16,20 @@
       "time": "10:18 am",
       "artist": "Radiohead",
       "title": "The Bends"
+    },
+    {
+      "time": "10:22 am",
+      "artist": "Radiohead",
+      "title": "The Tourist"
     }
   ],
   "recent": [
+    {
+      "time": "10:13 am",
+      "artist": "Mary Wells",
+      "title": "My Guy",
+      "album": "Mary Wells Sings My Guy • 1964"
+    },
     {
       "time": "10:10 am",
       "artist": "Sonic Youth",
@@ -166,11 +172,6 @@
       "time": "8:13 am",
       "artist": "Radiohead",
       "title": "Paranoid Android"
-    },
-    {
-      "time": "8:09 am",
-      "artist": "Radiohead",
-      "title": "No Surprises"
     }
   ]
 }
