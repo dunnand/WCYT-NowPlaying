@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-08T03:59:16",
+  "updatedAt": "2026-12-08T04:03:21",
   "now": {
-    "artist": "Radiohead",
-    "title": "Black Star",
-    "album": "The Bends • 1995",
+    "artist": "Fats Domino",
+    "title": "I'm Walkin'",
+    "album": "Here Stands Fats Domino • 1957",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:03 am",
-      "artist": "Fats Domino",
-      "title": "I'm Walkin'"
-    },
     {
       "time": "4:05 am",
       "artist": "R.E.M.",
@@ -26,9 +21,20 @@
       "time": "4:12 am",
       "artist": "The xx",
       "title": "Angels"
+    },
+    {
+      "time": "4:14 am",
+      "artist": "Radiohead",
+      "title": "Bones"
     }
   ],
   "recent": [
+    {
+      "time": "4:03 am",
+      "artist": "Fats Domino",
+      "title": "I'm Walkin'",
+      "album": "Here Stands Fats Domino • 1957"
+    },
     {
       "time": "3:59 am",
       "artist": "Radiohead",
@@ -164,11 +170,6 @@
       "time": "2:01 am",
       "artist": "Public Enemy",
       "title": "He Got Game feat. Stephen Stills"
-    },
-    {
-      "time": "1:57 am",
-      "artist": "Rose Royce",
-      "title": "I'm Going Down"
     }
   ]
 }
