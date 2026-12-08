@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-08T07:01:46",
+  "updatedAt": "2026-12-08T07:06:39",
   "now": {
     "artist": "Radiohead",
-    "title": "Let Down",
+    "title": "Lucky",
     "album": "OK Computer • 1997",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:06 am",
-      "artist": "Radiohead",
-      "title": "Lucky"
-    },
     {
       "time": "7:11 am",
       "artist": "David Bowie",
@@ -21,9 +16,25 @@
       "time": "7:14 am",
       "artist": "David Bowie",
       "title": "Cat People (Putting Out Fire)"
+    },
+    {
+      "time": "7:19 am",
+      "artist": "The Weeknd",
+      "title": "Call Out My Name"
+    },
+    {
+      "time": "7:23 am",
+      "artist": "SAULT",
+      "title": "Wildfires"
     }
   ],
   "recent": [
+    {
+      "time": "7:06 am",
+      "artist": "Radiohead",
+      "title": "Lucky",
+      "album": "OK Computer • 1997"
+    },
     {
       "time": "7:01 am",
       "artist": "Radiohead",
@@ -167,12 +178,6 @@
       "artist": "SAULT",
       "title": "Fearless",
       "album": "UNTITLED • 2020"
-    },
-    {
-      "time": "5:28 am",
-      "artist": "The Jam",
-      "title": "English Rose",
-      "album": "All Mod Cons • 1978"
     }
   ]
 }
