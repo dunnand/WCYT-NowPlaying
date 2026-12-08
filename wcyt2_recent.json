@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-08T18:56:59",
+  "updatedAt": "2026-12-08T18:57:16",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Howlin' Wolf",
+    "title": "Smokestack Lightnin'",
+    "album": "Moanin' in the Moonlight • 1959",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "6:57 pm",
-      "artist": "Howlin' Wolf",
-      "title": "Smokestack Lightnin'"
-    },
     {
       "time": "7:00 pm",
       "artist": "The Weeknd",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "6:57 pm",
+      "artist": "Howlin' Wolf",
+      "title": "Smokestack Lightnin'",
+      "album": "Moanin' in the Moonlight • 1959"
+    },
     {
       "time": "6:52 pm",
       "artist": "The Smashing Pumpkins",
@@ -163,11 +164,6 @@
       "time": "4:54 pm",
       "artist": "The Spinners",
       "title": "Games People Play"
-    },
-    {
-      "time": "4:52 pm",
-      "artist": "The Byrds",
-      "title": "I'll Feel a Whole Lot Better"
     }
   ]
 }
