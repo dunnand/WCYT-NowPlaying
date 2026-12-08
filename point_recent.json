@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-07T22:34:08",
+  "updatedAt": "2026-12-07T22:34:18",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Dummy",
+    "title": "Touch the Perfect Speed",
+    "album": "do you love the color of the sky? • 2026",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:34 pm",
-      "artist": "Dummy",
-      "title": "Touch the Perfect Speed"
-    },
     {
       "time": "10:38 pm",
       "artist": "Corridor",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "10:34 pm",
+      "artist": "Dummy",
+      "title": "Touch the Perfect Speed",
+      "album": "do you love the color of the sky? • 2026"
+    },
     {
       "time": "10:30 pm",
       "artist": "Runnner",
@@ -172,12 +173,6 @@
       "artist": "Car Seat Headrest",
       "title": "Devereaux",
       "album": "The Scholars • 2025"
-    },
-    {
-      "time": "8:59 pm",
-      "artist": "M83",
-      "title": "Blister Sunrise",
-      "album": "I Wrote You A Letter • 2026"
     }
   ]
 }
