@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-08T08:09:20",
+  "updatedAt": "2026-12-08T08:13:02",
   "now": {
     "artist": "Radiohead",
-    "title": "No Surprises",
+    "title": "Paranoid Android",
     "album": "OK Computer • 1997",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:13 am",
-      "artist": "Radiohead",
-      "title": "Paranoid Android"
-    },
     {
       "time": "8:19 am",
       "artist": "David Bowie",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "8:13 am",
+      "artist": "Radiohead",
+      "title": "Paranoid Android",
+      "album": "OK Computer • 1997"
+    },
     {
       "time": "8:09 am",
       "artist": "Radiohead",
@@ -172,12 +173,6 @@
       "artist": "SAULT",
       "title": "Stop Dem",
       "album": "UNTITLED • 2020"
-    },
-    {
-      "time": "6:26 am",
-      "artist": "Spinners",
-      "title": "I'll Be Around",
-      "album": "Spinners • 1973"
     }
   ]
 }
