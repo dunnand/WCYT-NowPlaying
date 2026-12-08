@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-08T16:08:06",
+  "updatedAt": "2026-12-08T16:13:40",
   "now": {
-    "artist": "Radiohead",
-    "title": "The Tourist",
-    "album": "OK Computer • 1997",
+    "artist": "Slowdive",
+    "title": "When The Sun Hits",
+    "album": "Souvlaki • 1993",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:13 pm",
-      "artist": "Slowdive",
-      "title": "When The Sun Hits"
-    },
     {
       "time": "4:18 pm",
       "artist": "Lex Walton",
@@ -21,9 +16,20 @@
       "time": "4:21 pm",
       "artist": "Wednesday",
       "title": "Pick Up That Knife"
+    },
+    {
+      "time": "4:25 pm",
+      "artist": "Cameron Winter",
+      "title": "Emperor XIII in Shades"
     }
   ],
   "recent": [
+    {
+      "time": "4:13 pm",
+      "artist": "Slowdive",
+      "title": "When The Sun Hits",
+      "album": "Souvlaki • 1993"
+    },
     {
       "time": "4:08 pm",
       "artist": "Radiohead",
@@ -167,12 +173,6 @@
       "artist": "Wilco",
       "title": "Quarters",
       "album": "Schmilco • 2016"
-    },
-    {
-      "time": "2:34 pm",
-      "artist": "Sigur Ros",
-      "title": "Vaka (Untitled Track 1)",
-      "album": "( ) • 2000"
     }
   ]
 }
