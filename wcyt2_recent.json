@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-08T11:46:33",
+  "updatedAt": "2026-12-08T11:46:44",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "The Allman Brothers Band",
+    "title": "Blue Sky",
+    "album": "Eat a Peach • 1972",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "11:46 am",
-      "artist": "The Allman Brothers Band",
-      "title": "Blue Sky"
-    },
     {
       "time": "11:52 am",
       "artist": "Rascals",
@@ -26,9 +21,20 @@
       "time": "11:59 am",
       "artist": "Little Eva",
       "title": "The Loco-Motion"
+    },
+    {
+      "time": "12:01 pm",
+      "artist": "Bread",
+      "title": "Make It With You"
     }
   ],
   "recent": [
+    {
+      "time": "11:46 am",
+      "artist": "The Allman Brothers Band",
+      "title": "Blue Sky",
+      "album": "Eat a Peach • 1972"
+    },
     {
       "time": "11:42 am",
       "artist": "Kazumi Totaka",
@@ -172,12 +178,6 @@
       "artist": "Don Gibson",
       "title": "Sea Of Heartbreak",
       "album": "Sea Of Heartbreak • 1954"
-    },
-    {
-      "time": "10:04 am",
-      "artist": "Radiohead",
-      "title": "Sulk",
-      "album": "The Bends • 1995"
     }
   ]
 }
