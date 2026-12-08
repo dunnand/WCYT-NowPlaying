@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-07T21:56:41",
+  "updatedAt": "2026-12-07T21:59:37",
   "now": {
-    "artist": "Bob Dylan",
-    "title": "Ring Them Bells",
-    "album": "Oh Mercy • 1989",
+    "artist": "Nick Cave and the Bad Seeds",
+    "title": "Dig, Lazarus, Dig!!!",
+    "album": "",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:59 pm",
-      "artist": "Nick Cave and the Bad Seeds",
-      "title": "Dig, Lazarus, Dig!!!"
-    },
     {
       "time": "10:04 pm",
       "artist": "Cher",
@@ -21,9 +16,20 @@
       "time": "10:06 pm",
       "artist": "Rascals",
       "title": "Good Lovin'"
+    },
+    {
+      "time": "10:09 pm",
+      "artist": "Christopher Cross",
+      "title": "Ride Like The Wind"
     }
   ],
   "recent": [
+    {
+      "time": "9:59 pm",
+      "artist": "Nick Cave and the Bad Seeds",
+      "title": "Dig, Lazarus, Dig!!!",
+      "album": ""
+    },
     {
       "time": "9:56 pm",
       "artist": "Bob Dylan",
@@ -156,11 +162,6 @@
       "time": "8:10 pm",
       "artist": "Pearl Jam",
       "title": "Yellow Ledbetter"
-    },
-    {
-      "time": "8:04 pm",
-      "artist": "Thom Yorke",
-      "title": "Twist"
     }
   ]
 }
