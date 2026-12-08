@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-08T06:58:12",
+  "updatedAt": "2026-12-08T07:01:46",
   "now": {
-    "artist": "Steve Lacy",
-    "title": "Playground",
-    "album": "Apollo XXI • 2019",
+    "artist": "Radiohead",
+    "title": "Let Down",
+    "album": "OK Computer • 1997",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:01 am",
-      "artist": "Radiohead",
-      "title": "Let Down"
-    },
     {
       "time": "7:06 am",
       "artist": "Radiohead",
@@ -21,9 +16,20 @@
       "time": "7:11 am",
       "artist": "David Bowie",
       "title": "Blue Jean"
+    },
+    {
+      "time": "7:14 am",
+      "artist": "David Bowie",
+      "title": "Cat People (Putting Out Fire)"
     }
   ],
   "recent": [
+    {
+      "time": "7:01 am",
+      "artist": "Radiohead",
+      "title": "Let Down",
+      "album": "OK Computer • 1997"
+    },
     {
       "time": "6:58 am",
       "artist": "Steve Lacy",
@@ -167,12 +173,6 @@
       "artist": "The Jam",
       "title": "English Rose",
       "album": "All Mod Cons • 1978"
-    },
-    {
-      "time": "5:24 am",
-      "artist": "The Bar-Kays",
-      "title": "Holy Ghost",
-      "album": "Money Talks • 1978"
     }
   ]
 }
