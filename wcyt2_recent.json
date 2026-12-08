@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-08T11:08:43",
+  "updatedAt": "2026-12-08T11:11:21",
   "now": {
-    "artist": "Rancid",
-    "title": "Ruby Soho",
-    "album": "...And Out Come the Wolves • 1995",
-    "category": "AUDIO"
+    "artist": "Slowdive",
+    "title": "Don't Know Why",
+    "album": "Slowdive • 2017",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "11:11 am",
-      "artist": "Slowdive",
-      "title": "Don't Know Why"
-    },
     {
       "time": "11:16 am",
       "artist": "Sonic Youth",
@@ -21,9 +16,20 @@
       "time": "11:20 am",
       "artist": "Super Furry Animals",
       "title": "Hello Sunshine"
+    },
+    {
+      "time": "11:23 am",
+      "artist": "Taylor Swift",
+      "title": "I Knew You Were Trouble"
     }
   ],
   "recent": [
+    {
+      "time": "11:11 am",
+      "artist": "Slowdive",
+      "title": "Don't Know Why",
+      "album": "Slowdive • 2017"
+    },
     {
       "time": "11:08 am",
       "artist": "Rancid",
@@ -167,12 +173,6 @@
       "artist": "David Bowie",
       "title": "Magic Dance",
       "album": "Labyrinth • 1986"
-    },
-    {
-      "time": "9:21 am",
-      "artist": "Radiohead",
-      "title": "Subterranean Homesick Alien",
-      "album": "OK Computer • 1997"
     }
   ]
 }
