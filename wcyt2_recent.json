@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-08T09:10:38",
+  "updatedAt": "2026-12-08T09:13:40",
   "now": {
-    "artist": "Rolling Stones",
-    "title": "Honky Tonk Women",
-    "album": "single • 1969",
-    "category": "AUDIO"
+    "artist": "Thom Yorke",
+    "title": "Not the News",
+    "album": "ANIMA • 2019",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "9:13 am",
-      "artist": "Thom Yorke",
-      "title": "Not the News"
-    },
     {
       "time": "9:17 am",
       "artist": "Radiohead",
@@ -21,9 +16,20 @@
       "time": "9:22 am",
       "artist": "Radiohead",
       "title": "Subterranean Homesick Alien"
+    },
+    {
+      "time": "9:26 am",
+      "artist": "David Bowie",
+      "title": "Magic Dance"
     }
   ],
   "recent": [
+    {
+      "time": "9:13 am",
+      "artist": "Thom Yorke",
+      "title": "Not the News",
+      "album": "ANIMA • 2019"
+    },
     {
       "time": "9:10 am",
       "artist": "Rolling Stones",
@@ -152,11 +158,6 @@
       "time": "7:11 am",
       "artist": "David Bowie",
       "title": "Blue Jean"
-    },
-    {
-      "time": "7:06 am",
-      "artist": "Radiohead",
-      "title": "Lucky"
     }
   ]
 }
