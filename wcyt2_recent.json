@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-08T09:21:54",
+  "updatedAt": "2026-12-08T09:26:17",
   "now": {
-    "artist": "Radiohead",
-    "title": "Subterranean Homesick Alien",
-    "album": "OK Computer • 1997",
+    "artist": "David Bowie",
+    "title": "Magic Dance",
+    "album": "Labyrinth • 1986",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:26 am",
-      "artist": "David Bowie",
-      "title": "Magic Dance"
-    },
     {
       "time": "9:31 am",
       "artist": "David Bowie",
@@ -26,9 +21,20 @@
       "time": "9:39 am",
       "artist": "Van Morrison",
       "title": "Moondance"
+    },
+    {
+      "time": "9:44 am",
+      "artist": "William Onyeabor",
+      "title": "Atomic Bomb"
     }
   ],
   "recent": [
+    {
+      "time": "9:26 am",
+      "artist": "David Bowie",
+      "title": "Magic Dance",
+      "album": "Labyrinth • 1986"
+    },
     {
       "time": "9:21 am",
       "artist": "Radiohead",
@@ -160,11 +166,6 @@
       "time": "7:23 am",
       "artist": "SAULT",
       "title": "Wildfires"
-    },
-    {
-      "time": "7:19 am",
-      "artist": "The Weeknd",
-      "title": "Call Out My Name"
     }
   ]
 }
