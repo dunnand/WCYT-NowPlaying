@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-08T15:00:54",
+  "updatedAt": "2026-12-08T15:03:45",
   "now": {
-    "artist": "Neil Diamond",
-    "title": "Cracklin' Rosie",
-    "album": "Tap Root Manuscript • 1970",
+    "artist": "Roy Orbison",
+    "title": "Running Scared",
+    "album": "Crying • 1962",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:03 pm",
-      "artist": "Roy Orbison",
-      "title": "Running Scared"
-    },
     {
       "time": "3:06 pm",
       "artist": "The O'Jays",
@@ -26,9 +21,20 @@
       "time": "3:11 pm",
       "artist": "Paul Simon",
       "title": "Kodachrome"
+    },
+    {
+      "time": "3:15 pm",
+      "artist": "R.E.M.",
+      "title": "Nightswimming"
     }
   ],
   "recent": [
+    {
+      "time": "3:03 pm",
+      "artist": "Roy Orbison",
+      "title": "Running Scared",
+      "album": "Crying • 1962"
+    },
     {
       "time": "3:00 pm",
       "artist": "Neil Diamond",
@@ -172,12 +178,6 @@
       "artist": "Red Hot Chili Peppers",
       "title": "Otherside",
       "album": "Californication • 1999"
-    },
-    {
-      "time": "1:27 pm",
-      "artist": "Chic",
-      "title": "Le Freak",
-      "album": "C'est Chic • 1978"
     }
   ]
 }
