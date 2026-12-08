@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-07T20:31:09",
+  "updatedAt": "2026-12-07T20:31:20",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Kate Bush",
+    "title": "Wuthering Heights",
+    "album": "The Kick Inside • 1978",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:31 pm",
-      "artist": "Kate Bush",
-      "title": "Wuthering Heights"
-    },
     {
       "time": "8:35 pm",
       "artist": "Kenny Rogers",
@@ -26,9 +21,20 @@
       "time": "8:43 pm",
       "artist": "Roy Orbison",
       "title": "Blue Angel"
+    },
+    {
+      "time": "8:46 pm",
+      "artist": "Kool & The Gang",
+      "title": "Hollywood Swinging"
     }
   ],
   "recent": [
+    {
+      "time": "8:31 pm",
+      "artist": "Kate Bush",
+      "title": "Wuthering Heights",
+      "album": "The Kick Inside • 1978"
+    },
     {
       "time": "8:27 pm",
       "artist": "Olivia Rodrigo",
@@ -172,12 +178,6 @@
       "artist": "Wilco",
       "title": "You Satellite",
       "album": "Star Wars • 2015"
-    },
-    {
-      "time": "6:47 pm",
-      "artist": "Pearl Jam",
-      "title": "Nothingman",
-      "album": "Vitalogy • 1994"
     }
   ]
 }
