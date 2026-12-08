@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-08T11:01:05",
+  "updatedAt": "2026-12-08T11:05:18",
   "now": {
-    "artist": "Ray Charles",
-    "title": "I Can't Stop Loving You",
-    "album": "Modern Sounds in Country and Western Music • 1962",
+    "artist": "AC/DC",
+    "title": "T.N.T.",
+    "album": "High Voltage • 1975",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "11:05 am",
-      "artist": "AC/DC",
-      "title": "T.N.T."
-    },
     {
       "time": "11:08 am",
       "artist": "Rancid",
@@ -26,9 +21,20 @@
       "time": "11:16 am",
       "artist": "Sonic Youth",
       "title": "What We Know"
+    },
+    {
+      "time": "11:20 am",
+      "artist": "Super Furry Animals",
+      "title": "Hello Sunshine"
     }
   ],
   "recent": [
+    {
+      "time": "11:05 am",
+      "artist": "AC/DC",
+      "title": "T.N.T.",
+      "album": "High Voltage • 1975"
+    },
     {
       "time": "11:01 am",
       "artist": "Ray Charles",
@@ -172,12 +178,6 @@
       "artist": "Radiohead",
       "title": "Street Spirit (Fade Out)",
       "album": "The Bends • 1995"
-    },
-    {
-      "time": "9:13 am",
-      "artist": "Thom Yorke",
-      "title": "Not the News",
-      "album": "ANIMA • 2019"
     }
   ]
 }
