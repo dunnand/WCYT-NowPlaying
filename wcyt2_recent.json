@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-08T09:03:03",
+  "updatedAt": "2026-12-08T09:05:38",
   "now": {
-    "artist": "Platters",
-    "title": "Twilight Time",
-    "album": "single • 1958",
-    "category": "AUDIO"
+    "artist": "Sonic Youth",
+    "title": "Incinerate",
+    "album": "Rather Ripped • 2006",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "9:05 am",
-      "artist": "Sonic Youth",
-      "title": "Incinerate"
-    },
     {
       "time": "9:10 am",
       "artist": "Rolling Stones",
@@ -21,9 +16,20 @@
       "time": "9:13 am",
       "artist": "Thom Yorke",
       "title": "Not the News"
+    },
+    {
+      "time": "9:17 am",
+      "artist": "Radiohead",
+      "title": "Street Spirit (Fade Out)"
     }
   ],
   "recent": [
+    {
+      "time": "9:05 am",
+      "artist": "Sonic Youth",
+      "title": "Incinerate",
+      "album": "Rather Ripped • 2006"
+    },
     {
       "time": "9:02 am",
       "artist": "Platters",
@@ -150,11 +156,6 @@
       "time": "7:01 am",
       "artist": "Radiohead",
       "title": "Let Down"
-    },
-    {
-      "time": "6:58 am",
-      "artist": "Steve Lacy",
-      "title": "Playground"
     }
   ]
 }
