@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-07T20:31:20",
+  "updatedAt": "2026-12-07T20:35:42",
   "now": {
-    "artist": "Kate Bush",
-    "title": "Wuthering Heights",
-    "album": "The Kick Inside • 1978",
+    "artist": "Kenny Rogers",
+    "title": "The Gambler",
+    "album": "The Gambler • 1978",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:35 pm",
-      "artist": "Kenny Rogers",
-      "title": "The Gambler"
-    },
     {
       "time": "8:39 pm",
       "artist": "Radiohead",
@@ -26,9 +21,20 @@
       "time": "8:46 pm",
       "artist": "Kool & The Gang",
       "title": "Hollywood Swinging"
+    },
+    {
+      "time": "8:51 pm",
+      "artist": "Pixies",
+      "title": "Dig for Fire"
     }
   ],
   "recent": [
+    {
+      "time": "8:35 pm",
+      "artist": "Kenny Rogers",
+      "title": "The Gambler",
+      "album": "The Gambler • 1978"
+    },
     {
       "time": "8:31 pm",
       "artist": "Kate Bush",
@@ -172,12 +178,6 @@
       "artist": "Radiohead",
       "title": "Videotape",
       "album": "In Rainbows • 2007"
-    },
-    {
-      "time": "6:51 pm",
-      "artist": "Wilco",
-      "title": "You Satellite",
-      "album": "Star Wars • 2015"
     }
   ]
 }
