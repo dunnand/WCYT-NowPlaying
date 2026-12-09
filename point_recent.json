@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-08T23:32:33",
+  "updatedAt": "2026-12-08T23:33:03",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Dummy",
+    "title": "Touch the Perfect Speed",
+    "album": "do you love the color of the sky? • 2026",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "11:33 pm",
-      "artist": "Dummy",
-      "title": "Touch the Perfect Speed"
-    },
     {
       "time": "11:37 pm",
       "artist": "Wolf Parade",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "11:33 pm",
+      "artist": "Dummy",
+      "title": "Touch the Perfect Speed",
+      "album": "do you love the color of the sky? • 2026"
+    },
     {
       "time": "11:28 pm",
       "artist": "Atlas Sound",
@@ -156,11 +157,6 @@
       "time": "9:38 pm",
       "artist": "Bush Tetras",
       "title": "Too Many Creeps"
-    },
-    {
-      "time": "9:35 pm",
-      "artist": "Black Belt Eagle Scout",
-      "title": "Scorpio Moon"
     }
   ]
 }
