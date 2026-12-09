@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-09T00:01:55",
+  "updatedAt": "2026-12-09T00:04:26",
   "now": {
-    "artist": "Yves Jarvis",
-    "title": "Bootstrap Jubilee",
-    "album": "The Zug • 2022",
+    "artist": "Soccer Mommy",
+    "title": "Abigail",
+    "album": "Evergreen • 2024",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:04 am",
-      "artist": "Soccer Mommy",
-      "title": "Abigail"
-    },
     {
       "time": "12:07 am",
       "artist": "My New Band Believe",
@@ -26,9 +21,20 @@
       "time": "12:16 am",
       "artist": "Cassandra Jenkins",
       "title": "Only One"
+    },
+    {
+      "time": "12:19 am",
+      "artist": "Broken Social Scene",
+      "title": "Only The Good I Keep"
     }
   ],
   "recent": [
+    {
+      "time": "12:04 am",
+      "artist": "Soccer Mommy",
+      "title": "Abigail",
+      "album": "Evergreen • 2024"
+    },
     {
       "time": "12:01 am",
       "artist": "Yves Jarvis",
@@ -164,11 +170,6 @@
       "time": "10:09 pm",
       "artist": "The Beths",
       "title": "Straight Line Was a Lie"
-    },
-    {
-      "time": "10:07 pm",
-      "artist": "Tom Waits",
-      "title": "Underground"
     }
   ]
 }
