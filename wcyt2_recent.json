@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-09T15:23:15",
+  "updatedAt": "2026-12-09T15:23:25",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Aretha Franklin",
+    "title": "Don't Play That Song",
+    "album": "Spirit in the Dark • 1970",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:23 pm",
-      "artist": "Aretha Franklin",
-      "title": "Don't Play That Song"
-    },
     {
       "time": "3:26 pm",
       "artist": "The Zombies",
@@ -26,9 +21,20 @@
       "time": "3:31 pm",
       "artist": "The Prodigy",
       "title": "Out Of Space"
+    },
+    {
+      "time": "3:36 pm",
+      "artist": "James Brown and The Famous Flames",
+      "title": "Please, Please, Please"
     }
   ],
   "recent": [
+    {
+      "time": "3:23 pm",
+      "artist": "Aretha Franklin",
+      "title": "Don't Play That Song",
+      "album": "Spirit in the Dark • 1970"
+    },
     {
       "time": "3:20 pm",
       "artist": "Smokey Robinson & The Miracles",
@@ -149,11 +155,6 @@
       "time": "12:54 pm",
       "artist": "Gwen Stefani",
       "title": "The Sweet Escape"
-    },
-    {
-      "time": "12:51 pm",
-      "artist": "Al Green",
-      "title": "Call Me (Come Back Home)"
     }
   ]
 }
