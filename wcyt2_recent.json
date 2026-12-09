@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-09T16:04:07",
+  "updatedAt": "2026-12-09T16:08:09",
   "now": {
-    "artist": "Aretha Franklin",
-    "title": "Spirit in the Dark",
-    "album": "Spirit in the Dark • 1970",
+    "artist": "Bee Gees",
+    "title": "Jive Talkin'",
+    "album": "Main Course • 1975",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:08 pm",
-      "artist": "Bee Gees",
-      "title": "Jive Talkin'"
-    },
     {
       "time": "4:12 pm",
       "artist": "No Doubt",
@@ -26,9 +21,20 @@
       "time": "4:25 pm",
       "artist": "Bee Gees",
       "title": "More Than a Woman"
+    },
+    {
+      "time": "4:28 pm",
+      "artist": "They Might Be Giants",
+      "title": "I Should Be Allowed to Think"
     }
   ],
   "recent": [
+    {
+      "time": "4:08 pm",
+      "artist": "Bee Gees",
+      "title": "Jive Talkin'",
+      "album": "Main Course • 1975"
+    },
     {
       "time": "4:04 pm",
       "artist": "Aretha Franklin",
@@ -163,11 +169,6 @@
       "time": "2:11 pm",
       "artist": "The Weeknd",
       "title": "Can't Feel My Face"
-    },
-    {
-      "time": "2:07 pm",
-      "artist": "Fleetwood Mac",
-      "title": "The Chain"
     }
   ]
 }
