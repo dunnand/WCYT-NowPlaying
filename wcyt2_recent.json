@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-09T07:44:57",
+  "updatedAt": "2026-12-09T07:45:08",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Buddy Holly",
+    "title": "Well...All Right",
+    "album": "Buddy Holly • 1958",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:45 am",
-      "artist": "Buddy Holly",
-      "title": "Well...All Right"
-    },
     {
       "time": "7:47 am",
       "artist": "Wilco",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "7:45 am",
+      "artist": "Buddy Holly",
+      "title": "Well...All Right",
+      "album": "Buddy Holly • 1958"
+    },
     {
       "time": "7:42 am",
       "artist": "Super Furry Animals",
@@ -172,12 +173,6 @@
       "artist": "Fleetwood Mac",
       "title": "That's Alright",
       "album": "Mirage • 1982"
-    },
-    {
-      "time": "6:12 am",
-      "artist": "Sugar",
-      "title": "A Good Idea",
-      "album": "Copper Blue • 1992"
     }
   ]
 }
