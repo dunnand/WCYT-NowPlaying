@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-09T16:49:06",
+  "updatedAt": "2026-12-09T16:49:26",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "The Jam",
+    "title": "The Modern World",
+    "album": "This Is the Modern World • 1977",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:49 pm",
-      "artist": "The Jam",
-      "title": "The Modern World"
-    },
     {
       "time": "4:52 pm",
       "artist": "SOAK",
@@ -21,9 +16,20 @@
       "time": "4:56 pm",
       "artist": "Dazy",
       "title": "Unreasonable Person"
+    },
+    {
+      "time": "4:59 pm",
+      "artist": "black midi",
+      "title": "Slow (Loud)"
     }
   ],
   "recent": [
+    {
+      "time": "4:49 pm",
+      "artist": "The Jam",
+      "title": "The Modern World",
+      "album": "This Is the Modern World • 1977"
+    },
     {
       "time": "4:44 pm",
       "artist": "Dummy",
@@ -144,11 +150,6 @@
       "time": "2:44 pm",
       "artist": "M83",
       "title": "Amnesia"
-    },
-    {
-      "time": "2:41 pm",
-      "artist": "The Strokes",
-      "title": "Lonely in the Future"
     }
   ]
 }
