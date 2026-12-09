@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-09T01:07:28",
+  "updatedAt": "2026-12-09T01:10:53",
   "now": {
-    "artist": "Weezer",
-    "title": "Beverly Hills",
-    "album": "Make Believe • 2005",
+    "artist": "The Zombies",
+    "title": "Care of Cell 44",
+    "album": "Odessey and Oracle • 1968",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:11 am",
-      "artist": "The Zombies",
-      "title": "Care of Cell 44"
-    },
     {
       "time": "1:14 am",
       "artist": "Rihanna",
@@ -21,9 +16,20 @@
       "time": "1:18 am",
       "artist": "Sonic Youth",
       "title": "100%"
+    },
+    {
+      "time": "1:21 am",
+      "artist": "Sonic Youth",
+      "title": "Bull in the Heather"
     }
   ],
   "recent": [
+    {
+      "time": "1:10 am",
+      "artist": "The Zombies",
+      "title": "Care of Cell 44",
+      "album": "Odessey and Oracle • 1968"
+    },
     {
       "time": "1:07 am",
       "artist": "Weezer",
@@ -155,11 +161,6 @@
       "time": "11:06 pm",
       "artist": "Slint",
       "title": "Breadcrumb Trail"
-    },
-    {
-      "time": "11:01 pm",
-      "artist": "Rolling Stones",
-      "title": "Gimme Shelter"
     }
   ]
 }
