@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-09T03:38:40",
+  "updatedAt": "2026-12-09T03:41:21",
   "now": {
-    "artist": "Superchunk",
-    "title": "Slack",
-    "album": "Superchunk •",
-    "category": "TUNES"
+    "artist": "Weezer",
+    "title": "Pork and Beans",
+    "album": "Weezer • 2008",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:41 am",
-      "artist": "Weezer",
-      "title": "Pork and Beans"
-    },
     {
       "time": "3:44 am",
       "artist": "Eagles",
@@ -26,9 +21,20 @@
       "time": "3:54 am",
       "artist": "Grimes",
       "title": "Be a Body"
+    },
+    {
+      "time": "3:59 am",
+      "artist": "Barbra Streisand & Neil Diamond",
+      "title": "You Don't Bring Me Flowers"
     }
   ],
   "recent": [
+    {
+      "time": "3:41 am",
+      "artist": "Weezer",
+      "title": "Pork and Beans",
+      "album": "Weezer • 2008"
+    },
     {
       "time": "3:38 am",
       "artist": "Superchunk",
@@ -164,11 +170,6 @@
       "time": "1:43 am",
       "artist": "Cat Stevens",
       "title": "Wild World"
-    },
-    {
-      "time": "1:40 am",
-      "artist": "Queen",
-      "title": "Killer Queen"
     }
   ]
 }
