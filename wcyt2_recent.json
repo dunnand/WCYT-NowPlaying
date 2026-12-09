@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-09T08:19:19",
+  "updatedAt": "2026-12-09T08:24:01",
   "now": {
     "artist": "Fugazi",
-    "title": "Suggestion",
+    "title": "Waiting Room",
     "album": "13 Songs • 1989",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:24 am",
-      "artist": "Fugazi",
-      "title": "Waiting Room"
-    },
     {
       "time": "8:27 am",
       "artist": "Grimes",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "8:24 am",
+      "artist": "Fugazi",
+      "title": "Waiting Room",
+      "album": "13 Songs • 1989"
+    },
     {
       "time": "8:19 am",
       "artist": "Fugazi",
@@ -172,12 +173,6 @@
       "artist": "Led Zeppelin",
       "title": "Rock and Roll",
       "album": "Led Zeppelin IV • 1971"
-    },
-    {
-      "time": "6:34 am",
-      "artist": "Blood Orange",
-      "title": "Champagne Coast",
-      "album": "Coastal Grooves • 2011"
     }
   ]
 }
