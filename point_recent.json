@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-09T00:07:26",
+  "updatedAt": "2026-12-09T00:10:56",
   "now": {
-    "artist": "My New Band Believe",
-    "title": "Love Story",
-    "album": "My New Band Believe • 2026",
+    "artist": "Radiohead",
+    "title": "Optimistic",
+    "album": "Kid A • 2000",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:11 am",
-      "artist": "Radiohead",
-      "title": "Optimistic"
-    },
     {
       "time": "12:16 am",
       "artist": "Cassandra Jenkins",
@@ -26,9 +21,20 @@
       "time": "12:23 am",
       "artist": "Ride",
       "title": "Home Is a Feeling"
+    },
+    {
+      "time": "12:26 am",
+      "artist": "Phoebe Bridgers",
+      "title": "Bobby"
     }
   ],
   "recent": [
+    {
+      "time": "12:10 am",
+      "artist": "Radiohead",
+      "title": "Optimistic",
+      "album": "Kid A • 2000"
+    },
     {
       "time": "12:07 am",
       "artist": "My New Band Believe",
@@ -166,11 +172,6 @@
       "time": "10:16 pm",
       "artist": "Future Islands",
       "title": "Sun in the Morning"
-    },
-    {
-      "time": "10:13 pm",
-      "artist": "Rogue Wave",
-      "title": "Let My Love Open the Door"
     }
   ]
 }
