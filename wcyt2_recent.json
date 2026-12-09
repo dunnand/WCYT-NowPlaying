@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-09T11:53:12",
+  "updatedAt": "2026-12-09T11:57:14",
   "now": {
-    "artist": "The Beach Boys",
-    "title": "Surf's Up",
-    "album": "Surf's Up • 1971",
+    "artist": "The Hollies",
+    "title": "Bus Stop",
+    "album": "Would You Believe? • 1966",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "11:57 am",
-      "artist": "The Hollies",
-      "title": "Bus Stop"
-    },
     {
       "time": "12:00 pm",
       "artist": "Gang of Four",
@@ -26,9 +21,20 @@
       "time": "12:05 pm",
       "artist": "Neil Young",
       "title": "After the Gold Rush"
+    },
+    {
+      "time": "12:09 pm",
+      "artist": "The Chemical Brothers",
+      "title": "Block Rockin' Beats"
     }
   ],
   "recent": [
+    {
+      "time": "11:57 am",
+      "artist": "The Hollies",
+      "title": "Bus Stop",
+      "album": "Would You Believe? • 1966"
+    },
     {
       "time": "11:53 am",
       "artist": "The Beach Boys",
@@ -166,11 +172,6 @@
       "time": "9:43 am",
       "artist": "Wilco",
       "title": "War on War"
-    },
-    {
-      "time": "9:39 am",
-      "artist": "Aliotta haynes Jeremiah",
-      "title": "Lake Shore Drive"
     }
   ]
 }
