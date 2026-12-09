@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-08T22:58:42",
+  "updatedAt": "2026-12-08T23:01:44",
   "now": {
-    "artist": "Tom Jones",
-    "title": "Green, Green Grass Of Home",
-    "album": "Green, Green Grass of Home • 1967",
+    "artist": "Rolling Stones",
+    "title": "Gimme Shelter",
+    "album": "Let It Bleed • 1970",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "11:01 pm",
-      "artist": "Rolling Stones",
-      "title": "Gimme Shelter"
-    },
     {
       "time": "11:06 pm",
       "artist": "Slint",
@@ -26,9 +21,20 @@
       "time": "11:15 pm",
       "artist": "The Killers",
       "title": "Jenny Was a Friend of Mine"
+    },
+    {
+      "time": "11:19 pm",
+      "artist": "The Killers",
+      "title": "Mr. Brightside"
     }
   ],
   "recent": [
+    {
+      "time": "11:01 pm",
+      "artist": "Rolling Stones",
+      "title": "Gimme Shelter",
+      "album": "Let It Bleed • 1970"
+    },
     {
       "time": "10:58 pm",
       "artist": "Tom Jones",
@@ -172,12 +178,6 @@
       "artist": "Taylor Swift",
       "title": "Exile feat. Bon Iver",
       "album": "folklore • 2020"
-    },
-    {
-      "time": "9:06 pm",
-      "artist": "Peggy Lee",
-      "title": "Fever",
-      "album": "Things Are Swingin’ • 1959"
     }
   ]
 }
