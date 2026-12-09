@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-09T12:03:40",
+  "updatedAt": "2026-12-09T12:05:42",
   "now": {
-    "artist": "Tom Jones",
-    "title": "It's Not Unusual",
-    "album": "Along Came Jones • 1965",
+    "artist": "Neil Young",
+    "title": "After the Gold Rush",
+    "album": "After the Gold Rush • 1970",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:05 pm",
-      "artist": "Neil Young",
-      "title": "After the Gold Rush"
-    },
     {
       "time": "12:09 pm",
       "artist": "The Chemical Brothers",
@@ -26,9 +21,20 @@
       "time": "12:16 pm",
       "artist": "Interpol",
       "title": "Narc"
+    },
+    {
+      "time": "12:20 pm",
+      "artist": "Yardbirds",
+      "title": "For Your Love"
     }
   ],
   "recent": [
+    {
+      "time": "12:05 pm",
+      "artist": "Neil Young",
+      "title": "After the Gold Rush",
+      "album": "After the Gold Rush • 1970"
+    },
     {
       "time": "12:03 pm",
       "artist": "Tom Jones",
@@ -169,11 +175,6 @@
       "time": "9:56 am",
       "artist": "Talk Talk",
       "title": "After the Flood"
-    },
-    {
-      "time": "9:54 am",
-      "artist": "The Beach Boys",
-      "title": "All I Wanna Do"
     }
   ]
 }
