@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-09T07:09:11",
+  "updatedAt": "2026-12-09T07:09:21",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Flipper",
+    "title": "Way of the World",
+    "album": "Generic Flipper • 1982",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:09 am",
-      "artist": "Flipper",
-      "title": "Way of the World"
-    },
     {
       "time": "7:13 am",
       "artist": "Fugazi",
@@ -26,9 +21,20 @@
       "time": "7:19 am",
       "artist": "Bauhaus",
       "title": "Bela Lugosi's Dead"
+    },
+    {
+      "time": "7:28 am",
+      "artist": "Average",
+      "title": "White-Band - Pick up the Pieces"
     }
   ],
   "recent": [
+    {
+      "time": "7:09 am",
+      "artist": "Flipper",
+      "title": "Way of the World",
+      "album": "Generic Flipper • 1982"
+    },
     {
       "time": "7:05 am",
       "artist": "Super Furry Animals",
@@ -172,12 +178,6 @@
       "artist": "Grimes",
       "title": "Life in the Vivid Dream",
       "album": "Art Angels • 2015"
-    },
-    {
-      "time": "5:42 am",
-      "artist": "Wilco",
-      "title": "I Am Trying to Break Your Heart",
-      "album": "Yankee Hotel Foxtrot • 2002"
     }
   ]
 }
