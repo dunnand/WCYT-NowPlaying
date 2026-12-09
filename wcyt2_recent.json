@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-09T11:49:39",
+  "updatedAt": "2026-12-09T11:53:07",
   "now": {
-    "artist": "Weezer",
-    "title": "All My Favorite Songs",
-    "album": "OK Human • 2021",
+    "artist": "The Beach Boys",
+    "title": "Surf's Up",
+    "album": "Surf's Up • 1971",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "11:53 am",
-      "artist": "The Beach Boys",
-      "title": "Surf's Up"
-    },
     {
       "time": "11:57 am",
       "artist": "The Hollies",
@@ -21,9 +16,25 @@
       "time": "12:00 pm",
       "artist": "Gang of Four",
       "title": "Damaged Goods"
+    },
+    {
+      "time": "12:03 pm",
+      "artist": "Tom Jones",
+      "title": "It's Not Unusual"
+    },
+    {
+      "time": "12:05 pm",
+      "artist": "Neil Young",
+      "title": "After the Gold Rush"
     }
   ],
   "recent": [
+    {
+      "time": "11:53 am",
+      "artist": "The Beach Boys",
+      "title": "Surf's Up",
+      "album": "Surf's Up • 1971"
+    },
     {
       "time": "11:49 am",
       "artist": "Weezer",
@@ -160,11 +171,6 @@
       "time": "9:39 am",
       "artist": "Aliotta haynes Jeremiah",
       "title": "Lake Shore Drive"
-    },
-    {
-      "time": "9:35 am",
-      "artist": "Wilco",
-      "title": "Theologians"
     }
   ]
 }
