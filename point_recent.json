@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-09T00:16:11",
+  "updatedAt": "2026-12-09T00:16:31",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Cassandra Jenkins",
+    "title": "Only One",
+    "album": "My Light My Destroyer • 2024",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:16 am",
-      "artist": "Cassandra Jenkins",
-      "title": "Only One"
-    },
     {
       "time": "12:19 am",
       "artist": "Broken Social Scene",
@@ -26,9 +21,20 @@
       "time": "12:26 am",
       "artist": "Phoebe Bridgers",
       "title": "Bobby"
+    },
+    {
+      "time": "12:30 am",
+      "artist": "Overcoats",
+      "title": "The Fool"
     }
   ],
   "recent": [
+    {
+      "time": "12:16 am",
+      "artist": "Cassandra Jenkins",
+      "title": "Only One",
+      "album": "My Light My Destroyer • 2024"
+    },
     {
       "time": "12:10 am",
       "artist": "Radiohead",
@@ -167,11 +173,6 @@
       "time": "10:20 pm",
       "artist": "Unknown Mortal Orchestra",
       "title": "Can't Keep Checking My Phone"
-    },
-    {
-      "time": "10:16 pm",
-      "artist": "Future Islands",
-      "title": "Sun in the Morning"
     }
   ]
 }
