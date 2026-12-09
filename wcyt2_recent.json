@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-09T06:30:26",
+  "updatedAt": "2026-12-09T06:34:25",
   "now": {
-    "artist": "Wilco",
-    "title": "I'm the Man Who Loves You",
-    "album": "Yankee Hotel Foxtrot • 2002",
+    "artist": "Blood Orange",
+    "title": "Champagne Coast",
+    "album": "Coastal Grooves • 2011",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "6:34 am",
-      "artist": "Blood Orange",
-      "title": "Champagne Coast"
-    },
     {
       "time": "6:39 am",
       "artist": "Led Zeppelin",
@@ -26,9 +21,20 @@
       "time": "6:48 am",
       "artist": "Don Gibson",
       "title": "Blue Blue Day"
+    },
+    {
+      "time": "6:50 am",
+      "artist": "Wilco",
+      "title": "Impossible Germany"
     }
   ],
   "recent": [
+    {
+      "time": "6:34 am",
+      "artist": "Blood Orange",
+      "title": "Champagne Coast",
+      "album": "Coastal Grooves • 2011"
+    },
     {
       "time": "6:30 am",
       "artist": "Wilco",
@@ -172,12 +178,6 @@
       "artist": "Vampire Weekend",
       "title": "Step",
       "album": "Modern Vampires Of The City • 2013"
-    },
-    {
-      "time": "5:10 am",
-      "artist": "Traffic",
-      "title": "Feelin' Alright",
-      "album": "Traffic • 1968"
     }
   ]
 }
