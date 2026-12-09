@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-09T17:38:17",
+  "updatedAt": "2026-12-09T17:41:18",
   "now": {
-    "artist": "Tom Petty",
-    "title": "Wildflowers",
-    "album": "Wildflowers • 1994",
+    "artist": "Tom Petty and the Heartbreakers",
+    "title": "All or Nothin'",
+    "album": "Into the Great Wide Open • 1991",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:41 pm",
-      "artist": "Tom Petty and the Heartbreakers",
-      "title": "All or Nothin'"
-    },
     {
       "time": "5:45 pm",
       "artist": "The Go",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "5:41 pm",
+      "artist": "Tom Petty and the Heartbreakers",
+      "title": "All or Nothin'",
+      "album": "Into the Great Wide Open • 1991"
+    },
     {
       "time": "5:38 pm",
       "artist": "Tom Petty",
@@ -172,12 +173,6 @@
       "artist": "No Doubt",
       "title": "It's My Life",
       "album": "The Singles 1992 - 2003 • 2003"
-    },
-    {
-      "time": "4:08 pm",
-      "artist": "Bee Gees",
-      "title": "Jive Talkin'",
-      "album": "Main Course • 1975"
     }
   ]
 }
