@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-09T07:38:47",
+  "updatedAt": "2026-12-09T07:42:09",
   "now": {
-    "artist": "Bee Gees",
-    "title": "Night Fever",
-    "album": "Saturday Night Fever • 1978",
+    "artist": "Super Furry Animals",
+    "title": "Something 4 the Weekend",
+    "album": "Fuzzy Logic • 1996",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:42 am",
-      "artist": "Super Furry Animals",
-      "title": "Something 4 the Weekend"
-    },
     {
       "time": "7:45 am",
       "artist": "Buddy Holly",
@@ -21,9 +16,20 @@
       "time": "7:47 am",
       "artist": "Wilco",
       "title": "Kamera"
+    },
+    {
+      "time": "7:51 am",
+      "artist": "Tommy James & The Shondells",
+      "title": "Crimson And Clover"
     }
   ],
   "recent": [
+    {
+      "time": "7:42 am",
+      "artist": "Super Furry Animals",
+      "title": "Something 4 the Weekend",
+      "album": "Fuzzy Logic • 1996"
+    },
     {
       "time": "7:38 am",
       "artist": "Bee Gees",
@@ -167,12 +173,6 @@
       "artist": "Sugar",
       "title": "A Good Idea",
       "album": "Copper Blue • 1992"
-    },
-    {
-      "time": "6:08 am",
-      "artist": "Stone Temple Pilots",
-      "title": "Wicked Garden",
-      "album": "Core • 1992"
     }
   ]
 }
