@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-09T17:15:02",
+  "updatedAt": "2026-12-09T17:17:32",
   "now": {
-    "artist": "Big Star",
-    "title": "Thirteen",
-    "album": "#1 Record • 1972",
+    "artist": "Tom Petty",
+    "title": "It's Good to Be King",
+    "album": "Wildflowers • 1994",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:17 pm",
-      "artist": "Tom Petty",
-      "title": "It's Good to Be King"
-    },
     {
       "time": "5:23 pm",
       "artist": "The Dave Brubeck Quartet",
@@ -21,9 +16,20 @@
       "time": "5:28 pm",
       "artist": "of Montreal",
       "title": "Vegan in Furs"
+    },
+    {
+      "time": "5:32 pm",
+      "artist": "The Dave Clark Five",
+      "title": "Glad All Over"
     }
   ],
   "recent": [
+    {
+      "time": "5:17 pm",
+      "artist": "Tom Petty",
+      "title": "It's Good to Be King",
+      "album": "Wildflowers • 1994"
+    },
     {
       "time": "5:15 pm",
       "artist": "Big Star",
@@ -167,12 +173,6 @@
       "artist": "They Might Be Giants",
       "title": "Destination Moon",
       "album": "John Henry • 1994"
-    },
-    {
-      "time": "3:49 pm",
-      "artist": "They Might Be Giants",
-      "title": "Birdhouse in Your Soul",
-      "album": "Flood • 1990"
     }
   ]
 }
