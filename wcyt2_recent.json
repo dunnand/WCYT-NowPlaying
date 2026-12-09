@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-09T02:03:36",
+  "updatedAt": "2026-12-09T02:03:48",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Weezer",
+    "title": "Keep Fishin'",
+    "album": "Maladroit • 2002",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:03 am",
-      "artist": "Weezer",
-      "title": "Keep Fishin'"
-    },
     {
       "time": "2:06 am",
       "artist": "Weezer",
@@ -26,9 +21,20 @@
       "time": "2:14 am",
       "artist": "Sonic Youth",
       "title": "Disappearer"
+    },
+    {
+      "time": "2:19 am",
+      "artist": "Sonic Youth",
+      "title": "Kool Thing"
     }
   ],
   "recent": [
+    {
+      "time": "2:03 am",
+      "artist": "Weezer",
+      "title": "Keep Fishin'",
+      "album": "Maladroit • 2002"
+    },
     {
       "time": "1:59 am",
       "artist": "Superchunk",
@@ -172,12 +178,6 @@
       "artist": "Eric B. & Rakim",
       "title": "I Know You Got Soul",
       "album": "Paid in Full • 1987"
-    },
-    {
-      "time": "12:29 am",
-      "artist": "Elvis Costello & The Attractions",
-      "title": "New Amsterdam",
-      "album": "Get Happy!! • 1980"
     }
   ]
 }
