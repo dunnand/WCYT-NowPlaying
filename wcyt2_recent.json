@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-09T10:54:23",
+  "updatedAt": "2026-12-09T10:57:05",
   "now": {
-    "artist": "The Beach Boys",
-    "title": "Forever",
-    "album": "Sunflower • 1970",
+    "artist": "The Zombies",
+    "title": "She's Not There",
+    "album": "Begin Here • 1964",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:57 am",
-      "artist": "The Zombies",
-      "title": "She's Not There"
-    },
     {
       "time": "10:59 am",
       "artist": "The Beach Boys",
@@ -26,9 +21,20 @@
       "time": "11:06 am",
       "artist": "Thom Yorke",
       "title": "Has Ended"
+    },
+    {
+      "time": "11:11 am",
+      "artist": "Wilco",
+      "title": "You And I"
     }
   ],
   "recent": [
+    {
+      "time": "10:57 am",
+      "artist": "The Zombies",
+      "title": "She's Not There",
+      "album": "Begin Here • 1964"
+    },
     {
       "time": "10:54 am",
       "artist": "The Beach Boys",
@@ -153,11 +159,6 @@
       "time": "8:46 am",
       "artist": "Al Stewart",
       "title": "Year Of The Cat"
-    },
-    {
-      "time": "8:43 am",
-      "artist": "The Young Rascals",
-      "title": "Groovin'"
     }
   ]
 }
