@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-09T00:25:46",
+  "updatedAt": "2026-12-09T00:29:49",
   "now": {
-    "artist": "The Smashing Pumpkins",
-    "title": "Spaceboy",
-    "album": "Siamese Dream • 1993",
+    "artist": "Elvis Costello & The Attractions",
+    "title": "New Amsterdam",
+    "album": "Get Happy!! • 1980",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:29 am",
-      "artist": "Elvis Costello & The Attractions",
-      "title": "New Amsterdam"
-    },
     {
       "time": "12:32 am",
       "artist": "Eric B. & Rakim",
@@ -21,9 +16,20 @@
       "time": "12:37 am",
       "artist": "Koji Kondo",
       "title": "Super Mario World (Ending)"
+    },
+    {
+      "time": "12:41 am",
+      "artist": "Barrett Strong",
+      "title": "Money (That's What I Want)"
     }
   ],
   "recent": [
+    {
+      "time": "12:29 am",
+      "artist": "Elvis Costello & The Attractions",
+      "title": "New Amsterdam",
+      "album": "Get Happy!! • 1980"
+    },
     {
       "time": "12:25 am",
       "artist": "The Smashing Pumpkins",
@@ -144,11 +150,6 @@
       "time": "10:19 pm",
       "artist": "Vampire Weekend",
       "title": "Run"
-    },
-    {
-      "time": "10:15 pm",
-      "artist": "R.E.M.",
-      "title": "Drive"
     }
   ]
 }
