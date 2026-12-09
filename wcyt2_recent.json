@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-09T03:36:38",
+  "updatedAt": "2026-12-09T03:38:40",
   "now": {
-    "artist": "The Feelies",
-    "title": "Fa ce-La",
-    "album": "Crazy Rhythms • 1980",
-    "category": "AUDIO"
+    "artist": "Superchunk",
+    "title": "Slack",
+    "album": "Superchunk •",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "3:38 am",
-      "artist": "Superchunk",
-      "title": "Slack"
-    },
     {
       "time": "3:41 am",
       "artist": "Weezer",
@@ -26,9 +21,20 @@
       "time": "3:49 am",
       "artist": "Weezer",
       "title": "The Greatest Man That Ever Lived (Variations on a Shaker Hymn)"
+    },
+    {
+      "time": "3:54 am",
+      "artist": "Grimes",
+      "title": "Be a Body"
     }
   ],
   "recent": [
+    {
+      "time": "3:38 am",
+      "artist": "Superchunk",
+      "title": "Slack",
+      "album": "Superchunk •"
+    },
     {
       "time": "3:36 am",
       "artist": "The Feelies",
@@ -163,11 +169,6 @@
       "time": "1:40 am",
       "artist": "Queen",
       "title": "Killer Queen"
-    },
-    {
-      "time": "1:36 am",
-      "artist": "Olivia Rodrigo",
-      "title": "vampire"
     }
   ]
 }
