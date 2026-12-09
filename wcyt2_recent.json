@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-09T03:25:38",
+  "updatedAt": "2026-12-09T03:25:48",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
-    "category": "AUDIO"
+    "artist": "Sonic Youth",
+    "title": "Tunic (Song for Karen)",
+    "album": "Goo • 1990",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "3:26 am",
-      "artist": "Sonic Youth",
-      "title": "Tunic (Song for Karen)"
-    },
     {
       "time": "3:31 am",
       "artist": "Faith No More",
@@ -26,9 +21,20 @@
       "time": "3:38 am",
       "artist": "Superchunk",
       "title": "Slack"
+    },
+    {
+      "time": "3:41 am",
+      "artist": "Weezer",
+      "title": "Pork and Beans"
     }
   ],
   "recent": [
+    {
+      "time": "3:25 am",
+      "artist": "Sonic Youth",
+      "title": "Tunic (Song for Karen)",
+      "album": "Goo • 1990"
+    },
     {
       "time": "3:21 am",
       "artist": "Sonic Youth",
@@ -160,11 +166,6 @@
       "time": "1:24 am",
       "artist": "Eric B. & Rakim",
       "title": "Follow the Leader"
-    },
-    {
-      "time": "1:21 am",
-      "artist": "Sonic Youth",
-      "title": "Bull in the Heather"
     }
   ]
 }
