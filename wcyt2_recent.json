@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-09T01:40:00",
+  "updatedAt": "2026-12-09T01:40:10",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Queen",
+    "title": "Killer Queen",
+    "album": "Sheer Heart Attack • 1975",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:40 am",
-      "artist": "Queen",
-      "title": "Killer Queen"
-    },
     {
       "time": "1:43 am",
       "artist": "Cat Stevens",
@@ -26,9 +21,20 @@
       "time": "1:49 am",
       "artist": "The Ventures",
       "title": "Walk Don't Run"
+    },
+    {
+      "time": "1:51 am",
+      "artist": "Sparks",
+      "title": "Reinforcements"
     }
   ],
   "recent": [
+    {
+      "time": "1:40 am",
+      "artist": "Queen",
+      "title": "Killer Queen",
+      "album": "Sheer Heart Attack • 1975"
+    },
     {
       "time": "1:36 am",
       "artist": "Olivia Rodrigo",
@@ -167,11 +173,6 @@
       "time": "11:37 pm",
       "artist": "Depeche Mode",
       "title": "Stripped"
-    },
-    {
-      "time": "11:31 pm",
-      "artist": "Slowdive",
-      "title": "Shine"
     }
   ]
 }
