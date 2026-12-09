@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-09T02:52:42",
+  "updatedAt": "2026-12-09T02:55:37",
   "now": {
-    "artist": "The Who",
-    "title": "Pinball Wizard",
-    "album": "Tommy • 1969",
+    "artist": "Cerrone",
+    "title": "Supernature",
+    "album": "Cerrone III - Supernature • 1977",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:55 am",
-      "artist": "Cerrone",
-      "title": "Supernature"
-    },
     {
       "time": "3:05 am",
       "artist": "Sonic Youth",
@@ -26,9 +21,20 @@
       "time": "3:12 am",
       "artist": "Weezer",
       "title": "Photograph"
+    },
+    {
+      "time": "3:14 am",
+      "artist": "The Creation",
+      "title": "Making Time"
     }
   ],
   "recent": [
+    {
+      "time": "2:55 am",
+      "artist": "Cerrone",
+      "title": "Supernature",
+      "album": "Cerrone III - Supernature • 1977"
+    },
     {
       "time": "2:52 am",
       "artist": "The Who",
@@ -153,11 +159,6 @@
       "time": "1:01 am",
       "artist": "The Smashing Pumpkins",
       "title": "Today"
-    },
-    {
-      "time": "12:53 am",
-      "artist": "Bob Dylan",
-      "title": "Idiot Wind"
     }
   ]
 }
