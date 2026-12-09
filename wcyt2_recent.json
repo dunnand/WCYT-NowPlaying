@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-09T01:04:59",
+  "updatedAt": "2026-12-09T01:07:28",
   "now": {
-    "artist": "Ricky Nelson",
-    "title": "Poor Little Fool",
-    "album": "single • 1958",
+    "artist": "Weezer",
+    "title": "Beverly Hills",
+    "album": "Make Believe • 2005",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:07 am",
-      "artist": "Weezer",
-      "title": "Beverly Hills"
-    },
     {
       "time": "1:11 am",
       "artist": "The Zombies",
@@ -21,9 +16,20 @@
       "time": "1:14 am",
       "artist": "Rihanna",
       "title": "Work"
+    },
+    {
+      "time": "1:18 am",
+      "artist": "Sonic Youth",
+      "title": "100%"
     }
   ],
   "recent": [
+    {
+      "time": "1:07 am",
+      "artist": "Weezer",
+      "title": "Beverly Hills",
+      "album": "Make Believe • 2005"
+    },
     {
       "time": "1:04 am",
       "artist": "Ricky Nelson",
@@ -154,11 +160,6 @@
       "time": "11:01 pm",
       "artist": "Rolling Stones",
       "title": "Gimme Shelter"
-    },
-    {
-      "time": "10:58 pm",
-      "artist": "Tom Jones",
-      "title": "Green, Green Grass Of Home"
     }
   ]
 }
