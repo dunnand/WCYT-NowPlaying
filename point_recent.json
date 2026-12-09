@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-09T02:53:00",
+  "updatedAt": "2026-12-09T02:53:10",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Sunny Day Real Estate",
+    "title": "Seven",
+    "album": "Diary • 1994",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:53 am",
-      "artist": "Sunny Day Real Estate",
-      "title": "Seven"
-    },
     {
       "time": "2:58 am",
       "artist": "2nd Grade",
@@ -26,9 +21,20 @@
       "time": "3:03 am",
       "artist": "Beach House",
       "title": "Space Song"
+    },
+    {
+      "time": "3:08 am",
+      "artist": "Belle and Sebastian",
+      "title": "The State I Am In"
     }
   ],
   "recent": [
+    {
+      "time": "2:53 am",
+      "artist": "Sunny Day Real Estate",
+      "title": "Seven",
+      "album": "Diary • 1994"
+    },
     {
       "time": "2:48 am",
       "artist": "The Flaming Lips",
@@ -172,12 +178,6 @@
       "artist": "Squid",
       "title": "Cro-Magnon Man",
       "album": "Cowards • 2025"
-    },
-    {
-      "time": "1:18 am",
-      "artist": "Tame Impala",
-      "title": "Alter Ego",
-      "album": "Innerspeaker • 2010"
     }
   ]
 }
