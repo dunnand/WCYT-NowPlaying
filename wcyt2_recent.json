@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-09T03:05:23",
+  "updatedAt": "2026-12-09T03:10:06",
   "now": {
-    "artist": "Sonic Youth",
-    "title": "Sunday",
-    "album": "A Thousand Leaves • 1998",
-    "category": "TUNES"
+    "artist": "Jimmie Rodgers",
+    "title": "Honeycomb",
+    "album": "Honeycomb • 1957",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:10 am",
-      "artist": "Jimmie Rodgers",
-      "title": "Honeycomb"
-    },
     {
       "time": "3:12 am",
       "artist": "Weezer",
@@ -26,9 +21,20 @@
       "time": "3:17 am",
       "artist": "Grimes",
       "title": "Oblivion"
+    },
+    {
+      "time": "3:22 am",
+      "artist": "Sonic Youth",
+      "title": "Superstar"
     }
   ],
   "recent": [
+    {
+      "time": "3:10 am",
+      "artist": "Jimmie Rodgers",
+      "title": "Honeycomb",
+      "album": "Honeycomb • 1957"
+    },
     {
       "time": "3:05 am",
       "artist": "Sonic Youth",
@@ -155,11 +161,6 @@
       "time": "1:07 am",
       "artist": "Weezer",
       "title": "Beverly Hills"
-    },
-    {
-      "time": "1:05 am",
-      "artist": "Ricky Nelson",
-      "title": "Poor Little Fool"
     }
   ]
 }
