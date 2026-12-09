@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-09T07:06:18",
+  "updatedAt": "2026-12-09T07:11:01",
   "now": {
-    "artist": "Beach House",
-    "title": "Zebra",
-    "album": "Teen Dream • 2010",
+    "artist": "Sports Team",
+    "title": "Moving Together",
+    "album": "Boys These Days • 2025",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:11 am",
-      "artist": "Sports Team",
-      "title": "Moving Together"
-    },
     {
       "time": "7:13 am",
       "artist": "Dinosaur Jr.",
@@ -26,9 +21,20 @@
       "time": "7:22 am",
       "artist": "Pulp",
       "title": "Spike Island"
+    },
+    {
+      "time": "7:26 am",
+      "artist": "Fontaines D.C.",
+      "title": "Tongue"
     }
   ],
   "recent": [
+    {
+      "time": "7:11 am",
+      "artist": "Sports Team",
+      "title": "Moving Together",
+      "album": "Boys These Days • 2025"
+    },
     {
       "time": "7:06 am",
       "artist": "Beach House",
@@ -172,12 +178,6 @@
       "artist": "Starcrawler",
       "title": "Roadkill",
       "album": "She Said • 2022"
-    },
-    {
-      "time": "5:31 am",
-      "artist": "Elliott Smith",
-      "title": "Between the Bars",
-      "album": "Either Or • 1997"
     }
   ]
 }
