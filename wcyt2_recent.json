@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-09T03:10:06",
+  "updatedAt": "2026-12-09T03:12:20",
   "now": {
-    "artist": "Jimmie Rodgers",
-    "title": "Honeycomb",
-    "album": "Honeycomb • 1957",
+    "artist": "Weezer",
+    "title": "Photograph",
+    "album": "Weezer • 2001",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:12 am",
-      "artist": "Weezer",
-      "title": "Photograph"
-    },
     {
       "time": "3:14 am",
       "artist": "The Creation",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "3:12 am",
+      "artist": "Weezer",
+      "title": "Photograph",
+      "album": "Weezer • 2001"
+    },
     {
       "time": "3:10 am",
       "artist": "Jimmie Rodgers",
@@ -156,11 +157,6 @@
       "time": "1:11 am",
       "artist": "The Zombies",
       "title": "Care of Cell 44"
-    },
-    {
-      "time": "1:07 am",
-      "artist": "Weezer",
-      "title": "Beverly Hills"
     }
   ]
 }
