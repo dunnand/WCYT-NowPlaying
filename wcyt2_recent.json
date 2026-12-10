@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-10T05:27:10",
+  "updatedAt": "2026-12-10T05:27:20",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
-    "category": "AUDIO"
+    "artist": "Guided by Voices",
+    "title": "The Best of Jill Hives",
+    "album": "Earthquake Glue • 2003",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "5:27 am",
-      "artist": "Guided by Voices",
-      "title": "The Best of Jill Hives"
-    },
     {
       "time": "5:30 am",
       "artist": "The Kingsmen",
@@ -26,9 +21,20 @@
       "time": "5:36 am",
       "artist": "Yo La Tengo",
       "title": "The Summer"
+    },
+    {
+      "time": "5:39 am",
+      "artist": "Chuck Berry",
+      "title": "School Days"
     }
   ],
   "recent": [
+    {
+      "time": "5:27 am",
+      "artist": "Guided by Voices",
+      "title": "The Best of Jill Hives",
+      "album": "Earthquake Glue • 2003"
+    },
     {
       "time": "5:22 am",
       "artist": "Bob Marley and the Wailers",
@@ -172,12 +178,6 @@
       "artist": "The Who",
       "title": "Magic Bus",
       "album": "Magic Bus • 1968"
-    },
-    {
-      "time": "3:53 am",
-      "artist": "Green Day",
-      "title": "Holiday",
-      "album": "American Idiot • 2004"
     }
   ]
 }
