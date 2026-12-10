@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-09T22:58:43",
+  "updatedAt": "2026-12-09T22:59:03",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Bob Dylan",
+    "title": "You're a Big Girl Now",
+    "album": "Blood on the Tracks • 1975",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:59 pm",
-      "artist": "Bob Dylan",
-      "title": "You're a Big Girl Now"
-    },
     {
       "time": "11:03 pm",
       "artist": "The Mountain Goats",
@@ -31,9 +26,20 @@
       "time": "11:13 pm",
       "artist": "Weezer",
       "title": "Say It Ain't So"
+    },
+    {
+      "time": "11:17 pm",
+      "artist": "Mark Dinning",
+      "title": "Teen Angel"
     }
   ],
   "recent": [
+    {
+      "time": "10:59 pm",
+      "artist": "Bob Dylan",
+      "title": "You're a Big Girl Now",
+      "album": "Blood on the Tracks • 1975"
+    },
     {
       "time": "10:54 pm",
       "artist": "Interpol",
@@ -165,11 +171,6 @@
       "time": "9:18 pm",
       "artist": "Weezer",
       "title": "Buddy Holly"
-    },
-    {
-      "time": "9:13 pm",
-      "artist": "Bob Dylan",
-      "title": "Sara"
     }
   ]
 }
