@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-10T07:05:40",
+  "updatedAt": "2026-12-10T07:06:06",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Brian Eno",
+    "title": "By This River",
+    "album": "Before and After Science • 1977",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:06 am",
-      "artist": "Brian Eno",
-      "title": "By This River"
-    },
     {
       "time": "7:09 am",
       "artist": "Neko Case",
@@ -31,9 +26,20 @@
       "time": "7:19 am",
       "artist": "U2",
       "title": "Until The End Of The World"
+    },
+    {
+      "time": "7:24 am",
+      "artist": "Chuck Berry",
+      "title": "Roll Over Beethoven"
     }
   ],
   "recent": [
+    {
+      "time": "7:06 am",
+      "artist": "Brian Eno",
+      "title": "By This River",
+      "album": "Before and After Science • 1977"
+    },
     {
       "time": "7:02 am",
       "artist": "PJ Harvey",
@@ -177,12 +183,6 @@
       "artist": "Joanna Newsom",
       "title": "Bridges and Balloons",
       "album": "The Milk Eyed Mender • 2004"
-    },
-    {
-      "time": "5:38 am",
-      "artist": "Chuck Berry",
-      "title": "School Days",
-      "album": "After School Session • 1957"
     }
   ]
 }
