@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-10T00:24:23",
+  "updatedAt": "2026-12-10T00:26:25",
   "now": {
-    "artist": "Weezer",
-    "title": "Why Bother?",
-    "album": "Pinkerton • 1996",
+    "artist": "Iggy Pop",
+    "title": "Real Wild Child (Wild One)",
+    "album": "Blah-Blah-Blah • 1986",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:26 am",
-      "artist": "Iggy Pop",
-      "title": "Real Wild Child (Wild One)"
-    },
     {
       "time": "12:30 am",
       "artist": "INXS",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "12:26 am",
+      "artist": "Iggy Pop",
+      "title": "Real Wild Child (Wild One)",
+      "album": "Blah-Blah-Blah • 1986"
+    },
     {
       "time": "12:24 am",
       "artist": "Weezer",
@@ -172,12 +173,6 @@
       "artist": "Bob Dylan",
       "title": "You're a Big Girl Now",
       "album": "Blood on the Tracks • 1975"
-    },
-    {
-      "time": "10:54 pm",
-      "artist": "Interpol",
-      "title": "Untitled",
-      "album": "Turn on the Bright Lights • 2002"
     }
   ]
 }
