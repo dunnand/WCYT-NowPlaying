@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-09T19:10:31",
+  "updatedAt": "2026-12-09T19:17:03",
   "now": {
-    "artist": "Bob Dylan",
-    "title": "Changing of the Guards",
-    "album": "Changing of the Guards • 1978",
+    "artist": "Tom Petty and the Heartbreakers",
+    "title": "Out in the Cold",
+    "album": "Into the Great Wide Open • 1991",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:17 pm",
-      "artist": "Tom Petty and the Heartbreakers",
-      "title": "Out in the Cold"
-    },
     {
       "time": "7:20 pm",
       "artist": "The Crickets",
@@ -21,9 +16,20 @@
       "time": "7:22 pm",
       "artist": "Liquid Liquid",
       "title": "Cavern"
+    },
+    {
+      "time": "7:28 pm",
+      "artist": "Big Brother & The Holding Company",
+      "title": "Piece of My Heart"
     }
   ],
   "recent": [
+    {
+      "time": "7:17 pm",
+      "artist": "Tom Petty and the Heartbreakers",
+      "title": "Out in the Cold",
+      "album": "Into the Great Wide Open • 1991"
+    },
     {
       "time": "7:10 pm",
       "artist": "Bob Dylan",
@@ -167,12 +173,6 @@
       "artist": "Tom Petty and the Heartbreakers",
       "title": "All or Nothin'",
       "album": "Into the Great Wide Open • 1991"
-    },
-    {
-      "time": "5:38 pm",
-      "artist": "Tom Petty",
-      "title": "Wildflowers",
-      "album": "Wildflowers • 1994"
     }
   ]
 }
