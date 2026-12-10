@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-10T07:12:21",
+  "updatedAt": "2026-12-10T07:15:29",
   "now": {
-    "artist": "Bruno Mars",
-    "title": "Lazy Song",
-    "album": "Doo-Wops & Hooligans • 2010",
+    "artist": "Brian Eno",
+    "title": "King's Lead Hat",
+    "album": "Before and After Science • 1977",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:15 am",
-      "artist": "Brian Eno",
-      "title": "King's Lead Hat"
-    },
     {
       "time": "7:19 am",
       "artist": "U2",
@@ -26,9 +21,20 @@
       "time": "7:26 am",
       "artist": "The Knife",
       "title": "Heartbeats"
+    },
+    {
+      "time": "7:30 am",
+      "artist": "Desmond Dekker and The Aces",
+      "title": "(Poor Mi) Israelites"
     }
   ],
   "recent": [
+    {
+      "time": "7:15 am",
+      "artist": "Brian Eno",
+      "title": "King's Lead Hat",
+      "album": "Before and After Science • 1977"
+    },
     {
       "time": "7:12 am",
       "artist": "Bruno Mars",
@@ -172,12 +178,6 @@
       "artist": "The Magnetic Fields",
       "title": "100,000 Fireflies",
       "album": "Distant Plastic Trees • 1991"
-    },
-    {
-      "time": "5:48 am",
-      "artist": "Big Thief",
-      "title": "Mary",
-      "album": "Capacity • 2017"
     }
   ]
 }
