@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-10T07:32:52",
+  "updatedAt": "2026-12-10T07:37:26",
   "now": {
-    "artist": "Arctic Monkeys",
-    "title": "Do I Wanna Know",
-    "album": "AM • 2013",
-    "category": "TUNES"
+    "artist": "Haddaway",
+    "title": "What Is Love",
+    "album": "The Album • 1993",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:37 am",
-      "artist": "Haddaway",
-      "title": "What Is Love"
-    },
     {
       "time": "7:42 am",
       "artist": "The Flaming Lips",
@@ -21,9 +16,20 @@
       "time": "7:46 am",
       "artist": "John Cale",
       "title": "(I Keep a) Close Watch"
+    },
+    {
+      "time": "7:49 am",
+      "artist": "John Lennon & Yoko Ono",
+      "title": "Watching the Wheels"
     }
   ],
   "recent": [
+    {
+      "time": "7:37 am",
+      "artist": "Haddaway",
+      "title": "What Is Love",
+      "album": "The Album • 1993"
+    },
     {
       "time": "7:32 am",
       "artist": "Arctic Monkeys",
@@ -167,12 +173,6 @@
       "artist": "The Wailers",
       "title": "Burnin' and Lootin'",
       "album": "Burnin' • 1973"
-    },
-    {
-      "time": "6:10 am",
-      "artist": "Bob Marley and the Wailers",
-      "title": "Zimbabwe",
-      "album": "Survival • 1979"
     }
   ]
 }
