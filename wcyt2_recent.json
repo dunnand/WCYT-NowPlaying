@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-09T21:31:48",
+  "updatedAt": "2026-12-09T21:34:43",
   "now": {
-    "artist": "Taylor Swift",
-    "title": "Cruel Summer",
-    "album": "Lover • 2019",
+    "artist": "Weezer",
+    "title": "Butterfly",
+    "album": "Pinkerton • 1996",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:34 pm",
-      "artist": "Weezer",
-      "title": "Butterfly"
-    },
     {
       "time": "9:37 pm",
       "artist": "Weezer",
@@ -26,9 +21,20 @@
       "time": "9:44 pm",
       "artist": "Husker Du",
       "title": "Never Talking to You Again"
+    },
+    {
+      "time": "9:46 pm",
+      "artist": "Bleachers",
+      "title": "you and forever"
     }
   ],
   "recent": [
+    {
+      "time": "9:34 pm",
+      "artist": "Weezer",
+      "title": "Butterfly",
+      "album": "Pinkerton • 1996"
+    },
     {
       "time": "9:31 pm",
       "artist": "Taylor Swift",
@@ -172,12 +178,6 @@
       "artist": "Bob Dylan",
       "title": "If Not For You",
       "album": "New Morning • 1970"
-    },
-    {
-      "time": "7:51 pm",
-      "artist": "Bleachers",
-      "title": "Tiny Moves",
-      "album": "Bleachers • 2024"
     }
   ]
 }
