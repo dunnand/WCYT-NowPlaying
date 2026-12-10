@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-10T12:21:47",
+  "updatedAt": "2026-12-10T12:21:59",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Kraftwerk",
+    "title": "Computer Love",
+    "album": "Computer World • 1981",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:22 pm",
-      "artist": "Kraftwerk",
-      "title": "Computer Love"
-    },
     {
       "time": "12:29 pm",
       "artist": "Turnstile",
@@ -26,9 +21,20 @@
       "time": "12:37 pm",
       "artist": "Buzzcocks",
       "title": "Everybody's Happy Nowadays"
+    },
+    {
+      "time": "12:41 pm",
+      "artist": "John Mayer",
+      "title": "Your Body Is A Wonderland"
     }
   ],
   "recent": [
+    {
+      "time": "12:21 pm",
+      "artist": "Kraftwerk",
+      "title": "Computer Love",
+      "album": "Computer World • 1981"
+    },
     {
       "time": "12:18 pm",
       "artist": "Kraftwerk",
@@ -172,12 +178,6 @@
       "artist": "Bruce Springsteen",
       "title": "Jungleland",
       "album": "Born to Run • 1975"
-    },
-    {
-      "time": "10:35 am",
-      "artist": "Interpol",
-      "title": "Evil",
-      "album": "Antics • 2004"
     }
   ]
 }
