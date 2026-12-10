@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-10T03:53:44",
+  "updatedAt": "2026-12-10T03:57:43",
   "now": {
-    "artist": "Green Day",
-    "title": "Holiday",
-    "album": "American Idiot • 2004",
+    "artist": "The Who",
+    "title": "Magic Bus",
+    "album": "Magic Bus • 1968",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:57 am",
-      "artist": "The Who",
-      "title": "Magic Bus"
-    },
     {
       "time": "4:01 am",
       "artist": "David Wax Museum",
@@ -21,9 +16,25 @@
       "time": "4:04 am",
       "artist": "Wilco",
       "title": "Via Chicago"
+    },
+    {
+      "time": "4:09 am",
+      "artist": "Wipers",
+      "title": "When It's Over"
+    },
+    {
+      "time": "4:16 am",
+      "artist": "The Jesus and Mary Chain",
+      "title": "April Skies"
     }
   ],
   "recent": [
+    {
+      "time": "3:57 am",
+      "artist": "The Who",
+      "title": "Magic Bus",
+      "album": "Magic Bus • 1968"
+    },
     {
       "time": "3:53 am",
       "artist": "Green Day",
@@ -167,12 +178,6 @@
       "artist": "The Killers",
       "title": "Caution",
       "album": "Imploding the Mirage • 2020"
-    },
-    {
-      "time": "2:25 am",
-      "artist": "Janet Jackson",
-      "title": "Black Cat",
-      "album": "Janet Jackson's Rhythm Nation 1814 • 1989"
     }
   ]
 }
