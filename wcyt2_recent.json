@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-09T22:25:35",
+  "updatedAt": "2026-12-09T22:30:49",
   "now": {
-    "artist": "Vampire Weekend",
-    "title": "Ya Hey",
-    "album": "Modern Vampires Of The City • 2013",
-    "category": "TUNES"
+    "artist": "Weezer",
+    "title": "My Name Is Jonas",
+    "album": "Weezer • 1994",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:30 pm",
-      "artist": "Weezer",
-      "title": "My Name Is Jonas"
-    },
     {
       "time": "10:34 pm",
       "artist": "Weezer",
@@ -21,9 +16,20 @@
       "time": "10:38 pm",
       "artist": "Husker Du",
       "title": "New Day Rising"
+    },
+    {
+      "time": "10:41 pm",
+      "artist": "Husker Du",
+      "title": "Pink Turns to Blue"
     }
   ],
   "recent": [
+    {
+      "time": "10:30 pm",
+      "artist": "Weezer",
+      "title": "My Name Is Jonas",
+      "album": "Weezer • 1994"
+    },
     {
       "time": "10:25 pm",
       "artist": "Vampire Weekend",
@@ -147,11 +153,6 @@
       "time": "8:47 pm",
       "artist": "Weezer",
       "title": "Across the Sea"
-    },
-    {
-      "time": "8:43 pm",
-      "artist": "Violent Femmes",
-      "title": "American Music"
     }
   ]
 }
