@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-09T19:05:08",
+  "updatedAt": "2026-12-09T19:08:30",
   "now": {
-    "artist": "Bob Dylan",
-    "title": "Buckets of Rain",
-    "album": "Blood on the Tracks • 1975",
+    "artist": "Tommy James & The Shondells",
+    "title": "I Think We're Alone Now",
+    "album": "I Think We're Alone Now • 1967",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:08 pm",
-      "artist": "Tommy James & The Shondells",
-      "title": "I Think We're Alone Now"
-    },
     {
       "time": "7:10 pm",
       "artist": "Bob Dylan",
@@ -23,12 +18,23 @@
       "title": "Out in the Cold"
     },
     {
-      "time": "7:21 pm",
+      "time": "7:20 pm",
       "artist": "The Crickets",
       "title": "Maybe Baby"
+    },
+    {
+      "time": "7:22 pm",
+      "artist": "Liquid Liquid",
+      "title": "Cavern"
     }
   ],
   "recent": [
+    {
+      "time": "7:08 pm",
+      "artist": "Tommy James & The Shondells",
+      "title": "I Think We're Alone Now",
+      "album": "I Think We're Alone Now • 1967"
+    },
     {
       "time": "7:05 pm",
       "artist": "Bob Dylan",
@@ -172,12 +178,6 @@
       "artist": "Wiz Khalifa",
       "title": "Black & Yellow",
       "album": "Papers • 2011"
-    },
-    {
-      "time": "5:31 pm",
-      "artist": "The Dave Clark Five",
-      "title": "Glad All Over",
-      "album": "Glad All Over • 1964"
     }
   ]
 }
