@@ -1,19 +1,14 @@
 {
-  "updatedAt": "2026-12-09T21:57:06",
+  "updatedAt": "2026-12-09T22:01:17",
   "now": {
-    "artist": "Bob Dylan",
-    "title": "Simple Twist of Fate",
-    "album": "Blood on the Tracks • 1975",
+    "artist": "Wilson Pickett",
+    "title": "I'm in Love",
+    "album": "I'm In Love • 1968",
     "category": "AUDIO"
   },
   "comingUp": [
     {
-      "time": "10:01 pm",
-      "artist": "Wilson Pickett",
-      "title": "I'm in Love"
-    },
-    {
-      "time": "10:04 pm",
+      "time": "10:03 pm",
       "artist": "Bob Dylan",
       "title": "Tangled Up in Blue"
     },
@@ -34,6 +29,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "10:01 pm",
+      "artist": "Wilson Pickett",
+      "title": "I'm in Love",
+      "album": "I'm In Love • 1968"
+    },
     {
       "time": "9:57 pm",
       "artist": "Bob Dylan",
@@ -177,12 +178,6 @@
       "artist": "Modest Mouse",
       "title": "Dark Center of the Universe",
       "album": "The Moon & Antarctica • 2000"
-    },
-    {
-      "time": "8:31 pm",
-      "artist": "The Hold Steady",
-      "title": "Sequestered In Memphis",
-      "album": "Stay Positive • 2008"
     }
   ]
 }
