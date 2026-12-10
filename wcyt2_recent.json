@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-09T20:12:25",
+  "updatedAt": "2026-12-09T20:23:23",
   "now": {
-    "artist": "Bob Dylan",
-    "title": "Joey",
-    "album": "Desire • 1976",
+    "artist": "Vic Chesnutt",
+    "title": "Replenished",
+    "album": "The Salesman & Bernadette • 1998",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:23 pm",
-      "artist": "Vic Chesnutt",
-      "title": "Replenished"
-    },
     {
       "time": "8:27 pm",
       "artist": "Vampire Weekend",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "8:23 pm",
+      "artist": "Vic Chesnutt",
+      "title": "Replenished",
+      "album": "The Salesman & Bernadette • 1998"
+    },
     {
       "time": "8:12 pm",
       "artist": "Bob Dylan",
@@ -172,12 +173,6 @@
       "artist": "Tom Petty and the Heartbreakers",
       "title": "Mary Jane's Last Dance",
       "album": "Tom Petty and the Heartbreakers: Greatest Hits • 1993"
-    },
-    {
-      "time": "6:37 pm",
-      "artist": "Tom Petty and the Heartbreakers",
-      "title": "Makin' Some Noise",
-      "album": "Into the Great Wide Open • 1991"
     }
   ]
 }
