@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-10T13:28:14",
+  "updatedAt": "2026-12-10T13:33:08",
   "now": {
-    "artist": "Hootie & The Blowfish",
-    "title": "Time",
-    "album": "Cracked Rear View • 1995",
+    "artist": "Kraftwerk",
+    "title": "Pocket Calculator",
+    "album": "Computer World • 1981",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:33 pm",
-      "artist": "Kraftwerk",
-      "title": "Pocket Calculator"
-    },
     {
       "time": "1:38 pm",
       "artist": "Kraftwerk",
@@ -21,9 +16,20 @@
       "time": "1:43 pm",
       "artist": "Turnstile",
       "title": "I CARE"
+    },
+    {
+      "time": "1:47 pm",
+      "artist": "Buzzcocks",
+      "title": "What Do I Get?"
     }
   ],
   "recent": [
+    {
+      "time": "1:33 pm",
+      "artist": "Kraftwerk",
+      "title": "Pocket Calculator",
+      "album": "Computer World • 1981"
+    },
     {
       "time": "1:28 pm",
       "artist": "Hootie & The Blowfish",
@@ -167,12 +173,6 @@
       "artist": "Bruce Springsteen",
       "title": "Tenth Avenue Freeze-Out",
       "album": "Born to Run • 1975"
-    },
-    {
-      "time": "11:40 am",
-      "artist": "Turnstile",
-      "title": "MYSTERY",
-      "album": "Glow On • 2021"
     }
   ]
 }
