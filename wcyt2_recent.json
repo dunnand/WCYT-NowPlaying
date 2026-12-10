@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-09T22:34:01",
+  "updatedAt": "2026-12-09T22:34:11",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Weezer",
+    "title": "Pink Triangle",
+    "album": "Pinkerton • 1996",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:34 pm",
-      "artist": "Weezer",
-      "title": "Pink Triangle"
-    },
     {
       "time": "10:38 pm",
       "artist": "Husker Du",
@@ -26,9 +21,20 @@
       "time": "10:43 pm",
       "artist": "Tinnie Tempah",
       "title": "Written In The Stars"
+    },
+    {
+      "time": "10:47 pm",
+      "artist": "Bob Marley and the Wailers",
+      "title": "Bend Down Low"
     }
   ],
   "recent": [
+    {
+      "time": "10:34 pm",
+      "artist": "Weezer",
+      "title": "Pink Triangle",
+      "album": "Pinkerton • 1996"
+    },
     {
       "time": "10:30 pm",
       "artist": "Weezer",
@@ -153,11 +159,6 @@
       "time": "8:51 pm",
       "artist": "Husker Du",
       "title": "Don't Want to Know If You Are Lonely"
-    },
-    {
-      "time": "8:47 pm",
-      "artist": "Weezer",
-      "title": "Across the Sea"
     }
   ]
 }
