@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-10T09:30:07",
+  "updatedAt": "2026-12-10T09:33:26",
   "now": {
-    "artist": "Sebadoh",
-    "title": "Weird",
-    "album": "The Sebadoh • 1999",
-    "category": "TUNES"
+    "artist": "John Prine",
+    "title": "Speed of the Sound of Loneliness",
+    "album": "German Afternoons • 1986",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:33 am",
-      "artist": "John Prine",
-      "title": "Speed of the Sound of Loneliness"
-    },
     {
       "time": "9:37 am",
       "artist": "Jonathan Richman & The Modern Lovers",
@@ -21,9 +16,20 @@
       "time": "9:40 am",
       "artist": "Yola",
       "title": "Shady Grove"
+    },
+    {
+      "time": "9:43 am",
+      "artist": "Bruce Springsteen",
+      "title": "Badlands"
     }
   ],
   "recent": [
+    {
+      "time": "9:33 am",
+      "artist": "John Prine",
+      "title": "Speed of the Sound of Loneliness",
+      "album": "German Afternoons • 1986"
+    },
     {
       "time": "9:30 am",
       "artist": "Sebadoh",
@@ -167,12 +173,6 @@
       "artist": "B.O.B",
       "title": "NothinOnYou",
       "album": "May 25th • 2010"
-    },
-    {
-      "time": "8:02 am",
-      "artist": "Iron & Wine",
-      "title": "Lion's Mane",
-      "album": "The Creek Drank the Cradle • 2002"
     }
   ]
 }
