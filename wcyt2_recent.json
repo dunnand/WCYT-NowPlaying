@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-10T06:31:23",
+  "updatedAt": "2026-12-10T06:33:42",
   "now": {
-    "artist": "Beck",
-    "title": "Teenage Wastebasket",
-    "album": "One Foot in the Grave • 1994",
-    "category": "TUNES"
+    "artist": "Elvis Presley",
+    "title": "That's All Right",
+    "album": "single • 1956",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "6:34 am",
-      "artist": "Elvis Presley",
-      "title": "That's All Right"
-    },
     {
       "time": "6:35 am",
       "artist": "My Morning Jacket",
@@ -26,9 +21,20 @@
       "time": "6:43 am",
       "artist": "Black Eyed Peas",
       "title": "Just Can't Get Enough"
+    },
+    {
+      "time": "6:46 am",
+      "artist": "Bjork",
+      "title": "Army of Me"
     }
   ],
   "recent": [
+    {
+      "time": "6:33 am",
+      "artist": "Elvis Presley",
+      "title": "That's All Right",
+      "album": "single • 1956"
+    },
     {
       "time": "6:31 am",
       "artist": "Beck",
@@ -172,12 +178,6 @@
       "artist": "The Jesus and Mary Chain",
       "title": "Happy When It Rains",
       "album": "Darklands • 1987"
-    },
-    {
-      "time": "5:06 am",
-      "artist": "Sleater-Kinney",
-      "title": "I Wanna Be Your Joey Ramone",
-      "album": "Call The Doctor • 1996"
     }
   ]
 }
