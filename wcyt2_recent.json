@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-10T05:32:44",
+  "updatedAt": "2026-12-10T05:36:06",
   "now": {
-    "artist": "Bob Marley and the Wailers",
-    "title": "War",
-    "album": "Rastaman Vibration • 1976",
-    "category": "AUDIO"
+    "artist": "Yo La Tengo",
+    "title": "The Summer",
+    "album": "Fakebook • 1990",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "5:36 am",
-      "artist": "Yo La Tengo",
-      "title": "The Summer"
-    },
     {
       "time": "5:39 am",
       "artist": "Chuck Berry",
@@ -21,9 +16,20 @@
       "time": "5:41 am",
       "artist": "Joanna Newsom",
       "title": "Bridges and Balloons"
+    },
+    {
+      "time": "5:45 am",
+      "artist": "Jefferson Airplane",
+      "title": "Somebody to Love"
     }
   ],
   "recent": [
+    {
+      "time": "5:36 am",
+      "artist": "Yo La Tengo",
+      "title": "The Summer",
+      "album": "Fakebook • 1990"
+    },
     {
       "time": "5:32 am",
       "artist": "Bob Marley and the Wailers",
@@ -167,12 +173,6 @@
       "artist": "Wipers",
       "title": "When It's Over",
       "album": "Youth Of America • 1990"
-    },
-    {
-      "time": "4:04 am",
-      "artist": "Wilco",
-      "title": "Via Chicago",
-      "album": "Summerteeth • 1999"
     }
   ]
 }
