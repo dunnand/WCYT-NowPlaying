@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-09T21:07:56",
+  "updatedAt": "2026-12-09T21:10:38",
   "now": {
-    "artist": "Bob Dylan",
-    "title": "Mozambique",
-    "album": "Desire • 1976",
+    "artist": "The Everly Brothers",
+    "title": "Love Hurts",
+    "album": "A Date with the Everly Brothers • 1960",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:11 pm",
-      "artist": "The Everly Brothers",
-      "title": "Love Hurts"
-    },
     {
       "time": "9:13 pm",
       "artist": "Bob Dylan",
@@ -26,9 +21,20 @@
       "time": "9:21 pm",
       "artist": "Taylor Swift",
       "title": "22"
+    },
+    {
+      "time": "9:25 pm",
+      "artist": "Interpol",
+      "title": "C'mere"
     }
   ],
   "recent": [
+    {
+      "time": "9:10 pm",
+      "artist": "The Everly Brothers",
+      "title": "Love Hurts",
+      "album": "A Date with the Everly Brothers • 1960"
+    },
     {
       "time": "9:07 pm",
       "artist": "Bob Dylan",
@@ -172,12 +178,6 @@
       "artist": "Big Brother & The Holding Company",
       "title": "Piece of My Heart",
       "album": "Cheap Thrills • 1968"
-    },
-    {
-      "time": "7:22 pm",
-      "artist": "Liquid Liquid",
-      "title": "Cavern",
-      "album": "Slip In And Out Of Phenomenon • 2008"
     }
   ]
 }
