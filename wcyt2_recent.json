@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-09T18:59:05",
+  "updatedAt": "2026-12-09T19:02:42",
   "now": {
-    "artist": "Bill Withers",
-    "title": "Use Me",
-    "album": "Still Bill • 1972",
+    "artist": "The Trashmen",
+    "title": "Surfin' Bird",
+    "album": "Surfin' Bird • 1964",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:02 pm",
-      "artist": "The Trashmen",
-      "title": "Surfin' Bird"
-    },
     {
       "time": "7:05 pm",
       "artist": "Bob Dylan",
@@ -26,9 +21,20 @@
       "time": "7:10 pm",
       "artist": "Bob Dylan",
       "title": "Changing of the Guards"
+    },
+    {
+      "time": "7:17 pm",
+      "artist": "Tom Petty and the Heartbreakers",
+      "title": "Out in the Cold"
     }
   ],
   "recent": [
+    {
+      "time": "7:02 pm",
+      "artist": "The Trashmen",
+      "title": "Surfin' Bird",
+      "album": "Surfin' Bird • 1964"
+    },
     {
       "time": "6:59 pm",
       "artist": "Bill Withers",
@@ -172,12 +178,6 @@
       "artist": "of Montreal",
       "title": "Vegan in Furs",
       "album": "Satanic Panic in the Attic • 2004"
-    },
-    {
-      "time": "5:22 pm",
-      "artist": "The Dave Brubeck Quartet",
-      "title": "Take Five",
-      "album": "Time Out • 1959"
     }
   ]
 }
