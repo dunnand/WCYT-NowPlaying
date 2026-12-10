@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-09T20:10:23",
+  "updatedAt": "2026-12-09T20:12:25",
   "now": {
-    "artist": "Tommy Roe",
-    "title": "Sweet Pea",
-    "album": "Sweet Pea • 1966",
+    "artist": "Bob Dylan",
+    "title": "Joey",
+    "album": "Desire • 1976",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:12 pm",
-      "artist": "Bob Dylan",
-      "title": "Joey"
-    },
     {
       "time": "8:23 pm",
       "artist": "Vic Chesnutt",
@@ -26,9 +21,20 @@
       "time": "8:31 pm",
       "artist": "The Hold Steady",
       "title": "Sequestered In Memphis"
+    },
+    {
+      "time": "8:35 pm",
+      "artist": "Modest Mouse",
+      "title": "Dark Center of the Universe"
     }
   ],
   "recent": [
+    {
+      "time": "8:12 pm",
+      "artist": "Bob Dylan",
+      "title": "Joey",
+      "album": "Desire • 1976"
+    },
     {
       "time": "8:10 pm",
       "artist": "Tommy Roe",
@@ -172,12 +178,6 @@
       "artist": "Tom Petty and the Heartbreakers",
       "title": "Makin' Some Noise",
       "album": "Into the Great Wide Open • 1991"
-    },
-    {
-      "time": "6:34 pm",
-      "artist": "Rihanna",
-      "title": "Birthday Cake feat. Chris Brown",
-      "album": "Talk That Talk • 2011"
     }
   ]
 }
