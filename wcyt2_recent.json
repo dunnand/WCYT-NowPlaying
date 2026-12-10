@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-09T23:10:25",
+  "updatedAt": "2026-12-09T23:12:58",
   "now": {
-    "artist": "Bob Dylan",
-    "title": "You're Gonna Make Me Lonesome When You Go",
-    "album": "Blood on the Tracks • 1975",
+    "artist": "Weezer",
+    "title": "Say It Ain't So",
+    "album": "Weezer • 1994",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "11:13 pm",
-      "artist": "Weezer",
-      "title": "Say It Ain't So"
-    },
     {
       "time": "11:17 pm",
       "artist": "Mark Dinning",
@@ -26,9 +21,20 @@
       "time": "11:24 pm",
       "artist": "Tommy James & The Shondells",
       "title": "Crystal Blue Persuasion"
+    },
+    {
+      "time": "11:28 pm",
+      "artist": "Taylor Swift",
+      "title": "Delicate"
     }
   ],
   "recent": [
+    {
+      "time": "11:12 pm",
+      "artist": "Weezer",
+      "title": "Say It Ain't So",
+      "album": "Weezer • 1994"
+    },
     {
       "time": "11:10 pm",
       "artist": "Bob Dylan",
@@ -164,11 +170,6 @@
       "time": "9:32 pm",
       "artist": "Taylor Swift",
       "title": "Cruel Summer"
-    },
-    {
-      "time": "9:28 pm",
-      "artist": "My Morning Jacket",
-      "title": "Bermuda Highway"
     }
   ]
 }
