@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-10T01:26:37",
+  "updatedAt": "2026-12-10T01:30:35",
   "now": {
-    "artist": "Jane's Addiction",
-    "title": "Mountain Song",
-    "album": "Nothing's Shocking • 1988",
+    "artist": "Nourished By Time",
+    "title": "Tossed Away",
+    "album": "The Passionate Ones • 2025",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:30 am",
-      "artist": "Nourished By Time",
-      "title": "Tossed Away"
-    },
     {
       "time": "1:35 am",
       "artist": "Bob Marley and the Wailers",
@@ -21,9 +16,20 @@
       "time": "1:38 am",
       "artist": "Them",
       "title": "Gloria"
+    },
+    {
+      "time": "1:41 am",
+      "artist": "Bob Marley and the Wailers",
+      "title": "Talkin' Blues"
     }
   ],
   "recent": [
+    {
+      "time": "1:30 am",
+      "artist": "Nourished By Time",
+      "title": "Tossed Away",
+      "album": "The Passionate Ones • 2025"
+    },
     {
       "time": "1:26 am",
       "artist": "Jane's Addiction",
@@ -167,12 +173,6 @@
       "artist": "Weezer",
       "title": "The World Has Turned and Left Me Here",
       "album": "Weezer • 1994"
-    },
-    {
-      "time": "11:57 pm",
-      "artist": "*NSYNC",
-      "title": "Bye Bye Bye",
-      "album": "No Strings Attached • 2000"
     }
   ]
 }
