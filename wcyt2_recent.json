@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-10T00:56:37",
+  "updatedAt": "2026-12-10T01:00:50",
   "now": {
-    "artist": "Wilco",
-    "title": "A Shot In The Arm",
-    "album": "Summerteeth • 1999",
-    "category": "AUDIO"
+    "artist": "St. Vincent",
+    "title": "New York",
+    "album": "Masseduction • 2018",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "1:01 am",
-      "artist": "St. Vincent",
-      "title": "New York"
-    },
     {
       "time": "1:03 am",
       "artist": "Hot Chip",
@@ -21,9 +16,20 @@
       "time": "1:08 am",
       "artist": "PJ Harvey",
       "title": "Good Fortune"
+    },
+    {
+      "time": "1:12 am",
+      "artist": "Grimes",
+      "title": "California"
     }
   ],
   "recent": [
+    {
+      "time": "1:00 am",
+      "artist": "St. Vincent",
+      "title": "New York",
+      "album": "Masseduction • 2018"
+    },
     {
       "time": "12:56 am",
       "artist": "Wilco",
@@ -167,12 +173,6 @@
       "artist": "Weezer",
       "title": "Susanne",
       "album": "Mallrats Soundtrack • 1995"
-    },
-    {
-      "time": "11:28 pm",
-      "artist": "Taylor Swift",
-      "title": "Delicate",
-      "album": "reputation • 2017"
     }
   ]
 }
