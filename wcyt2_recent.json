@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-09T23:12:58",
+  "updatedAt": "2026-12-09T23:17:21",
   "now": {
-    "artist": "Weezer",
-    "title": "Say It Ain't So",
-    "album": "Weezer • 1994",
+    "artist": "Mark Dinning",
+    "title": "Teen Angel",
+    "album": "Single • 1959",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "11:17 pm",
-      "artist": "Mark Dinning",
-      "title": "Teen Angel"
-    },
     {
       "time": "11:20 pm",
       "artist": "The Magnetic Fields",
@@ -26,9 +21,20 @@
       "time": "11:28 pm",
       "artist": "Taylor Swift",
       "title": "Delicate"
+    },
+    {
+      "time": "11:32 pm",
+      "artist": "Weezer",
+      "title": "Susanne"
     }
   ],
   "recent": [
+    {
+      "time": "11:17 pm",
+      "artist": "Mark Dinning",
+      "title": "Teen Angel",
+      "album": "Single • 1959"
+    },
     {
       "time": "11:12 pm",
       "artist": "Weezer",
@@ -165,11 +171,6 @@
       "time": "9:34 pm",
       "artist": "Weezer",
       "title": "Butterfly"
-    },
-    {
-      "time": "9:32 pm",
-      "artist": "Taylor Swift",
-      "title": "Cruel Summer"
     }
   ]
 }
