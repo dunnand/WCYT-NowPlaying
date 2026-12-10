@@ -1,34 +1,40 @@
 {
-  "updatedAt": "2026-12-10T11:18:03",
+  "updatedAt": "2026-12-10T11:21:53",
   "now": {
-    "artist": "Kings of Leon",
-    "title": "Use Somebody",
-    "album": "Only by the Night • 2008",
-    "category": "AUDIO"
+    "artist": "Beach House",
+    "title": "Used to Be",
+    "album": "Teen Dream • 2010",
+    "category": "TUNES"
   },
   "comingUp": [
     {
-      "time": "11:22 am",
+      "time": "11:25 am",
+      "artist": "Kings of Leon",
+      "title": "Use Somebody"
+    },
+    {
+      "time": "11:29 am",
       "artist": "Beach House",
       "title": "Used to Be"
     },
     {
-      "time": "11:25 am",
+      "time": "11:33 am",
       "artist": "Elliott Smith",
       "title": "Rose Parade"
     },
     {
-      "time": "11:29 am",
+      "time": "11:37 am",
       "artist": "The Smashing Pumpkins",
       "title": "Perfect"
-    },
-    {
-      "time": "11:32 am",
-      "artist": "Jungle Brothers",
-      "title": "Acknowledge Your Own History"
     }
   ],
   "recent": [
+    {
+      "time": "11:21 am",
+      "artist": "Beach House",
+      "title": "Used to Be",
+      "album": "Teen Dream • 2010"
+    },
     {
       "time": "11:18 am",
       "artist": "Kings of Leon",
@@ -172,12 +178,6 @@
       "artist": "Bruce Springsteen",
       "title": "Badlands",
       "album": "Darkness on the Edge of Town • 1978"
-    },
-    {
-      "time": "9:40 am",
-      "artist": "Yola",
-      "title": "Shady Grove",
-      "album": "Stand for Myself • 2021"
     }
   ]
 }
