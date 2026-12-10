@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-10T07:08:58",
+  "updatedAt": "2026-12-10T07:12:21",
   "now": {
-    "artist": "Neko Case",
-    "title": "I Wish I Was the Moon",
-    "album": "Blacklisted • 2002",
-    "category": "TUNES"
+    "artist": "Bruno Mars",
+    "title": "Lazy Song",
+    "album": "Doo-Wops & Hooligans • 2010",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:12 am",
-      "artist": "Bruno Mars",
-      "title": "Lazy Song"
-    },
     {
       "time": "7:15 am",
       "artist": "Brian Eno",
@@ -34,6 +29,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "7:12 am",
+      "artist": "Bruno Mars",
+      "title": "Lazy Song",
+      "album": "Doo-Wops & Hooligans • 2010"
+    },
     {
       "time": "7:08 am",
       "artist": "Neko Case",
@@ -177,12 +178,6 @@
       "artist": "Big Thief",
       "title": "Mary",
       "album": "Capacity • 2017"
-    },
-    {
-      "time": "5:45 am",
-      "artist": "Jefferson Airplane",
-      "title": "Somebody to Love",
-      "album": "Surrealistic Pillow • 1967"
     }
   ]
 }
