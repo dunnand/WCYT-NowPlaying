@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-09T21:34:43",
+  "updatedAt": "2026-12-09T21:37:32",
   "now": {
     "artist": "Weezer",
-    "title": "Butterfly",
+    "title": "El Scorcho",
     "album": "Pinkerton • 1996",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:37 pm",
-      "artist": "Weezer",
-      "title": "El Scorcho"
-    },
     {
       "time": "9:41 pm",
       "artist": "Husker Du",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "9:37 pm",
+      "artist": "Weezer",
+      "title": "El Scorcho",
+      "album": "Pinkerton • 1996"
+    },
     {
       "time": "9:34 pm",
       "artist": "Weezer",
@@ -172,12 +173,6 @@
       "artist": "Bob Dylan",
       "title": "Isis",
       "album": "Desire • 1976"
-    },
-    {
-      "time": "7:56 pm",
-      "artist": "Bob Dylan",
-      "title": "If Not For You",
-      "album": "New Morning • 1970"
     }
   ]
 }
