@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-10T07:06:06",
+  "updatedAt": "2026-12-10T07:08:58",
   "now": {
-    "artist": "Brian Eno",
-    "title": "By This River",
-    "album": "Before and After Science • 1977",
-    "category": "AUDIO"
+    "artist": "Neko Case",
+    "title": "I Wish I Was the Moon",
+    "album": "Blacklisted • 2002",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "7:09 am",
-      "artist": "Neko Case",
-      "title": "I Wish I Was the Moon"
-    },
     {
       "time": "7:12 am",
       "artist": "Bruno Mars",
@@ -31,9 +26,20 @@
       "time": "7:24 am",
       "artist": "Chuck Berry",
       "title": "Roll Over Beethoven"
+    },
+    {
+      "time": "7:26 am",
+      "artist": "The Knife",
+      "title": "Heartbeats"
     }
   ],
   "recent": [
+    {
+      "time": "7:08 am",
+      "artist": "Neko Case",
+      "title": "I Wish I Was the Moon",
+      "album": "Blacklisted • 2002"
+    },
     {
       "time": "7:06 am",
       "artist": "Brian Eno",
@@ -177,12 +183,6 @@
       "artist": "Jefferson Airplane",
       "title": "Somebody to Love",
       "album": "Surrealistic Pillow • 1967"
-    },
-    {
-      "time": "5:41 am",
-      "artist": "Joanna Newsom",
-      "title": "Bridges and Balloons",
-      "album": "The Milk Eyed Mender • 2004"
     }
   ]
 }
