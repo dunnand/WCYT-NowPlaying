@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-10T13:53:18",
+  "updatedAt": "2026-12-10T13:55:59",
   "now": {
-    "artist": "Cat Stevens",
-    "title": "(Remember the Days of the) Old Schoolyard",
-    "album": "Izitso • 1977",
+    "artist": "Simon & Garfunkel",
+    "title": "America",
+    "album": "",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:56 pm",
-      "artist": "Simon & Garfunkel",
-      "title": "America"
-    },
     {
       "time": "1:59 pm",
       "artist": "Cat Stevens",
@@ -26,9 +21,20 @@
       "time": "2:07 pm",
       "artist": "Lloyd Price",
       "title": "Lawdy Miss Clawdy"
+    },
+    {
+      "time": "2:09 pm",
+      "artist": "The Microphones",
+      "title": "The Moon"
     }
   ],
   "recent": [
+    {
+      "time": "1:55 pm",
+      "artist": "Simon & Garfunkel",
+      "title": "America",
+      "album": ""
+    },
     {
       "time": "1:53 pm",
       "artist": "Cat Stevens",
@@ -172,12 +178,6 @@
       "artist": "Beck",
       "title": "Colors",
       "album": "Colors • 2017"
-    },
-    {
-      "time": "12:00 pm",
-      "artist": "R.E.M.",
-      "title": "Near Wild Heaven",
-      "album": "Out of Time • 1991"
     }
   ]
 }
