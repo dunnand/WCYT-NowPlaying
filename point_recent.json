@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-10T02:49:17",
+  "updatedAt": "2026-12-10T02:49:33",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Blur",
+    "title": "Beetlebum",
+    "album": "Blur • 1997",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:49 am",
-      "artist": "Blur",
-      "title": "Beetlebum"
-    },
     {
       "time": "2:54 am",
       "artist": "Nation of Language",
@@ -26,9 +21,20 @@
       "time": "3:03 am",
       "artist": "Wild Nothing",
       "title": "To Know You"
+    },
+    {
+      "time": "3:09 am",
+      "artist": "Arctic Monkeys",
+      "title": "505"
     }
   ],
   "recent": [
+    {
+      "time": "2:49 am",
+      "artist": "Blur",
+      "title": "Beetlebum",
+      "album": "Blur • 1997"
+    },
     {
       "time": "2:46 am",
       "artist": "untitled (halo)",
@@ -172,12 +178,6 @@
       "artist": "Big Thief",
       "title": "Red Moon",
       "album": "Dragon New Warm Mountain I Believe in You • 2022"
-    },
-    {
-      "time": "1:14 am",
-      "artist": "Cheekface",
-      "title": "MFT",
-      "album": "Podium • 2026"
     }
   ]
 }
