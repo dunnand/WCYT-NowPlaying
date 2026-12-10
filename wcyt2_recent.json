@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-09T22:23:04",
+  "updatedAt": "2026-12-09T22:25:35",
   "now": {
-    "artist": "The Troggs",
-    "title": "Wild Thing",
-    "album": "Wild Thing • 1966",
-    "category": "AUDIO"
+    "artist": "Vampire Weekend",
+    "title": "Ya Hey",
+    "album": "Modern Vampires Of The City • 2013",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "10:25 pm",
-      "artist": "Vampire Weekend",
-      "title": "Ya Hey"
-    },
     {
       "time": "10:30 pm",
       "artist": "Weezer",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "10:25 pm",
+      "artist": "Vampire Weekend",
+      "title": "Ya Hey",
+      "album": "Modern Vampires Of The City • 2013"
+    },
     {
       "time": "10:23 pm",
       "artist": "The Troggs",
@@ -151,11 +152,6 @@
       "time": "8:43 pm",
       "artist": "Violent Femmes",
       "title": "American Music"
-    },
-    {
-      "time": "8:40 pm",
-      "artist": "Rihanna",
-      "title": "You Da One"
     }
   ]
 }
