@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-10T14:14:15",
+  "updatedAt": "2026-12-10T14:14:36",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
+    "artist": "Glen Campbell",
+    "title": "Wichita Lineman",
     "album": "",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:14 pm",
-      "artist": "Glen Campbell",
-      "title": "Wichita Lineman"
-    },
     {
       "time": "2:17 pm",
       "artist": "David Guetta",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "2:14 pm",
+      "artist": "Glen Campbell",
+      "title": "Wichita Lineman",
+      "album": ""
+    },
     {
       "time": "2:09 pm",
       "artist": "The Microphones",
@@ -172,12 +173,6 @@
       "artist": "Turnstile",
       "title": "HOLIDAY",
       "album": "GLOW ON • 2021"
-    },
-    {
-      "time": "12:21 pm",
-      "artist": "Kraftwerk",
-      "title": "Computer Love",
-      "album": "Computer World • 1981"
     }
   ]
 }
