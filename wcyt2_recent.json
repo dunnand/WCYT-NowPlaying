@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-09T22:34:11",
+  "updatedAt": "2026-12-09T22:38:15",
   "now": {
-    "artist": "Weezer",
-    "title": "Pink Triangle",
-    "album": "Pinkerton • 1996",
+    "artist": "Husker Du",
+    "title": "New Day Rising",
+    "album": "New Day Rising • 1985",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:38 pm",
-      "artist": "Husker Du",
-      "title": "New Day Rising"
-    },
     {
       "time": "10:41 pm",
       "artist": "Husker Du",
@@ -26,9 +21,20 @@
       "time": "10:47 pm",
       "artist": "Bob Marley and the Wailers",
       "title": "Bend Down Low"
+    },
+    {
+      "time": "10:50 pm",
+      "artist": "Bleachers",
+      "title": "dirty wedding dress"
     }
   ],
   "recent": [
+    {
+      "time": "10:38 pm",
+      "artist": "Husker Du",
+      "title": "New Day Rising",
+      "album": "New Day Rising • 1985"
+    },
     {
       "time": "10:34 pm",
       "artist": "Weezer",
@@ -154,11 +160,6 @@
       "time": "8:55 pm",
       "artist": "Husker Du",
       "title": "I Apologize"
-    },
-    {
-      "time": "8:51 pm",
-      "artist": "Husker Du",
-      "title": "Don't Want to Know If You Are Lonely"
     }
   ]
 }
