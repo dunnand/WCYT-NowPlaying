@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-09T21:10:38",
+  "updatedAt": "2026-12-09T21:12:55",
   "now": {
-    "artist": "The Everly Brothers",
-    "title": "Love Hurts",
-    "album": "A Date with the Everly Brothers • 1960",
+    "artist": "Bob Dylan",
+    "title": "Sara",
+    "album": "Desire • 1976",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:13 pm",
-      "artist": "Bob Dylan",
-      "title": "Sara"
-    },
     {
       "time": "9:18 pm",
       "artist": "Weezer",
@@ -26,9 +21,20 @@
       "time": "9:25 pm",
       "artist": "Interpol",
       "title": "C'mere"
+    },
+    {
+      "time": "9:28 pm",
+      "artist": "My Morning Jacket",
+      "title": "Bermuda Highway"
     }
   ],
   "recent": [
+    {
+      "time": "9:12 pm",
+      "artist": "Bob Dylan",
+      "title": "Sara",
+      "album": "Desire • 1976"
+    },
     {
       "time": "9:10 pm",
       "artist": "The Everly Brothers",
@@ -172,12 +178,6 @@
       "artist": "Selena Gomez",
       "title": "Come & Get It",
       "album": "Stars Dance • 2013"
-    },
-    {
-      "time": "7:28 pm",
-      "artist": "Big Brother & The Holding Company",
-      "title": "Piece of My Heart",
-      "album": "Cheap Thrills • 1968"
     }
   ]
 }
