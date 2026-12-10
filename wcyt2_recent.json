@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-10T02:34:04",
+  "updatedAt": "2026-12-10T02:38:06",
   "now": {
     "artist": "Bob Marley and the Wailers",
-    "title": "Turn Your Lights Down Low",
-    "album": "Exodus • 1977",
+    "title": "Concrete Jungle",
+    "album": "Catch a Fire • 1973",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:38 am",
-      "artist": "Bob Marley and the Wailers",
-      "title": "Concrete Jungle"
-    },
     {
       "time": "2:42 am",
       "artist": "Joanna Newsom",
@@ -26,9 +21,20 @@
       "time": "2:48 am",
       "artist": "Bob Marley and the Wailers",
       "title": "Exodus"
+    },
+    {
+      "time": "2:53 am",
+      "artist": "Wilco",
+      "title": "I'm Always in Love"
     }
   ],
   "recent": [
+    {
+      "time": "2:38 am",
+      "artist": "Bob Marley and the Wailers",
+      "title": "Concrete Jungle",
+      "album": "Catch a Fire • 1973"
+    },
     {
       "time": "2:34 am",
       "artist": "Bob Marley and the Wailers",
@@ -172,12 +178,6 @@
       "artist": "Hot Chip",
       "title": "Over and Over",
       "album": "The Warning • 2006"
-    },
-    {
-      "time": "1:00 am",
-      "artist": "St. Vincent",
-      "title": "New York",
-      "album": "Masseduction • 2018"
     }
   ]
 }
