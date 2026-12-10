@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-10T05:19:25",
+  "updatedAt": "2026-12-10T05:22:35",
   "now": {
     "artist": "Bob Marley and the Wailers",
-    "title": "Three Little Birds",
+    "title": "Waiting In Vain",
     "album": "Exodus • 1977",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:22 am",
-      "artist": "Bob Marley and the Wailers",
-      "title": "Waiting In Vain"
-    },
     {
       "time": "5:27 am",
       "artist": "Guided by Voices",
@@ -26,9 +21,20 @@
       "time": "5:32 am",
       "artist": "Bob Marley and the Wailers",
       "title": "War"
+    },
+    {
+      "time": "5:36 am",
+      "artist": "Yo La Tengo",
+      "title": "The Summer"
     }
   ],
   "recent": [
+    {
+      "time": "5:22 am",
+      "artist": "Bob Marley and the Wailers",
+      "title": "Waiting In Vain",
+      "album": "Exodus • 1977"
+    },
     {
       "time": "5:19 am",
       "artist": "Bob Marley and the Wailers",
@@ -172,12 +178,6 @@
       "artist": "Green Day",
       "title": "Holiday",
       "album": "American Idiot • 2004"
-    },
-    {
-      "time": "3:52 am",
-      "artist": "Elvis Presley",
-      "title": "(Let Me Be Your) Teddy Bear",
-      "album": "Loving You • 1957"
     }
   ]
 }
