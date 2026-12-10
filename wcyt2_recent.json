@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-10T05:45:12",
+  "updatedAt": "2026-12-10T05:48:04",
   "now": {
-    "artist": "Jefferson Airplane",
-    "title": "Somebody to Love",
-    "album": "Surrealistic Pillow • 1967",
-    "category": "AUDIO"
+    "artist": "Big Thief",
+    "title": "Mary",
+    "album": "Capacity • 2017",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "5:48 am",
-      "artist": "Big Thief",
-      "title": "Mary"
-    },
     {
       "time": "5:53 am",
       "artist": "The Magnetic Fields",
@@ -21,9 +16,20 @@
       "time": "5:57 am",
       "artist": "A Tribe Called Quest",
       "title": "Bonita Applebum"
+    },
+    {
+      "time": "6:00 am",
+      "artist": "The Jesus and Mary Chain",
+      "title": "Never Understand"
     }
   ],
   "recent": [
+    {
+      "time": "5:48 am",
+      "artist": "Big Thief",
+      "title": "Mary",
+      "album": "Capacity • 2017"
+    },
     {
       "time": "5:45 am",
       "artist": "Jefferson Airplane",
@@ -167,12 +173,6 @@
       "artist": "Maroon 5",
       "title": "Sunday Morning",
       "album": "Songs About Jane • 2004"
-    },
-    {
-      "time": "4:24 am",
-      "artist": "Taylor Swift",
-      "title": "august",
-      "album": "folklore • 2020"
     }
   ]
 }
