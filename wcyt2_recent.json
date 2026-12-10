@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-10T06:33:42",
+  "updatedAt": "2026-12-10T06:35:34",
   "now": {
-    "artist": "Elvis Presley",
-    "title": "That's All Right",
-    "album": "single • 1956",
-    "category": "AUDIO"
+    "artist": "My Morning Jacket",
+    "title": "Golden",
+    "album": "It Still Moves • 2003",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "6:35 am",
-      "artist": "My Morning Jacket",
-      "title": "Golden"
-    },
     {
       "time": "6:40 am",
       "artist": "Gary Lewis & The Playboys",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "6:35 am",
+      "artist": "My Morning Jacket",
+      "title": "Golden",
+      "album": "It Still Moves • 2003"
+    },
     {
       "time": "6:33 am",
       "artist": "Elvis Presley",
@@ -172,12 +173,6 @@
       "artist": "The Jesus and Mary Chain",
       "title": "Just Like Honey",
       "album": "Psychocandy • 1985"
-    },
-    {
-      "time": "5:08 am",
-      "artist": "The Jesus and Mary Chain",
-      "title": "Happy When It Rains",
-      "album": "Darklands • 1987"
     }
   ]
 }
