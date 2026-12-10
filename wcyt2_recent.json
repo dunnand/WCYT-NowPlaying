@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-10T12:03:34",
+  "updatedAt": "2026-12-10T12:07:52",
   "now": {
-    "artist": "Beck",
-    "title": "Colors",
-    "album": "Colors • 2017",
+    "artist": "Aerosmith",
+    "title": "Livin' On The Edge",
+    "album": "Get a Grip • 1993",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:08 pm",
-      "artist": "Aerosmith",
-      "title": "Livin' On The Edge"
-    },
     {
       "time": "12:14 pm",
       "artist": "Alice in Chains",
@@ -21,9 +16,20 @@
       "time": "12:18 pm",
       "artist": "Kraftwerk",
       "title": "The Telephone Call"
+    },
+    {
+      "time": "12:22 pm",
+      "artist": "Kraftwerk",
+      "title": "Computer Love"
     }
   ],
   "recent": [
+    {
+      "time": "12:07 pm",
+      "artist": "Aerosmith",
+      "title": "Livin' On The Edge",
+      "album": "Get a Grip • 1993"
+    },
     {
       "time": "12:03 pm",
       "artist": "Beck",
@@ -167,12 +173,6 @@
       "artist": "Jungle Brothers",
       "title": "Good Newz Comin'",
       "album": "Done by the Forces of Nature • 1989"
-    },
-    {
-      "time": "10:25 am",
-      "artist": "Jonathan Richman & The Modern Lovers",
-      "title": "When Harpo Played His Harp",
-      "album": "Modern Lovers 88 • 1987"
     }
   ]
 }
