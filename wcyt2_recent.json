@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-10T11:25:45",
+  "updatedAt": "2026-12-10T11:29:07",
   "now": {
-    "artist": "Elliott Smith",
-    "title": "Rose Parade",
-    "album": "Either Or • 1997",
-    "category": "TUNES"
+    "artist": "The Smashing Pumpkins",
+    "title": "Perfect",
+    "album": "Adore • 1998",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "11:29 am",
-      "artist": "The Smashing Pumpkins",
-      "title": "Perfect"
-    },
     {
       "time": "11:32 am",
       "artist": "Jungle Brothers",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "11:29 am",
+      "artist": "The Smashing Pumpkins",
+      "title": "Perfect",
+      "album": "Adore • 1998"
+    },
     {
       "time": "11:25 am",
       "artist": "Elliott Smith",
@@ -172,12 +173,6 @@
       "artist": "Bruce Springsteen",
       "title": "Blinded by the Light",
       "album": "Greetings from Asbury Park, N.J. • 1973"
-    },
-    {
-      "time": "9:47 am",
-      "artist": "Gerry & The Pacemakers",
-      "title": "You'll Never Walk Alone",
-      "album": "How Do You Like It? • 1963"
     }
   ]
 }
