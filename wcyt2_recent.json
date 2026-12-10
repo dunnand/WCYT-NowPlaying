@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-09T22:22:54",
+  "updatedAt": "2026-12-09T22:23:04",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "The Troggs",
+    "title": "Wild Thing",
+    "album": "Wild Thing • 1966",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:23 pm",
-      "artist": "The Troggs",
-      "title": "Wild Thing"
-    },
     {
       "time": "10:25 pm",
       "artist": "Vampire Weekend",
@@ -26,9 +21,20 @@
       "time": "10:34 pm",
       "artist": "Weezer",
       "title": "Pink Triangle"
+    },
+    {
+      "time": "10:38 pm",
+      "artist": "Husker Du",
+      "title": "New Day Rising"
     }
   ],
   "recent": [
+    {
+      "time": "10:23 pm",
+      "artist": "The Troggs",
+      "title": "Wild Thing",
+      "album": "Wild Thing • 1966"
+    },
     {
       "time": "10:15 pm",
       "artist": "My Morning Jacket",
@@ -150,11 +156,6 @@
       "time": "8:40 pm",
       "artist": "Rihanna",
       "title": "You Da One"
-    },
-    {
-      "time": "8:35 pm",
-      "artist": "Modest Mouse",
-      "title": "Dark Center of the Universe"
     }
   ]
 }
