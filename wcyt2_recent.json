@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-09T21:18:27",
+  "updatedAt": "2026-12-09T21:21:09",
   "now": {
-    "artist": "Weezer",
-    "title": "Buddy Holly",
-    "album": "Weezer • 1994",
+    "artist": "Taylor Swift",
+    "title": "22",
+    "album": "Red • 2012",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:21 pm",
-      "artist": "Taylor Swift",
-      "title": "22"
-    },
     {
       "time": "9:25 pm",
       "artist": "Interpol",
@@ -21,9 +16,20 @@
       "time": "9:28 pm",
       "artist": "My Morning Jacket",
       "title": "Bermuda Highway"
+    },
+    {
+      "time": "9:32 pm",
+      "artist": "Taylor Swift",
+      "title": "Cruel Summer"
     }
   ],
   "recent": [
+    {
+      "time": "9:21 pm",
+      "artist": "Taylor Swift",
+      "title": "22",
+      "album": "Red • 2012"
+    },
     {
       "time": "9:18 pm",
       "artist": "Weezer",
@@ -167,12 +173,6 @@
       "artist": "Tom Petty and the Heartbreakers",
       "title": "Walls (Circus)",
       "album": "Songs and Music From The Motion Picture She's The One • 1996"
-    },
-    {
-      "time": "7:36 pm",
-      "artist": "Tom Petty and the Heartbreakers",
-      "title": "Swingin'",
-      "album": "Echo • 1999"
     }
   ]
 }
