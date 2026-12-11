@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-11T15:14:06",
+  "updatedAt": "2026-12-11T15:14:18",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Coldplay",
+    "title": "Speed of Sound",
+    "album": "X&Y • 2005",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:14 pm",
-      "artist": "Coldplay",
-      "title": "Speed of Sound"
-    },
     {
       "time": "3:19 pm",
       "artist": "Coldplay",
@@ -26,9 +21,20 @@
       "time": "3:27 pm",
       "artist": "Beat Happening",
       "title": "Tiger Trap"
+    },
+    {
+      "time": "3:34 pm",
+      "artist": "Belle and Sebastian",
+      "title": "A Summer Wasting"
     }
   ],
   "recent": [
+    {
+      "time": "3:14 pm",
+      "artist": "Coldplay",
+      "title": "Speed of Sound",
+      "album": "X&Y • 2005"
+    },
     {
       "time": "3:09 pm",
       "artist": "Coldplay",
@@ -172,12 +178,6 @@
       "artist": "Billy Joel",
       "title": "Goodnight Saigon",
       "album": "The Nylon Curtain • 1982"
-    },
-    {
-      "time": "1:45 pm",
-      "artist": "Beat Happening",
-      "title": "What's Important",
-      "album": "Beat Happening • 1985"
     }
   ]
 }
