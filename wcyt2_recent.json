@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-11T07:00:56",
+  "updatedAt": "2026-12-11T07:03:47",
   "now": {
-    "artist": "The Beach Boys",
-    "title": "Here Today",
-    "album": "Pet Sounds • 1966",
+    "artist": "Big Star",
+    "title": "The Ballad of El Goodo",
+    "album": "#1 Record • 1972",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:04 am",
-      "artist": "Big Star",
-      "title": "The Ballad of El Goodo"
-    },
     {
       "time": "7:08 am",
       "artist": "Slowdive",
@@ -26,9 +21,20 @@
       "time": "7:18 am",
       "artist": "Belle and Sebastian",
       "title": "Stay Loose"
+    },
+    {
+      "time": "7:25 am",
+      "artist": "Belle and Sebastian",
+      "title": "Step Into My Office, Baby"
     }
   ],
   "recent": [
+    {
+      "time": "7:03 am",
+      "artist": "Big Star",
+      "title": "The Ballad of El Goodo",
+      "album": "#1 Record • 1972"
+    },
     {
       "time": "7:00 am",
       "artist": "The Beach Boys",
@@ -163,11 +169,6 @@
       "time": "5:22 am",
       "artist": "Aretha Franklin",
       "title": "Rock Steady"
-    },
-    {
-      "time": "5:18 am",
-      "artist": "A Tribe Called Quest",
-      "title": "Dis Generation"
     }
   ]
 }
