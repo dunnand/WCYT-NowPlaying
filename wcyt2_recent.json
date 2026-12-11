@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-11T09:01:30",
+  "updatedAt": "2026-12-11T09:04:42",
   "now": {
-    "artist": "Bob Dylan",
-    "title": "Buckets of Rain",
-    "album": "Blood on the Tracks • 1975",
+    "artist": "Archers of Loaf",
+    "title": "Harnessed in Slums",
+    "album": "Vee Vee • 1995",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:05 am",
-      "artist": "Archers of Loaf",
-      "title": "Harnessed in Slums"
-    },
     {
       "time": "9:08 am",
       "artist": "Louis Armstrong & His All",
@@ -23,12 +18,23 @@
       "title": "182 - Always"
     },
     {
-      "time": "9:17 am",
+      "time": "9:16 am",
       "artist": "The Beach Boys",
       "title": "Shut Down"
+    },
+    {
+      "time": "9:18 am",
+      "artist": "Charles Bradley",
+      "title": "Put The Flame On It"
     }
   ],
   "recent": [
+    {
+      "time": "9:04 am",
+      "artist": "Archers of Loaf",
+      "title": "Harnessed in Slums",
+      "album": "Vee Vee • 1995"
+    },
     {
       "time": "9:01 am",
       "artist": "Bob Dylan",
@@ -172,12 +178,6 @@
       "artist": "CAKE",
       "title": "I Will Survive",
       "album": "Fashion Nugget • 1996"
-    },
-    {
-      "time": "7:33 am",
-      "artist": "The Presidents of the United States of America",
-      "title": "Lump",
-      "album": "The Presidents of the United States of America • 1995"
     }
   ]
 }
