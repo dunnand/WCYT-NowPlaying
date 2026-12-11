@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-11T12:24:44",
+  "updatedAt": "2026-12-11T12:27:44",
   "now": {
     "artist": "Beat Happening",
-    "title": "Indian Summer",
-    "album": "Jamboree • 1988",
+    "title": "Our Secret",
+    "album": "Beat Happening • 1985",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:27 pm",
-      "artist": "Beat Happening",
-      "title": "Our Secret"
-    },
     {
       "time": "12:30 pm",
       "artist": "American Football",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "12:27 pm",
+      "artist": "Beat Happening",
+      "title": "Our Secret",
+      "album": "Beat Happening • 1985"
+    },
     {
       "time": "12:24 pm",
       "artist": "Beat Happening",
@@ -172,12 +173,6 @@
       "artist": "Bob Dylan",
       "title": "Knockin' on Heaven's Door",
       "album": "Knockin' on Heaven's Door • 1973"
-    },
-    {
-      "time": "11:00 am",
-      "artist": "Albert King",
-      "title": "Born Under a Bad Sign",
-      "album": "Born Under a Bad Sign • 1967"
     }
   ]
 }
