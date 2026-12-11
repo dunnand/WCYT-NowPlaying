@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-11T12:10:44",
+  "updatedAt": "2026-12-11T12:10:55",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Simon & Garfunkel",
+    "title": "Scarborough Fair / Canticle",
+    "album": "Parsley, Sage, Rosemary and Thyme • 1966",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:11 pm",
-      "artist": "Simon & Garfunkel",
-      "title": "Scarborough Fair / Canticle"
-    },
     {
       "time": "12:14 pm",
       "artist": "Charles Bradley featuring Menahan Street Band",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "12:10 pm",
+      "artist": "Simon & Garfunkel",
+      "title": "Scarborough Fair / Canticle",
+      "album": "Parsley, Sage, Rosemary and Thyme • 1966"
+    },
     {
       "time": "12:07 pm",
       "artist": "CAKE",
@@ -172,12 +173,6 @@
       "artist": "Beyonce",
       "title": "BREAK MY SOUL",
       "album": "RENAISSANCE • 2022"
-    },
-    {
-      "time": "10:32 am",
-      "artist": "Beat Happening",
-      "title": "Bewitched",
-      "album": "Jamboree • 1988"
     }
   ]
 }
