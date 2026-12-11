@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-11T11:56:17",
+  "updatedAt": "2026-12-11T12:01:43",
   "now": {
-    "artist": "Bob Dylan",
-    "title": "Sara",
-    "album": "Desire • 1976",
+    "artist": "Bad Religion",
+    "title": "American Jesus",
+    "album": "Recipe for Hate • 1993",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:02 pm",
-      "artist": "Bad Religion",
-      "title": "American Jesus"
-    },
     {
       "time": "12:05 pm",
       "artist": "Johnny Cash",
@@ -21,9 +16,20 @@
       "time": "12:07 pm",
       "artist": "CAKE",
       "title": "Short Skirt/Long Jacket"
+    },
+    {
+      "time": "12:11 pm",
+      "artist": "Simon & Garfunkel",
+      "title": "Scarborough Fair / Canticle"
     }
   ],
   "recent": [
+    {
+      "time": "12:01 pm",
+      "artist": "Bad Religion",
+      "title": "American Jesus",
+      "album": "Recipe for Hate • 1993"
+    },
     {
       "time": "11:56 am",
       "artist": "Bob Dylan",
@@ -166,12 +172,6 @@
       "time": "10:25 am",
       "artist": "Arrested Development",
       "title": "People Everyday",
-      "album": "3 Years, 5 Months and 2 Days in the Life Of... • 1992"
-    },
-    {
-      "time": "10:21 am",
-      "artist": "Arrested Development",
-      "title": "Mr. Wendal",
       "album": "3 Years, 5 Months and 2 Days in the Life Of... • 1992"
     }
   ]
