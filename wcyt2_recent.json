@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-11T03:45:45",
+  "updatedAt": "2026-12-11T03:49:03",
   "now": {
-    "artist": "OK Go",
-    "title": "Get Over It",
-    "album": "OK Go • 2002",
+    "artist": "The Beach Boys",
+    "title": "Don't Worry Baby",
+    "album": "Shut Down Volume 2 • 1964",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:49 am",
-      "artist": "The Beach Boys",
-      "title": "Don't Worry Baby"
-    },
     {
       "time": "3:52 am",
       "artist": "Against Me!",
@@ -21,9 +16,25 @@
       "time": "3:55 am",
       "artist": "Liz Phair",
       "title": "Supernova"
+    },
+    {
+      "time": "3:58 am",
+      "artist": "The Cure",
+      "title": "A Letter to Elise (7\" Remix Edit)"
+    },
+    {
+      "time": "4:02 am",
+      "artist": "The Jesus and Mary Chain",
+      "title": "The Hardest Walk"
     }
   ],
   "recent": [
+    {
+      "time": "3:49 am",
+      "artist": "The Beach Boys",
+      "title": "Don't Worry Baby",
+      "album": "Shut Down Volume 2 • 1964"
+    },
     {
       "time": "3:45 am",
       "artist": "OK Go",
@@ -167,12 +178,6 @@
       "artist": "Weezer",
       "title": "Hero",
       "album": "Van Weezer • 2021"
-    },
-    {
-      "time": "2:17 am",
-      "artist": "Run-D.M.C.",
-      "title": "It's Tricky",
-      "album": "Raising Hell • 1986"
     }
   ]
 }
