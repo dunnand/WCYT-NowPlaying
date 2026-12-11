@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-11T17:09:43",
+  "updatedAt": "2026-12-11T17:09:54",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Coldplay",
+    "title": "Yellow",
+    "album": "Parachutes • 2000",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:10 pm",
-      "artist": "Coldplay",
-      "title": "Yellow"
-    },
     {
       "time": "5:14 pm",
       "artist": "Common",
@@ -26,9 +21,20 @@
       "time": "5:24 pm",
       "artist": "Belle and Sebastian",
       "title": "Is It Wicked Not to Care?"
+    },
+    {
+      "time": "5:27 pm",
+      "artist": "Belle and Sebastian",
+      "title": "Like Dylan in the Movies"
     }
   ],
   "recent": [
+    {
+      "time": "5:09 pm",
+      "artist": "Coldplay",
+      "title": "Yellow",
+      "album": "Parachutes • 2000"
+    },
     {
       "time": "5:05 pm",
       "artist": "Daft Punk",
@@ -151,11 +157,6 @@
       "time": "3:14 pm",
       "artist": "Coldplay",
       "title": "Speed of Sound"
-    },
-    {
-      "time": "3:09 pm",
-      "artist": "Coldplay",
-      "title": "Paradise"
     }
   ]
 }
