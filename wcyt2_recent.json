@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-11T15:57:23",
+  "updatedAt": "2026-12-11T16:01:13",
   "now": {
-    "artist": "Bob Marley and the Wailers",
-    "title": "Talkin' Blues",
-    "album": "Natty Dread • 1974",
-    "category": "AUDIO"
+    "artist": "Belle and Sebastian",
+    "title": "Expectations",
+    "album": "Tigermilk • 1996",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "4:01 pm",
-      "artist": "Belle and Sebastian",
-      "title": "Expectations"
-    },
     {
       "time": "4:05 pm",
       "artist": "The Flamingos",
@@ -21,9 +16,20 @@
       "time": "4:08 pm",
       "artist": "Coldplay",
       "title": "The Scientist"
+    },
+    {
+      "time": "4:14 pm",
+      "artist": "Aretha Franklin",
+      "title": "Respect"
     }
   ],
   "recent": [
+    {
+      "time": "4:01 pm",
+      "artist": "Belle and Sebastian",
+      "title": "Expectations",
+      "album": "Tigermilk • 1996"
+    },
     {
       "time": "3:57 pm",
       "artist": "Bob Marley and the Wailers",
@@ -167,12 +173,6 @@
       "artist": "Beat Happening",
       "title": "Noise",
       "album": "You Turn Me • 1992"
-    },
-    {
-      "time": "2:29 pm",
-      "artist": "Beat Happening",
-      "title": "Hot Chocolate Boy",
-      "album": "Dreamy • 1991"
     }
   ]
 }
