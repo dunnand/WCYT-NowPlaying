@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-11T01:03:00",
+  "updatedAt": "2026-12-11T01:03:11",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "The Beach Boys",
+    "title": "California Girls",
+    "album": "Summer Days • 1965",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:03 am",
-      "artist": "The Beach Boys",
-      "title": "California Girls"
-    },
     {
       "time": "1:05 am",
       "artist": "The Beach Boys",
@@ -26,9 +21,20 @@
       "time": "1:12 am",
       "artist": "David Bowie",
       "title": "I'm Afraid of Americans"
+    },
+    {
+      "time": "1:17 am",
+      "artist": "Echo & The Bunnymen",
+      "title": "Seven Seas"
     }
   ],
   "recent": [
+    {
+      "time": "1:03 am",
+      "artist": "The Beach Boys",
+      "title": "California Girls",
+      "album": "Summer Days • 1965"
+    },
     {
       "time": "12:56 am",
       "artist": "Kings of Leon",
@@ -172,12 +178,6 @@
       "artist": "LL Cool J",
       "title": "I Can't Live Without My Radio",
       "album": "Radio • 1985"
-    },
-    {
-      "time": "10:57 pm",
-      "artist": "Leonard Cohen",
-      "title": "Hallelujah",
-      "album": "Various Positions • 1984"
     }
   ]
 }
