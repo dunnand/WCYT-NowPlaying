@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-11T10:40:08",
+  "updatedAt": "2026-12-11T10:46:56",
   "now": {
-    "artist": "Bob Dylan",
-    "title": "Isis",
-    "album": "Desire • 1976",
+    "artist": "The Beach Boys",
+    "title": "You're So Good to Me",
+    "album": "Summer Days • 1965",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:47 am",
-      "artist": "The Beach Boys",
-      "title": "You're So Good to Me"
-    },
     {
       "time": "10:49 am",
       "artist": "Bob Dylan",
@@ -26,9 +21,20 @@
       "time": "11:03 am",
       "artist": "Bob Dylan",
       "title": "Knockin' on Heaven's Door"
+    },
+    {
+      "time": "11:05 am",
+      "artist": "Arrested Development",
+      "title": "Tennessee"
     }
   ],
   "recent": [
+    {
+      "time": "10:46 am",
+      "artist": "The Beach Boys",
+      "title": "You're So Good to Me",
+      "album": "Summer Days • 1965"
+    },
     {
       "time": "10:40 am",
       "artist": "Bob Dylan",
@@ -172,12 +178,6 @@
       "artist": "blink-182",
       "title": "Always",
       "album": "blink-182 • 2003"
-    },
-    {
-      "time": "9:07 am",
-      "artist": "Louis Armstrong & His All-Stars",
-      "title": "Ain't Misbehavin'",
-      "album": "Satch Plays Fats: A Tribute to the Immortal Fats Waller • 1955"
     }
   ]
 }
