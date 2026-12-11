@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-11T08:49:52",
+  "updatedAt": "2026-12-11T08:50:12",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Bill Withers",
+    "title": "Loveley Day",
+    "album": "Menagerie • 1977",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:50 am",
-      "artist": "Bill Withers",
-      "title": "Loveley Day"
-    },
     {
       "time": "8:54 am",
       "artist": "The Beach Boys",
@@ -26,9 +21,20 @@
       "time": "8:59 am",
       "artist": "The Beach Boys",
       "title": "Little Honda"
+    },
+    {
+      "time": "9:01 am",
+      "artist": "Bob Dylan",
+      "title": "Buckets of Rain"
     }
   ],
   "recent": [
+    {
+      "time": "8:50 am",
+      "artist": "Bill Withers",
+      "title": "Loveley Day",
+      "album": "Menagerie • 1977"
+    },
     {
       "time": "8:45 am",
       "artist": "Christine and the Queens",
@@ -172,12 +178,6 @@
       "artist": "Brandi Carlile",
       "title": "The Joke",
       "album": "By the Way, I Forgive You • 2018"
-    },
-    {
-      "time": "7:07 am",
-      "artist": "Slowdive",
-      "title": "Slowdive",
-      "album": "Just for a Day • 1991"
     }
   ]
 }
