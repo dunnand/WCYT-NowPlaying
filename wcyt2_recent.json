@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-10T22:19:55",
+  "updatedAt": "2026-12-10T22:21:32",
   "now": {
-    "artist": "Cat Stevens",
-    "title": "The Wind",
-    "album": "Teaser and the Firecat • 1971",
+    "artist": "Creedence Clearwater Revival",
+    "title": "Fortunate Song",
+    "album": "Willy and the Poor Boys • 1969",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:21 pm",
-      "artist": "Creedence Clearwater Revival",
-      "title": "Fortunate Song"
-    },
     {
       "time": "10:24 pm",
       "artist": "Cat Stevens",
@@ -26,9 +21,20 @@
       "time": "10:30 pm",
       "artist": "Elvis Presley",
       "title": "All Shook Up"
+    },
+    {
+      "time": "10:31 pm",
+      "artist": "Lady Gaga",
+      "title": "Paparazzi"
     }
   ],
   "recent": [
+    {
+      "time": "10:21 pm",
+      "artist": "Creedence Clearwater Revival",
+      "title": "Fortunate Song",
+      "album": "Willy and the Poor Boys • 1969"
+    },
     {
       "time": "10:19 pm",
       "artist": "Cat Stevens",
@@ -172,12 +178,6 @@
       "artist": "JAY-Z",
       "title": "Hard Knock Life",
       "album": "Vol. 2... Hard Knock Life • 1998"
-    },
-    {
-      "time": "8:38 pm",
-      "artist": "Meat Loaf",
-      "title": "I'd Do Anything For Love (But I Won't Do That)",
-      "album": "Bat Out of Hell II: Back into Hell • 1993"
     }
   ]
 }
