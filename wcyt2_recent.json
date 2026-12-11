@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-10T23:01:31",
+  "updatedAt": "2026-12-10T23:07:03",
   "now": {
-    "artist": "LL Cool J",
-    "title": "I Can't Live Without My Radio",
-    "album": "Radio • 1985",
+    "artist": "Taylor Swift",
+    "title": "cardigan",
+    "album": "Folklore • 2020",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "11:07 pm",
-      "artist": "Taylor Swift",
-      "title": "cardigan"
-    },
     {
       "time": "11:11 pm",
       "artist": "Cat Stevens",
@@ -21,9 +16,20 @@
       "time": "11:15 pm",
       "artist": "Crosby, Stills, Nash & Young",
       "title": "Carry On"
+    },
+    {
+      "time": "11:19 pm",
+      "artist": "Outkast",
+      "title": "B.O.B. (Bombs Over Baghdad)"
     }
   ],
   "recent": [
+    {
+      "time": "11:07 pm",
+      "artist": "Taylor Swift",
+      "title": "cardigan",
+      "album": "Folklore • 2020"
+    },
     {
       "time": "11:01 pm",
       "artist": "LL Cool J",
@@ -167,12 +173,6 @@
       "artist": "Bruno Mars",
       "title": "When I Was Your Man",
       "album": "Unorthodox Jukebox • 2012"
-    },
-    {
-      "time": "9:26 pm",
-      "artist": "Matchbox Twenty",
-      "title": "Unwell",
-      "album": "More Than You Think You Are • 2003"
     }
   ]
 }
