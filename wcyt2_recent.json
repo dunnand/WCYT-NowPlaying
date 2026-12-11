@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-11T12:34:24",
+  "updatedAt": "2026-12-11T12:39:17",
   "now": {
     "artist": "Bob Dylan",
-    "title": "Shelter From the Storm",
-    "album": "Shelter From the Storm • 1975",
+    "title": "Simple Twist of Fate",
+    "album": "Blood on the Tracks • 1975",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:39 pm",
-      "artist": "Bob Dylan",
-      "title": "Simple Twist of Fate"
-    },
     {
       "time": "12:44 pm",
       "artist": "Carrie Underwood",
@@ -21,9 +16,20 @@
       "time": "12:47 pm",
       "artist": "Bob Dylan",
       "title": "Tangled Up in Blue"
+    },
+    {
+      "time": "12:52 pm",
+      "artist": "Beastie Boys",
+      "title": "Jimmy James"
     }
   ],
   "recent": [
+    {
+      "time": "12:39 pm",
+      "artist": "Bob Dylan",
+      "title": "Simple Twist of Fate",
+      "album": "Blood on the Tracks • 1975"
+    },
     {
       "time": "12:34 pm",
       "artist": "Bob Dylan",
@@ -167,12 +173,6 @@
       "artist": "Bob Dylan",
       "title": "Thunder on the Mountain",
       "album": "Modern Times • 2006"
-    },
-    {
-      "time": "11:09 am",
-      "artist": "Neil Sedaka",
-      "title": "Oh! Carol",
-      "album": "single • 1959"
     }
   ]
 }
