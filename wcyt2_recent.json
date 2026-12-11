@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-11T17:55:27",
+  "updatedAt": "2026-12-11T18:02:16",
   "now": {
-    "artist": "Bob Dylan",
-    "title": "A Hard Rain's A-Gonna Fall",
-    "album": "The Freewheelin Bob Dylan • 1963",
+    "artist": "Bob Marley and the Wailers",
+    "title": "Is This Love",
+    "album": "Kaya • 1978",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "6:02 pm",
-      "artist": "Bob Marley and the Wailers",
-      "title": "Is This Love"
-    },
     {
       "time": "6:06 pm",
       "artist": "Belle and Sebastian",
@@ -23,12 +18,18 @@
       "title": "Mbube"
     },
     {
-      "time": "6:13 pm",
+      "time": "6:12 pm",
       "artist": "Common",
       "title": "Love Is..."
     }
   ],
   "recent": [
+    {
+      "time": "6:02 pm",
+      "artist": "Bob Marley and the Wailers",
+      "title": "Is This Love",
+      "album": "Kaya • 1978"
+    },
     {
       "time": "5:55 pm",
       "artist": "Bob Dylan",
@@ -158,11 +159,6 @@
       "time": "3:54 pm",
       "artist": "Aretha Franklin",
       "title": "I Say a Little Prayer"
-    },
-    {
-      "time": "3:50 pm",
-      "artist": "Bob Marley and the Wailers",
-      "title": "Soul Rebel"
     }
   ]
 }
