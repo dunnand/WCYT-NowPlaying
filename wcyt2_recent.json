@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-11T16:49:39",
+  "updatedAt": "2026-12-11T16:54:02",
   "now": {
-    "artist": "Coldplay",
-    "title": "Trouble",
-    "album": "Parachutes • 2000",
+    "artist": "Aretha Franklin",
+    "title": "Think",
+    "album": "Aretha Now • 1968",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:54 pm",
-      "artist": "Aretha Franklin",
-      "title": "Think"
-    },
     {
       "time": "4:56 pm",
       "artist": "Bob Marley and the Wailers",
@@ -26,9 +21,20 @@
       "time": "5:05 pm",
       "artist": "Daft Punk",
       "title": "Doin' It Right (feat. Panda Bear)"
+    },
+    {
+      "time": "5:10 pm",
+      "artist": "Coldplay",
+      "title": "Yellow"
     }
   ],
   "recent": [
+    {
+      "time": "4:54 pm",
+      "artist": "Aretha Franklin",
+      "title": "Think",
+      "album": "Aretha Now • 1968"
+    },
     {
       "time": "4:49 pm",
       "artist": "Coldplay",
@@ -172,12 +178,6 @@
       "artist": "Curtis Harding",
       "title": "Need Your Love",
       "album": "Face Your Fear • 2017"
-    },
-    {
-      "time": "3:18 pm",
-      "artist": "Coldplay",
-      "title": "Talk",
-      "album": "X&Y • 2005"
     }
   ]
 }
