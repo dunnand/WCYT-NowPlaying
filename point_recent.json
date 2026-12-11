@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-11T00:45:15",
+  "updatedAt": "2026-12-11T00:45:39",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Sufjan Stevens",
+    "title": "Will Anybody Ever Love Me",
+    "album": "Javelin • 2023",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:45 am",
-      "artist": "Sufjan Stevens",
-      "title": "Will Anybody Ever Love Me"
-    },
     {
       "time": "12:50 am",
       "artist": "Mac DeMarco",
@@ -26,9 +21,20 @@
       "time": "12:55 am",
       "artist": "The National",
       "title": "Day I Die"
+    },
+    {
+      "time": "1:00 am",
+      "artist": "Father John Misty",
+      "title": "Please Don't Die"
     }
   ],
   "recent": [
+    {
+      "time": "12:45 am",
+      "artist": "Sufjan Stevens",
+      "title": "Will Anybody Ever Love Me",
+      "album": "Javelin • 2023"
+    },
     {
       "time": "12:42 am",
       "artist": "Wilco",
@@ -152,11 +158,6 @@
       "time": "10:57 pm",
       "artist": "Cheekface",
       "title": "Popular 2"
-    },
-    {
-      "time": "10:49 pm",
-      "artist": "King Gizzard & the Lizard Wizard",
-      "title": "Angel"
     }
   ]
 }
