@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-11T17:52:15",
+  "updatedAt": "2026-12-11T17:55:27",
   "now": {
-    "artist": "Bob Marley and the Wailers",
-    "title": "Get Up, Stand Up",
-    "album": "Burnin' • 1973",
+    "artist": "Bob Dylan",
+    "title": "A Hard Rain's A-Gonna Fall",
+    "album": "The Freewheelin Bob Dylan • 1963",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:55 pm",
-      "artist": "Bob Dylan",
-      "title": "A Hard Rain's A-Gonna Fall"
-    },
     {
       "time": "6:02 pm",
       "artist": "Bob Marley and the Wailers",
@@ -26,9 +21,20 @@
       "time": "6:10 pm",
       "artist": "Solomon Linda's Original Evening Birds",
       "title": "Mbube"
+    },
+    {
+      "time": "6:13 pm",
+      "artist": "Common",
+      "title": "Love Is..."
     }
   ],
   "recent": [
+    {
+      "time": "5:55 pm",
+      "artist": "Bob Dylan",
+      "title": "A Hard Rain's A-Gonna Fall",
+      "album": "The Freewheelin Bob Dylan • 1963"
+    },
     {
       "time": "5:52 pm",
       "artist": "Bob Marley and the Wailers",
@@ -157,11 +163,6 @@
       "time": "3:50 pm",
       "artist": "Bob Marley and the Wailers",
       "title": "Soul Rebel"
-    },
-    {
-      "time": "3:47 pm",
-      "artist": "Aretha Franklin",
-      "title": "Do Right Woman, Do Right Man"
     }
   ]
 }
