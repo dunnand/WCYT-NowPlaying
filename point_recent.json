@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-11T09:55:32",
+  "updatedAt": "2026-12-11T09:59:24",
   "now": {
     "artist": "Television",
-    "title": "See No Evil",
+    "title": "Prove It",
     "album": "Marquee Moon • 1977",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:59 am",
-      "artist": "Television",
-      "title": "Prove It"
-    },
     {
       "time": "10:04 am",
       "artist": "Descendents",
@@ -26,9 +21,20 @@
       "time": "10:09 am",
       "artist": "Victoryland",
       "title": "The Ugliest Girl On The Beach"
+    },
+    {
+      "time": "10:11 am",
+      "artist": "Hot Chip",
+      "title": "Devotion"
     }
   ],
   "recent": [
+    {
+      "time": "9:59 am",
+      "artist": "Television",
+      "title": "Prove It",
+      "album": "Marquee Moon • 1977"
+    },
     {
       "time": "9:55 am",
       "artist": "Television",
@@ -172,12 +178,6 @@
       "artist": "Beirut",
       "title": "So Many Plans",
       "album": "Hadsel • 2023"
-    },
-    {
-      "time": "8:22 am",
-      "artist": "Fiona Apple",
-      "title": "I Want You to Love Me",
-      "album": "Fetch the Bolt Cutters • 2020"
     }
   ]
 }
