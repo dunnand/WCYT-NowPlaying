@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-11T00:49:52",
+  "updatedAt": "2026-12-11T00:52:24",
   "now": {
-    "artist": "Mac DeMarco",
-    "title": "Passing Out Pieces",
-    "album": "Salad Days • 2014",
+    "artist": "Beck",
+    "title": "Up All Night",
+    "album": "Colors • 2017",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:52 am",
-      "artist": "Beck",
-      "title": "Up All Night"
-    },
     {
       "time": "12:55 am",
       "artist": "The National",
@@ -26,9 +21,20 @@
       "time": "1:03 am",
       "artist": "Radiohead",
       "title": "The Numbers"
+    },
+    {
+      "time": "1:09 am",
+      "artist": "Toro y Moi",
+      "title": "Mirage"
     }
   ],
   "recent": [
+    {
+      "time": "12:52 am",
+      "artist": "Beck",
+      "title": "Up All Night",
+      "album": "Colors • 2017"
+    },
     {
       "time": "12:49 am",
       "artist": "Mac DeMarco",
@@ -154,11 +160,6 @@
       "time": "11:06 pm",
       "artist": "Iron & Wine",
       "title": "Flightless Bird, American Mouth"
-    },
-    {
-      "time": "11:01 pm",
-      "artist": "The Antlers",
-      "title": "Palace"
     }
   ]
 }
