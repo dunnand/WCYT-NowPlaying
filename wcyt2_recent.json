@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-11T10:12:44",
+  "updatedAt": "2026-12-11T10:17:38",
   "now": {
-    "artist": "Bob Dylan",
-    "title": "Summer Days",
-    "album": "Love and Theft • 2001",
+    "artist": "Charles Bradley",
+    "title": "Strictly Reserved For You",
+    "album": "Victim of Love • 2013",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:17 am",
-      "artist": "Charles Bradley",
-      "title": "Strictly Reserved For You"
-    },
     {
       "time": "10:21 am",
       "artist": "Arrested Development",
@@ -26,9 +21,20 @@
       "time": "10:28 am",
       "artist": "Beastie Boys",
       "title": "Shake Your Rump"
+    },
+    {
+      "time": "10:32 am",
+      "artist": "Beat Happening",
+      "title": "Bewitched"
     }
   ],
   "recent": [
+    {
+      "time": "10:17 am",
+      "artist": "Charles Bradley",
+      "title": "Strictly Reserved For You",
+      "album": "Victim of Love • 2013"
+    },
     {
       "time": "10:12 am",
       "artist": "Bob Dylan",
@@ -172,12 +178,6 @@
       "artist": "Bill Withers",
       "title": "Loveley Day",
       "album": "Menagerie • 1977"
-    },
-    {
-      "time": "8:45 am",
-      "artist": "Christine and the Queens",
-      "title": "People, I've been sad",
-      "album": "La vita nuova • 2020"
     }
   ]
 }
