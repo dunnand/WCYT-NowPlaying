@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-11T01:12:08",
+  "updatedAt": "2026-12-11T01:12:18",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
+    "artist": "David Bowie",
+    "title": "I'm Afraid of Americans",
     "album": "",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:12 am",
-      "artist": "David Bowie",
-      "title": "I'm Afraid of Americans"
-    },
     {
       "time": "1:17 am",
       "artist": "Echo & The Bunnymen",
@@ -26,9 +21,20 @@
       "time": "1:24 am",
       "artist": "Yola",
       "title": "I Don't Wanna Lie"
+    },
+    {
+      "time": "1:27 am",
+      "artist": "Kings of Leon",
+      "title": "Molly's Chambers"
     }
   ],
   "recent": [
+    {
+      "time": "1:12 am",
+      "artist": "David Bowie",
+      "title": "I'm Afraid of Americans",
+      "album": ""
+    },
     {
       "time": "1:09 am",
       "artist": "Lisa Loeb & Nine Stories",
@@ -172,12 +178,6 @@
       "artist": "Crosby, Stills, Nash & Young",
       "title": "Carry On",
       "album": "Dj Vu • 1970"
-    },
-    {
-      "time": "11:11 pm",
-      "artist": "Cat Stevens",
-      "title": "Where Do the Children Play",
-      "album": "Tea for the Tillerman • 1970"
     }
   ]
 }
