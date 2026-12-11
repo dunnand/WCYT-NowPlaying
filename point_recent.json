@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-11T09:55:01",
+  "updatedAt": "2026-12-11T09:55:32",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Television",
+    "title": "See No Evil",
+    "album": "Marquee Moon • 1977",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:55 am",
-      "artist": "Television",
-      "title": "See No Evil"
-    },
     {
       "time": "9:59 am",
       "artist": "Television",
@@ -26,9 +21,20 @@
       "time": "10:06 am",
       "artist": "Dazy",
       "title": "Unreasonable Person"
+    },
+    {
+      "time": "10:09 am",
+      "artist": "Victoryland",
+      "title": "The Ugliest Girl On The Beach"
     }
   ],
   "recent": [
+    {
+      "time": "9:55 am",
+      "artist": "Television",
+      "title": "See No Evil",
+      "album": "Marquee Moon • 1977"
+    },
     {
       "time": "9:50 am",
       "artist": "Panda Bear & Sonic Boom",
@@ -172,12 +178,6 @@
       "artist": "Fiona Apple",
       "title": "I Want You to Love Me",
       "album": "Fetch the Bolt Cutters • 2020"
-    },
-    {
-      "time": "8:18 am",
-      "artist": "Iron & Wine",
-      "title": "What Hurts Worse",
-      "album": "Weed Garden • 2018"
     }
   ]
 }
