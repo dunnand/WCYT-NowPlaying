@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-11T04:34:01",
+  "updatedAt": "2026-12-11T04:34:31",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "The Beach Boys",
+    "title": "Friends",
+    "album": "Friends • 1968",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:34 am",
-      "artist": "The Beach Boys",
-      "title": "Friends"
-    },
     {
       "time": "4:37 am",
       "artist": "Daft Punk",
@@ -26,9 +21,20 @@
       "time": "4:51 am",
       "artist": "Catherine Wheel",
       "title": "Black Metallic"
+    },
+    {
+      "time": "4:59 am",
+      "artist": "Run",
+      "title": "D.M.C. - It's Like That"
     }
   ],
   "recent": [
+    {
+      "time": "4:34 am",
+      "artist": "The Beach Boys",
+      "title": "Friends",
+      "album": "Friends • 1968"
+    },
     {
       "time": "4:30 am",
       "artist": "Bad Religion",
@@ -172,12 +178,6 @@
       "artist": "Run-D.M.C.",
       "title": "My Adidas",
       "album": "Raising Hell • 1986"
-    },
-    {
-      "time": "3:01 am",
-      "artist": "Tricky",
-      "title": "Black Steel",
-      "album": ""
     }
   ]
 }
