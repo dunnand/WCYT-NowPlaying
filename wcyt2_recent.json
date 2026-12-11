@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-11T15:14:18",
+  "updatedAt": "2026-12-11T15:18:51",
   "now": {
     "artist": "Coldplay",
-    "title": "Speed of Sound",
+    "title": "Talk",
     "album": "X&Y • 2005",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:19 pm",
-      "artist": "Coldplay",
-      "title": "Talk"
-    },
     {
       "time": "3:24 pm",
       "artist": "Curtis Harding",
@@ -26,9 +21,20 @@
       "time": "3:34 pm",
       "artist": "Belle and Sebastian",
       "title": "A Summer Wasting"
+    },
+    {
+      "time": "3:35 pm",
+      "artist": "Black Flag",
+      "title": "Rise Above"
     }
   ],
   "recent": [
+    {
+      "time": "3:18 pm",
+      "artist": "Coldplay",
+      "title": "Talk",
+      "album": "X&Y • 2005"
+    },
     {
       "time": "3:14 pm",
       "artist": "Coldplay",
@@ -172,12 +178,6 @@
       "artist": "Lizzo",
       "title": "Special",
       "album": "Special • 2022"
-    },
-    {
-      "time": "1:47 pm",
-      "artist": "Billy Joel",
-      "title": "Goodnight Saigon",
-      "album": "The Nylon Curtain • 1982"
     }
   ]
 }
