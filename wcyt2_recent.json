@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-10T20:20:25",
+  "updatedAt": "2026-12-10T20:24:30",
   "now": {
-    "artist": "Paula Abdul",
-    "title": "Rush Rush",
-    "album": "Spellbound • 1991",
+    "artist": "Beyonce",
+    "title": "Hold Up",
+    "album": "Lemonade • 2019",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:24 pm",
-      "artist": "Beyonce",
-      "title": "Hold Up"
-    },
     {
       "time": "8:28 pm",
       "artist": "Kings of Leon",
@@ -21,9 +16,20 @@
       "time": "8:31 pm",
       "artist": "Jose Gonzalez",
       "title": "Crosses"
+    },
+    {
+      "time": "8:34 pm",
+      "artist": "Alicia Keys",
+      "title": "Girl On Fire"
     }
   ],
   "recent": [
+    {
+      "time": "8:24 pm",
+      "artist": "Beyonce",
+      "title": "Hold Up",
+      "album": "Lemonade • 2019"
+    },
     {
       "time": "8:20 pm",
       "artist": "Paula Abdul",
@@ -167,12 +173,6 @@
       "artist": "David Bowie",
       "title": "Fame",
       "album": "Young Americans • 1975"
-    },
-    {
-      "time": "6:42 pm",
-      "artist": "The Mamas & The Papas",
-      "title": "Dream a Little Dream of Me",
-      "album": "The Papas & The Mamas • 1968"
     }
   ]
 }
