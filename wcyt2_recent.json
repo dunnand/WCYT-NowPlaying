@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-11T10:49:08",
+  "updatedAt": "2026-12-11T10:49:18",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Bob Dylan",
+    "title": "Joey",
+    "album": "Desire • 1976",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:49 am",
-      "artist": "Bob Dylan",
-      "title": "Joey"
-    },
     {
       "time": "11:00 am",
       "artist": "Albert King",
@@ -31,9 +26,20 @@
       "time": "11:10 am",
       "artist": "Neil Sedaka",
       "title": "Oh! Carol"
+    },
+    {
+      "time": "11:12 am",
+      "artist": "Bob Dylan",
+      "title": "Thunder on the Mountain"
     }
   ],
   "recent": [
+    {
+      "time": "10:49 am",
+      "artist": "Bob Dylan",
+      "title": "Joey",
+      "album": "Desire • 1976"
+    },
     {
       "time": "10:46 am",
       "artist": "The Beach Boys",
@@ -177,12 +183,6 @@
       "artist": "The Beach Boys",
       "title": "Shut Down",
       "album": "Surfin' U.S.A. • 1963"
-    },
-    {
-      "time": "9:12 am",
-      "artist": "blink-182",
-      "title": "Always",
-      "album": "blink-182 • 2003"
     }
   ]
 }
