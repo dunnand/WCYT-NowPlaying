@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-11T02:42:41",
+  "updatedAt": "2026-12-11T02:44:28",
   "now": {
-    "artist": "Jerry Lee Lewis",
-    "title": "Great Balls of Fire",
-    "album": "Single • 1957",
+    "artist": "OK Go",
+    "title": "A Million Ways",
+    "album": "Oh No • 2005",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:44 am",
-      "artist": "OK Go",
-      "title": "A Million Ways"
-    },
     {
       "time": "2:48 am",
       "artist": "The Beach Boys",
@@ -21,9 +16,20 @@
       "time": "2:50 am",
       "artist": "Against Me!",
       "title": "I Was a Teenage Anarchist"
+    },
+    {
+      "time": "2:53 am",
+      "artist": "The Smashing Pumpkins",
+      "title": "Drown"
     }
   ],
   "recent": [
+    {
+      "time": "2:44 am",
+      "artist": "OK Go",
+      "title": "A Million Ways",
+      "album": "Oh No • 2005"
+    },
     {
       "time": "2:42 am",
       "artist": "Jerry Lee Lewis",
@@ -167,12 +173,6 @@
       "artist": "Husker Du",
       "title": "Eight Miles High",
       "album": "Eight Miles High • 1984"
-    },
-    {
-      "time": "1:17 am",
-      "artist": "Echo & The Bunnymen",
-      "title": "Seven Seas",
-      "album": "Ocean Rain • 1984"
     }
   ]
 }
