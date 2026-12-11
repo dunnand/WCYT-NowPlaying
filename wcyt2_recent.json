@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-11T16:56:13",
+  "updatedAt": "2026-12-11T17:00:16",
   "now": {
-    "artist": "Bob Marley and the Wailers",
-    "title": "Concrete Jungle",
-    "album": "Catch a Fire • 1973",
-    "category": "AUDIO"
+    "artist": "Belle and Sebastian",
+    "title": "If You're Feeling Sinister",
+    "album": "If You're Feeling Sinister • 1996",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "5:00 pm",
-      "artist": "Belle and Sebastian",
-      "title": "If You're Feeling Sinister"
-    },
     {
       "time": "5:05 pm",
       "artist": "Daft Punk",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "5:00 pm",
+      "artist": "Belle and Sebastian",
+      "title": "If You're Feeling Sinister",
+      "album": "If You're Feeling Sinister • 1996"
+    },
     {
       "time": "4:56 pm",
       "artist": "Bob Marley and the Wailers",
@@ -149,11 +150,6 @@
       "time": "3:05 pm",
       "artist": "Beat Happening",
       "title": "Teenage Caveman"
-    },
-    {
-      "time": "3:00 pm",
-      "artist": "Bob Marley and the Wailers",
-      "title": "Lively Up Yourself"
     }
   ]
 }
