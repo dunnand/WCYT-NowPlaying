@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-11T17:27:23",
+  "updatedAt": "2026-12-11T17:31:22",
   "now": {
-    "artist": "Belle and Sebastian",
-    "title": "Like Dylan in the Movies",
-    "album": "If You're Feeling Sinister • 1996",
-    "category": "TUNES"
+    "artist": "Bob Dylan",
+    "title": "Most of the Time",
+    "album": "Oh Mercy • 1989",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:31 pm",
-      "artist": "Bob Dylan",
-      "title": "Most of the Time"
-    },
     {
       "time": "5:36 pm",
       "artist": "Bob Dylan",
@@ -21,9 +16,20 @@
       "time": "5:39 pm",
       "artist": "Billie Eilish",
       "title": "Happier Than Ever"
+    },
+    {
+      "time": "5:44 pm",
+      "artist": "Bob Marley and the Wailers",
+      "title": "Exodus"
     }
   ],
   "recent": [
+    {
+      "time": "5:31 pm",
+      "artist": "Bob Dylan",
+      "title": "Most of the Time",
+      "album": "Oh Mercy • 1989"
+    },
     {
       "time": "5:27 pm",
       "artist": "Belle and Sebastian",
@@ -146,11 +152,6 @@
       "time": "3:33 pm",
       "artist": "Belle and Sebastian",
       "title": "A Summer Wasting"
-    },
-    {
-      "time": "3:27 pm",
-      "artist": "Beat Happening",
-      "title": "Tiger Trap"
     }
   ]
 }
