@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-10T20:09:53",
+  "updatedAt": "2026-12-10T20:15:06",
   "now": {
-    "artist": "Hot Chip",
-    "title": "And I Was a Boy From School",
-    "album": "The Warning • 2006",
-    "category": "TUNES"
+    "artist": "Creedence Clearwater Revival",
+    "title": "Bad Moon Rising",
+    "album": "Green River • 1969",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:15 pm",
-      "artist": "Creedence Clearwater Revival",
-      "title": "Bad Moon Rising"
-    },
     {
       "time": "8:17 pm",
       "artist": "Cat Stevens",
@@ -23,12 +18,23 @@
       "title": "Rush Rush"
     },
     {
-      "time": "8:25 pm",
+      "time": "8:24 pm",
       "artist": "Beyonce",
       "title": "Hold Up"
+    },
+    {
+      "time": "8:28 pm",
+      "artist": "Kings of Leon",
+      "title": "Wasted Time"
     }
   ],
   "recent": [
+    {
+      "time": "8:15 pm",
+      "artist": "Creedence Clearwater Revival",
+      "title": "Bad Moon Rising",
+      "album": "Green River • 1969"
+    },
     {
       "time": "8:09 pm",
       "artist": "Hot Chip",
@@ -172,12 +178,6 @@
       "artist": "David Bowie",
       "title": "Drive-In Saturday",
       "album": "Aladdin Sane • 1973"
-    },
-    {
-      "time": "6:28 pm",
-      "artist": "David Bowie",
-      "title": "Changes",
-      "album": "Hunky Dory • 1971"
     }
   ]
 }
