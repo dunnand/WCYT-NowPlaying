@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-11T17:49:13",
+  "updatedAt": "2026-12-11T17:52:15",
   "now": {
-    "artist": "Ben E. King",
-    "title": "Stand by Me",
-    "album": "Don't Play That Song! • 1962",
+    "artist": "Bob Marley and the Wailers",
+    "title": "Get Up, Stand Up",
+    "album": "Burnin' • 1973",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:52 pm",
-      "artist": "Bob Marley and the Wailers",
-      "title": "Get Up, Stand Up"
-    },
     {
       "time": "5:55 pm",
       "artist": "Bob Dylan",
@@ -26,9 +21,20 @@
       "time": "6:06 pm",
       "artist": "Belle and Sebastian",
       "title": "Me and the Major"
+    },
+    {
+      "time": "6:10 pm",
+      "artist": "Solomon Linda's Original Evening Birds",
+      "title": "Mbube"
     }
   ],
   "recent": [
+    {
+      "time": "5:52 pm",
+      "artist": "Bob Marley and the Wailers",
+      "title": "Get Up, Stand Up",
+      "album": "Burnin' • 1973"
+    },
     {
       "time": "5:49 pm",
       "artist": "Ben E. King",
@@ -156,11 +162,6 @@
       "time": "3:47 pm",
       "artist": "Aretha Franklin",
       "title": "Do Right Woman, Do Right Man"
-    },
-    {
-      "time": "3:43 pm",
-      "artist": "Bob Marley and the Wailers",
-      "title": "No Woman, No Cry"
     }
   ]
 }
