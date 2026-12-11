@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-11T02:29:45",
+  "updatedAt": "2026-12-11T02:30:05",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Neil Young",
+    "title": "After the Gold Rush",
+    "album": "After the Gold Rush • 1970",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:30 am",
-      "artist": "Neil Young",
-      "title": "After the Gold Rush"
-    },
     {
       "time": "2:34 am",
       "artist": "The Beach Boys",
@@ -26,9 +21,20 @@
       "time": "2:39 am",
       "artist": "Pearl Jam",
       "title": "State of Love and Trust"
+    },
+    {
+      "time": "2:42 am",
+      "artist": "Jerry Lee Lewis",
+      "title": "Great Balls of Fire"
     }
   ],
   "recent": [
+    {
+      "time": "2:30 am",
+      "artist": "Neil Young",
+      "title": "After the Gold Rush",
+      "album": "After the Gold Rush • 1970"
+    },
     {
       "time": "2:27 am",
       "artist": "The Beach Boys",
@@ -172,12 +178,6 @@
       "artist": "The Beach Boys",
       "title": "California Girls",
       "album": "Summer Days • 1965"
-    },
-    {
-      "time": "12:56 am",
-      "artist": "Kings of Leon",
-      "title": "Knocked Up",
-      "album": "Because of the Times • 2007"
     }
   ]
 }
