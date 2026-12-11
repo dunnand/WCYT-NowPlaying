@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-11T07:53:01",
+  "updatedAt": "2026-12-11T07:55:43",
   "now": {
-    "artist": "Big Star",
-    "title": "Thirteen",
-    "album": "#1 Record • 1972",
+    "artist": "The Beach Boys",
+    "title": "I Can Hear Music",
+    "album": "20/20 • 1969",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:55 am",
-      "artist": "The Beach Boys",
-      "title": "I Can Hear Music"
-    },
     {
       "time": "7:58 am",
       "artist": "Bill Withers",
@@ -26,9 +21,20 @@
       "time": "8:02 am",
       "artist": "Bill Withers",
       "title": "Lean on Me"
+    },
+    {
+      "time": "8:07 am",
+      "artist": "Aphex Twin",
+      "title": "Come To Daddy (Pappy Mix)"
     }
   ],
   "recent": [
+    {
+      "time": "7:55 am",
+      "artist": "The Beach Boys",
+      "title": "I Can Hear Music",
+      "album": "20/20 • 1969"
+    },
     {
       "time": "7:53 am",
       "artist": "Big Star",
@@ -172,12 +178,6 @@
       "artist": "Belle and Sebastian",
       "title": "I'm a Cuckoo",
       "album": "Dear Catastrophe Waitress • 2003"
-    },
-    {
-      "time": "6:20 am",
-      "artist": "Elvis Presley",
-      "title": "Heartbreak Hotel",
-      "album": "single • 1956"
     }
   ]
 }
