@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-12T07:50:42",
+  "updatedAt": "2026-12-12T07:56:06",
   "now": {
-    "artist": "bar italia",
-    "title": "rooster",
-    "album": "Some Like It Hot • 2025",
+    "artist": "Wilco",
+    "title": "Whole Love",
+    "album": "The Whole Love • 2011",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:56 am",
-      "artist": "Wilco",
-      "title": "Whole Love"
-    },
     {
       "time": "8:00 am",
       "artist": "Greg Freeman",
@@ -26,9 +21,20 @@
       "time": "8:10 am",
       "artist": "Fontaines D.C.",
       "title": "Japan"
+    },
+    {
+      "time": "8:13 am",
+      "artist": "Sufjan Stevens",
+      "title": "Love Yourself"
     }
   ],
   "recent": [
+    {
+      "time": "7:56 am",
+      "artist": "Wilco",
+      "title": "Whole Love",
+      "album": "The Whole Love • 2011"
+    },
     {
       "time": "7:50 am",
       "artist": "bar italia",
@@ -172,12 +178,6 @@
       "artist": "Talking Heads",
       "title": "Love -> Building On Fire",
       "album": "Single • 1977"
-    },
-    {
-      "time": "6:17 am",
-      "artist": "XTC",
-      "title": "Dear God",
-      "album": "Dear God (single) • 1986"
     }
   ]
 }
