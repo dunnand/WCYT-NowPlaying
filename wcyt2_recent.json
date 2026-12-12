@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-12T04:44:00",
+  "updatedAt": "2026-12-12T04:44:20",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Grateful Dead",
+    "title": "Scarlet Begonias",
+    "album": "From the Mars Hotel • 1974",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:44 am",
-      "artist": "Grateful Dead",
-      "title": "Scarlet Begonias"
-    },
     {
       "time": "4:48 am",
       "artist": "Grateful Dead",
@@ -26,9 +21,20 @@
       "time": "4:57 am",
       "artist": "The Beach Boys",
       "title": "Barbara Ann"
+    },
+    {
+      "time": "4:59 am",
+      "artist": "Grateful Dead",
+      "title": "Truckin'"
     }
   ],
   "recent": [
+    {
+      "time": "4:44 am",
+      "artist": "Grateful Dead",
+      "title": "Scarlet Begonias",
+      "album": "From the Mars Hotel • 1974"
+    },
     {
       "time": "4:38 am",
       "artist": "Bob Dylan",
@@ -172,12 +178,6 @@
       "artist": "BADBADNOTGOOD",
       "title": "Time Moves Slow (feat. Sam Herring)",
       "album": "IV • 2016"
-    },
-    {
-      "time": "2:56 am",
-      "artist": "Steve Earle",
-      "title": "The Mountain",
-      "album": "The Mountain • 1999"
     }
   ]
 }
