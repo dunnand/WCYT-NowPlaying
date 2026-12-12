@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-11T21:57:51",
+  "updatedAt": "2026-12-11T22:04:56",
   "now": {
-    "artist": "Bob Dylan",
-    "title": "Chimes of Freedom",
-    "album": "Chimes of Freedom • 1964",
+    "artist": "Brian Eno",
+    "title": "King's Lead Hat",
+    "album": "Before and After Science • 1977",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:05 pm",
-      "artist": "Brian Eno",
-      "title": "King's Lead Hat"
-    },
     {
       "time": "10:09 pm",
       "artist": "Bob Dylan",
@@ -26,9 +21,20 @@
       "time": "10:14 pm",
       "artist": "Daft Punk",
       "title": "Something About Us"
+    },
+    {
+      "time": "10:18 pm",
+      "artist": "Bob Dylan",
+      "title": "Corrina, Corrina"
     }
   ],
   "recent": [
+    {
+      "time": "10:04 pm",
+      "artist": "Brian Eno",
+      "title": "King's Lead Hat",
+      "album": "Before and After Science • 1977"
+    },
     {
       "time": "9:57 pm",
       "artist": "Bob Dylan",
@@ -172,12 +178,6 @@
       "artist": "blink-182",
       "title": "Adam's Song",
       "album": "Enema of the State • 1999"
-    },
-    {
-      "time": "8:34 pm",
-      "artist": "David Bowie",
-      "title": "The Stars (Are Out Tonight)",
-      "album": "The Next Day • 2013"
     }
   ]
 }
