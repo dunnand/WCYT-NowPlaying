@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-12T14:01:45",
+  "updatedAt": "2026-12-12T14:02:15",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Elvis Presley",
+    "title": "Love Me",
+    "album": "Elvis • 1956",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:02 pm",
-      "artist": "Elvis Presley",
-      "title": "Love Me"
-    },
     {
       "time": "2:05 pm",
       "artist": "Yeah Yeah Yeahs",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "2:02 pm",
+      "artist": "Elvis Presley",
+      "title": "Love Me",
+      "album": "Elvis • 1956"
+    },
     {
       "time": "1:56 pm",
       "artist": "Bjork",
@@ -172,12 +173,6 @@
       "artist": "Prince and The Revolution",
       "title": "Kiss",
       "album": "Parade • 1986"
-    },
-    {
-      "time": "12:27 pm",
-      "artist": "Modest Mouse",
-      "title": "Trailer Trash",
-      "album": "Lonesome Crowded West • 1998"
     }
   ]
 }
