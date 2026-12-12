@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-12T08:08:25",
+  "updatedAt": "2026-12-12T08:12:12",
   "now": {
-    "artist": "King Tuff",
-    "title": "Twisted On A Train",
-    "album": "Moo • 2026",
+    "artist": "Kim Gordon",
+    "title": "Play Me",
+    "album": "Play Me • 2026",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:12 am",
-      "artist": "Kim Gordon",
-      "title": "Play Me"
-    },
     {
       "time": "8:15 am",
       "artist": "My Morning Jacket",
@@ -26,9 +21,20 @@
       "time": "8:23 am",
       "artist": "Gorillaz",
       "title": "Orange County"
+    },
+    {
+      "time": "8:26 am",
+      "artist": "feeble little horse",
+      "title": "Doorway"
     }
   ],
   "recent": [
+    {
+      "time": "8:12 am",
+      "artist": "Kim Gordon",
+      "title": "Play Me",
+      "album": "Play Me • 2026"
+    },
     {
       "time": "8:08 am",
       "artist": "King Tuff",
@@ -172,12 +178,6 @@
       "artist": "Mamalarky",
       "title": "Sad Songs",
       "album": "Hover • 2026"
-    },
-    {
-      "time": "6:36 am",
-      "artist": "Phoebe Bridgers",
-      "title": "Bobby",
-      "album": "Lost Weekend • 2026"
     }
   ]
 }
