@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-12T01:58:27",
+  "updatedAt": "2026-12-12T02:01:15",
   "now": {
-    "artist": "Sublime",
-    "title": "What I Got",
-    "album": "Sublime • 1996",
+    "artist": "Elvis Presley",
+    "title": "Hound Dog",
+    "album": "single • 1956",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:01 am",
-      "artist": "Elvis Presley",
-      "title": "Hound Dog"
-    },
     {
       "time": "2:03 am",
       "artist": "Smog",
@@ -26,9 +21,20 @@
       "time": "2:12 am",
       "artist": "Beyonce",
       "title": "Blue"
+    },
+    {
+      "time": "2:16 am",
+      "artist": "Sneaker Pimps",
+      "title": "6 Underground"
     }
   ],
   "recent": [
+    {
+      "time": "2:01 am",
+      "artist": "Elvis Presley",
+      "title": "Hound Dog",
+      "album": "single • 1956"
+    },
     {
       "time": "1:58 am",
       "artist": "Sublime",
@@ -172,12 +178,6 @@
       "artist": "Peter Gabriel",
       "title": "Biko",
       "album": "Peter Gabriel • 1982"
-    },
-    {
-      "time": "12:18 am",
-      "artist": "Pavement",
-      "title": "Unfair",
-      "album": "Crooked Rain, Crooked Rain • 1994"
     }
   ]
 }
