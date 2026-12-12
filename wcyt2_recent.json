@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-12T00:37:50",
+  "updatedAt": "2026-12-12T00:40:23",
   "now": {
-    "artist": "Spoon",
-    "title": "The Way We Get By",
-    "album": "Kill The Moonlight • 2002",
-    "category": "TUNES"
+    "artist": "George Harrison",
+    "title": "Blow Away",
+    "album": "George Harrison • 1979",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:40 am",
-      "artist": "George Harrison",
-      "title": "Blow Away"
-    },
     {
       "time": "12:44 am",
       "artist": "TV on the Radio",
@@ -31,9 +26,20 @@
       "time": "12:59 am",
       "artist": "Green Day",
       "title": "Sassafras Roots"
+    },
+    {
+      "time": "1:02 am",
+      "artist": "Beach House",
+      "title": "Space Song"
     }
   ],
   "recent": [
+    {
+      "time": "12:40 am",
+      "artist": "George Harrison",
+      "title": "Blow Away",
+      "album": "George Harrison • 1979"
+    },
     {
       "time": "12:37 am",
       "artist": "Spoon",
@@ -177,12 +183,6 @@
       "artist": "Daft Punk",
       "title": "Something About Us",
       "album": "Discovery • 2001"
-    },
-    {
-      "time": "10:12 pm",
-      "artist": "Ricky Nelson",
-      "title": "I'm Walkin'",
-      "album": "Ricky • 1957"
     }
   ]
 }
