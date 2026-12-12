@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-12T04:28:35",
+  "updatedAt": "2026-12-12T04:33:34",
   "now": {
-    "artist": "Pet Shop Boys",
-    "title": "It's a Sin",
-    "album": "Actually • 1987",
+    "artist": "Pink Floyd",
+    "title": "Learning To Fly",
+    "album": "A Momentary Lapse of Reason • 1987",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:33 am",
-      "artist": "Pink Floyd",
-      "title": "Learning To Fly"
-    },
     {
       "time": "4:38 am",
       "artist": "Bob Dylan",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "4:33 am",
+      "artist": "Pink Floyd",
+      "title": "Learning To Fly",
+      "album": "A Momentary Lapse of Reason • 1987"
+    },
     {
       "time": "4:28 am",
       "artist": "Pet Shop Boys",
@@ -172,12 +173,6 @@
       "artist": "Grateful Dead",
       "title": "Fire on the Mountain",
       "album": "Shakedown Street • 1978"
-    },
-    {
-      "time": "2:50 am",
-      "artist": "Bruno Mars",
-      "title": "Treasure",
-      "album": "Unorthodox Jukebox • 2012"
     }
   ]
 }
