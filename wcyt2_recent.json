@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-11T22:20:37",
+  "updatedAt": "2026-12-11T22:25:09",
   "now": {
-    "artist": "Florence + The Machine",
-    "title": "Shake It Out",
-    "album": "Ceremonials • 2011",
+    "artist": "Bob Dylan",
+    "title": "Not Dark Yet",
+    "album": "Time Out of Mind • 1997",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:25 pm",
-      "artist": "Bob Dylan",
-      "title": "Not Dark Yet"
-    },
     {
       "time": "10:31 pm",
       "artist": "The Boo Radleys",
@@ -21,9 +16,20 @@
       "time": "10:36 pm",
       "artist": "Bruce Springsteen",
       "title": "Mansion on the Hill"
+    },
+    {
+      "time": "10:40 pm",
+      "artist": "Bruce Springsteen",
+      "title": "Nebraska"
     }
   ],
   "recent": [
+    {
+      "time": "10:25 pm",
+      "artist": "Bob Dylan",
+      "title": "Not Dark Yet",
+      "album": "Time Out of Mind • 1997"
+    },
     {
       "time": "10:20 pm",
       "artist": "Florence + The Machine",
@@ -167,12 +173,6 @@
       "artist": "Bob Marley and the Wailers",
       "title": "Zimbabwe",
       "album": "Survival • 1979"
-    },
-    {
-      "time": "8:55 pm",
-      "artist": "Daft Punk",
-      "title": "Aerodynamic",
-      "album": "Discovery • 2001"
     }
   ]
 }
