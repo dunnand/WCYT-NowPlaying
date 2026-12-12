@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-12T05:12:23",
+  "updatedAt": "2026-12-12T05:12:45",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
-    "category": "AUDIO"
+    "artist": "Vampire Weekend",
+    "title": "Oxford Comma",
+    "album": "Vampire Weekend • 2008",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "5:12 am",
-      "artist": "Vampire Weekend",
-      "title": "Oxford Comma"
-    },
     {
       "time": "5:16 am",
       "artist": "Wilco",
@@ -26,9 +21,20 @@
       "time": "5:25 am",
       "artist": "Dinosaur Jr.",
       "title": "Start Choppin"
+    },
+    {
+      "time": "5:31 am",
+      "artist": "Eels",
+      "title": "Novocaine For The Soul"
     }
   ],
   "recent": [
+    {
+      "time": "5:12 am",
+      "artist": "Vampire Weekend",
+      "title": "Oxford Comma",
+      "album": "Vampire Weekend • 2008"
+    },
     {
       "time": "5:06 am",
       "artist": "Bon Iver",
@@ -172,12 +178,6 @@
       "artist": "Pet Shop Boys",
       "title": "Always on My Mind",
       "album": "Introspective • 1988"
-    },
-    {
-      "time": "3:24 am",
-      "artist": "Peter Gabriel",
-      "title": "Solsbury Hill",
-      "album": "Peter Gabriel • 1982"
     }
   ]
 }
