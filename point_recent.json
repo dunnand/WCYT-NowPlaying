@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-12T09:12:11",
+  "updatedAt": "2026-12-12T09:12:31",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Sharp Pins",
+    "title": "Saturday Sun",
+    "album": "Electric My Icebox • 2027",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:12 am",
-      "artist": "Sharp Pins",
-      "title": "Saturday Sun"
-    },
     {
       "time": "9:16 am",
       "artist": "Ugly Casanova",
@@ -26,9 +21,20 @@
       "time": "9:29 am",
       "artist": "Joy Division",
       "title": "Love Will Tear Us Apart"
+    },
+    {
+      "time": "9:33 am",
+      "artist": "DIIV",
+      "title": "Dare Me"
     }
   ],
   "recent": [
+    {
+      "time": "9:12 am",
+      "artist": "Sharp Pins",
+      "title": "Saturday Sun",
+      "album": "Electric My Icebox • 2027"
+    },
     {
       "time": "8:59 am",
       "artist": "The Flaming Lips",
@@ -148,11 +154,6 @@
       "time": "7:25 am",
       "artist": "Television",
       "title": "Torn Curtain"
-    },
-    {
-      "time": "7:22 am",
-      "artist": "Being Dead",
-      "title": "Man or Myth"
     }
   ]
 }
