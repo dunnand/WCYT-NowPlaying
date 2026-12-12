@@ -1,29 +1,35 @@
 {
-  "updatedAt": "2026-12-12T04:33:34",
+  "updatedAt": "2026-12-12T04:38:08",
   "now": {
-    "artist": "Pink Floyd",
-    "title": "Learning To Fly",
-    "album": "A Momentary Lapse of Reason • 1987",
+    "artist": "Bob Dylan",
+    "title": "False Prophet",
+    "album": "Rough and Rowdy Ways • 2020",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:38 am",
-      "artist": "Bob Dylan",
-      "title": "False Prophet"
-    },
     {
       "time": "4:44 am",
       "artist": "Grateful Dead",
       "title": "Scarlet Begonias"
     },
     {
-      "time": "4:49 am",
+      "time": "4:48 am",
       "artist": "Grateful Dead",
       "title": "Sugar Magnolia"
+    },
+    {
+      "time": "4:52 am",
+      "artist": "U2",
+      "title": "Stuck In A Moment You Can't Get Out Of"
     }
   ],
   "recent": [
+    {
+      "time": "4:38 am",
+      "artist": "Bob Dylan",
+      "title": "False Prophet",
+      "album": "Rough and Rowdy Ways • 2020"
+    },
     {
       "time": "4:33 am",
       "artist": "Pink Floyd",
@@ -167,12 +173,6 @@
       "artist": "Steve Earle",
       "title": "The Mountain",
       "album": "The Mountain • 1999"
-    },
-    {
-      "time": "2:53 am",
-      "artist": "Grateful Dead",
-      "title": "Fire on the Mountain",
-      "album": "Shakedown Street • 1978"
     }
   ]
 }
