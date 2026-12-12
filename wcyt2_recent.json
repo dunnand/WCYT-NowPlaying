@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-12T04:28:11",
+  "updatedAt": "2026-12-12T04:28:35",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Pet Shop Boys",
+    "title": "It's a Sin",
+    "album": "Actually • 1987",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:28 am",
-      "artist": "Pet Shop Boys",
-      "title": "It's a Sin"
-    },
     {
       "time": "4:33 am",
       "artist": "Pink Floyd",
@@ -26,9 +21,20 @@
       "time": "4:44 am",
       "artist": "Grateful Dead",
       "title": "Scarlet Begonias"
+    },
+    {
+      "time": "4:49 am",
+      "artist": "Grateful Dead",
+      "title": "Sugar Magnolia"
     }
   ],
   "recent": [
+    {
+      "time": "4:28 am",
+      "artist": "Pet Shop Boys",
+      "title": "It's a Sin",
+      "album": "Actually • 1987"
+    },
     {
       "time": "4:23 am",
       "artist": "Celine Dion",
@@ -172,12 +178,6 @@
       "artist": "Bruno Mars",
       "title": "Treasure",
       "album": "Unorthodox Jukebox • 2012"
-    },
-    {
-      "time": "2:46 am",
-      "artist": "Sufjan Stevens",
-      "title": "Flint (For the Unemployed and Underpaid)",
-      "album": "Michigan • 2003"
     }
   ]
 }
