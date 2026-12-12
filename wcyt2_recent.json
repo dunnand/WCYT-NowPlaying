@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-12T01:53:19",
+  "updatedAt": "2026-12-12T01:58:27",
   "now": {
-    "artist": "Grateful Dead",
-    "title": "Box Of Rain",
-    "album": "American Beauty • 1970",
+    "artist": "Sublime",
+    "title": "What I Got",
+    "album": "Sublime • 1996",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:58 am",
-      "artist": "Sublime",
-      "title": "What I Got"
-    },
     {
       "time": "2:01 am",
       "artist": "Elvis Presley",
@@ -26,9 +21,20 @@
       "time": "2:09 am",
       "artist": "Etta James",
       "title": "Sunday Kind of Love"
+    },
+    {
+      "time": "2:12 am",
+      "artist": "Beyonce",
+      "title": "Blue"
     }
   ],
   "recent": [
+    {
+      "time": "1:58 am",
+      "artist": "Sublime",
+      "title": "What I Got",
+      "album": "Sublime • 1996"
+    },
     {
       "time": "1:53 am",
       "artist": "Grateful Dead",
@@ -172,12 +178,6 @@
       "artist": "Pavement",
       "title": "Unfair",
       "album": "Crooked Rain, Crooked Rain • 1994"
-    },
-    {
-      "time": "12:14 am",
-      "artist": "Tonic",
-      "title": "If You Could Only See",
-      "album": "Lemon Parade • 1997"
     }
   ]
 }
