@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-11T20:14:00",
+  "updatedAt": "2026-12-11T20:17:28",
   "now": {
-    "artist": "Bob Marley and the Wailers",
-    "title": "War",
-    "album": "Rastaman Vibration • 1976",
-    "category": "AUDIO"
+    "artist": "Belle and Sebastian",
+    "title": "This Is Just A Modern Rock Song",
+    "album": "This Is Just A Modern Rock Song • 1998",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "8:17 pm",
-      "artist": "Belle and Sebastian",
-      "title": "This Is Just A Modern Rock Song"
-    },
     {
       "time": "8:24 pm",
       "artist": "Platters",
@@ -26,9 +21,20 @@
       "time": "8:32 pm",
       "artist": "Bob Dylan",
       "title": "Blowin' in the Wind"
+    },
+    {
+      "time": "8:34 pm",
+      "artist": "David Bowie",
+      "title": "The Stars (Are Out Tonight)"
     }
   ],
   "recent": [
+    {
+      "time": "8:17 pm",
+      "artist": "Belle and Sebastian",
+      "title": "This Is Just A Modern Rock Song",
+      "album": "This Is Just A Modern Rock Song • 1998"
+    },
     {
       "time": "8:13 pm",
       "artist": "Bob Marley and the Wailers",
@@ -161,11 +167,6 @@
       "time": "5:52 pm",
       "artist": "Bob Marley and the Wailers",
       "title": "Get Up, Stand Up"
-    },
-    {
-      "time": "5:49 pm",
-      "artist": "Ben E. King",
-      "title": "Stand by Me"
     }
   ]
 }
