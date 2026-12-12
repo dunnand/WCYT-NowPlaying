@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-12T00:47:37",
+  "updatedAt": "2026-12-12T00:52:18",
   "now": {
-    "artist": "Ed Sheeran",
-    "title": "Thinking out Loud",
-    "album": "x • 2014",
+    "artist": "George Harrison",
+    "title": "Isn't It a Pity",
+    "album": "All Things Must Pass • 1970",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:52 am",
-      "artist": "George Harrison",
-      "title": "Isn't It a Pity"
-    },
     {
       "time": "12:59 am",
       "artist": "Green Day",
@@ -26,9 +21,20 @@
       "time": "1:07 am",
       "artist": "Snow Patrol",
       "title": "Run"
+    },
+    {
+      "time": "1:13 am",
+      "artist": "Sufjan Stevens",
+      "title": "Casimir Pulaski Day"
     }
   ],
   "recent": [
+    {
+      "time": "12:52 am",
+      "artist": "George Harrison",
+      "title": "Isn't It a Pity",
+      "album": "All Things Must Pass • 1970"
+    },
     {
       "time": "12:47 am",
       "artist": "Ed Sheeran",
@@ -172,12 +178,6 @@
       "artist": "Bob Dylan",
       "title": "Not Dark Yet",
       "album": "Time Out of Mind • 1997"
-    },
-    {
-      "time": "10:20 pm",
-      "artist": "Florence + The Machine",
-      "title": "Shake It Out",
-      "album": "Ceremonials • 2011"
     }
   ]
 }
