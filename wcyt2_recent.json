@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-12T18:30:43",
+  "updatedAt": "2026-12-12T18:40:15",
   "now": {
-    "artist": "Kraftwerk",
-    "title": "Europe Endless",
-    "album": "Trans-Europe Express • 1977",
+    "artist": "Rod Stewart",
+    "title": "Ooh La La",
+    "album": "If We Fall in Love Tonight • 1998",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "6:40 pm",
-      "artist": "Rod Stewart",
-      "title": "Ooh La La"
-    },
     {
       "time": "6:44 pm",
       "artist": "Buddy Holly",
@@ -26,9 +21,20 @@
       "time": "6:50 pm",
       "artist": "The Four Seasons",
       "title": "Walk Like A Man"
+    },
+    {
+      "time": "6:52 pm",
+      "artist": "Adele",
+      "title": "Rolling In The Deep"
     }
   ],
   "recent": [
+    {
+      "time": "6:40 pm",
+      "artist": "Rod Stewart",
+      "title": "Ooh La La",
+      "album": "If We Fall in Love Tonight • 1998"
+    },
     {
       "time": "6:30 pm",
       "artist": "Kraftwerk",
@@ -172,12 +178,6 @@
       "artist": "Aphex Twin",
       "title": "Xtal",
       "album": "Selected Ambient Works 85-92 • 1992"
-    },
-    {
-      "time": "4:53 pm",
-      "artist": "Alice in Chains",
-      "title": "Them Bones",
-      "album": "Dirt • 1992"
     }
   ]
 }
