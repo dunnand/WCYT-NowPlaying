@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-11T22:44:41",
+  "updatedAt": "2026-12-11T22:50:35",
   "now": {
-    "artist": "Bob Dylan",
-    "title": "False Prophet",
-    "album": "Rough and Rowdy Ways • 2020",
+    "artist": "Daft Punk",
+    "title": "Technologic",
+    "album": "Human After All • 2005",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:50 pm",
-      "artist": "Daft Punk",
-      "title": "Technologic"
-    },
     {
       "time": "10:55 pm",
       "artist": "Eno",
@@ -26,9 +21,20 @@
       "time": "11:01 pm",
       "artist": "Foo Fighters",
       "title": "Rope"
+    },
+    {
+      "time": "11:05 pm",
+      "artist": "Eno",
+      "title": "Needles in the Camel's Eye"
     }
   ],
   "recent": [
+    {
+      "time": "10:50 pm",
+      "artist": "Daft Punk",
+      "title": "Technologic",
+      "album": "Human After All • 2005"
+    },
     {
       "time": "10:44 pm",
       "artist": "Bob Dylan",
@@ -172,12 +178,6 @@
       "artist": "Elvis Presley",
       "title": "(Let Me Be Your) Teddy Bear",
       "album": "Loving You • 1957"
-    },
-    {
-      "time": "9:14 pm",
-      "artist": "blink-182",
-      "title": "I guess this is growing up",
-      "album": "Dude Ranch • 1997"
     }
   ]
 }
