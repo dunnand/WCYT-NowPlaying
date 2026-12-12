@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-12T08:16:26",
+  "updatedAt": "2026-12-12T08:16:36",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
-    "category": "AUDIO"
+    "artist": "TV on the Radio",
+    "title": "Satellite",
+    "album": "Young Liars • 2003",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "8:16 am",
-      "artist": "TV on the Radio",
-      "title": "Satellite"
-    },
     {
       "time": "8:21 am",
       "artist": "Stephen Malkmus",
@@ -26,9 +21,20 @@
       "time": "8:27 am",
       "artist": "Pantera",
       "title": "This Love"
+    },
+    {
+      "time": "8:34 am",
+      "artist": "Portishead",
+      "title": "Roads"
     }
   ],
   "recent": [
+    {
+      "time": "8:16 am",
+      "artist": "TV on the Radio",
+      "title": "Satellite",
+      "album": "Young Liars • 2003"
+    },
     {
       "time": "8:12 am",
       "artist": "Foals",
@@ -155,11 +161,6 @@
       "time": "6:18 am",
       "artist": "James Carr",
       "title": "The Dark End of the Street"
-    },
-    {
-      "time": "6:13 am",
-      "artist": "TV on the Radio",
-      "title": "Dreams"
     }
   ]
 }
