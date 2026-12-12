@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-11T22:04:56",
+  "updatedAt": "2026-12-11T22:08:46",
   "now": {
-    "artist": "Brian Eno",
-    "title": "King's Lead Hat",
-    "album": "Before and After Science • 1977",
+    "artist": "Bob Dylan",
+    "title": "Make You Feel My Love",
+    "album": "Make You Feel My Love • 1997",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:09 pm",
-      "artist": "Bob Dylan",
-      "title": "Make You Feel My Love"
-    },
     {
       "time": "10:12 pm",
       "artist": "Ricky Nelson",
@@ -26,9 +21,20 @@
       "time": "10:18 pm",
       "artist": "Bob Dylan",
       "title": "Corrina, Corrina"
+    },
+    {
+      "time": "10:20 pm",
+      "artist": "Florence + The Machine",
+      "title": "Shake It Out"
     }
   ],
   "recent": [
+    {
+      "time": "10:08 pm",
+      "artist": "Bob Dylan",
+      "title": "Make You Feel My Love",
+      "album": "Make You Feel My Love • 1997"
+    },
     {
       "time": "10:04 pm",
       "artist": "Brian Eno",
@@ -171,12 +177,6 @@
       "time": "8:42 pm",
       "artist": "blink-182",
       "title": "All the Small Things",
-      "album": "Enema of the State • 1999"
-    },
-    {
-      "time": "8:38 pm",
-      "artist": "blink-182",
-      "title": "Adam's Song",
       "album": "Enema of the State • 1999"
     }
   ]
