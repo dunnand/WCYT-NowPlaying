@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-12T10:55:57",
+  "updatedAt": "2026-12-12T11:00:30",
   "now": {
-    "artist": "John Lennon",
-    "title": "#9 Dream",
-    "album": "Walls and Bridges • 1974",
+    "artist": "The Cookies",
+    "title": "Chains",
+    "album": "single • 1962",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "11:00 am",
-      "artist": "The Cookies",
-      "title": "Chains"
-    },
     {
       "time": "11:03 am",
       "artist": "John Lennon",
@@ -26,9 +21,20 @@
       "time": "11:10 am",
       "artist": "Maurice Williams & The Zodiacs",
       "title": "Stay"
+    },
+    {
+      "time": "11:11 am",
+      "artist": "Yeah Yeah Yeahs",
+      "title": "Our Time"
     }
   ],
   "recent": [
+    {
+      "time": "11:00 am",
+      "artist": "The Cookies",
+      "title": "Chains",
+      "album": "single • 1962"
+    },
     {
       "time": "10:55 am",
       "artist": "John Lennon",
@@ -172,12 +178,6 @@
       "artist": "Bill Callahan",
       "title": "Riding for the Feeling",
       "album": "Apocalypse • 2011"
-    },
-    {
-      "time": "9:28 am",
-      "artist": "Dionne Warwick",
-      "title": "I Say A Little Prayer",
-      "album": "The Windows of the World • 1967"
     }
   ]
 }
