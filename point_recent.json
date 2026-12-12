@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-12T11:35:11",
+  "updatedAt": "2026-12-12T11:35:41",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Beatrix",
+    "title": "Dead Dog",
+    "album": "We Swallowed The Sky • 2026",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "11:35 am",
-      "artist": "Beatrix",
-      "title": "Dead Dog"
-    },
     {
       "time": "11:40 am",
       "artist": "Atlas Sound",
@@ -26,9 +21,20 @@
       "time": "11:48 am",
       "artist": "Rostam",
       "title": "Back Of A Truck"
+    },
+    {
+      "time": "11:51 am",
+      "artist": "The Jesus and Mary Chain",
+      "title": "Girl 71"
     }
   ],
   "recent": [
+    {
+      "time": "11:35 am",
+      "artist": "Beatrix",
+      "title": "Dead Dog",
+      "album": "We Swallowed The Sky • 2026"
+    },
     {
       "time": "11:28 am",
       "artist": "Radiohead",
@@ -172,12 +178,6 @@
       "artist": "Sadurn",
       "title": "the weight",
       "album": "The Underworld • 2026"
-    },
-    {
-      "time": "9:53 am",
-      "artist": "Beck",
-      "title": "Deadweight",
-      "album": "Odelay • 1996"
     }
   ]
 }
