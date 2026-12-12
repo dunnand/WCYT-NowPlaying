@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-11T22:12:11",
+  "updatedAt": "2026-12-11T22:14:13",
   "now": {
-    "artist": "Ricky Nelson",
-    "title": "I'm Walkin'",
-    "album": "Ricky • 1957",
+    "artist": "Daft Punk",
+    "title": "Something About Us",
+    "album": "Discovery • 2001",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:14 pm",
-      "artist": "Daft Punk",
-      "title": "Something About Us"
-    },
     {
       "time": "10:18 pm",
       "artist": "Bob Dylan",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "10:14 pm",
+      "artist": "Daft Punk",
+      "title": "Something About Us",
+      "album": "Discovery • 2001"
+    },
     {
       "time": "10:12 pm",
       "artist": "Ricky Nelson",
@@ -172,12 +173,6 @@
       "artist": "Bruce Springsteen",
       "title": "Because the Night",
       "album": "single • 1980"
-    },
-    {
-      "time": "8:45 pm",
-      "artist": "Bruce Springsteen",
-      "title": "Atlantic City",
-      "album": "Nebraska • 1982"
     }
   ]
 }
