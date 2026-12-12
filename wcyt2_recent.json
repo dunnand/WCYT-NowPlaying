@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-12T04:01:29",
+  "updatedAt": "2026-12-12T04:01:58",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Elvis Presley",
+    "title": "Blue Suede Shoes",
+    "album": "Elvis Presley • 1956",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:02 am",
-      "artist": "Elvis Presley",
-      "title": "Blue Suede Shoes"
-    },
     {
       "time": "4:04 am",
       "artist": "Songs Ohia",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "4:01 am",
+      "artist": "Elvis Presley",
+      "title": "Blue Suede Shoes",
+      "album": "Elvis Presley • 1956"
+    },
     {
       "time": "3:53 am",
       "artist": "Blur",
@@ -172,12 +173,6 @@
       "artist": "Peter Gabriel",
       "title": "Red Rain",
       "album": "So • 1986"
-    },
-    {
-      "time": "2:20 am",
-      "artist": "Tracy Chapman",
-      "title": "Give Me One Reason",
-      "album": "New Beginning • 1996"
     }
   ]
 }
