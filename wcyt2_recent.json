@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-11T20:03:35",
+  "updatedAt": "2026-12-11T20:08:08",
   "now": {
-    "artist": "Bob Marley and the Wailers",
-    "title": "Waiting In Vain",
-    "album": "Exodus • 1977",
+    "artist": "Bob Dylan",
+    "title": "Balad of a Thin Man",
+    "album": "Highway 61 Revisited • 1965",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:08 pm",
-      "artist": "Bob Dylan",
-      "title": "Balad of a Thin Man"
-    },
     {
       "time": "8:14 pm",
       "artist": "Bob Marley and the Wailers",
@@ -34,6 +29,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "8:08 pm",
+      "artist": "Bob Dylan",
+      "title": "Balad of a Thin Man",
+      "album": "Highway 61 Revisited • 1965"
+    },
     {
       "time": "8:03 pm",
       "artist": "Bob Marley and the Wailers",
@@ -164,11 +165,6 @@
       "time": "5:44 pm",
       "artist": "Bob Marley and the Wailers",
       "title": "Exodus"
-    },
-    {
-      "time": "5:39 pm",
-      "artist": "Billie Eilish",
-      "title": "Happier Than Ever"
     }
   ]
 }
