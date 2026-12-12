@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-12T02:29:59",
+  "updatedAt": "2026-12-12T02:30:20",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Peter Gabriel",
+    "title": "Shock the Monkey",
+    "album": "Peter Gabriel • 1982",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:30 am",
-      "artist": "Peter Gabriel",
-      "title": "Shock the Monkey"
-    },
     {
       "time": "2:35 am",
       "artist": "Aaron Frazer",
@@ -26,9 +21,20 @@
       "time": "2:42 am",
       "artist": "Grateful Dead",
       "title": "Casey Jones"
+    },
+    {
+      "time": "2:46 am",
+      "artist": "Sufjan Stevens",
+      "title": "Flint (For the Unemployed and Underpaid)"
     }
   ],
   "recent": [
+    {
+      "time": "2:30 am",
+      "artist": "Peter Gabriel",
+      "title": "Shock the Monkey",
+      "album": "Peter Gabriel • 1982"
+    },
     {
       "time": "2:24 am",
       "artist": "Peter Gabriel",
@@ -172,12 +178,6 @@
       "artist": "George Harrison",
       "title": "Isn't It a Pity",
       "album": "All Things Must Pass • 1970"
-    },
-    {
-      "time": "12:47 am",
-      "artist": "Ed Sheeran",
-      "title": "Thinking out Loud",
-      "album": "x • 2014"
     }
   ]
 }
