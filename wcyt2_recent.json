@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-11T19:02:30",
+  "updatedAt": "2026-12-11T19:06:33",
   "now": {
-    "artist": "Bob Dylan",
-    "title": "All I Really Want To Do",
-    "album": "Another Side of Bob Dylan • 1964",
+    "artist": "Bob Marley and the Wailers",
+    "title": "So Much Trouble In The World",
+    "album": "Survival • 1979",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:06 pm",
-      "artist": "Bob Marley and the Wailers",
-      "title": "So Much Trouble In The World"
-    },
     {
       "time": "7:10 pm",
       "artist": "Belle and Sebastian",
@@ -26,9 +21,20 @@
       "time": "7:21 pm",
       "artist": "Daft Punk",
       "title": "Digital Love"
+    },
+    {
+      "time": "7:26 pm",
+      "artist": "Daft Punk",
+      "title": "Robot Rock"
     }
   ],
   "recent": [
+    {
+      "time": "7:06 pm",
+      "artist": "Bob Marley and the Wailers",
+      "title": "So Much Trouble In The World",
+      "album": "Survival • 1979"
+    },
     {
       "time": "7:02 pm",
       "artist": "Bob Dylan",
@@ -172,12 +178,6 @@
       "artist": "Belle and Sebastian",
       "title": "Is It Wicked Not to Care?",
       "album": "The Boy with the Arab Strap • 1998"
-    },
-    {
-      "time": "5:18 pm",
-      "artist": "Daft Punk",
-      "title": "Lose Yourself to Dance (feat. Pharrell Williams)",
-      "album": "Random Access Memories • 2013"
     }
   ]
 }
