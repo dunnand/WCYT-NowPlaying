@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-12T14:02:15",
+  "updatedAt": "2026-12-12T14:04:57",
   "now": {
-    "artist": "Elvis Presley",
-    "title": "Love Me",
-    "album": "Elvis • 1956",
-    "category": "AUDIO"
+    "artist": "Yeah Yeah Yeahs",
+    "title": "Rich",
+    "album": "Fever To Tell • 2003",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "2:05 pm",
-      "artist": "Yeah Yeah Yeahs",
-      "title": "Rich"
-    },
     {
       "time": "2:09 pm",
       "artist": "The Beach Boys",
@@ -21,9 +16,20 @@
       "time": "2:11 pm",
       "artist": "Beyonce",
       "title": "Countdown"
+    },
+    {
+      "time": "2:15 pm",
+      "artist": "Superchunk",
+      "title": "Driveway to Driveway"
     }
   ],
   "recent": [
+    {
+      "time": "2:04 pm",
+      "artist": "Yeah Yeah Yeahs",
+      "title": "Rich",
+      "album": "Fever To Tell • 2003"
+    },
     {
       "time": "2:02 pm",
       "artist": "Elvis Presley",
@@ -167,12 +173,6 @@
       "artist": "Prince",
       "title": "Shockadelica",
       "album": "Shockadelica EP • 1987"
-    },
-    {
-      "time": "12:33 pm",
-      "artist": "Prince and The Revolution",
-      "title": "Kiss",
-      "album": "Parade • 1986"
     }
   ]
 }
