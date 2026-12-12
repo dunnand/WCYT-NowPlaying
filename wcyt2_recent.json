@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-12T05:58:41",
+  "updatedAt": "2026-12-12T06:03:14",
   "now": {
-    "artist": "Chicago",
-    "title": "Does Anybody Really Know What Time It Is?",
-    "album": "Chicago Transit Authority • 1969",
+    "artist": "Iggy Pop",
+    "title": "Some Weird Sin",
+    "album": "Lust for Life • 1977",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "6:03 am",
-      "artist": "Iggy Pop",
-      "title": "Some Weird Sin"
-    },
     {
       "time": "6:07 am",
       "artist": "Eric Clapton",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "6:03 am",
+      "artist": "Iggy Pop",
+      "title": "Some Weird Sin",
+      "album": "Lust for Life • 1977"
+    },
     {
       "time": "5:58 am",
       "artist": "Chicago",
@@ -172,12 +173,6 @@
       "artist": "Bruce Springsteen",
       "title": "Secret Garden",
       "album": "Jerry Maguire Soundtrack • 1997"
-    },
-    {
-      "time": "4:15 am",
-      "artist": "Enrique Iglesias",
-      "title": "I Like it",
-      "album": "Euphoria • 2010"
     }
   ]
 }
