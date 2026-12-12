@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-12T01:34:14",
+  "updatedAt": "2026-12-12T01:34:35",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Peter Gabriel",
+    "title": "Here Comes the Flood",
+    "album": "Peter Gabriel • 1982",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:34 am",
-      "artist": "Peter Gabriel",
-      "title": "Here Comes the Flood"
-    },
     {
       "time": "1:40 am",
       "artist": "Billie Eilish",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "1:34 am",
+      "artist": "Peter Gabriel",
+      "title": "Here Comes the Flood",
+      "album": "Peter Gabriel • 1982"
+    },
     {
       "time": "1:30 am",
       "artist": "Peter Gabriel",
@@ -172,12 +173,6 @@
       "artist": "Eno",
       "title": "Needles in the Camel's Eye",
       "album": "Here Come the Warm Jets • 1974"
-    },
-    {
-      "time": "11:01 pm",
-      "artist": "Foo Fighters",
-      "title": "Rope",
-      "album": "Wasting Light • 2011"
     }
   ]
 }
