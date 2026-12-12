@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-12T13:53:49",
+  "updatedAt": "2026-12-12T13:56:32",
   "now": {
-    "artist": "John Prine",
-    "title": "Sweet Revenge",
-    "album": "Sweet Revenge • 1973",
-    "category": "AUDIO"
+    "artist": "Bjork",
+    "title": "Hyperballad",
+    "album": "Post • 1995",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "1:56 pm",
-      "artist": "Bjork",
-      "title": "Hyperballad"
-    },
     {
       "time": "2:02 pm",
       "artist": "Elvis Presley",
@@ -21,9 +16,20 @@
       "time": "2:05 pm",
       "artist": "Yeah Yeah Yeahs",
       "title": "Rich"
+    },
+    {
+      "time": "2:09 pm",
+      "artist": "The Beach Boys",
+      "title": "Fun, Fun, Fun"
     }
   ],
   "recent": [
+    {
+      "time": "1:56 pm",
+      "artist": "Bjork",
+      "title": "Hyperballad",
+      "album": "Post • 1995"
+    },
     {
       "time": "1:53 pm",
       "artist": "John Prine",
@@ -167,12 +173,6 @@
       "artist": "Modest Mouse",
       "title": "Trailer Trash",
       "album": "Lonesome Crowded West • 1998"
-    },
-    {
-      "time": "12:24 pm",
-      "artist": "The Magnetic Fields",
-      "title": "Strange Powers",
-      "album": "Holiday • 1994"
     }
   ]
 }
