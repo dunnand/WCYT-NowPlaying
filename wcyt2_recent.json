@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-12T02:12:09",
+  "updatedAt": "2026-12-12T02:16:31",
   "now": {
-    "artist": "Beyonce",
-    "title": "Blue",
-    "album": "Beyonce • 2013",
+    "artist": "Sneaker Pimps",
+    "title": "6 Underground",
+    "album": "Becoming X • 1996",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:16 am",
-      "artist": "Sneaker Pimps",
-      "title": "6 Underground"
-    },
     {
       "time": "2:20 am",
       "artist": "Tracy Chapman",
@@ -21,9 +16,20 @@
       "time": "2:24 am",
       "artist": "Peter Gabriel",
       "title": "Red Rain"
+    },
+    {
+      "time": "2:30 am",
+      "artist": "Peter Gabriel",
+      "title": "Shock the Monkey"
     }
   ],
   "recent": [
+    {
+      "time": "2:16 am",
+      "artist": "Sneaker Pimps",
+      "title": "6 Underground",
+      "album": "Becoming X • 1996"
+    },
     {
       "time": "2:12 am",
       "artist": "Beyonce",
@@ -167,12 +173,6 @@
       "artist": "George Harrison",
       "title": "Blow Away",
       "album": "George Harrison • 1979"
-    },
-    {
-      "time": "12:37 am",
-      "artist": "Spoon",
-      "title": "The Way We Get By",
-      "album": "Kill The Moonlight • 2002"
     }
   ]
 }
