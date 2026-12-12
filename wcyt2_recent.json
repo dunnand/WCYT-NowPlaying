@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-12T04:01:58",
+  "updatedAt": "2026-12-12T04:03:59",
   "now": {
-    "artist": "Elvis Presley",
-    "title": "Blue Suede Shoes",
-    "album": "Elvis Presley • 1956",
-    "category": "AUDIO"
+    "artist": "Songs Ohia",
+    "title": "Farewell Transmission",
+    "album": "The Magnolia Electric Co • 2003",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "4:04 am",
-      "artist": "Songs Ohia",
-      "title": "Farewell Transmission"
-    },
     {
       "time": "4:11 am",
       "artist": "Diana Ross & The Supremes",
@@ -21,9 +16,20 @@
       "time": "4:15 am",
       "artist": "Enrique Iglesias",
       "title": "I Like it"
+    },
+    {
+      "time": "4:19 am",
+      "artist": "Bruce Springsteen",
+      "title": "Secret Garden"
     }
   ],
   "recent": [
+    {
+      "time": "4:03 am",
+      "artist": "Songs Ohia",
+      "title": "Farewell Transmission",
+      "album": "The Magnolia Electric Co • 2003"
+    },
     {
       "time": "4:01 am",
       "artist": "Elvis Presley",
@@ -167,12 +173,6 @@
       "artist": "Peter Gabriel",
       "title": "Shock the Monkey",
       "album": "Peter Gabriel • 1982"
-    },
-    {
-      "time": "2:24 am",
-      "artist": "Peter Gabriel",
-      "title": "Red Rain",
-      "album": "So • 1986"
     }
   ]
 }
