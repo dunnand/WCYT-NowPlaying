@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-11T19:57:31",
+  "updatedAt": "2026-12-11T19:57:42",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Bob Marley and the Wailers",
+    "title": "Three Little Birds",
+    "album": "Exodus • 1977",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:57 pm",
-      "artist": "Bob Marley and the Wailers",
-      "title": "Three Little Birds"
-    },
     {
       "time": "8:01 pm",
       "artist": "Bob Dylan",
@@ -26,9 +21,20 @@
       "time": "8:08 pm",
       "artist": "Bob Dylan",
       "title": "Balad of a Thin Man"
+    },
+    {
+      "time": "8:14 pm",
+      "artist": "Bob Marley and the Wailers",
+      "title": "War"
     }
   ],
   "recent": [
+    {
+      "time": "7:57 pm",
+      "artist": "Bob Marley and the Wailers",
+      "title": "Three Little Birds",
+      "album": "Exodus • 1977"
+    },
     {
       "time": "7:54 pm",
       "artist": "Billie Eilish",
@@ -156,11 +162,6 @@
       "time": "5:31 pm",
       "artist": "Bob Dylan",
       "title": "Most of the Time"
-    },
-    {
-      "time": "5:27 pm",
-      "artist": "Belle and Sebastian",
-      "title": "Like Dylan in the Movies"
     }
   ]
 }
