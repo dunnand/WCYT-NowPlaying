@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-11T20:31:43",
+  "updatedAt": "2026-12-11T20:34:25",
   "now": {
-    "artist": "Bob Dylan",
-    "title": "Blowin' in the Wind",
-    "album": "The Freewheelin Bob Dylan • 1963",
+    "artist": "David Bowie",
+    "title": "The Stars (Are Out Tonight)",
+    "album": "The Next Day • 2013",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:34 pm",
-      "artist": "David Bowie",
-      "title": "The Stars (Are Out Tonight)"
-    },
     {
       "time": "8:38 pm",
       "artist": "blink",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "8:34 pm",
+      "artist": "David Bowie",
+      "title": "The Stars (Are Out Tonight)",
+      "album": "The Next Day • 2013"
+    },
     {
       "time": "8:31 pm",
       "artist": "Bob Dylan",
@@ -165,11 +166,6 @@
       "time": "6:10 pm",
       "artist": "Solomon Linda's Original Evening Birds",
       "title": "Mbube"
-    },
-    {
-      "time": "6:06 pm",
-      "artist": "Belle and Sebastian",
-      "title": "Me and the Major"
     }
   ]
 }
