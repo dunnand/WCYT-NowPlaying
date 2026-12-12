@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-12T09:16:24",
+  "updatedAt": "2026-12-12T09:21:18",
   "now": {
-    "artist": "Ugly Casanova",
-    "title": "Barnacles",
-    "album": "Sharpen Your Teeth • 2002",
+    "artist": "Massive Attack",
+    "title": "Protection",
+    "album": "Protection • 1994",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:21 am",
-      "artist": "Massive Attack",
-      "title": "Protection"
-    },
     {
       "time": "9:29 am",
       "artist": "Joy Division",
@@ -26,9 +21,20 @@
       "time": "9:37 am",
       "artist": "Modest Mouse",
       "title": "Dashboard"
+    },
+    {
+      "time": "9:41 am",
+      "artist": "Kevin Morby",
+      "title": "100,000"
     }
   ],
   "recent": [
+    {
+      "time": "9:21 am",
+      "artist": "Massive Attack",
+      "title": "Protection",
+      "album": "Protection • 1994"
+    },
     {
       "time": "9:16 am",
       "artist": "Ugly Casanova",
@@ -150,11 +156,6 @@
       "time": "7:36 am",
       "artist": "King Gizzard & the Lizard Wizard",
       "title": "Angel"
-    },
-    {
-      "time": "7:32 am",
-      "artist": "Dummy",
-      "title": "Full Spectrum Dominance"
     }
   ]
 }
