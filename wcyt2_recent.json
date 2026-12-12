@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-11T20:27:00",
+  "updatedAt": "2026-12-11T20:31:43",
   "now": {
-    "artist": "Daft Punk",
-    "title": "Television Rules the Nation",
-    "album": "Human After All • 2005",
+    "artist": "Bob Dylan",
+    "title": "Blowin' in the Wind",
+    "album": "The Freewheelin Bob Dylan • 1963",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:32 pm",
-      "artist": "Bob Dylan",
-      "title": "Blowin' in the Wind"
-    },
     {
       "time": "8:34 pm",
       "artist": "David Bowie",
@@ -21,9 +16,25 @@
       "time": "8:38 pm",
       "artist": "blink",
       "title": "182 - Adam's Song"
+    },
+    {
+      "time": "8:42 pm",
+      "artist": "blink",
+      "title": "182 - All the Small Things"
+    },
+    {
+      "time": "8:45 pm",
+      "artist": "Bruce Springsteen",
+      "title": "Atlantic City"
     }
   ],
   "recent": [
+    {
+      "time": "8:31 pm",
+      "artist": "Bob Dylan",
+      "title": "Blowin' in the Wind",
+      "album": "The Freewheelin Bob Dylan • 1963"
+    },
     {
       "time": "8:27 pm",
       "artist": "Daft Punk",
@@ -159,11 +170,6 @@
       "time": "6:06 pm",
       "artist": "Belle and Sebastian",
       "title": "Me and the Major"
-    },
-    {
-      "time": "6:02 pm",
-      "artist": "Bob Marley and the Wailers",
-      "title": "Is This Love"
     }
   ]
 }
