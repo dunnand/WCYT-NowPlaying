@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-11T21:02:24",
+  "updatedAt": "2026-12-11T21:06:17",
   "now": {
-    "artist": "Daft Punk",
-    "title": "Face to Face",
-    "album": "Discovery • 2001",
+    "artist": "David Bowie",
+    "title": "Where Are We Now?",
+    "album": "The Next Day • 2013",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:06 pm",
-      "artist": "David Bowie",
-      "title": "Where Are We Now?"
-    },
     {
       "time": "9:10 pm",
       "artist": "The Wailers",
@@ -26,9 +21,20 @@
       "time": "9:17 pm",
       "artist": "Elvis Presley",
       "title": "(Let Me Be Your) Teddy Bear"
+    },
+    {
+      "time": "9:19 pm",
+      "artist": "Daft Punk",
+      "title": "Harder, Better, Faster, Stronger"
     }
   ],
   "recent": [
+    {
+      "time": "9:06 pm",
+      "artist": "David Bowie",
+      "title": "Where Are We Now?",
+      "album": "The Next Day • 2013"
+    },
     {
       "time": "9:02 pm",
       "artist": "Daft Punk",
@@ -172,12 +178,6 @@
       "artist": "David Bowie",
       "title": "Lazarus",
       "album": "Blackstar • 2016"
-    },
-    {
-      "time": "7:26 pm",
-      "artist": "Daft Punk",
-      "title": "Robot Rock",
-      "album": "Human After All • 2005"
     }
   ]
 }
