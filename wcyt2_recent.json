@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-12T16:20:34",
+  "updatedAt": "2026-12-12T16:20:44",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "KISS",
+    "title": "Black Diamond",
+    "album": "Kiss • 1974",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:21 pm",
-      "artist": "KISS",
-      "title": "Black Diamond"
-    },
     {
       "time": "4:24 pm",
       "artist": "Jefferson Airplane",
@@ -26,9 +21,20 @@
       "time": "4:30 pm",
       "artist": "Herb Alpert & The Tijuana Brass",
       "title": "Taste Of Honey"
+    },
+    {
+      "time": "4:33 pm",
+      "artist": "KISS",
+      "title": "Deuce"
     }
   ],
   "recent": [
+    {
+      "time": "4:20 pm",
+      "artist": "KISS",
+      "title": "Black Diamond",
+      "album": "Kiss • 1974"
+    },
     {
       "time": "4:15 pm",
       "artist": "Childish Gambino",
@@ -172,12 +178,6 @@
       "artist": "Fats Domino",
       "title": "Blueberry Hill",
       "album": "This Is Fats Domino! • 1956"
-    },
-    {
-      "time": "2:41 pm",
-      "artist": "System of a Down",
-      "title": "Spiders",
-      "album": "System Of A Down • 1999"
     }
   ]
 }
