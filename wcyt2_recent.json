@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-12T00:59:05",
+  "updatedAt": "2026-12-12T01:01:46",
   "now": {
-    "artist": "Green Day",
-    "title": "Sassafras Roots",
-    "album": "Dookie • 1994",
-    "category": "AUDIO"
+    "artist": "Beach House",
+    "title": "Space Song",
+    "album": "Depression Cherry • 2015",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "1:01 am",
-      "artist": "Beach House",
-      "title": "Space Song"
-    },
     {
       "time": "1:07 am",
       "artist": "Snow Patrol",
@@ -21,9 +16,20 @@
       "time": "1:12 am",
       "artist": "Sufjan Stevens",
       "title": "Casimir Pulaski Day"
+    },
+    {
+      "time": "1:18 am",
+      "artist": "FKA twigs",
+      "title": "holy terrain"
     }
   ],
   "recent": [
+    {
+      "time": "1:01 am",
+      "artist": "Beach House",
+      "title": "Space Song",
+      "album": "Depression Cherry • 2015"
+    },
     {
       "time": "12:59 am",
       "artist": "Green Day",
@@ -167,12 +173,6 @@
       "artist": "Bruce Springsteen",
       "title": "Mansion on the Hill",
       "album": "Nebraska • 1982"
-    },
-    {
-      "time": "10:31 pm",
-      "artist": "The Boo Radleys",
-      "title": "Barney (...and Me)",
-      "album": "Giant Steps • 1993"
     }
   ]
 }
