@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-12T07:50:21",
+  "updatedAt": "2026-12-12T07:50:42",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "bar italia",
+    "title": "rooster",
+    "album": "Some Like It Hot • 2025",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:50 am",
-      "artist": "bar italia",
-      "title": "rooster"
-    },
     {
       "time": "7:56 am",
       "artist": "Wilco",
@@ -26,9 +21,20 @@
       "time": "8:04 am",
       "artist": "Clap Your Hands Say Yeah",
       "title": "Late Wish"
+    },
+    {
+      "time": "8:10 am",
+      "artist": "Fontaines D.C.",
+      "title": "Japan"
     }
   ],
   "recent": [
+    {
+      "time": "7:50 am",
+      "artist": "bar italia",
+      "title": "rooster",
+      "album": "Some Like It Hot • 2025"
+    },
     {
       "time": "7:47 am",
       "artist": "Slow Pulp",
@@ -172,12 +178,6 @@
       "artist": "XTC",
       "title": "Dear God",
       "album": "Dear God (single) • 1986"
-    },
-    {
-      "time": "6:15 am",
-      "artist": "The Undertones",
-      "title": "My Perfect Cousin",
-      "album": "Hypnotised • 1980"
     }
   ]
 }
