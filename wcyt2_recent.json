@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-12T07:50:22",
+  "updatedAt": "2026-12-12T07:54:03",
   "now": {
-    "artist": "The Jacksons",
-    "title": "Shake Your Body (Down to the Ground)",
-    "album": "Destiny • 1978",
+    "artist": "James Taylor",
+    "title": "Carolina In My Mind",
+    "album": "James Taylor • 1968",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:54 am",
-      "artist": "James Taylor",
-      "title": "Carolina In My Mind"
-    },
     {
       "time": "7:58 am",
       "artist": "James Brown",
@@ -26,9 +21,20 @@
       "time": "8:12 am",
       "artist": "Foals",
       "title": "My Number"
+    },
+    {
+      "time": "8:17 am",
+      "artist": "TV on the Radio",
+      "title": "Satellite"
     }
   ],
   "recent": [
+    {
+      "time": "7:54 am",
+      "artist": "James Taylor",
+      "title": "Carolina In My Mind",
+      "album": "James Taylor • 1968"
+    },
     {
       "time": "7:50 am",
       "artist": "The Jacksons",
@@ -151,11 +157,6 @@
       "time": "6:03 am",
       "artist": "Iggy Pop",
       "title": "Some Weird Sin"
-    },
-    {
-      "time": "5:58 am",
-      "artist": "Chicago",
-      "title": "Does Anybody Really Know What Time It Is?"
     }
   ]
 }
