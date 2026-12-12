@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-11T20:08:08",
+  "updatedAt": "2026-12-11T20:14:00",
   "now": {
-    "artist": "Bob Dylan",
-    "title": "Balad of a Thin Man",
-    "album": "Highway 61 Revisited • 1965",
+    "artist": "Bob Marley and the Wailers",
+    "title": "War",
+    "album": "Rastaman Vibration • 1976",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:14 pm",
-      "artist": "Bob Marley and the Wailers",
-      "title": "War"
-    },
     {
       "time": "8:17 pm",
       "artist": "Belle and Sebastian",
@@ -26,9 +21,20 @@
       "time": "8:27 pm",
       "artist": "Daft Punk",
       "title": "Television Rules the Nation"
+    },
+    {
+      "time": "8:32 pm",
+      "artist": "Bob Dylan",
+      "title": "Blowin' in the Wind"
     }
   ],
   "recent": [
+    {
+      "time": "8:13 pm",
+      "artist": "Bob Marley and the Wailers",
+      "title": "War",
+      "album": "Rastaman Vibration • 1976"
+    },
     {
       "time": "8:08 pm",
       "artist": "Bob Dylan",
@@ -160,11 +166,6 @@
       "time": "5:49 pm",
       "artist": "Ben E. King",
       "title": "Stand by Me"
-    },
-    {
-      "time": "5:44 pm",
-      "artist": "Bob Marley and the Wailers",
-      "title": "Exodus"
     }
   ]
 }
