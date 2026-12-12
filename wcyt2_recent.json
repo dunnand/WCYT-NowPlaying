@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-11T20:17:28",
+  "updatedAt": "2026-12-11T20:24:33",
   "now": {
-    "artist": "Belle and Sebastian",
-    "title": "This Is Just A Modern Rock Song",
-    "album": "This Is Just A Modern Rock Song • 1998",
-    "category": "TUNES"
+    "artist": "Platters",
+    "title": "(You've Got) The Magic Touch",
+    "album": "single • 1956",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:24 pm",
-      "artist": "Platters",
-      "title": "(You've Got) The Magic Touch"
-    },
     {
       "time": "8:27 pm",
       "artist": "Daft Punk",
@@ -26,9 +21,20 @@
       "time": "8:34 pm",
       "artist": "David Bowie",
       "title": "The Stars (Are Out Tonight)"
+    },
+    {
+      "time": "8:38 pm",
+      "artist": "blink",
+      "title": "182 - Adam's Song"
     }
   ],
   "recent": [
+    {
+      "time": "8:24 pm",
+      "artist": "Platters",
+      "title": "(You've Got) The Magic Touch",
+      "album": "single • 1956"
+    },
     {
       "time": "8:17 pm",
       "artist": "Belle and Sebastian",
@@ -162,11 +168,6 @@
       "time": "5:55 pm",
       "artist": "Bob Dylan",
       "title": "A Hard Rain's A-Gonna Fall"
-    },
-    {
-      "time": "5:52 pm",
-      "artist": "Bob Marley and the Wailers",
-      "title": "Get Up, Stand Up"
     }
   ]
 }
