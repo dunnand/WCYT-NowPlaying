@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-11T19:21:19",
+  "updatedAt": "2026-12-11T19:26:12",
   "now": {
     "artist": "Daft Punk",
-    "title": "Digital Love",
-    "album": "Discovery • 2001",
+    "title": "Robot Rock",
+    "album": "Human After All • 2005",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:26 pm",
-      "artist": "Daft Punk",
-      "title": "Robot Rock"
-    },
     {
       "time": "7:31 pm",
       "artist": "David Bowie",
@@ -26,9 +21,20 @@
       "time": "7:42 pm",
       "artist": "Belle and Sebastian",
       "title": "The State I Am In"
+    },
+    {
+      "time": "7:47 pm",
+      "artist": "Bob Marley and the Wailers",
+      "title": "Could You Be Loved"
     }
   ],
   "recent": [
+    {
+      "time": "7:26 pm",
+      "artist": "Daft Punk",
+      "title": "Robot Rock",
+      "album": "Human After All • 2005"
+    },
     {
       "time": "7:21 pm",
       "artist": "Daft Punk",
@@ -149,11 +155,6 @@
       "time": "5:00 pm",
       "artist": "Belle and Sebastian",
       "title": "If You're Feeling Sinister"
-    },
-    {
-      "time": "4:56 pm",
-      "artist": "Bob Marley and the Wailers",
-      "title": "Concrete Jungle"
     }
   ]
 }
