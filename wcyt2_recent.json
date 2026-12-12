@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-12T04:44:20",
+  "updatedAt": "2026-12-12T04:48:33",
   "now": {
     "artist": "Grateful Dead",
-    "title": "Scarlet Begonias",
-    "album": "From the Mars Hotel • 1974",
+    "title": "Sugar Magnolia",
+    "album": "American Beauty • 1970",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:48 am",
-      "artist": "Grateful Dead",
-      "title": "Sugar Magnolia"
-    },
     {
       "time": "4:52 am",
       "artist": "U2",
@@ -26,9 +21,20 @@
       "time": "4:59 am",
       "artist": "Grateful Dead",
       "title": "Truckin'"
+    },
+    {
+      "time": "5:04 am",
+      "artist": "Cocteau Twins",
+      "title": "Iceblink Luck"
     }
   ],
   "recent": [
+    {
+      "time": "4:48 am",
+      "artist": "Grateful Dead",
+      "title": "Sugar Magnolia",
+      "album": "American Beauty • 1970"
+    },
     {
       "time": "4:44 am",
       "artist": "Grateful Dead",
@@ -172,12 +178,6 @@
       "artist": "Sheryl Crow",
       "title": "Soak Up The Sun",
       "album": "Cmon, Cmon • 2002"
-    },
-    {
-      "time": "3:01 am",
-      "artist": "BADBADNOTGOOD",
-      "title": "Time Moves Slow (feat. Sam Herring)",
-      "album": "IV • 2016"
     }
   ]
 }
