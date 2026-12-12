@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-12T15:57:33",
+  "updatedAt": "2026-12-12T16:01:22",
   "now": {
-    "artist": "Foo Fighters",
-    "title": "Monkey Wrench",
-    "album": "The Colour and the Shape • 1997",
-    "category": "AUDIO"
+    "artist": "Pavement",
+    "title": "Shady Lane / J vs. S",
+    "album": "Brighten the Corners • 1997",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "4:01 pm",
-      "artist": "Pavement",
-      "title": "Shady Lane / J vs. S"
-    },
     {
       "time": "4:05 pm",
       "artist": "Public Enemy",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "4:01 pm",
+      "artist": "Pavement",
+      "title": "Shady Lane / J vs. S",
+      "album": "Brighten the Corners • 1997"
+    },
     {
       "time": "3:57 pm",
       "artist": "Foo Fighters",
@@ -172,12 +173,6 @@
       "artist": "Joni Mitchell",
       "title": "Free Man in Paris",
       "album": "Court and Spark • 1974"
-    },
-    {
-      "time": "2:29 pm",
-      "artist": "Herman's Hermits",
-      "title": "I'm Into Something Good",
-      "album": "Herman's Hermits • 1965"
     }
   ]
 }
