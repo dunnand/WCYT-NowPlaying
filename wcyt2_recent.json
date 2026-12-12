@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-12T10:49:22",
+  "updatedAt": "2026-12-12T10:49:33",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "John Cale",
+    "title": "Paris 1919",
+    "album": "Paris 1919 • 1973",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:49 am",
-      "artist": "John Cale",
-      "title": "Paris 1919"
-    },
     {
       "time": "10:53 am",
       "artist": "13th Floor Elevators",
@@ -26,9 +21,20 @@
       "time": "11:01 am",
       "artist": "The Cookies",
       "title": "Chains"
+    },
+    {
+      "time": "11:03 am",
+      "artist": "John Lennon",
+      "title": "Imagine"
     }
   ],
   "recent": [
+    {
+      "time": "10:49 am",
+      "artist": "John Cale",
+      "title": "Paris 1919",
+      "album": "Paris 1919 • 1973"
+    },
     {
       "time": "10:45 am",
       "artist": "James Brown",
@@ -172,12 +178,6 @@
       "artist": "Moonglows",
       "title": "Sincerely",
       "album": "Single • 1954"
-    },
-    {
-      "time": "9:18 am",
-      "artist": "Pulp",
-      "title": "Sorted for E's & Wizz",
-      "album": "Different Class • 1995"
     }
   ]
 }
