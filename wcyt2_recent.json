@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-11T22:14:13",
+  "updatedAt": "2026-12-11T22:17:56",
   "now": {
-    "artist": "Daft Punk",
-    "title": "Something About Us",
-    "album": "Discovery • 2001",
+    "artist": "Bob Dylan",
+    "title": "Corrina, Corrina",
+    "album": "The Freewheelin Bob Dylan • 1963",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:18 pm",
-      "artist": "Bob Dylan",
-      "title": "Corrina, Corrina"
-    },
     {
       "time": "10:20 pm",
       "artist": "Florence + The Machine",
@@ -21,9 +16,25 @@
       "time": "10:25 pm",
       "artist": "Bob Dylan",
       "title": "Not Dark Yet"
+    },
+    {
+      "time": "10:31 pm",
+      "artist": "The Boo Radleys",
+      "title": "Barney (...and Me)"
+    },
+    {
+      "time": "10:36 pm",
+      "artist": "Bruce Springsteen",
+      "title": "Mansion on the Hill"
     }
   ],
   "recent": [
+    {
+      "time": "10:17 pm",
+      "artist": "Bob Dylan",
+      "title": "Corrina, Corrina",
+      "album": "The Freewheelin Bob Dylan • 1963"
+    },
     {
       "time": "10:14 pm",
       "artist": "Daft Punk",
@@ -167,12 +178,6 @@
       "artist": "Aaron Frazer",
       "title": "Over You",
       "album": "Introducing... • 2021"
-    },
-    {
-      "time": "8:49 pm",
-      "artist": "Bruce Springsteen",
-      "title": "Because the Night",
-      "album": "single • 1980"
     }
   ]
 }
