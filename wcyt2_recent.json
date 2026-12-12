@@ -1,19 +1,14 @@
 {
-  "updatedAt": "2026-12-12T16:33:02",
+  "updatedAt": "2026-12-12T16:36:00",
   "now": {
-    "artist": "KISS",
-    "title": "Deuce",
-    "album": "Kiss • 1974",
+    "artist": "Aerosmith",
+    "title": "Amazing",
+    "album": "Get a Grip • 1993",
     "category": "AUDIO"
   },
   "comingUp": [
     {
-      "time": "4:36 pm",
-      "artist": "Aerosmith",
-      "title": "Amazing"
-    },
-    {
-      "time": "4:41 pm",
+      "time": "4:40 pm",
       "artist": "Coasters",
       "title": "Poison Ivy"
     },
@@ -21,9 +16,20 @@
       "time": "4:43 pm",
       "artist": "The Killers",
       "title": "Somebody Told Me"
+    },
+    {
+      "time": "4:47 pm",
+      "artist": "The Four Seasons",
+      "title": "Sherry"
     }
   ],
   "recent": [
+    {
+      "time": "4:35 pm",
+      "artist": "Aerosmith",
+      "title": "Amazing",
+      "album": "Get a Grip • 1993"
+    },
     {
       "time": "4:33 pm",
       "artist": "KISS",
@@ -167,12 +173,6 @@
       "artist": "Silver Jews",
       "title": "Random Rules",
       "album": "American Water • 1998"
-    },
-    {
-      "time": "2:56 pm",
-      "artist": "Mercury Rev",
-      "title": "Delta Sun Bottleneck Stomp",
-      "album": "Deserter's Songs • 1991"
     }
   ]
 }
