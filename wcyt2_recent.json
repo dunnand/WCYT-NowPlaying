@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-11T20:42:24",
+  "updatedAt": "2026-12-11T20:42:33",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "blink-182",
+    "title": "All the Small Things",
+    "album": "Enema of the State • 1999",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:42 pm",
-      "artist": "blink",
-      "title": "182 - All the Small Things"
-    },
     {
       "time": "8:45 pm",
       "artist": "Bruce Springsteen",
@@ -26,9 +21,20 @@
       "time": "8:52 pm",
       "artist": "Aaron Frazer",
       "title": "Over You"
+    },
+    {
+      "time": "8:55 pm",
+      "artist": "Daft Punk",
+      "title": "Aerodynamic"
     }
   ],
   "recent": [
+    {
+      "time": "8:42 pm",
+      "artist": "blink-182",
+      "title": "All the Small Things",
+      "album": "Enema of the State • 1999"
+    },
     {
       "time": "8:38 pm",
       "artist": "blink-182",
@@ -167,11 +173,6 @@
       "time": "6:17 pm",
       "artist": "Bob Dylan",
       "title": "All Along the Watchtower"
-    },
-    {
-      "time": "6:12 pm",
-      "artist": "Common",
-      "title": "Love Is..."
     }
   ]
 }
