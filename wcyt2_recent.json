@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-12T08:56:24",
+  "updatedAt": "2026-12-12T09:03:48",
   "now": {
-    "artist": "James Brown",
-    "title": "The Payback",
-    "album": "The Payback • 1974",
+    "artist": "The Beach Boys",
+    "title": "Sloop John B.",
+    "album": "Pet Sounds • 1966",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:04 am",
-      "artist": "The Beach Boys",
-      "title": "Sloop John B."
-    },
     {
       "time": "9:06 am",
       "artist": "Jimi Hendrix",
@@ -34,6 +29,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "9:03 am",
+      "artist": "The Beach Boys",
+      "title": "Sloop John B.",
+      "album": "Pet Sounds • 1966"
+    },
     {
       "time": "8:56 am",
       "artist": "James Brown",
@@ -171,11 +172,6 @@
       "time": "7:02 am",
       "artist": "Isaac Hayes",
       "title": "Theme From \"Shaft\""
-    },
-    {
-      "time": "6:59 am",
-      "artist": "Dusty Springfield",
-      "title": "Wishin' And Hopin'"
     }
   ]
 }
