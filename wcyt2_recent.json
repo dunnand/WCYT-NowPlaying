@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-11T22:40:29",
+  "updatedAt": "2026-12-11T22:44:41",
   "now": {
-    "artist": "Bruce Springsteen",
-    "title": "Nebraska",
-    "album": "Nebraska • 1982",
+    "artist": "Bob Dylan",
+    "title": "False Prophet",
+    "album": "Rough and Rowdy Ways • 2020",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:45 pm",
-      "artist": "Bob Dylan",
-      "title": "False Prophet"
-    },
     {
       "time": "10:50 pm",
       "artist": "Daft Punk",
@@ -26,9 +21,20 @@
       "time": "10:58 pm",
       "artist": "The Dandy Warhols",
       "title": "Bohemian Like You"
+    },
+    {
+      "time": "11:01 pm",
+      "artist": "Foo Fighters",
+      "title": "Rope"
     }
   ],
   "recent": [
+    {
+      "time": "10:44 pm",
+      "artist": "Bob Dylan",
+      "title": "False Prophet",
+      "album": "Rough and Rowdy Ways • 2020"
+    },
     {
       "time": "10:40 pm",
       "artist": "Bruce Springsteen",
@@ -172,12 +178,6 @@
       "artist": "blink-182",
       "title": "I guess this is growing up",
       "album": "Dude Ranch • 1997"
-    },
-    {
-      "time": "9:10 pm",
-      "artist": "The Wailers",
-      "title": "Burnin' and Lootin'",
-      "album": "Burnin' • 1973"
     }
   ]
 }
