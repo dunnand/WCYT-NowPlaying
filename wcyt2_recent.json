@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-12T12:00:35",
+  "updatedAt": "2026-12-12T12:04:28",
   "now": {
-    "artist": "John Lennon",
-    "title": "Mind Games",
-    "album": "Mind Games • 1973",
-    "category": "AUDIO"
+    "artist": "Elliott Smith",
+    "title": "Waltz #2 (XO)",
+    "album": "XO • 1998",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "12:04 pm",
-      "artist": "Elliott Smith",
-      "title": "Waltz #2 (XO)"
-    },
     {
       "time": "12:09 pm",
       "artist": "Sister Rosetta Tharpe",
@@ -21,9 +16,20 @@
       "time": "12:12 pm",
       "artist": "Sun Kil Moon",
       "title": "Carry Me Ohio"
+    },
+    {
+      "time": "12:18 pm",
+      "artist": "Gary Lewis & The Playboys",
+      "title": "She's Just My Style"
     }
   ],
   "recent": [
+    {
+      "time": "12:04 pm",
+      "artist": "Elliott Smith",
+      "title": "Waltz #2 (XO)",
+      "album": "XO • 1998"
+    },
     {
       "time": "12:00 pm",
       "artist": "John Lennon",
@@ -167,12 +173,6 @@
       "artist": "Rembrandts",
       "title": "I'll Be There For You",
       "album": "L.P. • 1995"
-    },
-    {
-      "time": "10:31 am",
-      "artist": "Wilson Phillips",
-      "title": "Impulsive",
-      "album": "Wilson Phillips • 1990"
     }
   ]
 }
