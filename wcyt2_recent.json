@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-12T03:49:50",
+  "updatedAt": "2026-12-12T03:54:03",
   "now": {
-    "artist": "Grateful Dead",
-    "title": "Ripple",
-    "album": "American Beauty • 1970",
-    "category": "AUDIO"
+    "artist": "Blur",
+    "title": "Tender",
+    "album": "13 • 1999",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "3:54 am",
-      "artist": "Blur",
-      "title": "Tender"
-    },
     {
       "time": "4:02 am",
       "artist": "Elvis Presley",
@@ -21,9 +16,20 @@
       "time": "4:04 am",
       "artist": "Songs Ohia",
       "title": "Farewell Transmission"
+    },
+    {
+      "time": "4:11 am",
+      "artist": "Diana Ross & The Supremes",
+      "title": "Someday We'll Be Together"
     }
   ],
   "recent": [
+    {
+      "time": "3:53 am",
+      "artist": "Blur",
+      "title": "Tender",
+      "album": "13 • 1999"
+    },
     {
       "time": "3:49 am",
       "artist": "Grateful Dead",
@@ -167,12 +173,6 @@
       "artist": "Tracy Chapman",
       "title": "Give Me One Reason",
       "album": "New Beginning • 1996"
-    },
-    {
-      "time": "2:16 am",
-      "artist": "Sneaker Pimps",
-      "title": "6 Underground",
-      "album": "Becoming X • 1996"
     }
   ]
 }
