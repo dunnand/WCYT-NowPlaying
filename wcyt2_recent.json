@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-11T22:25:09",
+  "updatedAt": "2026-12-11T22:31:32",
   "now": {
-    "artist": "Bob Dylan",
-    "title": "Not Dark Yet",
-    "album": "Time Out of Mind • 1997",
+    "artist": "The Boo Radleys",
+    "title": "Barney (...and Me)",
+    "album": "Giant Steps • 1993",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:31 pm",
-      "artist": "The Boo Radleys",
-      "title": "Barney (...and Me)"
-    },
     {
       "time": "10:36 pm",
       "artist": "Bruce Springsteen",
@@ -21,9 +16,25 @@
       "time": "10:40 pm",
       "artist": "Bruce Springsteen",
       "title": "Nebraska"
+    },
+    {
+      "time": "10:45 pm",
+      "artist": "Bob Dylan",
+      "title": "False Prophet"
+    },
+    {
+      "time": "10:50 pm",
+      "artist": "Daft Punk",
+      "title": "Technologic"
     }
   ],
   "recent": [
+    {
+      "time": "10:31 pm",
+      "artist": "The Boo Radleys",
+      "title": "Barney (...and Me)",
+      "album": "Giant Steps • 1993"
+    },
     {
       "time": "10:25 pm",
       "artist": "Bob Dylan",
@@ -167,12 +178,6 @@
       "artist": "Daft Punk",
       "title": "Face to Face",
       "album": "Discovery • 2001"
-    },
-    {
-      "time": "8:58 pm",
-      "artist": "Bob Marley and the Wailers",
-      "title": "Zimbabwe",
-      "album": "Survival • 1979"
     }
   ]
 }
