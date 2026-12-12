@@ -1,19 +1,40 @@
 {
-  "updatedAt": "2026-12-11T23:01:11",
+  "updatedAt": "2026-12-11T23:05:32",
   "now": {
-    "artist": "Foo Fighters",
-    "title": "Rope",
-    "album": "Wasting Light • 2011",
+    "artist": "Eno",
+    "title": "Needles in the Camel's Eye",
+    "album": "Here Come the Warm Jets • 1974",
     "category": "AUDIO"
   },
   "comingUp": [
     {
-      "time": "11:05 pm",
-      "artist": "Eno",
-      "title": "Needles in the Camel's Eye"
+      "time": "11:08 pm",
+      "artist": "Liz Phair",
+      "title": "6'1\""
+    },
+    {
+      "time": "11:11 pm",
+      "artist": "The Afghan Whigs",
+      "title": "Algiers"
+    },
+    {
+      "time": "11:16 pm",
+      "artist": "Kings of Leon",
+      "title": "Closer"
+    },
+    {
+      "time": "11:19 pm",
+      "artist": "Kings of Leon",
+      "title": "Fans"
     }
   ],
   "recent": [
+    {
+      "time": "11:05 pm",
+      "artist": "Eno",
+      "title": "Needles in the Camel's Eye",
+      "album": "Here Come the Warm Jets • 1974"
+    },
     {
       "time": "11:01 pm",
       "artist": "Foo Fighters",
@@ -157,12 +178,6 @@
       "artist": "blink-182",
       "title": "What's My Age Again?",
       "album": "Enema of the State • 1999"
-    },
-    {
-      "time": "9:27 pm",
-      "artist": "Erykah Badu",
-      "title": "Window Seat",
-      "album": "New Amerykah, Part Two: Return of the Ankh • 2010"
     }
   ]
 }
