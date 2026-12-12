@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-12T04:19:10",
+  "updatedAt": "2026-12-12T04:23:37",
   "now": {
-    "artist": "Bruce Springsteen",
-    "title": "Secret Garden",
-    "album": "Jerry Maguire Soundtrack • 1997",
+    "artist": "Celine Dion",
+    "title": "The Power Of Love",
+    "album": "The Colour of My Love • 1993",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:23 am",
-      "artist": "Celine Dion",
-      "title": "The Power Of Love"
-    },
     {
       "time": "4:29 am",
       "artist": "Pet Shop Boys",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "4:23 am",
+      "artist": "Celine Dion",
+      "title": "The Power Of Love",
+      "album": "The Colour of My Love • 1993"
+    },
     {
       "time": "4:19 am",
       "artist": "Bruce Springsteen",
@@ -172,12 +173,6 @@
       "artist": "Sufjan Stevens",
       "title": "Flint (For the Unemployed and Underpaid)",
       "album": "Michigan • 2003"
-    },
-    {
-      "time": "2:42 am",
-      "artist": "Grateful Dead",
-      "title": "Casey Jones",
-      "album": "Workingman's Dead • 1970"
     }
   ]
 }
