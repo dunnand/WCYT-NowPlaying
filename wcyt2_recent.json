@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-12T02:42:06",
+  "updatedAt": "2026-12-12T02:42:17",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Grateful Dead",
+    "title": "Casey Jones",
+    "album": "Workingman's Dead • 1970",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:42 am",
-      "artist": "Grateful Dead",
-      "title": "Casey Jones"
-    },
     {
       "time": "2:46 am",
       "artist": "Sufjan Stevens",
@@ -31,9 +26,20 @@
       "time": "2:57 am",
       "artist": "Steve Earle",
       "title": "The Mountain"
+    },
+    {
+      "time": "3:01 am",
+      "artist": "BADBADNOTGOOD",
+      "title": "Time Moves Slow (feat. Sam Herring)"
     }
   ],
   "recent": [
+    {
+      "time": "2:42 am",
+      "artist": "Grateful Dead",
+      "title": "Casey Jones",
+      "album": "Workingman's Dead • 1970"
+    },
     {
       "time": "2:38 am",
       "artist": "Sleater-Kinney",
@@ -177,12 +183,6 @@
       "artist": "Snow Patrol",
       "title": "Run",
       "album": "Final Straw • 2003"
-    },
-    {
-      "time": "1:01 am",
-      "artist": "Beach House",
-      "title": "Space Song",
-      "album": "Depression Cherry • 2015"
     }
   ]
 }
