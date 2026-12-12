@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-12T01:52:33",
+  "updatedAt": "2026-12-12T01:52:55",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Beach House",
+    "title": "Dark Spring",
+    "album": "7 • 2018",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:53 am",
-      "artist": "Beach House",
-      "title": "Dark Spring"
-    },
     {
       "time": "1:56 am",
       "artist": "Beach House",
@@ -26,9 +21,20 @@
       "time": "2:02 am",
       "artist": "Phoebe Bridgers",
       "title": "Anything"
+    },
+    {
+      "time": "2:05 am",
+      "artist": "Caroline Rose",
+      "title": "Calm"
     }
   ],
   "recent": [
+    {
+      "time": "1:52 am",
+      "artist": "Beach House",
+      "title": "Dark Spring",
+      "album": "7 • 2018"
+    },
     {
       "time": "1:49 am",
       "artist": "Ok Cowgirl",
@@ -154,11 +160,6 @@
       "time": "12:03 am",
       "artist": "Swapmeet",
       "title": "I Know!"
-    },
-    {
-      "time": "11:56 pm",
-      "artist": "Hurray for the Riff Raff",
-      "title": "Utopian Impulse"
     }
   ]
 }
