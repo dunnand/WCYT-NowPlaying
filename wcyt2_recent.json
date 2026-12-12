@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-12T17:00:40",
+  "updatedAt": "2026-12-12T17:00:50",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Queen",
+    "title": "Dragon Attack",
+    "album": "The Game • 1980",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:01 pm",
-      "artist": "Queen",
-      "title": "Dragon Attack"
-    },
     {
       "time": "5:05 pm",
       "artist": "Queen",
@@ -26,9 +21,20 @@
       "time": "5:14 pm",
       "artist": "KISS",
       "title": "I Was Made for Lovin' You"
+    },
+    {
+      "time": "5:18 pm",
+      "artist": "KISS",
+      "title": "Rock and Roll All Nite"
     }
   ],
   "recent": [
+    {
+      "time": "5:00 pm",
+      "artist": "Queen",
+      "title": "Dragon Attack",
+      "album": "The Game • 1980"
+    },
     {
       "time": "4:55 pm",
       "artist": "Aphex Twin",
@@ -172,12 +178,6 @@
       "artist": "FKA twigs",
       "title": "Two Weeks",
       "album": "LP1 • 2014"
-    },
-    {
-      "time": "3:25 pm",
-      "artist": "The Unicorns",
-      "title": "Rocket Ship",
-      "album": "Who Will Cut Our Hair When We're Gone • 2003"
     }
   ]
 }
