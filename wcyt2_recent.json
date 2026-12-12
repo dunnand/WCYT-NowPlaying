@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-12T11:03:02",
+  "updatedAt": "2026-12-12T11:05:53",
   "now": {
-    "artist": "John Lennon",
-    "title": "Imagine",
-    "album": "Imagine • 1971",
+    "artist": "Santana",
+    "title": "Smooth Feat. Rob Thomas",
+    "album": "Supernatural • 1999",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "11:06 am",
-      "artist": "Santana",
-      "title": "Smooth Feat. Rob Thomas"
-    },
     {
       "time": "11:10 am",
       "artist": "Maurice Williams & The Zodiacs",
@@ -21,9 +16,20 @@
       "time": "11:11 am",
       "artist": "Yeah Yeah Yeahs",
       "title": "Our Time"
+    },
+    {
+      "time": "11:15 am",
+      "artist": "The Beach Boys",
+      "title": "When I Grow Up (To Be A Man)"
     }
   ],
   "recent": [
+    {
+      "time": "11:05 am",
+      "artist": "Santana",
+      "title": "Smooth Feat. Rob Thomas",
+      "album": "Supernatural • 1999"
+    },
     {
       "time": "11:03 am",
       "artist": "John Lennon",
@@ -167,12 +173,6 @@
       "artist": "Tom Petty and the Heartbreakers",
       "title": "Kings Highway",
       "album": "Into the Great Wide Open • 1991"
-    },
-    {
-      "time": "9:37 am",
-      "artist": "Suede",
-      "title": "The Drowners",
-      "album": "Suede • 1993"
     }
   ]
 }
