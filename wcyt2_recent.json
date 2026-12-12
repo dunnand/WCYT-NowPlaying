@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-12T14:25:32",
+  "updatedAt": "2026-12-12T14:29:14",
   "now": {
-    "artist": "Joni Mitchell",
-    "title": "California",
-    "album": "Blue • 1971",
+    "artist": "Herman's Hermits",
+    "title": "I'm Into Something Good",
+    "album": "Herman's Hermits • 1965",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:29 pm",
-      "artist": "Herman's Hermits",
-      "title": "I'm Into Something Good"
-    },
     {
       "time": "2:32 pm",
       "artist": "Joni Mitchell",
@@ -26,9 +21,20 @@
       "time": "2:38 pm",
       "artist": "Joni Mitchell",
       "title": "Help Me"
+    },
+    {
+      "time": "2:41 pm",
+      "artist": "System of a Down",
+      "title": "Spiders"
     }
   ],
   "recent": [
+    {
+      "time": "2:29 pm",
+      "artist": "Herman's Hermits",
+      "title": "I'm Into Something Good",
+      "album": "Herman's Hermits • 1965"
+    },
     {
       "time": "2:25 pm",
       "artist": "Joni Mitchell",
@@ -172,12 +178,6 @@
       "artist": "John Prine",
       "title": "Illegal Smile",
       "album": "John Prine • 1971"
-    },
-    {
-      "time": "12:57 pm",
-      "artist": "5th Dimension",
-      "title": "Aquarius, Let The Sunshine In",
-      "album": "The Age of Aquarius • 1969"
     }
   ]
 }
