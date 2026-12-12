@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-12T05:46:21",
+  "updatedAt": "2026-12-12T05:46:32",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Grateful Dead",
+    "title": "Uncle John's Band",
+    "album": "Workingman's Dead • 1970",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:46 am",
-      "artist": "Grateful Dead",
-      "title": "Uncle John's Band"
-    },
     {
       "time": "5:51 am",
       "artist": "Elvis Presley",
@@ -26,9 +21,20 @@
       "time": "5:59 am",
       "artist": "Chicago",
       "title": "Does Anybody Really Know What Time It Is?"
+    },
+    {
+      "time": "6:03 am",
+      "artist": "Iggy Pop",
+      "title": "Some Weird Sin"
     }
   ],
   "recent": [
+    {
+      "time": "5:46 am",
+      "artist": "Grateful Dead",
+      "title": "Uncle John's Band",
+      "album": "Workingman's Dead • 1970"
+    },
     {
       "time": "5:44 am",
       "artist": "Shinobu Tanaka, Kazumi Totaka",
@@ -172,12 +178,6 @@
       "artist": "Elvis Presley",
       "title": "Blue Suede Shoes",
       "album": "Elvis Presley • 1956"
-    },
-    {
-      "time": "3:53 am",
-      "artist": "Blur",
-      "title": "Tender",
-      "album": "13 • 1999"
     }
   ]
 }
