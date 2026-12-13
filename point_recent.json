@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-13T09:37:06",
+  "updatedAt": "2026-12-13T09:37:36",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Snail Mail",
+    "title": "My Maker",
+    "album": "Ricochet • 2026",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:37 am",
-      "artist": "Snail Mail",
-      "title": "My Maker"
-    },
     {
       "time": "9:42 am",
       "artist": "Star Moles",
@@ -26,9 +21,20 @@
       "time": "9:49 am",
       "artist": "Jack White",
       "title": "G.O.D. And The Broken Ribs"
+    },
+    {
+      "time": "9:53 am",
+      "artist": "The Breeders",
+      "title": "Doe"
     }
   ],
   "recent": [
+    {
+      "time": "9:37 am",
+      "artist": "Snail Mail",
+      "title": "My Maker",
+      "album": "Ricochet • 2026"
+    },
     {
       "time": "9:32 am",
       "artist": "Father John Misty",
@@ -165,11 +171,6 @@
       "time": "7:39 am",
       "artist": "DIIV",
       "title": "Dare Me"
-    },
-    {
-      "time": "7:36 am",
-      "artist": "Frankie Rose",
-      "title": "Can't Be Wrong"
     }
   ]
 }
