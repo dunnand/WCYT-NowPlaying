@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-13T15:09:57",
+  "updatedAt": "2026-12-13T15:13:39",
   "now": {
-    "artist": "Nick Drake",
-    "title": "Northern Sky",
-    "album": "Bryter Layter • 1971",
+    "artist": "Nada Surf",
+    "title": "Popular",
+    "album": "",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:13 pm",
-      "artist": "Nada Surf",
-      "title": "Popular"
-    },
     {
       "time": "3:17 pm",
       "artist": "James Blake",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "3:13 pm",
+      "artist": "Nada Surf",
+      "title": "Popular",
+      "album": ""
+    },
     {
       "time": "3:09 pm",
       "artist": "Nick Drake",
@@ -152,11 +153,6 @@
       "time": "12:58 pm",
       "artist": "Siouxsie and the Banshees",
       "title": "She's a Carnival"
-    },
-    {
-      "time": "12:55 pm",
-      "artist": "Soul Coughing",
-      "title": "Super Bon Bon"
     }
   ]
 }
