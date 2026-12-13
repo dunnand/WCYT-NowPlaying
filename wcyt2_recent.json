@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-13T03:00:12",
+  "updatedAt": "2026-12-13T03:04:16",
   "now": {
-    "artist": "Frank Ocean",
-    "title": "White Ferrari",
-    "album": "Blonde • 2016",
-    "category": "AUDIO"
+    "artist": "PJ Harvey",
+    "title": "The Wind",
+    "album": "Is This Desire • 1998",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "3:04 am",
-      "artist": "PJ Harvey",
-      "title": "The Wind"
-    },
     {
       "time": "3:08 am",
       "artist": "Sheryl Crow",
@@ -21,9 +16,20 @@
       "time": "3:12 am",
       "artist": "R.E.M.",
       "title": "Perfect Circle"
+    },
+    {
+      "time": "3:15 am",
+      "artist": "R.E.M.",
+      "title": "Radio Free Europe"
     }
   ],
   "recent": [
+    {
+      "time": "3:04 am",
+      "artist": "PJ Harvey",
+      "title": "The Wind",
+      "album": "Is This Desire • 1998"
+    },
     {
       "time": "3:00 am",
       "artist": "Frank Ocean",
@@ -167,12 +173,6 @@
       "artist": "Led Zeppelin",
       "title": "Kashmir",
       "album": "Physical Graffiti • 1975"
-    },
-    {
-      "time": "1:21 am",
-      "artist": "Led Zeppelin",
-      "title": "Immigrant Song",
-      "album": "Led Zeppelin III • 1970"
     }
   ]
 }
