@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-13T05:36:21",
+  "updatedAt": "2026-12-13T05:39:23",
   "now": {
-    "artist": "Neutral Milk Hotel",
-    "title": "You've Passed",
-    "album": "On Avery Island • 1996",
-    "category": "TUNES"
+    "artist": "Justin Bieber",
+    "title": "Sorry",
+    "album": "Purpose • 2015",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:39 am",
-      "artist": "Justin Bieber",
-      "title": "Sorry"
-    },
     {
       "time": "5:42 am",
       "artist": "Stephen Malkmus",
@@ -21,9 +16,20 @@
       "time": "5:46 am",
       "artist": "The Shins",
       "title": "So Says I"
+    },
+    {
+      "time": "5:49 am",
+      "artist": "J Cole",
+      "title": "Work Out"
     }
   ],
   "recent": [
+    {
+      "time": "5:39 am",
+      "artist": "Justin Bieber",
+      "title": "Sorry",
+      "album": "Purpose • 2015"
+    },
     {
       "time": "5:36 am",
       "artist": "Neutral Milk Hotel",
@@ -152,11 +158,6 @@
       "time": "3:54 am",
       "artist": "Johnny Cash",
       "title": "Folsom Prison Blues"
-    },
-    {
-      "time": "3:49 am",
-      "artist": "Slowdive",
-      "title": "Machine Gun"
     }
   ]
 }
