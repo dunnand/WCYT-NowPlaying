@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-13T00:33:19",
+  "updatedAt": "2026-12-13T00:36:42",
   "now": {
-    "artist": "Led Zeppelin",
-    "title": "Going to California",
-    "album": "Led Zeppelin IV • 1971",
-    "category": "AUDIO"
+    "artist": "The Shins",
+    "title": "Caring Is Creepy",
+    "album": "Oh Inverted World • 2001",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "12:37 am",
-      "artist": "The Shins",
-      "title": "Caring Is Creepy"
-    },
     {
       "time": "12:40 am",
       "artist": "Bruno Mars",
@@ -26,9 +21,20 @@
       "time": "12:47 am",
       "artist": "The Magnetic Fields",
       "title": "Fear of Trains"
+    },
+    {
+      "time": "12:51 am",
+      "artist": "Elvis Presley",
+      "title": "Love Me Tender"
     }
   ],
   "recent": [
+    {
+      "time": "12:36 am",
+      "artist": "The Shins",
+      "title": "Caring Is Creepy",
+      "album": "Oh Inverted World • 2001"
+    },
     {
       "time": "12:33 am",
       "artist": "Led Zeppelin",
@@ -172,12 +178,6 @@
       "artist": "Gary Puckett & The Union Gap",
       "title": "Young Girl",
       "album": "Young Girl • 1968"
-    },
-    {
-      "time": "10:59 pm",
-      "artist": "Rage Against the Machine",
-      "title": "Renegades of Funk",
-      "album": "Renegades • 2000"
     }
   ]
 }
