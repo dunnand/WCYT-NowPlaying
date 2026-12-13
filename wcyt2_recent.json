@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-13T11:21:48",
+  "updatedAt": "2026-12-13T11:25:09",
   "now": {
-    "artist": "Mott the Hoople",
-    "title": "All the Young Dudes",
-    "album": "All the Young Dudes • 1972",
+    "artist": "A Tribe Called Quest",
+    "title": "I Left My Wallet in El Segundo",
+    "album": "",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "11:25 am",
-      "artist": "A Tribe Called Quest",
-      "title": "I Left My Wallet in El Segundo"
-    },
     {
       "time": "11:29 am",
       "artist": "Chuck Berry",
@@ -26,9 +21,20 @@
       "time": "11:36 am",
       "artist": "Blood, Sweat & Tears",
       "title": "Spinning Wheel"
+    },
+    {
+      "time": "11:40 am",
+      "artist": "Lana Del Rey",
+      "title": "Video Games"
     }
   ],
   "recent": [
+    {
+      "time": "11:25 am",
+      "artist": "A Tribe Called Quest",
+      "title": "I Left My Wallet in El Segundo",
+      "album": ""
+    },
     {
       "time": "11:21 am",
       "artist": "Mott the Hoople",
@@ -172,12 +178,6 @@
       "artist": "Portishead",
       "title": "Sour Times",
       "album": "Dummy • 1994"
-    },
-    {
-      "time": "9:48 am",
-      "artist": "Blur",
-      "title": "Beetlebum",
-      "album": "Blur • 1997"
     }
   ]
 }
