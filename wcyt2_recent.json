@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-12T22:20:13",
+  "updatedAt": "2026-12-12T22:24:26",
   "now": {
     "artist": "Led Zeppelin",
-    "title": "D'yer Mak'er",
+    "title": "Dancing Days",
     "album": "Houses of the Holy • 1973",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:24 pm",
-      "artist": "Led Zeppelin",
-      "title": "Dancing Days"
-    },
     {
       "time": "10:28 pm",
       "artist": "The Ready Set",
@@ -26,9 +21,20 @@
       "time": "10:34 pm",
       "artist": "Led Zeppelin",
       "title": "Fool in the Rain"
+    },
+    {
+      "time": "10:40 pm",
+      "artist": "Prince",
+      "title": "When You Were Mine"
     }
   ],
   "recent": [
+    {
+      "time": "10:24 pm",
+      "artist": "Led Zeppelin",
+      "title": "Dancing Days",
+      "album": "Houses of the Holy • 1973"
+    },
     {
       "time": "10:20 pm",
       "artist": "Led Zeppelin",
@@ -171,11 +177,6 @@
       "time": "8:15 pm",
       "artist": "Kraftwerk",
       "title": "The Robots  (19"
-    },
-    {
-      "time": "8:10 pm",
-      "artist": "Bat for Lashes",
-      "title": "Daniel"
     }
   ]
 }
