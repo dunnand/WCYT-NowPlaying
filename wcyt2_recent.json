@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-13T00:32:59",
+  "updatedAt": "2026-12-13T00:33:19",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Led Zeppelin",
+    "title": "Going to California",
+    "album": "Led Zeppelin IV • 1971",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:33 am",
-      "artist": "Led Zeppelin",
-      "title": "Going to California"
-    },
     {
       "time": "12:37 am",
       "artist": "The Shins",
@@ -34,6 +29,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "12:33 am",
+      "artist": "Led Zeppelin",
+      "title": "Going to California",
+      "album": "Led Zeppelin IV • 1971"
+    },
     {
       "time": "12:30 am",
       "artist": "Vampire Weekend",
@@ -177,12 +178,6 @@
       "artist": "Rage Against the Machine",
       "title": "Renegades of Funk",
       "album": "Renegades • 2000"
-    },
-    {
-      "time": "10:53 pm",
-      "artist": "Joni Mitchell",
-      "title": "Amelia",
-      "album": "Hejira • 1976"
     }
   ]
 }
