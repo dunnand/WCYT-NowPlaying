@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-13T15:01:01",
+  "updatedAt": "2026-12-13T15:01:32",
   "now": {
-    "artist": "Sponsor",
-    "title": "Sponsor",
-    "album": "",
-    "category": "IDS"
+    "artist": "julie",
+    "title": "flutter",
+    "album": "flutter • 2020",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:01 pm",
-      "artist": "julie",
-      "title": "flutter"
-    },
     {
       "time": "3:06 pm",
       "artist": "Buck Meek",
@@ -21,9 +16,25 @@
       "time": "3:10 pm",
       "artist": "Fugazi",
       "title": "Repeater"
+    },
+    {
+      "time": "3:13 pm",
+      "artist": "Hovvdy",
+      "title": "Blast"
+    },
+    {
+      "time": "3:16 pm",
+      "artist": "Sufjan Stevens",
+      "title": "Run Away With Me"
     }
   ],
   "recent": [
+    {
+      "time": "3:01 pm",
+      "artist": "julie",
+      "title": "flutter",
+      "album": "flutter • 2020"
+    },
     {
       "time": "2:55 pm",
       "artist": "Lambchop",
@@ -167,12 +178,6 @@
       "artist": "Alexis Taylor",
       "title": "Out Of Phase (feat. Lola Kirke)",
       "album": "Paris In The Spring • 2026"
-    },
-    {
-      "time": "1:25 pm",
-      "artist": "untitled (halo)",
-      "title": "how to make your love (stay)",
-      "album": "untitled • 2026"
     }
   ]
 }
