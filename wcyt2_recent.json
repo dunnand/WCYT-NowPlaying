@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-12T22:34:16",
+  "updatedAt": "2026-12-12T22:40:25",
   "now": {
-    "artist": "Led Zeppelin",
-    "title": "Fool in the Rain",
-    "album": "In Through the Out Door • 1979",
+    "artist": "Prince",
+    "title": "When You Were Mine",
+    "album": "Dirty Mind • 1980",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:40 pm",
-      "artist": "Prince",
-      "title": "When You Were Mine"
-    },
     {
       "time": "10:44 pm",
       "artist": "Prince and The Revolution",
@@ -26,9 +21,20 @@
       "time": "10:49 pm",
       "artist": "Joni Mitchell",
       "title": "A Case of You"
+    },
+    {
+      "time": "10:53 pm",
+      "artist": "Joni Mitchell",
+      "title": "Amelia"
     }
   ],
   "recent": [
+    {
+      "time": "10:40 pm",
+      "artist": "Prince",
+      "title": "When You Were Mine",
+      "album": "Dirty Mind • 1980"
+    },
     {
       "time": "10:34 pm",
       "artist": "Led Zeppelin",
@@ -172,12 +178,6 @@
       "artist": "Tori Amos",
       "title": "Cornflake Girl",
       "album": "Under the Pink • 1994"
-    },
-    {
-      "time": "8:52 pm",
-      "artist": "The Sugarcubes",
-      "title": "Hit",
-      "album": "Stick Around for Joy • 1992"
     }
   ]
 }
