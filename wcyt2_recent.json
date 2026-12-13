@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-12T21:34:46",
+  "updatedAt": "2026-12-12T21:39:28",
   "now": {
-    "artist": "Led Zeppelin",
-    "title": "Black Dog",
-    "album": "Led Zeppelin IV • 1971",
+    "artist": "Green Day",
+    "title": "Chump",
+    "album": "Dookie • 1994",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:39 pm",
-      "artist": "Green Day",
-      "title": "Chump"
-    },
     {
       "time": "9:42 pm",
       "artist": "Ray Price",
@@ -21,9 +16,20 @@
       "time": "9:45 pm",
       "artist": "Spoon",
       "title": "All the Pretty Girls Go to the City"
+    },
+    {
+      "time": "9:48 pm",
+      "artist": "The Mothers of Invention",
+      "title": "Trouble Every Day"
     }
   ],
   "recent": [
+    {
+      "time": "9:39 pm",
+      "artist": "Green Day",
+      "title": "Chump",
+      "album": "Dookie • 1994"
+    },
     {
       "time": "9:34 pm",
       "artist": "Led Zeppelin",
@@ -155,11 +161,6 @@
       "time": "7:36 pm",
       "artist": "Warren G",
       "title": "Regulate"
-    },
-    {
-      "time": "7:32 pm",
-      "artist": "Kraftwerk",
-      "title": "The Model"
     }
   ]
 }
