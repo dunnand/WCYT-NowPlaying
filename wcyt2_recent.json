@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-13T06:10:20",
+  "updatedAt": "2026-12-13T06:13:42",
   "now": {
-    "artist": "Lou Reed",
-    "title": "Satellite of Love",
-    "album": "Transformer • 1972",
+    "artist": "The Everly Brothers",
+    "title": "Walk Right Back",
+    "album": "single • 1961",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "6:14 am",
-      "artist": "The Everly Brothers",
-      "title": "Walk Right Back"
-    },
     {
       "time": "6:16 am",
       "artist": "Lou Reed",
@@ -26,9 +21,20 @@
       "time": "6:22 am",
       "artist": "Lynyrd Skynyrd",
       "title": "Free Bird"
+    },
+    {
+      "time": "6:31 am",
+      "artist": "Guided by Voices",
+      "title": "My Valuable Hunting Knife"
     }
   ],
   "recent": [
+    {
+      "time": "6:13 am",
+      "artist": "The Everly Brothers",
+      "title": "Walk Right Back",
+      "album": "single • 1961"
+    },
     {
       "time": "6:10 am",
       "artist": "Lou Reed",
@@ -167,11 +173,6 @@
       "time": "4:32 am",
       "artist": "Leonard Cohen",
       "title": "Avalanche"
-    },
-    {
-      "time": "4:25 am",
-      "artist": "Led Zeppelin",
-      "title": "When The Levee Breaks"
     }
   ]
 }
