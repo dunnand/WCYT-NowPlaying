@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-13T18:56:20",
+  "updatedAt": "2026-12-13T18:56:32",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
-    "category": "AUDIO"
+    "artist": "The White Stripes",
+    "title": "You're Pretty Good Looking For A Girl",
+    "album": "De Stijl • 2000",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "6:56 pm",
-      "artist": "The White Stripes",
-      "title": "You're Pretty Good Looking For A Girl"
-    },
     {
       "time": "6:58 pm",
       "artist": "Bobbie Gentry",
@@ -26,9 +21,20 @@
       "time": "7:08 pm",
       "artist": "Elliott Smith",
       "title": "Coming Up Roses"
+    },
+    {
+      "time": "7:12 pm",
+      "artist": "Little Richard",
+      "title": "Rip It Up"
     }
   ],
   "recent": [
+    {
+      "time": "6:56 pm",
+      "artist": "The White Stripes",
+      "title": "You're Pretty Good Looking For A Girl",
+      "album": "De Stijl • 2000"
+    },
     {
       "time": "6:50 pm",
       "artist": "Parliament",
@@ -166,11 +172,6 @@
       "time": "4:58 pm",
       "artist": "LCD Soundsystem",
       "title": "All I Want"
-    },
-    {
-      "time": "4:54 pm",
-      "artist": "The Roots",
-      "title": "Don't Feel Right"
     }
   ]
 }
