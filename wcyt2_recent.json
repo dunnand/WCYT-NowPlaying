@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-13T03:44:00",
+  "updatedAt": "2026-12-13T03:49:31",
   "now": {
-    "artist": "Led Zeppelin",
-    "title": "Trampled Under Foot",
-    "album": "Physical Graffiti • 1975",
-    "category": "AUDIO"
+    "artist": "Slowdive",
+    "title": "Machine Gun",
+    "album": "Souvlaki • 1993",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "3:49 am",
-      "artist": "Slowdive",
-      "title": "Machine Gun"
-    },
     {
       "time": "3:54 am",
       "artist": "Johnny Cash",
@@ -21,9 +16,20 @@
       "time": "3:56 am",
       "artist": "The White Stripes",
       "title": "Black Math"
+    },
+    {
+      "time": "4:00 am",
+      "artist": "The Beach Boys",
+      "title": "In My Room"
     }
   ],
   "recent": [
+    {
+      "time": "3:49 am",
+      "artist": "Slowdive",
+      "title": "Machine Gun",
+      "album": "Souvlaki • 1993"
+    },
     {
       "time": "3:43 am",
       "artist": "Led Zeppelin",
@@ -167,12 +173,6 @@
       "artist": "Janet Jackson",
       "title": "What's Gonna Be",
       "album": "Extinction Level Event: The Final World Front • 1998"
-    },
-    {
-      "time": "2:02 am",
-      "artist": "Dave Matthews Band",
-      "title": "Ants Marching",
-      "album": "Under The Table And Dreaming • 1995"
     }
   ]
 }
