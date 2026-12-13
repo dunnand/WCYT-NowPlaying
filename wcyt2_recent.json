@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-13T07:10:46",
+  "updatedAt": "2026-12-13T07:10:56",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Lynyrd Skynyrd",
+    "title": "Sweet Home Alabama",
+    "album": "Second Helping • 1974",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:11 am",
-      "artist": "Lynyrd Skynyrd",
-      "title": "Sweet Home Alabama"
-    },
     {
       "time": "7:15 am",
       "artist": "Bobby \"Blue\" Bland",
@@ -31,9 +26,20 @@
       "time": "7:29 am",
       "artist": "Buddy Holly",
       "title": "I'm Gonna Love You Too"
+    },
+    {
+      "time": "7:32 am",
+      "artist": "Tegan & Sara",
+      "title": "I'll Be Back Someday"
     }
   ],
   "recent": [
+    {
+      "time": "7:10 am",
+      "artist": "Lynyrd Skynyrd",
+      "title": "Sweet Home Alabama",
+      "album": "Second Helping • 1974"
+    },
     {
       "time": "7:07 am",
       "artist": "Bob Dylan",
@@ -177,12 +183,6 @@
       "artist": "The Shins",
       "title": "So Says I",
       "album": "Chutes Too Narrow • 2003"
-    },
-    {
-      "time": "5:42 am",
-      "artist": "Stephen Malkmus",
-      "title": "Jo Jo's Jacket",
-      "album": "Stephen Malkmus • 2001"
     }
   ]
 }
