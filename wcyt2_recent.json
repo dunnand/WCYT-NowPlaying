@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-13T04:37:08",
+  "updatedAt": "2026-12-13T04:40:48",
   "now": {
-    "artist": "St. Vincent",
-    "title": "The Strangers",
-    "album": "Actor • 2009",
-    "category": "TUNES"
+    "artist": "Chuck Berry",
+    "title": "No Particular Place to Go",
+    "album": "St. Louis to Liverpool • 1964",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:40 am",
-      "artist": "Chuck Berry",
-      "title": "No Particular Place to Go"
-    },
     {
       "time": "4:43 am",
       "artist": "Leonard Cohen",
@@ -26,9 +21,20 @@
       "time": "4:52 am",
       "artist": "Johnny Cash",
       "title": "Cry! Cry! Cry!"
+    },
+    {
+      "time": "4:54 am",
+      "artist": "Sufjan Stevens",
+      "title": "For the Widows in Paradise, For the Fatherless in Ypsilanti"
     }
   ],
   "recent": [
+    {
+      "time": "4:40 am",
+      "artist": "Chuck Berry",
+      "title": "No Particular Place to Go",
+      "album": "St. Louis to Liverpool • 1964"
+    },
     {
       "time": "4:37 am",
       "artist": "St. Vincent",
@@ -172,12 +178,6 @@
       "artist": "Frank Ocean",
       "title": "White Ferrari",
       "album": "Blonde • 2016"
-    },
-    {
-      "time": "2:57 am",
-      "artist": "Glen Campbell",
-      "title": "By The Time I Get To Phoenix",
-      "album": "By the Time I Get to Phoenix • 1967"
     }
   ]
 }
