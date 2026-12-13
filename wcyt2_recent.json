@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-12T21:01:12",
+  "updatedAt": "2026-12-12T21:01:23",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Red Hot Chili Peppers",
+    "title": "Higher Ground",
+    "album": "Mothers Milk • 1989",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:01 pm",
-      "artist": "Red Hot Chili Peppers",
-      "title": "Higher Ground"
-    },
     {
       "time": "9:05 pm",
       "artist": "R.E.M.",
@@ -26,9 +21,20 @@
       "time": "9:13 pm",
       "artist": "Led Zeppelin",
       "title": "Achilles Last Stand"
+    },
+    {
+      "time": "9:24 pm",
+      "artist": "Led Zeppelin",
+      "title": "All My Love"
     }
   ],
   "recent": [
+    {
+      "time": "9:01 pm",
+      "artist": "Red Hot Chili Peppers",
+      "title": "Higher Ground",
+      "album": "Mothers Milk • 1989"
+    },
     {
       "time": "8:56 pm",
       "artist": "Tori Amos",
@@ -152,11 +158,6 @@
       "time": "7:02 pm",
       "artist": "Queen",
       "title": "Who Wants to Live Forever"
-    },
-    {
-      "time": "6:58 pm",
-      "artist": "Tom Petty",
-      "title": "You Don't Know How It Feels"
     }
   ]
 }
