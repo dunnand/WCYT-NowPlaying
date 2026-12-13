@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-13T03:53:58",
+  "updatedAt": "2026-12-13T03:56:35",
   "now": {
-    "artist": "Johnny Cash",
-    "title": "Folsom Prison Blues",
-    "album": "Folsom Prison Blues • 1955",
-    "category": "AUDIO"
+    "artist": "The White Stripes",
+    "title": "Black Math",
+    "album": "Elephant • 2003",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "3:56 am",
-      "artist": "The White Stripes",
-      "title": "Black Math"
-    },
     {
       "time": "4:00 am",
       "artist": "The Beach Boys",
@@ -21,9 +16,20 @@
       "time": "4:02 am",
       "artist": "Frank Ocean",
       "title": "Self Control"
+    },
+    {
+      "time": "4:06 am",
+      "artist": "Spiritualized",
+      "title": "Ladies & Gentlemen We Are Floating in Space (I Can't Help Falling in Love)"
     }
   ],
   "recent": [
+    {
+      "time": "3:56 am",
+      "artist": "The White Stripes",
+      "title": "Black Math",
+      "album": "Elephant • 2003"
+    },
     {
       "time": "3:53 am",
       "artist": "Johnny Cash",
@@ -167,12 +173,6 @@
       "artist": "R.E.M.",
       "title": "Life and How to Live It",
       "album": "Fables of the Reconstruction • 1985"
-    },
-    {
-      "time": "2:10 am",
-      "artist": "R.E.M.",
-      "title": "I Believe",
-      "album": "Lifes Rich Pageant • 1986"
     }
   ]
 }
