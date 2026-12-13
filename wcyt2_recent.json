@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-13T03:25:00",
+  "updatedAt": "2026-12-13T03:25:30",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Led Zeppelin",
+    "title": "Stairway to Heaven",
+    "album": "Led Zeppelin IV • 1971",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:25 am",
-      "artist": "Led Zeppelin",
-      "title": "Stairway to Heaven"
-    },
     {
       "time": "3:33 am",
       "artist": "Yo La Tengo",
@@ -34,6 +29,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "3:25 am",
+      "artist": "Led Zeppelin",
+      "title": "Stairway to Heaven",
+      "album": "Led Zeppelin IV • 1971"
+    },
     {
       "time": "3:21 am",
       "artist": "Ween",
@@ -177,12 +178,6 @@
       "artist": "Destroyer",
       "title": "It's Gonna Take An Airplane",
       "album": "Your Blues • 2004"
-    },
-    {
-      "time": "1:46 am",
-      "artist": "Crystal Castles",
-      "title": "Not In Love",
-      "album": "• 2010"
     }
   ]
 }
