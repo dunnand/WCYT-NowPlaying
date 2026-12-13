@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-13T05:42:36",
+  "updatedAt": "2026-12-13T05:42:46",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
-    "category": "AUDIO"
+    "artist": "Stephen Malkmus",
+    "title": "Jo Jo's Jacket",
+    "album": "Stephen Malkmus • 2001",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "5:42 am",
-      "artist": "Stephen Malkmus",
-      "title": "Jo Jo's Jacket"
-    },
     {
       "time": "5:46 am",
       "artist": "The Shins",
@@ -26,9 +21,20 @@
       "time": "5:53 am",
       "artist": "Elliott Smith",
       "title": "Speed Trials"
+    },
+    {
+      "time": "5:56 am",
+      "artist": "The Flaming Lips",
+      "title": "Buggin'"
     }
   ],
   "recent": [
+    {
+      "time": "5:42 am",
+      "artist": "Stephen Malkmus",
+      "title": "Jo Jo's Jacket",
+      "album": "Stephen Malkmus • 2001"
+    },
     {
       "time": "5:39 am",
       "artist": "Justin Bieber",
@@ -158,11 +164,6 @@
       "time": "3:56 am",
       "artist": "The White Stripes",
       "title": "Black Math"
-    },
-    {
-      "time": "3:54 am",
-      "artist": "Johnny Cash",
-      "title": "Folsom Prison Blues"
     }
   ]
 }
