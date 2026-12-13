@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-13T03:25:30",
+  "updatedAt": "2026-12-13T03:33:23",
   "now": {
-    "artist": "Led Zeppelin",
-    "title": "Stairway to Heaven",
-    "album": "Led Zeppelin IV • 1971",
-    "category": "AUDIO"
+    "artist": "Yo La Tengo",
+    "title": "Last Days of Disco",
+    "album": "And Then Nothing Turned Itself Inside • 2000",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "3:33 am",
-      "artist": "Yo La Tengo",
-      "title": "Last Days of Disco"
-    },
     {
       "time": "3:39 am",
       "artist": "Justin Timberlake",
@@ -26,9 +21,20 @@
       "time": "3:49 am",
       "artist": "Slowdive",
       "title": "Machine Gun"
+    },
+    {
+      "time": "3:54 am",
+      "artist": "Johnny Cash",
+      "title": "Folsom Prison Blues"
     }
   ],
   "recent": [
+    {
+      "time": "3:33 am",
+      "artist": "Yo La Tengo",
+      "title": "Last Days of Disco",
+      "album": "And Then Nothing Turned Itself Inside • 2000"
+    },
     {
       "time": "3:25 am",
       "artist": "Led Zeppelin",
@@ -172,12 +178,6 @@
       "artist": "Rammstein",
       "title": "Sonne",
       "album": "Mutter • 2001"
-    },
-    {
-      "time": "1:50 am",
-      "artist": "Destroyer",
-      "title": "It's Gonna Take An Airplane",
-      "album": "Your Blues • 2004"
     }
   ]
 }
