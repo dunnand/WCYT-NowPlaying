@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-13T16:14:29",
+  "updatedAt": "2026-12-13T16:18:00",
   "now": {
-    "artist": "Beck",
-    "title": "Sexx Laws",
-    "album": "Midnite Vultures • 1999",
-    "category": "TUNES"
+    "artist": "Carl Perkins",
+    "title": "Blue Suede Shoes",
+    "album": "Dance Album of Carl Perkins • 1957",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:18 pm",
-      "artist": "Carl Perkins",
-      "title": "Blue Suede Shoes"
-    },
     {
       "time": "4:20 pm",
       "artist": "The Dandy Warhols",
@@ -26,9 +21,20 @@
       "time": "4:26 pm",
       "artist": "KOKOKO!",
       "title": "Buka Dansa"
+    },
+    {
+      "time": "4:30 pm",
+      "artist": "Bjork",
+      "title": "Joga"
     }
   ],
   "recent": [
+    {
+      "time": "4:18 pm",
+      "artist": "Carl Perkins",
+      "title": "Blue Suede Shoes",
+      "album": "Dance Album of Carl Perkins • 1957"
+    },
     {
       "time": "4:14 pm",
       "artist": "Beck",
@@ -168,11 +174,6 @@
       "time": "2:02 pm",
       "artist": "The Mars Volta",
       "title": "Inertiatic ESP"
-    },
-    {
-      "time": "2:00 pm",
-      "artist": "Neil Young",
-      "title": "The Needle and the Damage Done"
     }
   ]
 }
