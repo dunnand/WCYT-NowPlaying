@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-13T15:28:30",
+  "updatedAt": "2026-12-13T15:32:30",
   "now": {
-    "artist": "Justin Bieber",
-    "title": "All Around The World",
-    "album": "Believe • 2012",
+    "artist": "Weezer",
+    "title": "Only in Dreams",
+    "album": "",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:32 pm",
-      "artist": "Weezer",
-      "title": "Only in Dreams"
-    },
     {
       "time": "3:40 pm",
       "artist": "TLC",
@@ -26,9 +21,20 @@
       "time": "3:50 pm",
       "artist": "Stevie Wonder",
       "title": "Master Blaster (Jammin')"
+    },
+    {
+      "time": "3:55 pm",
+      "artist": "Magdalena Bay",
+      "title": "Secrets (Your Fire)"
     }
   ],
   "recent": [
+    {
+      "time": "3:32 pm",
+      "artist": "Weezer",
+      "title": "Only in Dreams",
+      "album": ""
+    },
     {
       "time": "3:28 pm",
       "artist": "Justin Bieber",
@@ -157,11 +163,6 @@
       "time": "1:21 pm",
       "artist": "Rufus Wainwright",
       "title": "The Art Teacher"
-    },
-    {
-      "time": "1:17 pm",
-      "artist": "Neil Young",
-      "title": "Old Man"
     }
   ]
 }
