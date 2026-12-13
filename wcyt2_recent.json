@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-13T01:58:45",
+  "updatedAt": "2026-12-13T01:59:05",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
-    "category": "AUDIO"
+    "artist": "Beach House",
+    "title": "Norway",
+    "album": "Teen Dream • 2010",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "1:59 am",
-      "artist": "Beach House",
-      "title": "Norway"
-    },
     {
       "time": "2:03 am",
       "artist": "Dave Matthews Band",
@@ -26,9 +21,20 @@
       "time": "2:11 am",
       "artist": "R.E.M.",
       "title": "I Believe"
+    },
+    {
+      "time": "2:15 am",
+      "artist": "R.E.M.",
+      "title": "Life and How to Live It"
     }
   ],
   "recent": [
+    {
+      "time": "1:59 am",
+      "artist": "Beach House",
+      "title": "Norway",
+      "album": "Teen Dream • 2010"
+    },
     {
       "time": "1:54 am",
       "artist": "Rammstein",
@@ -172,12 +178,6 @@
       "artist": "Vampire Weekend",
       "title": "Mansard Roof",
       "album": "Vampire Weekend • 2008"
-    },
-    {
-      "time": "12:28 am",
-      "artist": "Lil Nas X",
-      "title": "MONTERO (Call Me By Your Name)",
-      "album": "Montero • 2021"
     }
   ]
 }
