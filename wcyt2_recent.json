@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-12T22:49:11",
+  "updatedAt": "2026-12-12T22:53:33",
   "now": {
     "artist": "Joni Mitchell",
-    "title": "A Case of You",
-    "album": "Blue • 1971",
+    "title": "Amelia",
+    "album": "Hejira • 1976",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:53 pm",
-      "artist": "Joni Mitchell",
-      "title": "Amelia"
-    },
     {
       "time": "11:00 pm",
       "artist": "Rage Against the Machine",
@@ -26,9 +21,20 @@
       "time": "11:07 pm",
       "artist": "Joni Mitchell",
       "title": "Big Yellow Taxi"
+    },
+    {
+      "time": "11:09 pm",
+      "artist": "Wonders",
+      "title": "That Thing You Do!"
     }
   ],
   "recent": [
+    {
+      "time": "10:53 pm",
+      "artist": "Joni Mitchell",
+      "title": "Amelia",
+      "album": "Hejira • 1976"
+    },
     {
       "time": "10:49 pm",
       "artist": "Joni Mitchell",
@@ -172,12 +178,6 @@
       "artist": "Led Zeppelin",
       "title": "Achilles Last Stand",
       "album": "Presence • 1976"
-    },
-    {
-      "time": "9:09 pm",
-      "artist": "Khruangbin & Leon Bridges",
-      "title": "Texas Sun",
-      "album": "Texas Sun • 2020"
     }
   ]
 }
