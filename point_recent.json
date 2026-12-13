@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-13T09:52:39",
+  "updatedAt": "2026-12-13T09:53:05",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "The Breeders",
+    "title": "Doe",
+    "album": "Pod • 1990",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:53 am",
-      "artist": "The Breeders",
-      "title": "Doe"
-    },
     {
       "time": "9:55 am",
       "artist": "The Breeders",
@@ -26,9 +21,20 @@
       "time": "10:01 am",
       "artist": "the Tubs",
       "title": "Fade to Black"
+    },
+    {
+      "time": "10:06 am",
+      "artist": "Toro y Moi",
+      "title": "Talamak"
     }
   ],
   "recent": [
+    {
+      "time": "9:53 am",
+      "artist": "The Breeders",
+      "title": "Doe",
+      "album": "Pod • 1990"
+    },
     {
       "time": "9:49 am",
       "artist": "Jack White",
@@ -169,11 +175,6 @@
       "time": "7:55 am",
       "artist": "The Flaming Lips",
       "title": "Suddenly Everything Has Changed"
-    },
-    {
-      "time": "7:51 am",
-      "artist": "The Flaming Lips",
-      "title": "Race For The Prize"
     }
   ]
 }
