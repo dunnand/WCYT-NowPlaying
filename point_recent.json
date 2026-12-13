@@ -1,19 +1,14 @@
 {
-  "updatedAt": "2026-12-13T00:56:55",
+  "updatedAt": "2026-12-13T00:57:26",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Dummy",
+    "title": "Touch the Perfect Speed",
+    "album": "do you love the color of the sky? • 2026",
+    "category": "AUDIO"
   },
   "comingUp": [
     {
-      "time": "12:57 am",
-      "artist": "Dummy",
-      "title": "Touch the Perfect Speed"
-    },
-    {
-      "time": "1:01 am",
+      "time": "1:02 am",
       "artist": "Beach House",
       "title": "Only You Know"
     },
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "12:57 am",
+      "artist": "Dummy",
+      "title": "Touch the Perfect Speed",
+      "album": "do you love the color of the sky? • 2026"
+    },
     {
       "time": "12:53 am",
       "artist": "Hamilton Leithauser",
@@ -172,12 +173,6 @@
       "artist": "Phoebe Bridgers",
       "title": "Anything",
       "album": "• 2026"
-    },
-    {
-      "time": "11:25 pm",
-      "artist": "The Smiths",
-      "title": "Some Girls Are Bigger Than Others",
-      "album": "The Queen is Dead • 1986"
     }
   ]
 }
