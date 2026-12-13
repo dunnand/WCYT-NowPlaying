@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-13T00:28:42",
+  "updatedAt": "2026-12-13T00:30:54",
   "now": {
-    "artist": "Lil Nas X",
-    "title": "MONTERO (Call Me By Your Name)",
-    "album": "Montero • 2021",
-    "category": "AUDIO"
+    "artist": "Vampire Weekend",
+    "title": "Mansard Roof",
+    "album": "Vampire Weekend • 2008",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "12:31 am",
-      "artist": "Vampire Weekend",
-      "title": "Mansard Roof"
-    },
     {
       "time": "12:33 am",
       "artist": "Led Zeppelin",
@@ -26,9 +21,20 @@
       "time": "12:40 am",
       "artist": "Bruno Mars",
       "title": "Locked Out Of Heaven"
+    },
+    {
+      "time": "12:44 am",
+      "artist": "Led Zeppelin",
+      "title": "Houses of the Holy"
     }
   ],
   "recent": [
+    {
+      "time": "12:30 am",
+      "artist": "Vampire Weekend",
+      "title": "Mansard Roof",
+      "album": "Vampire Weekend • 2008"
+    },
     {
       "time": "12:28 am",
       "artist": "Lil Nas X",
@@ -172,12 +178,6 @@
       "artist": "Joni Mitchell",
       "title": "Amelia",
       "album": "Hejira • 1976"
-    },
-    {
-      "time": "10:49 pm",
-      "artist": "Joni Mitchell",
-      "title": "A Case of You",
-      "album": "Blue • 1971"
     }
   ]
 }
