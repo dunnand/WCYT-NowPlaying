@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-13T15:32:30",
+  "updatedAt": "2026-12-13T15:40:37",
   "now": {
-    "artist": "Weezer",
-    "title": "Only in Dreams",
+    "artist": "TLC",
+    "title": "Creep",
     "album": "",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:40 pm",
-      "artist": "TLC",
-      "title": "Creep"
-    },
     {
       "time": "3:45 pm",
       "artist": "Stevie Wonder",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "3:40 pm",
+      "artist": "TLC",
+      "title": "Creep",
+      "album": ""
+    },
     {
       "time": "3:32 pm",
       "artist": "Weezer",
@@ -158,11 +159,6 @@
       "time": "1:25 pm",
       "artist": "Bruce Channel",
       "title": "Hey! Baby"
-    },
-    {
-      "time": "1:21 pm",
-      "artist": "Rufus Wainwright",
-      "title": "The Art Teacher"
     }
   ]
 }
