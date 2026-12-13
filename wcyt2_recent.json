@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-13T14:10:29",
+  "updatedAt": "2026-12-13T14:15:04",
   "now": {
-    "artist": "Neil Young",
-    "title": "Tonight's the Night",
-    "album": "Tonight's the Night • 1975",
+    "artist": "Hole",
+    "title": "Miss World",
+    "album": "",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:15 pm",
-      "artist": "Hole",
-      "title": "Miss World"
-    },
     {
       "time": "2:18 pm",
       "artist": "LCD Soundsystem",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "2:15 pm",
+      "artist": "Hole",
+      "title": "Miss World",
+      "album": ""
+    },
     {
       "time": "2:10 pm",
       "artist": "Neil Young",
@@ -172,12 +173,6 @@
       "artist": "Spoon",
       "title": "Anything You Want",
       "album": "Girls Can Tell • 2002"
-    },
-    {
-      "time": "12:37 pm",
-      "artist": "Nat King Cole",
-      "title": "It's Only A Paper Moon",
-      "album": "single • 1943"
     }
   ]
 }
