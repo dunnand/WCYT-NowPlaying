@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-14T10:28:02",
+  "updatedAt": "2026-12-14T10:32:45",
   "now": {
-    "artist": "Pink Floyd",
-    "title": "Wish You Were Here",
-    "album": "Wish You Were Here • 1975",
-    "category": "AUDIO"
+    "artist": "Bright Eyes",
+    "title": "First Day Of My Life",
+    "album": "I'm Wide Awake, It's Morning • 2005",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "10:32 am",
-      "artist": "Bright Eyes",
-      "title": "First Day Of My Life"
-    },
     {
       "time": "10:35 am",
       "artist": "Kendrick Lamar",
@@ -26,9 +21,20 @@
       "time": "10:44 am",
       "artist": "Sleater",
       "title": "Kinney - Call The Doctor"
+    },
+    {
+      "time": "10:47 am",
+      "artist": "Little Richard",
+      "title": "Good Golly Miss Molly"
     }
   ],
   "recent": [
+    {
+      "time": "10:32 am",
+      "artist": "Bright Eyes",
+      "title": "First Day Of My Life",
+      "album": "I'm Wide Awake, It's Morning • 2005"
+    },
     {
       "time": "10:28 am",
       "artist": "Pink Floyd",
@@ -172,12 +178,6 @@
       "artist": "Gloria Jones",
       "title": "Tainted Love",
       "album": "single • 1965"
-    },
-    {
-      "time": "8:45 am",
-      "artist": "Destroyer",
-      "title": "The Sublimation Hour",
-      "album": "Streethawk A Seduction • 2001"
     }
   ]
 }
