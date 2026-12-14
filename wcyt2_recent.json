@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-13T21:42:25",
+  "updatedAt": "2026-12-13T21:46:57",
   "now": {
-    "artist": "Nirvana",
-    "title": "Aneurysm",
-    "album": "",
+    "artist": "Little Richard",
+    "title": "Keep a Knockin'",
+    "album": "Little Richard • 1958",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:47 pm",
-      "artist": "Little Richard",
-      "title": "Keep a Knockin'"
-    },
     {
       "time": "9:49 pm",
       "artist": "Songs Ohia",
@@ -26,9 +21,20 @@
       "time": "9:57 pm",
       "artist": "Paramore",
       "title": "Still into You"
+    },
+    {
+      "time": "10:01 pm",
+      "artist": "The Jon Spencer Blues Explosion",
+      "title": "Bellbottoms"
     }
   ],
   "recent": [
+    {
+      "time": "9:46 pm",
+      "artist": "Little Richard",
+      "title": "Keep a Knockin'",
+      "album": "Little Richard • 1958"
+    },
     {
       "time": "9:42 pm",
       "artist": "Nirvana",
@@ -156,11 +162,6 @@
       "time": "7:39 pm",
       "artist": "Magdalena Bay",
       "title": "Cry for Me"
-    },
-    {
-      "time": "7:35 pm",
-      "artist": "Talking Heads",
-      "title": "Stay Up Late"
     }
   ]
 }
