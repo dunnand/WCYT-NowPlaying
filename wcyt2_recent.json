@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-14T08:34:29",
+  "updatedAt": "2026-12-14T08:39:48",
   "now": {
-    "artist": "Pink Floyd",
-    "title": "Mother",
-    "album": "The Wall • 1979",
-    "category": "AUDIO"
+    "artist": "The Magnetic Fields",
+    "title": "All the Umbrellas in London",
+    "album": "Get Lost • 1995",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "8:40 am",
-      "artist": "The Magnetic Fields",
-      "title": "All the Umbrellas in London"
-    },
     {
       "time": "8:43 am",
       "artist": "Buddy Holly",
@@ -26,9 +21,20 @@
       "time": "8:50 am",
       "artist": "Gloria Jones",
       "title": "Tainted Love"
+    },
+    {
+      "time": "8:52 am",
+      "artist": "Katy Perry",
+      "title": "Teenage Dream"
     }
   ],
   "recent": [
+    {
+      "time": "8:39 am",
+      "artist": "The Magnetic Fields",
+      "title": "All the Umbrellas in London",
+      "album": "Get Lost • 1995"
+    },
     {
       "time": "8:34 am",
       "artist": "Pink Floyd",
@@ -172,12 +178,6 @@
       "artist": "Scorpions",
       "title": "Wind Of Change",
       "album": "Crazy World • 1991"
-    },
-    {
-      "time": "6:53 am",
-      "artist": "Seatbelts",
-      "title": "Tank!",
-      "album": "Cowboy Bebop • 1998"
     }
   ]
 }
