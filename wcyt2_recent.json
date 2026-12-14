@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-13T21:39:33",
+  "updatedAt": "2026-12-13T21:42:25",
   "now": {
-    "artist": "Neil Young",
-    "title": "Tell Me Why",
-    "album": "After the Gold Rush • 1970",
+    "artist": "Nirvana",
+    "title": "Aneurysm",
+    "album": "",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:42 pm",
-      "artist": "Nirvana",
-      "title": "Aneurysm"
-    },
     {
       "time": "9:47 pm",
       "artist": "Little Richard",
@@ -26,9 +21,20 @@
       "time": "9:55 pm",
       "artist": "Herman's Hermits",
       "title": "I'm Henry The VIII, I Am"
+    },
+    {
+      "time": "9:57 pm",
+      "artist": "Paramore",
+      "title": "Still into You"
     }
   ],
   "recent": [
+    {
+      "time": "9:42 pm",
+      "artist": "Nirvana",
+      "title": "Aneurysm",
+      "album": ""
+    },
     {
       "time": "9:39 pm",
       "artist": "Neil Young",
@@ -155,11 +161,6 @@
       "time": "7:35 pm",
       "artist": "Talking Heads",
       "title": "Stay Up Late"
-    },
-    {
-      "time": "7:31 pm",
-      "artist": "Talking Heads",
-      "title": "Road to Nowhere"
     }
   ]
 }
