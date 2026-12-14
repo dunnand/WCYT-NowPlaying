@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-14T09:24:01",
+  "updatedAt": "2026-12-14T09:30:40",
   "now": {
-    "artist": "Pink Floyd",
-    "title": "Time",
-    "album": "The Dark Side of the Moon • 1973",
-    "category": "AUDIO"
+    "artist": "Beck",
+    "title": "Already Dead",
+    "album": "Sea Change • 2002",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "9:30 am",
-      "artist": "Beck",
-      "title": "Already Dead"
-    },
     {
       "time": "9:34 am",
       "artist": "LCD Soundsystem",
@@ -31,9 +26,20 @@
       "time": "9:53 am",
       "artist": "Lloyd Price",
       "title": "Personality"
+    },
+    {
+      "time": "9:55 am",
+      "artist": "Broadcast",
+      "title": "America's Boy"
     }
   ],
   "recent": [
+    {
+      "time": "9:30 am",
+      "artist": "Beck",
+      "title": "Already Dead",
+      "album": "Sea Change • 2002"
+    },
     {
       "time": "9:24 am",
       "artist": "Pink Floyd",
@@ -177,12 +183,6 @@
       "artist": "The Everly Brothers",
       "title": "Let It Be Me",
       "album": "single • 1960"
-    },
-    {
-      "time": "7:39 am",
-      "artist": "Arcade Fire",
-      "title": "Neighborhood #4 (7 Kettles)",
-      "album": "Funeral • 2004"
     }
   ]
 }
