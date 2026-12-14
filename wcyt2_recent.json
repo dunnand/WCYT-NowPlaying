@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-14T11:41:10",
+  "updatedAt": "2026-12-14T11:41:45",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
-    "category": "AUDIO"
+    "artist": "Arctic Monkeys",
+    "title": "Cornerstone",
+    "album": "Humbug • 2009",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "11:42 am",
-      "artist": "Arctic Monkeys",
-      "title": "Cornerstone"
-    },
     {
       "time": "11:45 am",
       "artist": "Bright Eyes",
@@ -26,9 +21,20 @@
       "time": "11:52 am",
       "artist": "The Breeders",
       "title": "Cannonball"
+    },
+    {
+      "time": "11:56 am",
+      "artist": "A Tribe Called Quest",
+      "title": "Check The Rhime"
     }
   ],
   "recent": [
+    {
+      "time": "11:41 am",
+      "artist": "Arctic Monkeys",
+      "title": "Cornerstone",
+      "album": "Humbug • 2009"
+    },
     {
       "time": "11:37 am",
       "artist": "Maroon 5",
@@ -157,11 +163,6 @@
       "time": "9:55 am",
       "artist": "Broadcast",
       "title": "America's Boy"
-    },
-    {
-      "time": "9:53 am",
-      "artist": "Lloyd Price",
-      "title": "Personality"
     }
   ]
 }
