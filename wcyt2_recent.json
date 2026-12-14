@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-14T00:40:07",
+  "updatedAt": "2026-12-14T00:41:59",
   "now": {
-    "artist": "Paul McCartney",
-    "title": "Junk",
-    "album": "McCartney • 1970",
+    "artist": "Howlin' Wolf",
+    "title": "Spoonful",
+    "album": "Howlin' Wolf • 1962",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:42 am",
-      "artist": "Howlin' Wolf",
-      "title": "Spoonful"
-    },
     {
       "time": "12:45 am",
       "artist": "Paul McCartney",
@@ -26,9 +21,20 @@
       "time": "12:53 am",
       "artist": "Paul McCartney",
       "title": "Too Many People"
+    },
+    {
+      "time": "12:57 am",
+      "artist": "Pavement",
+      "title": "Unseen Power of the Picket Fence"
     }
   ],
   "recent": [
+    {
+      "time": "12:41 am",
+      "artist": "Howlin' Wolf",
+      "title": "Spoonful",
+      "album": "Howlin' Wolf • 1962"
+    },
     {
       "time": "12:40 am",
       "artist": "Paul McCartney",
@@ -172,12 +178,6 @@
       "artist": "Pink",
       "title": "Just Give Me A Reason",
       "album": "The Truth About Love • 2012"
-    },
-    {
-      "time": "10:38 pm",
-      "artist": "Diana Ross & The Supremes",
-      "title": "Where Did Our Love Go",
-      "album": "Where Did Our Love Go • 1964"
     }
   ]
 }
