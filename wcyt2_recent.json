@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-13T19:02:26",
+  "updatedAt": "2026-12-13T19:08:29",
   "now": {
-    "artist": "Parliament",
-    "title": "Mothership Connection (Star Child)",
-    "album": "Mothership Connection • 1975",
-    "category": "AUDIO"
+    "artist": "Elliott Smith",
+    "title": "Coming Up Roses",
+    "album": "Elliott Smith • 1995",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "7:08 pm",
-      "artist": "Elliott Smith",
-      "title": "Coming Up Roses"
-    },
     {
       "time": "7:11 pm",
       "artist": "Little Richard",
@@ -21,9 +16,20 @@
       "time": "7:14 pm",
       "artist": "The White Stripes",
       "title": "I Just Don't Know What to Do With Myself"
+    },
+    {
+      "time": "7:17 pm",
+      "artist": "Etta James",
+      "title": "All I Could Do Was Cry"
     }
   ],
   "recent": [
+    {
+      "time": "7:08 pm",
+      "artist": "Elliott Smith",
+      "title": "Coming Up Roses",
+      "album": "Elliott Smith • 1995"
+    },
     {
       "time": "7:02 pm",
       "artist": "Parliament",
@@ -164,11 +170,6 @@
       "time": "5:10 pm",
       "artist": "Johnny Cash",
       "title": "Don't Take Your Guns To Town"
-    },
-    {
-      "time": "5:07 pm",
-      "artist": "Superchunk",
-      "title": "Detroit Has a Skyline"
     }
   ]
 }
