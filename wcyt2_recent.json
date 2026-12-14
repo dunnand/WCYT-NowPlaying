@@ -1,29 +1,35 @@
 {
-  "updatedAt": "2026-12-14T03:49:47",
+  "updatedAt": "2026-12-14T03:54:04",
   "now": {
-    "artist": "Paul Simon",
-    "title": "Duncan",
-    "album": "Paul Simon • 1972",
+    "artist": "R.E.M.",
+    "title": "Shiny Happy People",
+    "album": "Out of Time • 1991",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:54 am",
-      "artist": "R.E.M.",
-      "title": "Shiny Happy People"
-    },
     {
       "time": "3:58 am",
       "artist": "The Everly Brothers",
       "title": "Devoted To You"
     },
     {
-      "time": "4:01 am",
+      "time": "4:00 am",
       "artist": "The Rapture",
       "title": "House of Jealous Lovers"
+    },
+    {
+      "time": "4:05 am",
+      "artist": "Elvis Presley",
+      "title": "Return To Sender"
     }
   ],
   "recent": [
+    {
+      "time": "3:54 am",
+      "artist": "R.E.M.",
+      "title": "Shiny Happy People",
+      "album": "Out of Time • 1991"
+    },
     {
       "time": "3:49 am",
       "artist": "Paul Simon",
@@ -167,12 +173,6 @@
       "artist": "Modest Mouse",
       "title": "Other People's Lives",
       "album": "Building Nothing Out of Something • 1999"
-    },
-    {
-      "time": "2:09 am",
-      "artist": "Guided by Voices",
-      "title": "Game of Pricks",
-      "album": "Alien Lanes • 1995"
     }
   ]
 }
