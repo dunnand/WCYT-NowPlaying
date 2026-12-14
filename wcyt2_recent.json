@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-14T08:39:48",
+  "updatedAt": "2026-12-14T08:43:02",
   "now": {
-    "artist": "The Magnetic Fields",
-    "title": "All the Umbrellas in London",
-    "album": "Get Lost • 1995",
-    "category": "TUNES"
+    "artist": "Buddy Holly",
+    "title": "Peggy Sue",
+    "album": "Buddy Holly • 1958",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:43 am",
-      "artist": "Buddy Holly",
-      "title": "Peggy Sue"
-    },
     {
       "time": "8:45 am",
       "artist": "Destroyer",
@@ -26,9 +21,20 @@
       "time": "8:52 am",
       "artist": "Katy Perry",
       "title": "Teenage Dream"
+    },
+    {
+      "time": "8:56 am",
+      "artist": "Pavement",
+      "title": "Shoot The Singer (1 Sick Verse)"
     }
   ],
   "recent": [
+    {
+      "time": "8:43 am",
+      "artist": "Buddy Holly",
+      "title": "Peggy Sue",
+      "album": "Buddy Holly • 1958"
+    },
     {
       "time": "8:39 am",
       "artist": "The Magnetic Fields",
@@ -172,12 +178,6 @@
       "artist": "The Clash",
       "title": "Should I Stay or Should I Go",
       "album": "Combat Rock • 1982"
-    },
-    {
-      "time": "6:57 am",
-      "artist": "Scorpions",
-      "title": "Wind Of Change",
-      "album": "Crazy World • 1991"
     }
   ]
 }
