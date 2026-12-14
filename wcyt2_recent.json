@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-13T19:28:52",
+  "updatedAt": "2026-12-13T19:31:24",
   "now": {
-    "artist": "Foo Fighters",
-    "title": "Wind Up",
-    "album": "The Colour and the Shape • 1997",
+    "artist": "Talking Heads",
+    "title": "Road to Nowhere",
+    "album": "Little Creatures • 1985",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:31 pm",
-      "artist": "Talking Heads",
-      "title": "Road to Nowhere"
-    },
     {
       "time": "7:35 pm",
       "artist": "Talking Heads",
@@ -21,9 +16,25 @@
       "time": "7:39 pm",
       "artist": "Magdalena Bay",
       "title": "Cry for Me"
+    },
+    {
+      "time": "7:44 pm",
+      "artist": "Parliament",
+      "title": "P. Funk (Wants to Get Funked Up)"
+    },
+    {
+      "time": "7:52 pm",
+      "artist": "Patti Smith",
+      "title": "Free Money"
     }
   ],
   "recent": [
+    {
+      "time": "7:31 pm",
+      "artist": "Talking Heads",
+      "title": "Road to Nowhere",
+      "album": "Little Creatures • 1985"
+    },
     {
       "time": "7:28 pm",
       "artist": "Foo Fighters",
@@ -167,12 +178,6 @@
       "artist": "Andy Williams",
       "title": "Love Theme From \"Romeo And Juliet\"",
       "album": "Get Together with Andy Williams • 1969"
-    },
-    {
-      "time": "5:56 pm",
-      "artist": "Spoon",
-      "title": "Lines in the Suit",
-      "album": "Girls Can Tell • 2002"
     }
   ]
 }
