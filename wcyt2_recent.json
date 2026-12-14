@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-14T03:38:44",
+  "updatedAt": "2026-12-14T03:38:54",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Paul Simon",
+    "title": "American Tune",
+    "album": "There Goes Rhymin Simon • 1973",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:39 am",
-      "artist": "Paul Simon",
-      "title": "American Tune"
-    },
     {
       "time": "3:42 am",
       "artist": "Robert Randolph and the Family Band",
@@ -28,12 +23,18 @@
       "title": "Duncan"
     },
     {
-      "time": "3:54 am",
+      "time": "3:55 am",
       "artist": "R.E.M.",
       "title": "Shiny Happy People"
     }
   ],
   "recent": [
+    {
+      "time": "3:38 am",
+      "artist": "Paul Simon",
+      "title": "American Tune",
+      "album": "There Goes Rhymin Simon • 1973"
+    },
     {
       "time": "3:34 am",
       "artist": "Wolf Parade",
@@ -177,12 +178,6 @@
       "artist": "Vampire Weekend",
       "title": "Campus",
       "album": "Vampire Weekend • 2008"
-    },
-    {
-      "time": "1:55 am",
-      "artist": "Chuck Berry",
-      "title": "Maybelene",
-      "album": "After School Session • 1957"
     }
   ]
 }
