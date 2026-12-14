@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-13T21:04:00",
+  "updatedAt": "2026-12-13T21:04:11",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
+    "artist": "Nine Inch Nails",
+    "title": "Wish",
     "album": "",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:04 pm",
-      "artist": "Nine Inch Nails",
-      "title": "Wish"
-    },
     {
       "time": "9:08 pm",
       "artist": "Sonic Youth",
@@ -23,12 +18,23 @@
       "title": "'Cross the Breeze"
     },
     {
-      "time": "9:18 pm",
+      "time": "9:19 pm",
       "artist": "Haim",
       "title": "I Know Alone"
+    },
+    {
+      "time": "9:22 pm",
+      "artist": "Spoon",
+      "title": "Someone Something"
     }
   ],
   "recent": [
+    {
+      "time": "9:04 pm",
+      "artist": "Nine Inch Nails",
+      "title": "Wish",
+      "album": ""
+    },
     {
       "time": "9:00 pm",
       "artist": "Hooverphonic",
@@ -172,12 +178,6 @@
       "artist": "Foo Fighters",
       "title": "Wind Up",
       "album": "The Colour and the Shape • 1997"
-    },
-    {
-      "time": "7:23 pm",
-      "artist": "Madonna",
-      "title": "Ray Of Light",
-      "album": "Ray of Light • 1998"
     }
   ]
 }
