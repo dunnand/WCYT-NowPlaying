@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-14T17:23:45",
+  "updatedAt": "2026-12-14T17:27:21",
   "now": {
-    "artist": "Rodriguez",
-    "title": "Sugar Man",
-    "album": "Cold Fact • 1970",
+    "artist": "Rolling Stones",
+    "title": "Can't You Hear Me Knocking",
+    "album": "Sticky Fingers • 1971",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:27 pm",
-      "artist": "Rolling Stones",
-      "title": "Can't You Hear Me Knocking"
-    },
     {
       "time": "5:35 pm",
       "artist": "Death Cab for Cutie",
@@ -26,9 +21,20 @@
       "time": "5:41 pm",
       "artist": "Rush",
       "title": "Closer to the Heart"
+    },
+    {
+      "time": "5:44 pm",
+      "artist": "All",
+      "title": "4-One - I Swear"
     }
   ],
   "recent": [
+    {
+      "time": "5:27 pm",
+      "artist": "Rolling Stones",
+      "title": "Can't You Hear Me Knocking",
+      "album": "Sticky Fingers • 1971"
+    },
     {
       "time": "5:23 pm",
       "artist": "Rodriguez",
@@ -161,11 +167,6 @@
       "time": "3:25 pm",
       "artist": "The Vaselines",
       "title": "Jesus Wants Me for a Sunbeam"
-    },
-    {
-      "time": "3:22 pm",
-      "artist": "The Vaselines",
-      "title": "Dying for It"
     }
   ]
 }
