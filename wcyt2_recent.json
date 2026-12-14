@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-13T19:11:41",
+  "updatedAt": "2026-12-13T19:14:03",
   "now": {
-    "artist": "Little Richard",
-    "title": "Rip It Up",
-    "album": "Here's Little Richard • 1957",
-    "category": "AUDIO"
+    "artist": "The White Stripes",
+    "title": "I Just Don't Know What to Do With Myself",
+    "album": "Elephant • 2003",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "7:14 pm",
-      "artist": "The White Stripes",
-      "title": "I Just Don't Know What to Do With Myself"
-    },
     {
       "time": "7:17 pm",
       "artist": "Etta James",
@@ -21,9 +16,20 @@
       "time": "7:20 pm",
       "artist": "Neon Trees",
       "title": "Lessons In Love (All Day, All Night)"
+    },
+    {
+      "time": "7:23 pm",
+      "artist": "Madonna",
+      "title": "Ray Of Light"
     }
   ],
   "recent": [
+    {
+      "time": "7:14 pm",
+      "artist": "The White Stripes",
+      "title": "I Just Don't Know What to Do With Myself",
+      "album": "Elephant • 2003"
+    },
     {
       "time": "7:11 pm",
       "artist": "Little Richard",
@@ -166,11 +172,6 @@
       "time": "5:16 pm",
       "artist": "Diana Ross & The Supremes",
       "title": "I Hear A Symphony"
-    },
-    {
-      "time": "5:13 pm",
-      "artist": "Vampire Weekend",
-      "title": "Cape Cod Kwassa Kwassa"
     }
   ]
 }
