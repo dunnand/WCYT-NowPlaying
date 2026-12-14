@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-14T05:26:15",
+  "updatedAt": "2026-12-14T05:29:47",
   "now": {
-    "artist": "Paul Simon",
-    "title": "Was a Sunny Day",
-    "album": "There Goes Rhymin Simon • 1973",
-    "category": "AUDIO"
+    "artist": "Sufjan Stevens",
+    "title": "Chicago",
+    "album": "Illinois • 2005",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "5:30 am",
-      "artist": "Sufjan Stevens",
-      "title": "Chicago"
-    },
     {
       "time": "5:35 am",
       "artist": "Mumford & Sons",
@@ -31,9 +26,20 @@
       "time": "5:47 am",
       "artist": "Patsy Cline",
       "title": "Walkin' After Midnight"
+    },
+    {
+      "time": "5:49 am",
+      "artist": "Fall Out Boy",
+      "title": "Thnks Fr Th Mmrs"
     }
   ],
   "recent": [
+    {
+      "time": "5:29 am",
+      "artist": "Sufjan Stevens",
+      "title": "Chicago",
+      "album": "Illinois • 2005"
+    },
     {
       "time": "5:26 am",
       "artist": "Paul Simon",
@@ -177,12 +183,6 @@
       "artist": "Elvis Presley",
       "title": "Return To Sender",
       "album": "Girls! Girls! Girls! • 1962"
-    },
-    {
-      "time": "4:00 am",
-      "artist": "The Rapture",
-      "title": "House of Jealous Lovers",
-      "album": "Echoes • 2003"
     }
   ]
 }
