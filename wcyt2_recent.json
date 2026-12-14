@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-14T05:26:05",
+  "updatedAt": "2026-12-14T05:26:15",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Paul Simon",
+    "title": "Was a Sunny Day",
+    "album": "There Goes Rhymin Simon • 1973",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:26 am",
-      "artist": "Paul Simon",
-      "title": "Was a Sunny Day"
-    },
     {
       "time": "5:30 am",
       "artist": "Sufjan Stevens",
@@ -31,9 +26,20 @@
       "time": "5:44 am",
       "artist": "The Reverend Horton Heat",
       "title": "Psychobilly Freakout"
+    },
+    {
+      "time": "5:47 am",
+      "artist": "Patsy Cline",
+      "title": "Walkin' After Midnight"
     }
   ],
   "recent": [
+    {
+      "time": "5:26 am",
+      "artist": "Paul Simon",
+      "title": "Was a Sunny Day",
+      "album": "There Goes Rhymin Simon • 1973"
+    },
     {
       "time": "5:23 am",
       "artist": "The White Stripes",
@@ -177,12 +183,6 @@
       "artist": "The Rapture",
       "title": "House of Jealous Lovers",
       "album": "Echoes • 2003"
-    },
-    {
-      "time": "3:57 am",
-      "artist": "The Everly Brothers",
-      "title": "Devoted To You",
-      "album": "single • 1958"
     }
   ]
 }
