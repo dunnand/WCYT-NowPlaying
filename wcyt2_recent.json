@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-14T07:11:11",
+  "updatedAt": "2026-12-14T07:15:03",
   "now": {
     "artist": "Pink Floyd",
-    "title": "Brain Damage",
-    "album": "The Dark Side of the Moon • 1973",
+    "title": "Childhood's End",
+    "album": "Obscured by Clouds • 1972",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:15 am",
-      "artist": "Pink Floyd",
-      "title": "Childhood's End"
-    },
     {
       "time": "7:19 am",
       "artist": "Dave Matthews Band",
@@ -26,9 +21,20 @@
       "time": "7:28 am",
       "artist": "Pink Floyd",
       "title": "Comfortably Numb"
+    },
+    {
+      "time": "7:34 am",
+      "artist": "Tears For Fears",
+      "title": "Break It Down Again"
     }
   ],
   "recent": [
+    {
+      "time": "7:15 am",
+      "artist": "Pink Floyd",
+      "title": "Childhood's End",
+      "album": "Obscured by Clouds • 1972"
+    },
     {
       "time": "7:11 am",
       "artist": "Pink Floyd",
@@ -172,12 +178,6 @@
       "artist": "Fall Out Boy",
       "title": "Thnks Fr Th Mmrs",
       "album": "Infinity on High • 2007"
-    },
-    {
-      "time": "5:47 am",
-      "artist": "Patsy Cline",
-      "title": "Walkin' After Midnight",
-      "album": "Patsy Cline • 1957"
     }
   ]
 }
