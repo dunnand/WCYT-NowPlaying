@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-13T20:56:26",
+  "updatedAt": "2026-12-13T21:00:15",
   "now": {
-    "artist": "M83",
-    "title": "Steve McQueen",
-    "album": "Hurry Up, Were Dreaming • 2011",
+    "artist": "Hooverphonic",
+    "title": "Mad About You",
+    "album": "",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:00 pm",
-      "artist": "Hooverphonic",
-      "title": "Mad About You"
-    },
     {
       "time": "9:04 pm",
       "artist": "Nine Inch Nails",
@@ -21,9 +16,20 @@
       "time": "9:08 pm",
       "artist": "Sonic Youth",
       "title": "Stereo Sanctity"
+    },
+    {
+      "time": "9:12 pm",
+      "artist": "Sonic Youth",
+      "title": "'Cross the Breeze"
     }
   ],
   "recent": [
+    {
+      "time": "9:00 pm",
+      "artist": "Hooverphonic",
+      "title": "Mad About You",
+      "album": ""
+    },
     {
       "time": "8:56 pm",
       "artist": "M83",
@@ -167,12 +173,6 @@
       "artist": "Madonna",
       "title": "Ray Of Light",
       "album": "Ray of Light • 1998"
-    },
-    {
-      "time": "7:19 pm",
-      "artist": "Neon Trees",
-      "title": "Lessons In Love (All Day, All Night)",
-      "album": "HA201239 4 • 2012"
     }
   ]
 }
