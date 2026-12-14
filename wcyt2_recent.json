@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-13T21:18:40",
+  "updatedAt": "2026-12-13T21:22:22",
   "now": {
-    "artist": "Haim",
-    "title": "I Know Alone",
-    "album": "Women in Music, Pt. III • 2020",
-    "category": "AUDIO"
+    "artist": "Spoon",
+    "title": "Someone Something",
+    "album": "Kill The Moonlight • 2002",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "9:22 pm",
-      "artist": "Spoon",
-      "title": "Someone Something"
-    },
     {
       "time": "9:25 pm",
       "artist": "Neil Young",
@@ -26,9 +21,20 @@
       "time": "9:36 pm",
       "artist": "OK Go",
       "title": "The Writing's On the Wall"
+    },
+    {
+      "time": "9:39 pm",
+      "artist": "Neil Young",
+      "title": "Tell Me Why"
     }
   ],
   "recent": [
+    {
+      "time": "9:22 pm",
+      "artist": "Spoon",
+      "title": "Someone Something",
+      "album": "Kill The Moonlight • 2002"
+    },
     {
       "time": "9:18 pm",
       "artist": "Haim",
@@ -150,11 +156,6 @@
       "time": "7:17 pm",
       "artist": "Etta James",
       "title": "All I Could Do Was Cry"
-    },
-    {
-      "time": "7:14 pm",
-      "artist": "The White Stripes",
-      "title": "I Just Don't Know What to Do With Myself"
     }
   ]
 }
