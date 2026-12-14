@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-14T07:00:44",
+  "updatedAt": "2026-12-14T07:00:54",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "The Clash",
+    "title": "Should I Stay or Should I Go",
+    "album": "Combat Rock • 1982",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:01 am",
-      "artist": "The Clash",
-      "title": "Should I Stay or Should I Go"
-    },
     {
       "time": "7:04 am",
       "artist": "The Clash",
@@ -26,9 +21,20 @@
       "time": "7:11 am",
       "artist": "Pink Floyd",
       "title": "Brain Damage"
+    },
+    {
+      "time": "7:15 am",
+      "artist": "Pink Floyd",
+      "title": "Childhood's End"
     }
   ],
   "recent": [
+    {
+      "time": "7:00 am",
+      "artist": "The Clash",
+      "title": "Should I Stay or Should I Go",
+      "album": "Combat Rock • 1982"
+    },
     {
       "time": "6:57 am",
       "artist": "Scorpions",
@@ -172,12 +178,6 @@
       "artist": "Mumford & Sons",
       "title": "I Will Wait",
       "album": "HA201234 7 • 2012"
-    },
-    {
-      "time": "5:29 am",
-      "artist": "Sufjan Stevens",
-      "title": "Chicago",
-      "album": "Illinois • 2005"
     }
   ]
 }
