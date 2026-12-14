@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-14T08:50:55",
+  "updatedAt": "2026-12-14T08:51:10",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Sonic Youth",
+    "title": "Dirty Boots",
+    "album": "Goo •",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:51 am",
-      "artist": "Sonic Youth",
-      "title": "Dirty Boots"
-    },
     {
       "time": "8:56 am",
       "artist": "Bon Iver",
@@ -26,9 +21,20 @@
       "time": "9:03 am",
       "artist": "Elliott Smith",
       "title": "Son of Sam"
+    },
+    {
+      "time": "9:06 am",
+      "artist": "Future Islands",
+      "title": "The Fight"
     }
   ],
   "recent": [
+    {
+      "time": "8:51 am",
+      "artist": "Sonic Youth",
+      "title": "Dirty Boots",
+      "album": "Goo •"
+    },
     {
       "time": "8:46 am",
       "artist": "mary in the junkyard",
@@ -172,12 +178,6 @@
       "artist": "SPRINTS",
       "title": "Trickle Down",
       "album": "Trickle Down • 2026"
-    },
-    {
-      "time": "7:18 am",
-      "artist": "Lambchop",
-      "title": "Up With People",
-      "album": "Nixon • 2000"
     }
   ]
 }
