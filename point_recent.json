@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-14T00:57:10",
+  "updatedAt": "2026-12-14T00:57:40",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Dummy",
+    "title": "Touch the Perfect Speed",
+    "album": "do you love the color of the sky? • 2026",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:57 am",
-      "artist": "Dummy",
-      "title": "Touch the Perfect Speed"
-    },
     {
       "time": "1:02 am",
       "artist": "Beach House",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "12:57 am",
+      "artist": "Dummy",
+      "title": "Touch the Perfect Speed",
+      "album": "do you love the color of the sky? • 2026"
+    },
     {
       "time": "12:53 am",
       "artist": "Hamilton Leithauser",
@@ -172,12 +173,6 @@
       "artist": "Buck Meek",
       "title": "Under The Bridge",
       "album": "• 2026"
-    },
-    {
-      "time": "11:24 pm",
-      "artist": "Star Moles",
-      "title": "Born Again",
-      "album": "Highway to Hell • 2026"
     }
   ]
 }
