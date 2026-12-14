@@ -1,24 +1,19 @@
 {
-  "updatedAt": "2026-12-14T07:27:30",
+  "updatedAt": "2026-12-14T07:33:38",
   "now": {
-    "artist": "Pink Floyd",
-    "title": "Comfortably Numb",
-    "album": "The Wall • 1979",
+    "artist": "Tears For Fears",
+    "title": "Break It Down Again",
+    "album": "Elemental • 1993",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:34 am",
-      "artist": "Tears For Fears",
-      "title": "Break It Down Again"
-    },
     {
       "time": "7:37 am",
       "artist": "Conway Twitty",
       "title": "It's Only Make Believe"
     },
     {
-      "time": "7:40 am",
+      "time": "7:39 am",
       "artist": "Arcade Fire",
       "title": "Neighborhood #4 (7 Kettles)"
     },
@@ -26,9 +21,20 @@
       "time": "7:44 am",
       "artist": "The Everly Brothers",
       "title": "Let It Be Me"
+    },
+    {
+      "time": "7:47 am",
+      "artist": "Maroon 5",
+      "title": "Moves Like Jagger feat. Christina Aguilera"
     }
   ],
   "recent": [
+    {
+      "time": "7:33 am",
+      "artist": "Tears For Fears",
+      "title": "Break It Down Again",
+      "album": "Elemental • 1993"
+    },
     {
       "time": "7:27 am",
       "artist": "Pink Floyd",
@@ -172,12 +178,6 @@
       "artist": "Veruca Salt",
       "title": "Seether",
       "album": "American Thighs • 1994"
-    },
-    {
-      "time": "5:58 am",
-      "artist": "Pavement",
-      "title": "Gold Soundz",
-      "album": "Crooked Rain, Crooked Rain • 1994"
     }
   ]
 }
