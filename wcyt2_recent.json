@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-13T22:22:26",
+  "updatedAt": "2026-12-13T22:26:00",
   "now": {
-    "artist": "Neil Young & Crazy Horse",
-    "title": "My My, Hey Hey (Out of the Blue)",
-    "album": "Rust Never Sleeps • 1979",
+    "artist": "Beastie Boys",
+    "title": "Root Down",
+    "album": "",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:26 pm",
-      "artist": "Beastie Boys",
-      "title": "Root Down"
-    },
     {
       "time": "10:29 pm",
       "artist": "Impalas",
@@ -26,9 +21,20 @@
       "time": "10:39 pm",
       "artist": "Diana Ross & The Supremes",
       "title": "Where Did Our Love Go"
+    },
+    {
+      "time": "10:41 pm",
+      "artist": "Pink",
+      "title": "Just Give Me A Reason"
     }
   ],
   "recent": [
+    {
+      "time": "10:26 pm",
+      "artist": "Beastie Boys",
+      "title": "Root Down",
+      "album": ""
+    },
     {
       "time": "10:22 pm",
       "artist": "Neil Young & Crazy Horse",
@@ -166,11 +172,6 @@
       "time": "8:22 pm",
       "artist": "Kendrick Lamar & SZA",
       "title": "All the Stars"
-    },
-    {
-      "time": "8:20 pm",
-      "artist": "Dion",
-      "title": "Lovers Who Wander"
     }
   ]
 }
