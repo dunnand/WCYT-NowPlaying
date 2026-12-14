@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-14T12:18:50",
+  "updatedAt": "2026-12-14T12:19:02",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Queen",
+    "title": "Don't Stop Me Now",
+    "album": "Jazz • 1978",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:19 pm",
-      "artist": "Queen",
-      "title": "Don't Stop Me Now"
-    },
     {
       "time": "12:22 pm",
       "artist": "Crystals",
@@ -26,9 +21,20 @@
       "time": "12:27 pm",
       "artist": "Beck",
       "title": "Nobody's Fault but My Own"
+    },
+    {
+      "time": "12:32 pm",
+      "artist": "Five Satins",
+      "title": "In The Still Of The Nite"
     }
   ],
   "recent": [
+    {
+      "time": "12:19 pm",
+      "artist": "Queen",
+      "title": "Don't Stop Me Now",
+      "album": "Jazz • 1978"
+    },
     {
       "time": "12:13 pm",
       "artist": "B.B. King",
@@ -167,11 +173,6 @@
       "time": "10:32 am",
       "artist": "Bright Eyes",
       "title": "First Day Of My Life"
-    },
-    {
-      "time": "10:28 am",
-      "artist": "Pink Floyd",
-      "title": "Wish You Were Here"
     }
   ]
 }
