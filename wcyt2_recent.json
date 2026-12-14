@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-14T11:15:26",
+  "updatedAt": "2026-12-14T11:18:20",
   "now": {
-    "artist": "Public Image Limited",
-    "title": "Public Image",
-    "album": "First Issue • 1978",
+    "artist": "Queen",
+    "title": "'39",
+    "album": "A Night at the Opera • 1975",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "11:18 am",
-      "artist": "Queen",
-      "title": "'39"
-    },
     {
       "time": "11:22 am",
       "artist": "Dilated Peoples",
@@ -26,9 +21,20 @@
       "time": "11:29 am",
       "artist": "Queen",
       "title": "Bohemian Rhapsody"
+    },
+    {
+      "time": "11:35 am",
+      "artist": "Green Day",
+      "title": "Nice Guys Finish Last"
     }
   ],
   "recent": [
+    {
+      "time": "11:18 am",
+      "artist": "Queen",
+      "title": "'39",
+      "album": "A Night at the Opera • 1975"
+    },
     {
       "time": "11:15 am",
       "artist": "Public Image Limited",
@@ -151,11 +157,6 @@
       "time": "9:24 am",
       "artist": "Pink Floyd",
       "title": "Time"
-    },
-    {
-      "time": "9:20 am",
-      "artist": "Coldplay",
-      "title": "Violet Hill"
     }
   ]
 }
