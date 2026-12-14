@@ -1,29 +1,40 @@
 {
-  "updatedAt": "2026-12-14T04:55:54",
+  "updatedAt": "2026-12-14T04:59:14",
   "now": {
-    "artist": "Tom Petty and the Heartbreakers",
-    "title": "The Last DJ",
-    "album": "The Last DJ • 2002",
+    "artist": "Desmond Dekker",
+    "title": "007 (Shanty Town)",
+    "album": "007 Shanty Town • 1967",
     "category": "AUDIO"
   },
   "comingUp": [
     {
-      "time": "4:59 am",
+      "time": "5:02 am",
+      "artist": "Tom Petty and the Heartbreakers",
+      "title": "The Last DJ"
+    },
+    {
+      "time": "5:05 am",
       "artist": "Desmond Dekker",
       "title": "007 (Shanty Town)"
     },
     {
-      "time": "5:02 am",
+      "time": "5:08 am",
       "artist": "Katy Perry",
       "title": "California Gurls feat. Snoop Dogg"
     },
     {
-      "time": "5:06 am",
+      "time": "5:11 am",
       "artist": "Q Lazzarus",
       "title": "Goodbye Horses"
     }
   ],
   "recent": [
+    {
+      "time": "4:59 am",
+      "artist": "Desmond Dekker",
+      "title": "007 (Shanty Town)",
+      "album": "007 Shanty Town • 1967"
+    },
     {
       "time": "4:55 am",
       "artist": "Tom Petty and the Heartbreakers",
@@ -167,12 +178,6 @@
       "artist": "HAIM",
       "title": "Up From a Dream",
       "album": "Women in Music, Pt. III • 2020"
-    },
-    {
-      "time": "3:21 am",
-      "artist": "Talk Talk",
-      "title": "The Rainbow",
-      "album": "Spirit of Eden • 1988"
     }
   ]
 }
