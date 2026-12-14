@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-13T21:25:35",
+  "updatedAt": "2026-12-13T21:30:58",
   "now": {
-    "artist": "Neil Young",
-    "title": "Southern Man",
-    "album": "After the Gold Rush • 1970",
-    "category": "AUDIO"
+    "artist": "TV on the Radio",
+    "title": "Young Liars",
+    "album": "Young Liars • 2003",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "9:31 pm",
-      "artist": "TV on the Radio",
-      "title": "Young Liars"
-    },
     {
       "time": "9:36 pm",
       "artist": "OK Go",
@@ -31,9 +26,20 @@
       "time": "9:47 pm",
       "artist": "Little Richard",
       "title": "Keep a Knockin'"
+    },
+    {
+      "time": "9:49 pm",
+      "artist": "Songs Ohia",
+      "title": "Ring The Bell"
     }
   ],
   "recent": [
+    {
+      "time": "9:30 pm",
+      "artist": "TV on the Radio",
+      "title": "Young Liars",
+      "album": "Young Liars • 2003"
+    },
     {
       "time": "9:25 pm",
       "artist": "Neil Young",
@@ -157,11 +163,6 @@
       "time": "7:23 pm",
       "artist": "Madonna",
       "title": "Ray Of Light"
-    },
-    {
-      "time": "7:20 pm",
-      "artist": "Neon Trees",
-      "title": "Lessons In Love (All Day, All Night)"
     }
   ]
 }
