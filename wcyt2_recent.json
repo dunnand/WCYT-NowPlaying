@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-14T12:09:56",
+  "updatedAt": "2026-12-14T12:13:31",
   "now": {
-    "artist": "Queen",
-    "title": "Death on Two Legs (Dedicated to...)",
-    "album": "A Night at the Opera • 1975",
+    "artist": "B.B. King",
+    "title": "The Thrill Is Gone",
+    "album": "Completely Well • 1969",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:13 pm",
-      "artist": "B.B. King",
-      "title": "The Thrill Is Gone"
-    },
     {
       "time": "12:19 pm",
       "artist": "Queen",
@@ -26,9 +21,20 @@
       "time": "12:25 pm",
       "artist": "Queen",
       "title": "Seven Seas of Rhye"
+    },
+    {
+      "time": "12:27 pm",
+      "artist": "Beck",
+      "title": "Nobody's Fault but My Own"
     }
   ],
   "recent": [
+    {
+      "time": "12:13 pm",
+      "artist": "B.B. King",
+      "title": "The Thrill Is Gone",
+      "album": "Completely Well • 1969"
+    },
     {
       "time": "12:09 pm",
       "artist": "Queen",
@@ -166,11 +172,6 @@
       "time": "10:28 am",
       "artist": "Pink Floyd",
       "title": "Wish You Were Here"
-    },
-    {
-      "time": "10:24 am",
-      "artist": "Franz Ferdinand",
-      "title": "No You Girls"
     }
   ]
 }
