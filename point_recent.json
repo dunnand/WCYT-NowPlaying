@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-13T22:16:33",
+  "updatedAt": "2026-12-13T22:17:05",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Dummy",
+    "title": "Touch the Perfect Speed",
+    "album": "do you love the color of the sky? • 2026",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:17 pm",
-      "artist": "Dummy",
-      "title": "Touch the Perfect Speed"
-    },
     {
       "time": "10:21 pm",
       "artist": "Baby Berserk",
@@ -26,9 +21,20 @@
       "time": "10:29 pm",
       "artist": "Beat Happening",
       "title": "Indian Summer"
+    },
+    {
+      "time": "10:32 pm",
+      "artist": "My New Band Believe",
+      "title": "Love Story"
     }
   ],
   "recent": [
+    {
+      "time": "10:17 pm",
+      "artist": "Dummy",
+      "title": "Touch the Perfect Speed",
+      "album": "do you love the color of the sky? • 2026"
+    },
     {
       "time": "10:13 pm",
       "artist": "Fleet Foxes",
@@ -172,12 +178,6 @@
       "artist": "Tom Waits",
       "title": "Hoist That Rag",
       "album": "Rain Dogs • 2004"
-    },
-    {
-      "time": "8:41 pm",
-      "artist": "Bon Iver",
-      "title": "Naeem",
-      "album": "i,i • 2019"
     }
   ]
 }
