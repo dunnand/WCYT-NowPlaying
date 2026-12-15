@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-14T21:21:20",
+  "updatedAt": "2026-12-14T21:23:35",
   "now": {
-    "artist": "Foo Fighters",
-    "title": "Up in Arms",
-    "album": "The Colour and the Shape • 1997",
+    "artist": "The Kinks",
+    "title": "Living on a Thin Line",
+    "album": "Word of Mouth • 1984",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:23 pm",
-      "artist": "The Kinks",
-      "title": "Living on a Thin Line"
-    },
     {
       "time": "9:28 pm",
       "artist": "The Specials",
@@ -21,9 +16,20 @@
       "time": "9:31 pm",
       "artist": "*NSYNC",
       "title": "Better Place"
+    },
+    {
+      "time": "9:35 pm",
+      "artist": "Ramones",
+      "title": "Blitzkrieg Bop"
     }
   ],
   "recent": [
+    {
+      "time": "9:23 pm",
+      "artist": "The Kinks",
+      "title": "Living on a Thin Line",
+      "album": "Word of Mouth • 1984"
+    },
     {
       "time": "9:21 pm",
       "artist": "Foo Fighters",
@@ -167,12 +173,6 @@
       "artist": "Deftones",
       "title": "Passenger",
       "album": "White Pony • 2000"
-    },
-    {
-      "time": "7:54 pm",
-      "artist": "Jerry Butler And The Impressions",
-      "title": "For Your Precious Love",
-      "album": "single • 1958"
     }
   ]
 }
