@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-14T23:07:37",
+  "updatedAt": "2026-12-14T23:13:58",
   "now": {
-    "artist": "Radiohead",
-    "title": "Paranoid Android",
-    "album": "OK Computer • 1997",
+    "artist": "The Smiths",
+    "title": "Heaven Knows I'm Miserable Now",
+    "album": "Hatful of Hollow • 1984",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "11:14 pm",
-      "artist": "The Smiths",
-      "title": "Heaven Knows I'm Miserable Now"
-    },
     {
       "time": "11:17 pm",
       "artist": "Wishy",
@@ -21,9 +16,20 @@
       "time": "11:22 pm",
       "artist": "Alvvays",
       "title": "Adult Diversion"
+    },
+    {
+      "time": "11:25 pm",
+      "artist": "Dummy",
+      "title": "Touch the Perfect Speed"
     }
   ],
   "recent": [
+    {
+      "time": "11:13 pm",
+      "artist": "The Smiths",
+      "title": "Heaven Knows I'm Miserable Now",
+      "album": "Hatful of Hollow • 1984"
+    },
     {
       "time": "11:07 pm",
       "artist": "Radiohead",
@@ -144,11 +150,6 @@
       "time": "9:13 pm",
       "artist": "Waxahatchee",
       "title": "Where's Your Love Now"
-    },
-    {
-      "time": "9:11 pm",
-      "artist": "Low",
-      "title": "Breakers"
     }
   ]
 }
