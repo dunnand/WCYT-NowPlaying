@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-15T05:12:12",
+  "updatedAt": "2026-12-15T05:12:26",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Lauryn Hill",
+    "title": "Everything Is Everything",
+    "album": "The Miseducation of Lauryn Hill • 1998",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:12 am",
-      "artist": "Lauryn Hill",
-      "title": "Everything Is Everything"
-    },
     {
       "time": "5:17 am",
       "artist": "Lenny Kravitz",
@@ -26,9 +21,20 @@
       "time": "5:24 am",
       "artist": "U2",
       "title": "Bad"
+    },
+    {
+      "time": "5:30 am",
+      "artist": "Bruno Mars",
+      "title": "I Just Might"
     }
   ],
   "recent": [
+    {
+      "time": "5:12 am",
+      "artist": "Lauryn Hill",
+      "title": "Everything Is Everything",
+      "album": "The Miseducation of Lauryn Hill • 1998"
+    },
     {
       "time": "5:08 am",
       "artist": "Jessie J",
@@ -160,11 +166,6 @@
       "time": "3:19 am",
       "artist": "Gin Blossoms",
       "title": "Found Out About You"
-    },
-    {
-      "time": "3:13 am",
-      "artist": "Galaxie 500",
-      "title": "Fourth of July"
     }
   ]
 }
