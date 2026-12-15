@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-14T20:20:52",
+  "updatedAt": "2026-12-14T20:23:19",
   "now": {
-    "artist": "They Might Be Giants",
-    "title": "They'll Need a Crane",
-    "album": "Lincoln • 1988",
+    "artist": "Weezer",
+    "title": "We Might as Well Be Strangers (feat. Wednesday)",
+    "album": "",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:23 pm",
-      "artist": "Weezer",
-      "title": "We Might as Well Be Strangers (feat. Wednesday)"
-    },
     {
       "time": "8:27 pm",
       "artist": "Steely Dan",
@@ -21,9 +16,20 @@
       "time": "8:30 pm",
       "artist": "Stevie Wonder",
       "title": "Love's in Need of Love Today"
+    },
+    {
+      "time": "8:37 pm",
+      "artist": "Arctic Monkeys",
+      "title": "Mardy Bum"
     }
   ],
   "recent": [
+    {
+      "time": "8:23 pm",
+      "artist": "Weezer",
+      "title": "We Might as Well Be Strangers (feat. Wednesday)",
+      "album": ""
+    },
     {
       "time": "8:20 pm",
       "artist": "They Might Be Giants",
@@ -161,11 +167,6 @@
       "time": "6:26 pm",
       "artist": "Rush",
       "title": "The Trees"
-    },
-    {
-      "time": "6:21 pm",
-      "artist": "HAIM",
-      "title": "The Wire"
     }
   ]
 }
