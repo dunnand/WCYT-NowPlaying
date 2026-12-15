@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-15T17:05:32",
+  "updatedAt": "2026-12-15T17:05:46",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
-    "category": "AUDIO"
+    "artist": "Animal Collective",
+    "title": "Fireworks",
+    "album": "Strawberry Jam • 2007",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "5:06 pm",
-      "artist": "Animal Collective",
-      "title": "Fireworks"
-    },
     {
       "time": "5:12 pm",
       "artist": "Clinic",
@@ -26,9 +21,20 @@
       "time": "5:20 pm",
       "artist": "Ace Of Base",
       "title": "All That She Wants"
+    },
+    {
+      "time": "5:23 pm",
+      "artist": "Alice in Chains",
+      "title": "No Excuses"
     }
   ],
   "recent": [
+    {
+      "time": "5:05 pm",
+      "artist": "Animal Collective",
+      "title": "Fireworks",
+      "album": "Strawberry Jam • 2007"
+    },
     {
       "time": "5:02 pm",
       "artist": "Twenty One Pilots",
@@ -158,11 +164,6 @@
       "time": "3:12 pm",
       "artist": "The Apples in Stereo",
       "title": "Go"
-    },
-    {
-      "time": "3:10 pm",
-      "artist": "Aesop Rock",
-      "title": "Labor"
     }
   ]
 }
