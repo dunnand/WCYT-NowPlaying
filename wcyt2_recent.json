@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-14T21:35:04",
+  "updatedAt": "2026-12-14T21:35:14",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Ramones",
+    "title": "Blitzkrieg Bop",
+    "album": "Ramones • 1976",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:35 pm",
-      "artist": "Ramones",
-      "title": "Blitzkrieg Bop"
-    },
     {
       "time": "9:37 pm",
       "artist": "Dee Clark",
@@ -26,9 +21,20 @@
       "time": "9:42 pm",
       "artist": "Bee Gees",
       "title": "Massachusetts"
+    },
+    {
+      "time": "9:44 pm",
+      "artist": "Ramones",
+      "title": "Havana Affair"
     }
   ],
   "recent": [
+    {
+      "time": "9:35 pm",
+      "artist": "Ramones",
+      "title": "Blitzkrieg Bop",
+      "album": "Ramones • 1976"
+    },
     {
       "time": "9:31 pm",
       "artist": "*NSYNC",
@@ -172,12 +178,6 @@
       "artist": "Bruce Springsteen",
       "title": "Human Touch",
       "album": "Human Touch • 1992"
-    },
-    {
-      "time": "8:05 pm",
-      "artist": "Pink",
-      "title": "Try",
-      "album": "The Truth About Love • 2012"
     }
   ]
 }
