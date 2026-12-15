@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-14T20:10:07",
+  "updatedAt": "2026-12-14T20:15:08",
   "now": {
-    "artist": "Bruce Springsteen",
-    "title": "Human Touch",
-    "album": "Human Touch • 1992",
+    "artist": "Celine Dion",
+    "title": "If You Asked Me To",
+    "album": "Celine Dion • 1992",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:15 pm",
-      "artist": "Celine Dion",
-      "title": "If You Asked Me To"
-    },
     {
       "time": "8:19 pm",
       "artist": "They Might Be Giants",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "8:15 pm",
+      "artist": "Celine Dion",
+      "title": "If You Asked Me To",
+      "album": "Celine Dion • 1992"
+    },
     {
       "time": "8:10 pm",
       "artist": "Bruce Springsteen",
@@ -163,11 +164,6 @@
       "time": "6:09 pm",
       "artist": "The Waterboys",
       "title": "This Is the Sea"
-    },
-    {
-      "time": "6:05 pm",
-      "artist": "Another Sunny Day",
-      "title": "You Should All Be"
     }
   ]
 }
