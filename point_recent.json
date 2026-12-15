@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-15T07:04:34",
+  "updatedAt": "2026-12-15T07:07:48",
   "now": {
-    "artist": "Kate Bush",
-    "title": "Hello Earth",
-    "album": "Hounds of Love • 1985",
+    "artist": "Elliott Smith",
+    "title": "Cupid's Trick",
+    "album": "Either Or • 1997",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:08 am",
-      "artist": "Elliott Smith",
-      "title": "Cupid's Trick"
-    },
     {
       "time": "7:11 am",
       "artist": "Pixies",
@@ -31,9 +26,20 @@
       "time": "7:22 am",
       "artist": "The White Stripes",
       "title": "Ball and Biscuit"
+    },
+    {
+      "time": "7:29 am",
+      "artist": "Dinosaur Jr.",
+      "title": "No Friends"
     }
   ],
   "recent": [
+    {
+      "time": "7:07 am",
+      "artist": "Elliott Smith",
+      "title": "Cupid's Trick",
+      "album": "Either Or • 1997"
+    },
     {
       "time": "7:04 am",
       "artist": "Kate Bush",
@@ -177,12 +183,6 @@
       "artist": "Sufjan Stevens",
       "title": "Should Have Known Better",
       "album": "Carrie & Lowell • 2015"
-    },
-    {
-      "time": "5:30 am",
-      "artist": "SOAK",
-      "title": "transmitter park",
-      "album": "transmitter park • 2027"
     }
   ]
 }
