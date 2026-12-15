@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-14T21:49:46",
+  "updatedAt": "2026-12-14T21:53:01",
   "now": {
-    "artist": "The Flamingos",
-    "title": "I Only Have Eyes for You",
-    "album": "Flamingo Serenade • 1959",
-    "category": "AUDIO"
+    "artist": "Elliott Smith",
+    "title": "Junk Bond Trader",
+    "album": "Figure 8 • 2000",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "9:53 pm",
-      "artist": "Elliott Smith",
-      "title": "Junk Bond Trader"
-    },
     {
       "time": "9:57 pm",
       "artist": "Four Tops",
@@ -21,9 +16,20 @@
       "time": "10:00 pm",
       "artist": "Kendrick Lamar",
       "title": "Swimming Pools"
+    },
+    {
+      "time": "10:04 pm",
+      "artist": "Cat Power",
+      "title": "King Rides By"
     }
   ],
   "recent": [
+    {
+      "time": "9:53 pm",
+      "artist": "Elliott Smith",
+      "title": "Junk Bond Trader",
+      "album": "Figure 8 • 2000"
+    },
     {
       "time": "9:49 pm",
       "artist": "The Flamingos",
@@ -148,11 +154,6 @@
       "time": "8:10 pm",
       "artist": "Bruce Springsteen",
       "title": "Human Touch"
-    },
-    {
-      "time": "8:06 pm",
-      "artist": "Pink",
-      "title": "Try"
     }
   ]
 }
