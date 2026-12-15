@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-15T00:50:23",
+  "updatedAt": "2026-12-15T00:55:09",
   "now": {
-    "artist": "The Avalanches",
-    "title": "Frontier Psychiatrist",
-    "album": "Since I Left You • 2000",
-    "category": "TUNES"
+    "artist": "Jan & Dean",
+    "title": "Surf City",
+    "album": "Surf City and Other Swingin' Cities • 1963",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:55 am",
-      "artist": "Jan & Dean",
-      "title": "Surf City"
-    },
     {
       "time": "12:57 am",
       "artist": "Syd Barrett",
@@ -26,9 +21,20 @@
       "time": "1:05 am",
       "artist": "Justin Bieber",
       "title": "Baby"
+    },
+    {
+      "time": "1:09 am",
+      "artist": "Beyonce",
+      "title": "Halo"
     }
   ],
   "recent": [
+    {
+      "time": "12:55 am",
+      "artist": "Jan & Dean",
+      "title": "Surf City",
+      "album": "Surf City and Other Swingin' Cities • 1963"
+    },
     {
       "time": "12:50 am",
       "artist": "The Avalanches",
@@ -158,11 +164,6 @@
       "time": "9:40 pm",
       "artist": "Ramones",
       "title": "Gimme Gimme Shock Treatment"
-    },
-    {
-      "time": "9:37 pm",
-      "artist": "Dee Clark",
-      "title": "Raindrops"
     }
   ]
 }
