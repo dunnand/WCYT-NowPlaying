@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-15T01:01:30",
+  "updatedAt": "2026-12-15T01:05:28",
   "now": {
-    "artist": "Eagles",
-    "title": "Love Will Keep Us Alive",
-    "album": "Hell Freezes Over • 1994",
+    "artist": "Justin Bieber",
+    "title": "Baby",
+    "album": "My World 2.0 • 2010",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:05 am",
-      "artist": "Justin Bieber",
-      "title": "Baby"
-    },
     {
       "time": "1:09 am",
       "artist": "Beyonce",
@@ -21,9 +16,20 @@
       "time": "1:13 am",
       "artist": "Death Cab for Cutie",
       "title": "Title and Registration"
+    },
+    {
+      "time": "1:17 am",
+      "artist": "Ke$ha",
+      "title": "Die Young"
     }
   ],
   "recent": [
+    {
+      "time": "1:05 am",
+      "artist": "Justin Bieber",
+      "title": "Baby",
+      "album": "My World 2.0 • 2010"
+    },
     {
       "time": "1:01 am",
       "artist": "Eagles",
@@ -156,11 +162,6 @@
       "time": "9:46 pm",
       "artist": "Alanis Morissette",
       "title": "Hand In My Pocket"
-    },
-    {
-      "time": "9:44 pm",
-      "artist": "Ramones",
-      "title": "Havana Affair"
     }
   ]
 }
