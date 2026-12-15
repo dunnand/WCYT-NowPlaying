@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-15T14:44:52",
+  "updatedAt": "2026-12-15T14:52:37",
   "now": {
-    "artist": "The Doors",
-    "title": "L.A. Woman",
-    "album": "L.A. Woman • 1971",
-    "category": "AUDIO"
+    "artist": "Cat Power",
+    "title": "Good Woman",
+    "album": "You Are Free • 2003",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "2:53 pm",
-      "artist": "Cat Power",
-      "title": "Good Woman"
-    },
     {
       "time": "2:56 pm",
       "artist": "The Byrds",
@@ -26,9 +21,20 @@
       "time": "3:03 pm",
       "artist": "TLC",
       "title": "Waterfalls"
+    },
+    {
+      "time": "3:07 pm",
+      "artist": "The Lumineers",
+      "title": "Ho Hey"
     }
   ],
   "recent": [
+    {
+      "time": "2:52 pm",
+      "artist": "Cat Power",
+      "title": "Good Woman",
+      "album": "You Are Free • 2003"
+    },
     {
       "time": "2:44 pm",
       "artist": "The Doors",
@@ -153,11 +159,6 @@
       "time": "1:02 pm",
       "artist": "The Clash",
       "title": "London Calling"
-    },
-    {
-      "time": "12:59 pm",
-      "artist": "Minako Hamano",
-      "title": "Super Metroid (Ending)"
     }
   ]
 }
