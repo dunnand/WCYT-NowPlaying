@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-14T20:37:24",
+  "updatedAt": "2026-12-14T20:40:17",
   "now": {
-    "artist": "Arctic Monkeys",
-    "title": "Mardy Bum",
-    "album": "Whatever People Say I Am, That's What I'm Not • 2006",
-    "category": "TUNES"
+    "artist": "The Beach Boys",
+    "title": "Wouldn't It Be Nice",
+    "album": "Pet Sounds • 1966",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:40 pm",
-      "artist": "The Beach Boys",
-      "title": "Wouldn't It Be Nice"
-    },
     {
       "time": "8:42 pm",
       "artist": "Stevie Wonder",
@@ -26,9 +21,20 @@
       "time": "8:49 pm",
       "artist": "Post Malone",
       "title": "Sunflower"
+    },
+    {
+      "time": "8:52 pm",
+      "artist": "The Black Keys",
+      "title": "Thickfreakness"
     }
   ],
   "recent": [
+    {
+      "time": "8:40 pm",
+      "artist": "The Beach Boys",
+      "title": "Wouldn't It Be Nice",
+      "album": "Pet Sounds • 1966"
+    },
     {
       "time": "8:37 pm",
       "artist": "Arctic Monkeys",
@@ -170,11 +176,6 @@
       "time": "6:44 pm",
       "artist": "Sex Pistols",
       "title": "Anarchy in the U.K."
-    },
-    {
-      "time": "6:41 pm",
-      "artist": "Happenings",
-      "title": "See You In September"
     }
   ]
 }
