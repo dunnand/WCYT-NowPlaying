@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-15T06:33:17",
+  "updatedAt": "2026-12-15T06:36:18",
   "now": {
-    "artist": "Taylor Swift",
-    "title": "I Knew It, I Knew You",
-    "album": "",
+    "artist": "The Beatles",
+    "title": "Across The Universe",
+    "album": "Let It Be • 1970",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "6:36 am",
-      "artist": "The Beatles",
-      "title": "Across The Universe"
-    },
     {
       "time": "6:40 am",
       "artist": "The Beatles",
@@ -21,9 +16,25 @@
       "time": "6:44 am",
       "artist": "Arcade Fire",
       "title": "Rebellion (Lies)"
+    },
+    {
+      "time": "6:49 am",
+      "artist": "The Beach Boys",
+      "title": "Surfin' U.S.A."
+    },
+    {
+      "time": "6:52 am",
+      "artist": "The Beatles",
+      "title": "Dig a Pony"
     }
   ],
   "recent": [
+    {
+      "time": "6:36 am",
+      "artist": "The Beatles",
+      "title": "Across The Universe",
+      "album": "Let It Be • 1970"
+    },
     {
       "time": "6:33 am",
       "artist": "Taylor Swift",
@@ -152,11 +163,6 @@
       "time": "4:35 am",
       "artist": "Television",
       "title": "See No Evil"
-    },
-    {
-      "time": "4:32 am",
-      "artist": "Built to Spill",
-      "title": "In Your Mind"
     }
   ]
 }
