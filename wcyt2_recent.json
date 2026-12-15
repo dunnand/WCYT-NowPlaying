@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-15T05:51:31",
+  "updatedAt": "2026-12-15T05:55:11",
   "now": {
-    "artist": "The Band",
-    "title": "Stage Fright",
-    "album": "Stage Fright • 1970",
-    "category": "AUDIO"
+    "artist": "Le Tigre",
+    "title": "Hot Topic",
+    "album": "Le Tigre • 1999",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "5:55 am",
-      "artist": "Le Tigre",
-      "title": "Hot Topic"
-    },
     {
       "time": "5:59 am",
       "artist": "Elton Britt",
@@ -21,9 +16,20 @@
       "time": "6:01 am",
       "artist": "Bright Eyes",
       "title": "Haligh, Haligh, A Lie, Haligh"
+    },
+    {
+      "time": "6:06 am",
+      "artist": "Bobby Bare",
+      "title": "Four Strong Winds"
     }
   ],
   "recent": [
+    {
+      "time": "5:55 am",
+      "artist": "Le Tigre",
+      "title": "Hot Topic",
+      "album": "Le Tigre • 1999"
+    },
     {
       "time": "5:51 am",
       "artist": "The Band",
@@ -165,11 +171,6 @@
       "time": "4:00 am",
       "artist": "Elvis Presley",
       "title": "Wear My Ring Around Your Neck"
-    },
-    {
-      "time": "3:55 am",
-      "artist": "Gloria Estefan",
-      "title": "Live For Loving You"
     }
   ]
 }
