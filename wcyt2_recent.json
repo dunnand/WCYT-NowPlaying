@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-14T20:09:49",
+  "updatedAt": "2026-12-14T20:10:07",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Bruce Springsteen",
+    "title": "Human Touch",
+    "album": "Human Touch • 1992",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:10 pm",
-      "artist": "Bruce Springsteen",
-      "title": "Human Touch"
-    },
     {
       "time": "8:15 pm",
       "artist": "Celine Dion",
@@ -26,9 +21,20 @@
       "time": "8:21 pm",
       "artist": "They Might Be Giants",
       "title": "They'll Need a Crane"
+    },
+    {
+      "time": "8:23 pm",
+      "artist": "Weezer",
+      "title": "We Might as Well Be Strangers (feat. Wednesday)"
     }
   ],
   "recent": [
+    {
+      "time": "8:10 pm",
+      "artist": "Bruce Springsteen",
+      "title": "Human Touch",
+      "album": "Human Touch • 1992"
+    },
     {
       "time": "8:05 pm",
       "artist": "Pink",
@@ -162,11 +168,6 @@
       "time": "6:05 pm",
       "artist": "Another Sunny Day",
       "title": "You Should All Be"
-    },
-    {
-      "time": "6:00 pm",
-      "artist": "American Football",
-      "title": "Never Meant"
     }
   ]
 }
