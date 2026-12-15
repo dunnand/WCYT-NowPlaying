@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-15T05:00:30",
+  "updatedAt": "2026-12-15T05:02:41",
   "now": {
-    "artist": "Elvis Presley",
-    "title": "Hound Dog",
-    "album": "single • 1956",
+    "artist": "Bloc Party",
+    "title": "Banquet",
+    "album": "Silent Alarm • 2005",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:03 am",
-      "artist": "Bloc Party",
-      "title": "Banquet"
-    },
     {
       "time": "5:06 am",
       "artist": "Chubby Checker",
@@ -21,9 +16,20 @@
       "time": "5:08 am",
       "artist": "Jessie J",
       "title": "Domino"
+    },
+    {
+      "time": "5:12 am",
+      "artist": "Lauryn Hill",
+      "title": "Everything Is Everything"
     }
   ],
   "recent": [
+    {
+      "time": "5:02 am",
+      "artist": "Bloc Party",
+      "title": "Banquet",
+      "album": "Silent Alarm • 2005"
+    },
     {
       "time": "5:00 am",
       "artist": "Elvis Presley",
@@ -152,11 +158,6 @@
       "time": "3:07 am",
       "artist": "Archies",
       "title": "Sugar, Sugar"
-    },
-    {
-      "time": "3:03 am",
-      "artist": "Arcade Fire",
-      "title": "Crown of Love"
     }
   ]
 }
