@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-16T04:03:25",
+  "updatedAt": "2026-12-16T04:03:53",
   "now": {
-    "artist": "Sponsor",
-    "title": "Sponsor",
-    "album": "",
-    "category": "IDS"
+    "artist": "The Smiths",
+    "title": "Still Ill",
+    "album": "The Smiths • 1984",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:04 am",
-      "artist": "The Smiths",
-      "title": "Still Ill"
-    },
     {
       "time": "4:07 am",
       "artist": "Bon Iver",
@@ -34,6 +29,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "4:03 am",
+      "artist": "The Smiths",
+      "title": "Still Ill",
+      "album": "The Smiths • 1984"
+    },
     {
       "time": "3:59 am",
       "artist": "Phoebe Bridgers",
@@ -165,11 +166,6 @@
       "time": "2:17 am",
       "artist": "Toro y Moi feat. Unknown Mortal Orchestra",
       "title": "The Medium"
-    },
-    {
-      "time": "2:14 am",
-      "artist": "Way Dynamic",
-      "title": "Officially"
     }
   ]
 }
