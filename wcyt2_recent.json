@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-16T00:36:55",
+  "updatedAt": "2026-12-16T00:40:33",
   "now": {
-    "artist": "Tom Petty and the Heartbreakers",
-    "title": "Straight Into Darkness",
-    "album": "Long After Dark • 1982",
+    "artist": "Olivia Rodrigo",
+    "title": "stupid song",
+    "album": "",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:40 am",
-      "artist": "Olivia Rodrigo",
-      "title": "stupid song"
-    },
     {
       "time": "12:44 am",
       "artist": "Suicid",
@@ -21,9 +16,20 @@
       "time": "12:48 am",
       "artist": "Suicid",
       "title": "Ghost Rider"
+    },
+    {
+      "time": "12:50 am",
+      "artist": "The Avalanches",
+      "title": "Frontier Psychiatrist"
     }
   ],
   "recent": [
+    {
+      "time": "12:40 am",
+      "artist": "Olivia Rodrigo",
+      "title": "stupid song",
+      "album": ""
+    },
     {
       "time": "12:36 am",
       "artist": "Tom Petty and the Heartbreakers",
@@ -167,12 +173,6 @@
       "artist": "Elastica",
       "title": "Connection",
       "album": "Elastica • 1995"
-    },
-    {
-      "time": "9:58 pm",
-      "artist": "The Stranglers",
-      "title": "Hanging Around",
-      "album": "Rattus Norvegicus • 1977"
     }
   ]
 }
