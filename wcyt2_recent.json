@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-16T01:31:49",
+  "updatedAt": "2026-12-16T01:35:15",
   "now": {
-    "artist": "Tom Petty and the Heartbreakers",
-    "title": "You Got Lucky",
-    "album": "Long After Dark • 1982",
+    "artist": "Olivia Rodrigo",
+    "title": "the cure",
+    "album": "",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:35 am",
-      "artist": "Olivia Rodrigo",
-      "title": "the cure"
-    },
     {
       "time": "1:40 am",
       "artist": "Syd Barrett",
@@ -21,9 +16,20 @@
       "time": "1:42 am",
       "artist": "Diana Ross & The Supremes",
       "title": "Back In My Arms Again"
+    },
+    {
+      "time": "1:45 am",
+      "artist": "Syd Barrett",
+      "title": "Love Song"
     }
   ],
   "recent": [
+    {
+      "time": "1:35 am",
+      "artist": "Olivia Rodrigo",
+      "title": "the cure",
+      "album": ""
+    },
     {
       "time": "1:31 am",
       "artist": "Tom Petty and the Heartbreakers",
@@ -167,12 +173,6 @@
       "artist": "Deftones",
       "title": "Be Quiet and Drive (Far Away)",
       "album": "Around the Fur • 1997"
-    },
-    {
-      "time": "11:01 pm",
-      "artist": "The Who",
-      "title": "The Punk Meets the Godfather",
-      "album": "Quadrophenia • 1973"
     }
   ]
 }
