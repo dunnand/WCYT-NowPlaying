@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-16T00:50:24",
+  "updatedAt": "2026-12-16T00:55:10",
   "now": {
-    "artist": "The Avalanches",
-    "title": "Frontier Psychiatrist",
-    "album": "Since I Left You • 2000",
-    "category": "TUNES"
+    "artist": "Jan & Dean",
+    "title": "Surf City",
+    "album": "Surf City and Other Swingin' Cities • 1963",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:55 am",
-      "artist": "Jan & Dean",
-      "title": "Surf City"
-    },
     {
       "time": "12:57 am",
       "artist": "Syd Barrett",
@@ -26,9 +21,20 @@
       "time": "1:05 am",
       "artist": "Justin Bieber",
       "title": "Baby"
+    },
+    {
+      "time": "1:09 am",
+      "artist": "Beyonce",
+      "title": "Halo"
     }
   ],
   "recent": [
+    {
+      "time": "12:55 am",
+      "artist": "Jan & Dean",
+      "title": "Surf City",
+      "album": "Surf City and Other Swingin' Cities • 1963"
+    },
     {
       "time": "12:50 am",
       "artist": "The Avalanches",
@@ -172,12 +178,6 @@
       "artist": "Robyn",
       "title": "Dancing On My Own",
       "album": "Body Talk, Pt. 1 - EP • 2010"
-    },
-    {
-      "time": "10:14 pm",
-      "artist": "Camera Obscura",
-      "title": "Keep It Clean",
-      "album": "Underachievers Please Try Harder • 2003"
     }
   ]
 }
