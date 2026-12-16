@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-16T16:18:09",
+  "updatedAt": "2026-12-16T16:20:35",
   "now": {
-    "artist": "The White Stripes",
-    "title": "The Big Three Killed My Baby",
-    "album": "The White Stripes • 1999",
-    "category": "TUNES"
+    "artist": "Whitney Houston",
+    "title": "I Have Nothing",
+    "album": "The Bodyguard • 1992",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:20 pm",
-      "artist": "Whitney Houston",
-      "title": "I Have Nothing"
-    },
     {
       "time": "4:25 pm",
       "artist": "Lionel Richie",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "4:20 pm",
+      "artist": "Whitney Houston",
+      "title": "I Have Nothing",
+      "album": "The Bodyguard • 1992"
+    },
     {
       "time": "4:18 pm",
       "artist": "The White Stripes",
@@ -153,11 +154,6 @@
       "time": "2:25 pm",
       "artist": "Third Eye Blind",
       "title": "Semi-Charmed Life"
-    },
-    {
-      "time": "2:20 pm",
-      "artist": "The Cranberries",
-      "title": "Ode To My Family"
     }
   ]
 }
