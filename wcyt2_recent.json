@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-16T09:19:55",
+  "updatedAt": "2026-12-16T09:20:09",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "The Beatles",
+    "title": "I've Got a Feeling",
+    "album": "Let It Be • 1970",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:20 am",
-      "artist": "The Beatles",
-      "title": "I've Got a Feeling"
-    },
     {
       "time": "9:23 am",
       "artist": "The Beatles",
@@ -26,9 +21,20 @@
       "time": "9:30 am",
       "artist": "Chiffons",
       "title": "He's So Fine"
+    },
+    {
+      "time": "9:32 am",
+      "artist": "The Beatles",
+      "title": "The Long and Winding Road"
     }
   ],
   "recent": [
+    {
+      "time": "9:20 am",
+      "artist": "The Beatles",
+      "title": "I've Got a Feeling",
+      "album": "Let It Be • 1970"
+    },
     {
       "time": "9:16 am",
       "artist": "The Weeknd",
@@ -153,11 +159,6 @@
       "time": "7:36 am",
       "artist": "The Beatles",
       "title": "I Me Mine"
-    },
-    {
-      "time": "7:31 am",
-      "artist": "Bright Eyes",
-      "title": "Lua"
     }
   ]
 }
