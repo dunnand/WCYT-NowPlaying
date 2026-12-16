@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-15T20:00:53",
+  "updatedAt": "2026-12-15T20:05:01",
   "now": {
-    "artist": "David Byrne",
-    "title": "Miss America",
-    "album": "Feelings • 1997",
+    "artist": "Taylor Swift",
+    "title": "Bad Blood",
+    "album": "1989 • 2014",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:05 pm",
-      "artist": "Taylor Swift",
-      "title": "Bad Blood"
-    },
     {
       "time": "8:08 pm",
       "artist": "Beyonce",
@@ -21,9 +16,20 @@
       "time": "8:13 pm",
       "artist": "Death Cab for Cutie",
       "title": "The New Year"
+    },
+    {
+      "time": "8:16 pm",
+      "artist": "Tame Impala",
+      "title": "The Less I Know The Better"
     }
   ],
   "recent": [
+    {
+      "time": "8:05 pm",
+      "artist": "Taylor Swift",
+      "title": "Bad Blood",
+      "album": "1989 • 2014"
+    },
     {
       "time": "8:00 pm",
       "artist": "David Byrne",
@@ -167,11 +173,6 @@
       "artist": "Bruce Springsteen",
       "title": "Glory Days",
       "album": "Born in the U.S.A. • 1985"
-    },
-    {
-      "time": "6:03 pm",
-      "artist": "Amy Grant",
-      "title": "Baby, Baby"
     }
   ]
 }
