@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-16T08:24:34",
+  "updatedAt": "2026-12-16T08:25:11",
   "now": {
     "artist": "The Beatles",
-    "title": "Maggie Mae",
+    "title": "For You Blue",
     "album": "Let It Be • 1970",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:25 am",
-      "artist": "The Beatles",
-      "title": "For You Blue"
-    },
     {
       "time": "8:28 am",
       "artist": "The Corrs",
@@ -26,9 +21,20 @@
       "time": "8:34 am",
       "artist": "The Beatles",
       "title": "Get Back"
+    },
+    {
+      "time": "8:37 am",
+      "artist": "Natalie Merchant",
+      "title": "Carnival"
     }
   ],
   "recent": [
+    {
+      "time": "8:25 am",
+      "artist": "The Beatles",
+      "title": "For You Blue",
+      "album": "Let It Be • 1970"
+    },
     {
       "time": "8:24 am",
       "artist": "The Beatles",
@@ -172,12 +178,6 @@
       "artist": "Silhouettes",
       "title": "Get A Job",
       "album": "single • 1957"
-    },
-    {
-      "time": "6:54 am",
-      "artist": "Megadeth",
-      "title": "Symphony of Destruction",
-      "album": "Countdown to Exinction • 1992"
     }
   ]
 }
