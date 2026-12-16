@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-16T01:20:28",
+  "updatedAt": "2026-12-16T01:24:08",
   "now": {
-    "artist": "Eels",
-    "title": "Susan's House",
-    "album": "Beautiful Freak • 1996",
-    "category": "TUNES"
+    "artist": "Eric Clapton",
+    "title": "Change The World",
+    "album": "Phenomenon {soundtrack} • 1996",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:24 am",
-      "artist": "Eric Clapton",
-      "title": "Change The World"
-    },
     {
       "time": "1:28 am",
       "artist": "Tom Petty and the Heartbreakers",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "1:24 am",
+      "artist": "Eric Clapton",
+      "title": "Change The World",
+      "album": "Phenomenon {soundtrack} • 1996"
+    },
     {
       "time": "1:20 am",
       "artist": "Eels",
@@ -172,12 +173,6 @@
       "artist": "The Who",
       "title": "5:15",
       "album": "Quadrophenia • 1973"
-    },
-    {
-      "time": "10:51 pm",
-      "artist": "Neil Diamond",
-      "title": "Sweet Caroline",
-      "album": "single • 1969"
     }
   ]
 }
