@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-16T12:15:55",
+  "updatedAt": "2026-12-16T12:18:38",
   "now": {
-    "artist": "Four Tops",
-    "title": "It's The Same Old Song",
-    "album": "Four Tops Second Album • 1965",
+    "artist": "The Clash",
+    "title": "I Fought the Law",
+    "album": "The Clash • 1979",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:18 pm",
-      "artist": "The Clash",
-      "title": "I Fought the Law"
-    },
     {
       "time": "12:21 pm",
       "artist": "Sinead O'Connor",
@@ -26,9 +21,20 @@
       "time": "12:30 pm",
       "artist": "Bjork",
       "title": "Pagan Poetry"
+    },
+    {
+      "time": "12:35 pm",
+      "artist": "Broken Social Scene",
+      "title": "Cause = Time"
     }
   ],
   "recent": [
+    {
+      "time": "12:18 pm",
+      "artist": "The Clash",
+      "title": "I Fought the Law",
+      "album": "The Clash • 1979"
+    },
     {
       "time": "12:15 pm",
       "artist": "Four Tops",
@@ -156,11 +162,6 @@
       "time": "10:31 am",
       "artist": "The Pharcyde",
       "title": "Runnin'"
-    },
-    {
-      "time": "10:29 am",
-      "artist": "The Clash",
-      "title": "Brand New Cadillac"
     }
   ]
 }
