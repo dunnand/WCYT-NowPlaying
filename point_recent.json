@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-15T20:43:41",
+  "updatedAt": "2026-12-15T20:47:46",
   "now": {
-    "artist": "Radiohead",
-    "title": "Climbing Up the Walls",
-    "album": "OK Computer • 1997",
+    "artist": "Sharp Pins",
+    "title": "Saturday Sun",
+    "album": "Electric My Icebox • 2027",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:48 pm",
-      "artist": "Sharp Pins",
-      "title": "Saturday Sun"
-    },
     {
       "time": "8:52 pm",
       "artist": "The Dandy Warhols",
@@ -21,9 +16,20 @@
       "time": "8:56 pm",
       "artist": "The Flaming Lips",
       "title": "God Will Control The Werewolves"
+    },
+    {
+      "time": "9:00 pm",
+      "artist": "Dazy",
+      "title": "Unreasonable Person"
     }
   ],
   "recent": [
+    {
+      "time": "8:47 pm",
+      "artist": "Sharp Pins",
+      "title": "Saturday Sun",
+      "album": "Electric My Icebox • 2027"
+    },
     {
       "time": "8:43 pm",
       "artist": "Radiohead",
@@ -164,11 +170,6 @@
       "time": "6:50 pm",
       "artist": "Lambchop",
       "title": "The New World Wave"
-    },
-    {
-      "time": "6:48 pm",
-      "artist": "The Magnetic Fields",
-      "title": "Strange Powers"
     }
   ]
 }
