@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-16T14:52:37",
+  "updatedAt": "2026-12-16T14:56:28",
   "now": {
-    "artist": "Cat Power",
-    "title": "Good Woman",
-    "album": "You Are Free • 2003",
-    "category": "TUNES"
+    "artist": "The Byrds",
+    "title": "Turn! Turn! Turn!",
+    "album": "Turn! Turn! Turn! • 1965",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:56 pm",
-      "artist": "The Byrds",
-      "title": "Turn! Turn! Turn!"
-    },
     {
       "time": "3:00 pm",
       "artist": "The Doors",
@@ -26,9 +21,20 @@
       "time": "3:07 pm",
       "artist": "The Lumineers",
       "title": "Ho Hey"
+    },
+    {
+      "time": "3:10 pm",
+      "artist": "Aesop Rock",
+      "title": "Labor"
     }
   ],
   "recent": [
+    {
+      "time": "2:56 pm",
+      "artist": "The Byrds",
+      "title": "Turn! Turn! Turn!",
+      "album": "Turn! Turn! Turn! • 1965"
+    },
     {
       "time": "2:52 pm",
       "artist": "Cat Power",
@@ -172,12 +178,6 @@
       "artist": "Nina Simone",
       "title": "I Loves You, Porgy",
       "album": "Little Girl Blue • 1958"
-    },
-    {
-      "time": "1:16 pm",
-      "artist": "Songs Ohia",
-      "title": "Vanquisher (Cabwaylingo)",
-      "album": "Songs Ohia • 1997"
     }
   ]
 }
