@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-16T09:43:24",
+  "updatedAt": "2026-12-16T09:45:28",
   "now": {
-    "artist": "Buddy Holly",
-    "title": "Oh, Boy!",
-    "album": "The Chirping Crickets • 1957",
-    "category": "AUDIO"
+    "artist": "The Decemberists",
+    "title": "O Valencia!",
+    "album": "The Crane Wife • 2006",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "9:45 am",
-      "artist": "The Decemberists",
-      "title": "O Valencia!"
-    },
     {
       "time": "9:49 am",
       "artist": "The Beach Boys",
@@ -21,9 +16,20 @@
       "time": "9:52 am",
       "artist": "Phoebe Bridgers",
       "title": "Motion Sickness"
+    },
+    {
+      "time": "9:56 am",
+      "artist": "Pantera",
+      "title": "Mouth for War"
     }
   ],
   "recent": [
+    {
+      "time": "9:45 am",
+      "artist": "The Decemberists",
+      "title": "O Valencia!",
+      "album": "The Crane Wife • 2006"
+    },
     {
       "time": "9:43 am",
       "artist": "Buddy Holly",
@@ -144,11 +150,6 @@
       "time": "7:59 am",
       "artist": "Herman's Hermits",
       "title": "Mrs. Brown You've Got A Lovely Daughter"
-    },
-    {
-      "time": "7:55 am",
-      "artist": "The Beta Band",
-      "title": "Squares"
     }
   ]
 }
