@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-16T01:01:29",
+  "updatedAt": "2026-12-16T01:05:29",
   "now": {
-    "artist": "Eagles",
-    "title": "Love Will Keep Us Alive",
-    "album": "Hell Freezes Over • 1994",
+    "artist": "Justin Bieber",
+    "title": "Baby",
+    "album": "My World 2.0 • 2010",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:05 am",
-      "artist": "Justin Bieber",
-      "title": "Baby"
-    },
     {
       "time": "1:09 am",
       "artist": "Beyonce",
@@ -21,9 +16,20 @@
       "time": "1:13 am",
       "artist": "Death Cab for Cutie",
       "title": "Title and Registration"
+    },
+    {
+      "time": "1:17 am",
+      "artist": "Ke$ha",
+      "title": "Die Young"
     }
   ],
   "recent": [
+    {
+      "time": "1:05 am",
+      "artist": "Justin Bieber",
+      "title": "Baby",
+      "album": "My World 2.0 • 2010"
+    },
     {
       "time": "1:01 am",
       "artist": "Eagles",
@@ -167,12 +173,6 @@
       "artist": "Alan Parsons Project",
       "title": "Eye In The Sky",
       "album": "Eye in the Sky • 1982"
-    },
-    {
-      "time": "10:25 pm",
-      "artist": "Gang Starr",
-      "title": "Take It Personal",
-      "album": "Daily Operation • 1992"
     }
   ]
 }
