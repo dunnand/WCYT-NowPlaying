@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-16T10:21:17",
+  "updatedAt": "2026-12-16T10:21:32",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
-    "category": "AUDIO"
+    "artist": "Arcade Fire",
+    "title": "In the Backseat",
+    "album": "Funeral • 2004",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "10:21 am",
-      "artist": "Arcade Fire",
-      "title": "In the Backseat"
-    },
     {
       "time": "10:26 am",
       "artist": "Dixie Cups",
@@ -34,6 +29,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "10:21 am",
+      "artist": "Arcade Fire",
+      "title": "In the Backseat",
+      "album": "Funeral • 2004"
+    },
     {
       "time": "10:17 am",
       "artist": "The Clash",
@@ -164,11 +165,6 @@
       "time": "8:31 am",
       "artist": "Drifters",
       "title": "Under The Boardwalk"
-    },
-    {
-      "time": "8:28 am",
-      "artist": "The Corrs",
-      "title": "Breathless"
     }
   ]
 }
