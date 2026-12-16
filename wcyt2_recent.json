@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-16T07:52:02",
+  "updatedAt": "2026-12-16T07:52:33",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Bill Haley & His Comets",
+    "title": "See You Later, Alligator",
+    "album": "Rockin' the Joint • 1958",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:52 am",
-      "artist": "Bill Haley & His Comets",
-      "title": "See You Later, Alligator"
-    },
     {
       "time": "7:55 am",
       "artist": "The Beta Band",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "7:52 am",
+      "artist": "Bill Haley & His Comets",
+      "title": "See You Later, Alligator",
+      "album": "Rockin' the Joint • 1958"
+    },
     {
       "time": "7:48 am",
       "artist": "Morrissey",
@@ -172,12 +173,6 @@
       "artist": "Violent Femmes",
       "title": "Add It Up",
       "album": "Violent Femmes • 1983"
-    },
-    {
-      "time": "6:20 am",
-      "artist": "Matchbox Twenty",
-      "title": "Back 2 Good",
-      "album": "Yourself or Someone Like You • 1998"
     }
   ]
 }
