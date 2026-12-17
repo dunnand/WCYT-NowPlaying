@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-17T08:55:04",
+  "updatedAt": "2026-12-17T08:55:18",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Manchester Orchestra",
+    "title": "Simple Math",
+    "album": "Simple Math • 2011",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:55 am",
-      "artist": "Manchester Orchestra",
-      "title": "Simple Math"
-    },
     {
       "time": "9:00 am",
       "artist": "PUP",
@@ -26,9 +21,20 @@
       "time": "9:05 am",
       "artist": "Tame Impala",
       "title": "Be Above It"
+    },
+    {
+      "time": "9:08 am",
+      "artist": "The Smiths",
+      "title": "Panic"
     }
   ],
   "recent": [
+    {
+      "time": "8:55 am",
+      "artist": "Manchester Orchestra",
+      "title": "Simple Math",
+      "album": "Simple Math • 2011"
+    },
     {
       "time": "8:52 am",
       "artist": "Lex Walton",
@@ -163,11 +169,6 @@
       "time": "6:58 am",
       "artist": "Tobias Jesso Jr.",
       "title": "Hollywood"
-    },
-    {
-      "time": "6:54 am",
-      "artist": "Iggy Pop",
-      "title": "Real Wild Child (Wild One)"
     }
   ]
 }
