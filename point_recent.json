@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-17T01:43:12",
+  "updatedAt": "2026-12-17T01:43:42",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Wilco",
+    "title": "Via Chicago",
+    "album": "Summerteeth • 1999",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:44 am",
-      "artist": "Wilco",
-      "title": "Via Chicago"
-    },
     {
       "time": "1:49 am",
       "artist": "Wishy",
@@ -26,9 +21,20 @@
       "time": "1:57 am",
       "artist": "The National",
       "title": "The System Only Dreams In Total Darkness"
+    },
+    {
+      "time": "2:01 am",
+      "artist": "Bon Iver",
+      "title": "Lump Sum"
     }
   ],
   "recent": [
+    {
+      "time": "1:43 am",
+      "artist": "Wilco",
+      "title": "Via Chicago",
+      "album": "Summerteeth • 1999"
+    },
     {
       "time": "1:37 am",
       "artist": "King Gizzard And The Lizard Wizard",
@@ -163,11 +169,6 @@
       "time": "12:00 am",
       "artist": "Overcoats",
       "title": "The Fool"
-    },
-    {
-      "time": "11:54 pm",
-      "artist": "Belle and Sebastian",
-      "title": "The Boy With the Arab Strap"
     }
   ]
 }
