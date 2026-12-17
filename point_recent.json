@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-17T07:24:11",
+  "updatedAt": "2026-12-17T07:24:31",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Dummy",
+    "title": "Touch the Perfect Speed",
+    "album": "do you love the color of the sky? • 2026",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:24 am",
-      "artist": "Dummy",
-      "title": "Touch the Perfect Speed"
-    },
     {
       "time": "7:29 am",
       "artist": "Father John Misty",
@@ -26,9 +21,20 @@
       "time": "7:36 am",
       "artist": "Nick Cave & the Bad Seeds",
       "title": "Deanna"
+    },
+    {
+      "time": "7:40 am",
+      "artist": "Dead Man's Bones",
+      "title": "Lost In The Night"
     }
   ],
   "recent": [
+    {
+      "time": "7:24 am",
+      "artist": "Dummy",
+      "title": "Touch the Perfect Speed",
+      "album": "do you love the color of the sky? • 2026"
+    },
     {
       "time": "7:21 am",
       "artist": "IDLES",
@@ -172,11 +178,6 @@
       "artist": "Julian Casablancas",
       "title": "11th Dimension",
       "album": "Phrazes for the Young • 2009"
-    },
-    {
-      "time": "5:12 am",
-      "artist": "Alabama Shakes",
-      "title": "How Love s Supposed To Go"
     }
   ]
 }
