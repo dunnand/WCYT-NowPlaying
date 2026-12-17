@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-17T01:45:00",
+  "updatedAt": "2026-12-17T01:45:11",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Syd Barrett",
+    "title": "Love Song",
+    "album": "The Madcap Laughs • 1970",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:45 am",
-      "artist": "Syd Barrett",
-      "title": "Love Song"
-    },
     {
       "time": "1:48 am",
       "artist": "Chet Atkins",
@@ -31,9 +26,20 @@
       "time": "1:58 am",
       "artist": "Huey \"Piano\" Smith",
       "title": "Rocking Pneumonia and the Boogie Woogie Flu"
+    },
+    {
+      "time": "2:00 am",
+      "artist": "Black Eyed Peas",
+      "title": "Let's Get It Started"
     }
   ],
   "recent": [
+    {
+      "time": "1:45 am",
+      "artist": "Syd Barrett",
+      "title": "Love Song",
+      "album": "The Madcap Laughs • 1970"
+    },
     {
       "time": "1:42 am",
       "artist": "Diana Ross & The Supremes",
@@ -155,11 +161,6 @@
       "time": "10:54 pm",
       "artist": "The Who",
       "title": "5:15"
-    },
-    {
-      "time": "10:51 pm",
-      "artist": "Neil Diamond",
-      "title": "Sweet Caroline"
     }
   ]
 }
