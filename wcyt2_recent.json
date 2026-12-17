@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-17T00:36:54",
+  "updatedAt": "2026-12-17T00:40:32",
   "now": {
-    "artist": "Tom Petty and the Heartbreakers",
-    "title": "Straight Into Darkness",
-    "album": "Long After Dark • 1982",
+    "artist": "Olivia Rodrigo",
+    "title": "stupid song",
+    "album": "",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:40 am",
-      "artist": "Olivia Rodrigo",
-      "title": "stupid song"
-    },
     {
       "time": "12:44 am",
       "artist": "Suicid",
@@ -21,9 +16,20 @@
       "time": "12:48 am",
       "artist": "Suicid",
       "title": "Ghost Rider"
+    },
+    {
+      "time": "12:50 am",
+      "artist": "The Avalanches",
+      "title": "Frontier Psychiatrist"
     }
   ],
   "recent": [
+    {
+      "time": "12:40 am",
+      "artist": "Olivia Rodrigo",
+      "title": "stupid song",
+      "album": ""
+    },
     {
       "time": "12:36 am",
       "artist": "Tom Petty and the Heartbreakers",
@@ -145,11 +151,6 @@
       "time": "9:40 pm",
       "artist": "Silk Sonic",
       "title": "Leave the Door Open"
-    },
-    {
-      "time": "9:37 pm",
-      "artist": "Christopher Cross",
-      "title": "Think Of Laura"
     }
   ]
 }
