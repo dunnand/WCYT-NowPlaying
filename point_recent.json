@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-17T07:55:10",
+  "updatedAt": "2026-12-17T07:55:24",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Kate Bush",
+    "title": "Sat in Your Lap",
+    "album": "The Dreaming • 1982",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:55 am",
-      "artist": "Kate Bush",
-      "title": "Sat in Your Lap"
-    },
     {
       "time": "7:59 am",
       "artist": "Vampire Weekend",
@@ -26,9 +21,20 @@
       "time": "8:06 am",
       "artist": "King Gizzard & The Lizard Wizard",
       "title": "Set"
+    },
+    {
+      "time": "8:10 am",
+      "artist": "Belle and Sebastian",
+      "title": "Like Dylan in the Movies"
     }
   ],
   "recent": [
+    {
+      "time": "7:55 am",
+      "artist": "Kate Bush",
+      "title": "Sat in Your Lap",
+      "album": "The Dreaming • 1982"
+    },
     {
       "time": "7:33 am",
       "artist": "Courtney Barnett",
@@ -148,11 +154,6 @@
       "time": "5:51 am",
       "artist": "Wilco",
       "title": "Spiders (Kidsmoke)"
-    },
-    {
-      "time": "5:47 am",
-      "artist": "Magazine",
-      "title": "A Song From Under the Floorboards"
     }
   ]
 }
