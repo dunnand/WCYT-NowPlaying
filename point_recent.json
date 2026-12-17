@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-17T13:57:14",
+  "updatedAt": "2026-12-17T13:57:30",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Galaxie 500",
+    "title": "Another Day",
+    "album": "On Fire • 1989",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:57 pm",
-      "artist": "Galaxie 500",
-      "title": "Another Day"
-    },
     {
       "time": "2:01 pm",
       "artist": "Wilco",
@@ -26,9 +21,20 @@
       "time": "2:08 pm",
       "artist": "Alabama Shakes",
       "title": "Gemini"
+    },
+    {
+      "time": "2:14 pm",
+      "artist": "Talking Heads",
+      "title": "Girlfriend Is Better"
     }
   ],
   "recent": [
+    {
+      "time": "1:57 pm",
+      "artist": "Galaxie 500",
+      "title": "Another Day",
+      "album": "On Fire • 1989"
+    },
     {
       "time": "1:27 pm",
       "artist": "Westside Cowboy",
@@ -148,11 +154,6 @@
       "time": "12:03 pm",
       "artist": "Mitski",
       "title": "Working for the Knife"
-    },
-    {
-      "time": "11:56 am",
-      "artist": "Cindy Lee",
-      "title": "Lucifer Stand"
     }
   ]
 }
