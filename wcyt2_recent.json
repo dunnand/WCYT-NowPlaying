@@ -1,13 +1,35 @@
 {
-  "updatedAt": "2026-12-17T03:22:37",
+  "updatedAt": "2026-12-17T03:25:22",
   "now": {
-    "artist": "",
-    "title": "",
-    "album": "",
-    "category": ""
+    "artist": "Tom Waits",
+    "title": "Tango Till They're Sore",
+    "album": "Rain Dogs • 1985",
+    "category": "AUDIO"
   },
-  "comingUp": [],
+  "comingUp": [
+    {
+      "time": "3:28 am",
+      "artist": "Sabrina Carpenter",
+      "title": "Espresso"
+    },
+    {
+      "time": "3:31 am",
+      "artist": "Talking Heads",
+      "title": "Psycho Killer"
+    },
+    {
+      "time": "3:35 am",
+      "artist": "Talking Heads",
+      "title": "Uh-Oh, Love Comes to Town"
+    }
+  ],
   "recent": [
+    {
+      "time": "3:25 am",
+      "artist": "Tom Waits",
+      "title": "Tango Till They're Sore",
+      "album": "Rain Dogs • 1985"
+    },
     {
       "time": "3:18 am",
       "artist": "Gin Blossoms",
@@ -141,11 +163,6 @@
       "time": "1:32 am",
       "artist": "Tom Petty and the Heartbreakers",
       "title": "You Got Lucky"
-    },
-    {
-      "time": "1:28 am",
-      "artist": "Tom Petty and the Heartbreakers",
-      "title": "The Waiting"
     }
   ]
 }
