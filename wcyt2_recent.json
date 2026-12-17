@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-17T12:30:33",
+  "updatedAt": "2026-12-17T12:34:29",
   "now": {
-    "artist": "Sarah McLachlan",
-    "title": "Angel",
-    "album": "Surfacing • 1998",
+    "artist": "XTC",
+    "title": "Respectable Street",
+    "album": "Black Sea • 1980",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:34 pm",
-      "artist": "XTC",
-      "title": "Respectable Street"
-    },
     {
       "time": "12:38 pm",
       "artist": "XTC",
@@ -21,9 +16,20 @@
       "time": "12:43 pm",
       "artist": "BTS",
       "title": "Dynamite"
+    },
+    {
+      "time": "12:46 pm",
+      "artist": "The Clash",
+      "title": "Complete Control"
     }
   ],
   "recent": [
+    {
+      "time": "12:34 pm",
+      "artist": "XTC",
+      "title": "Respectable Street",
+      "album": "Black Sea • 1980"
+    },
     {
       "time": "12:30 pm",
       "artist": "Sarah McLachlan",
@@ -167,12 +173,6 @@
       "artist": "The Clash",
       "title": "Brand New Cadillac",
       "album": "London Calling • 1979"
-    },
-    {
-      "time": "10:26 am",
-      "artist": "Dixie Cups",
-      "title": "Chapel Of Love",
-      "album": "Chapel of Love • 1964"
     }
   ]
 }
