@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-17T01:29:46",
+  "updatedAt": "2026-12-17T01:30:10",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "2nd Grade",
+    "title": "Radio Boys",
+    "album": "Girls and Boys • 2026",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:30 am",
-      "artist": "2nd Grade",
-      "title": "Radio Boys"
-    },
     {
       "time": "1:32 am",
       "artist": "Mac DeMarco",
@@ -26,9 +21,20 @@
       "time": "1:37 am",
       "artist": "King Gizzard And The Lizard Wizard",
       "title": "Rogue Wave"
+    },
+    {
+      "time": "1:44 am",
+      "artist": "Wilco",
+      "title": "Via Chicago"
     }
   ],
   "recent": [
+    {
+      "time": "1:30 am",
+      "artist": "2nd Grade",
+      "title": "Radio Boys",
+      "album": "Girls and Boys • 2026"
+    },
     {
       "time": "1:27 am",
       "artist": "Ramones",
@@ -159,11 +165,6 @@
       "time": "11:41 pm",
       "artist": "Alt J",
       "title": "Left Hand Free"
-    },
-    {
-      "time": "11:36 pm",
-      "artist": "Future Islands",
-      "title": "The Fountain"
     }
   ]
 }
