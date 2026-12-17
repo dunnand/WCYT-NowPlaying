@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-17T05:00:27",
+  "updatedAt": "2026-12-17T05:02:41",
   "now": {
-    "artist": "Elvis Presley",
-    "title": "Hound Dog",
-    "album": "single • 1956",
+    "artist": "Bloc Party",
+    "title": "Banquet",
+    "album": "Silent Alarm • 2005",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:03 am",
-      "artist": "Bloc Party",
-      "title": "Banquet"
-    },
     {
       "time": "5:06 am",
       "artist": "Chubby Checker",
@@ -21,9 +16,20 @@
       "time": "5:08 am",
       "artist": "Jessie J",
       "title": "Domino"
+    },
+    {
+      "time": "5:12 am",
+      "artist": "Lauryn Hill",
+      "title": "Everything Is Everything"
     }
   ],
   "recent": [
+    {
+      "time": "5:02 am",
+      "artist": "Bloc Party",
+      "title": "Banquet",
+      "album": "Silent Alarm • 2005"
+    },
     {
       "time": "5:00 am",
       "artist": "Elvis Presley",
@@ -167,12 +173,6 @@
       "artist": "Tom Waits",
       "title": "Tango Till They're Sore",
       "album": "Rain Dogs • 1985"
-    },
-    {
-      "time": "3:18 am",
-      "artist": "Gin Blossoms",
-      "title": "Found Out About You",
-      "album": "New Miserable Experience • 1993"
     }
   ]
 }
