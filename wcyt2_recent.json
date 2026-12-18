@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-18T07:48:54",
+  "updatedAt": "2026-12-18T07:52:33",
   "now": {
-    "artist": "Tom Petty and the Heartbreakers",
-    "title": "Straight Into Darkness",
-    "album": "Long After Dark • 1982",
+    "artist": "Olivia Rodrigo",
+    "title": "stupid song",
+    "album": "",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:52 am",
-      "artist": "Olivia Rodrigo",
-      "title": "stupid song"
-    },
     {
       "time": "7:56 am",
       "artist": "Suicid",
@@ -21,9 +16,20 @@
       "time": "8:00 am",
       "artist": "Suicid",
       "title": "Ghost Rider"
+    },
+    {
+      "time": "8:02 am",
+      "artist": "The Avalanches",
+      "title": "Frontier Psychiatrist"
     }
   ],
   "recent": [
+    {
+      "time": "7:52 am",
+      "artist": "Olivia Rodrigo",
+      "title": "stupid song",
+      "album": ""
+    },
     {
       "time": "7:48 am",
       "artist": "Tom Petty and the Heartbreakers",
@@ -160,11 +166,6 @@
       "time": "12:03 pm",
       "artist": "The Clash",
       "title": "Clash Citry Rockers"
-    },
-    {
-      "time": "12:01 pm",
-      "artist": "Bobby Vee",
-      "title": "Rubber Ball"
     }
   ]
 }
