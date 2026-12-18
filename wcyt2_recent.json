@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-18T17:29:20",
+  "updatedAt": "2026-12-18T17:31:25",
   "now": {
-    "artist": "Buddy Holly",
-    "title": "Oh, Boy!",
-    "album": "The Chirping Crickets • 1957",
-    "category": "AUDIO"
+    "artist": "The Decemberists",
+    "title": "O Valencia!",
+    "album": "The Crane Wife • 2006",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "5:31 pm",
-      "artist": "The Decemberists",
-      "title": "O Valencia!"
-    },
     {
       "time": "5:35 pm",
       "artist": "The Beach Boys",
@@ -21,9 +16,20 @@
       "time": "5:38 pm",
       "artist": "Phoebe Bridgers",
       "title": "Motion Sickness"
+    },
+    {
+      "time": "5:42 pm",
+      "artist": "Pantera",
+      "title": "Mouth for War"
     }
   ],
   "recent": [
+    {
+      "time": "5:31 pm",
+      "artist": "The Decemberists",
+      "title": "O Valencia!",
+      "album": "The Crane Wife • 2006"
+    },
     {
       "time": "5:29 pm",
       "artist": "Buddy Holly",
@@ -158,11 +164,6 @@
       "time": "3:41 pm",
       "artist": "The Beta Band",
       "title": "Squares"
-    },
-    {
-      "time": "3:38 pm",
-      "artist": "Bill Haley & His Comets",
-      "title": "See You Later, Alligator"
     }
   ]
 }
