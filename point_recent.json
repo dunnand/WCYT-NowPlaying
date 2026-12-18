@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-18T08:18:00",
+  "updatedAt": "2026-12-18T08:18:10",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Andrew Bird",
+    "title": "Fallorun",
+    "album": "My Finest Work Yet • 2019",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:18 am",
-      "artist": "Andrew Bird",
-      "title": "Fallorun"
-    },
     {
       "time": "8:22 am",
       "artist": "Mac DeMarco",
@@ -26,9 +21,20 @@
       "time": "8:28 am",
       "artist": "Beck",
       "title": "Say Goodbye"
+    },
+    {
+      "time": "8:32 am",
+      "artist": "Wilco",
+      "title": "We Were Lucky"
     }
   ],
   "recent": [
+    {
+      "time": "8:18 am",
+      "artist": "Andrew Bird",
+      "title": "Fallorun",
+      "album": "My Finest Work Yet • 2019"
+    },
     {
       "time": "8:15 am",
       "artist": "Frankie Cosmos",
@@ -172,12 +178,6 @@
       "artist": "Kevin Morby",
       "title": "Parade",
       "album": "Still Life • 2014"
-    },
-    {
-      "time": "6:41 am",
-      "artist": "Clap Your Hands Say Yeah",
-      "title": "Late Wish",
-      "album": "Burned • 2026"
     }
   ]
 }
