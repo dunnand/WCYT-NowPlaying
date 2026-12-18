@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-18T08:21:02",
+  "updatedAt": "2026-12-18T08:25:09",
   "now": {
-    "artist": "Beyonce",
-    "title": "Halo",
-    "album": "I Am... Sasha Fierce • 2008",
-    "category": "AUDIO"
+    "artist": "Death Cab for Cutie",
+    "title": "Title and Registration",
+    "album": "Transatlanticism • 2003",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "8:25 am",
-      "artist": "Death Cab for Cutie",
-      "title": "Title and Registration"
-    },
     {
       "time": "8:29 am",
       "artist": "Ke$ha",
@@ -26,9 +21,20 @@
       "time": "8:36 am",
       "artist": "Eric Clapton",
       "title": "Change The World"
+    },
+    {
+      "time": "8:40 am",
+      "artist": "Tom Petty and the Heartbreakers",
+      "title": "The Waiting"
     }
   ],
   "recent": [
+    {
+      "time": "8:25 am",
+      "artist": "Death Cab for Cutie",
+      "title": "Title and Registration",
+      "album": "Transatlanticism • 2003"
+    },
     {
       "time": "8:21 am",
       "artist": "Beyonce",
@@ -172,12 +178,6 @@
       "artist": "Four Tops",
       "title": "It's The Same Old Song",
       "album": "Four Tops Second Album • 1965"
-    },
-    {
-      "time": "12:52 pm",
-      "artist": "The Clash",
-      "title": "Gates of the West",
-      "album": "single • 1979"
     }
   ]
 }
