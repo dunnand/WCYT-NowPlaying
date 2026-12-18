@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-18T13:09:39",
+  "updatedAt": "2026-12-18T13:15:31",
   "now": {
-    "artist": "U2",
-    "title": "Bad",
-    "album": "The Unforgettable Fire • 1984",
+    "artist": "Bruno Mars",
+    "title": "I Just Might",
+    "album": "",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:15 pm",
-      "artist": "Bruno Mars",
-      "title": "I Just Might"
-    },
     {
       "time": "1:19 pm",
       "artist": "The Band",
@@ -21,9 +16,20 @@
       "time": "1:25 pm",
       "artist": "The Band",
       "title": "Ophelia"
+    },
+    {
+      "time": "1:29 pm",
+      "artist": "Avenged Sevenfold",
+      "title": "Bat Country"
     }
   ],
   "recent": [
+    {
+      "time": "1:15 pm",
+      "artist": "Bruno Mars",
+      "title": "I Just Might",
+      "album": ""
+    },
     {
       "time": "1:09 pm",
       "artist": "U2",
@@ -167,12 +173,6 @@
       "artist": "Gloria Estefan",
       "title": "Live For Loving You",
       "album": "Into the Light • 1991"
-    },
-    {
-      "time": "11:30 am",
-      "artist": "Television",
-      "title": "Marquee Moon",
-      "album": "Marquee Moon • 1977"
     }
   ]
 }
