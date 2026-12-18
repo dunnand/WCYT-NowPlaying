@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-18T18:07:28",
+  "updatedAt": "2026-12-18T18:12:32",
   "now": {
-    "artist": "Arcade Fire",
-    "title": "In the Backseat",
-    "album": "Funeral • 2004",
-    "category": "TUNES"
+    "artist": "Dixie Cups",
+    "title": "Chapel Of Love",
+    "album": "Chapel of Love • 1964",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "6:12 pm",
-      "artist": "Dixie Cups",
-      "title": "Chapel Of Love"
-    },
     {
       "time": "6:15 pm",
       "artist": "The Clash",
@@ -26,9 +21,20 @@
       "time": "6:21 pm",
       "artist": "Miley Cyrus",
       "title": "Wrecking Ball"
+    },
+    {
+      "time": "6:25 pm",
+      "artist": "Franz Ferdinand",
+      "title": "Take Me Out"
     }
   ],
   "recent": [
+    {
+      "time": "6:12 pm",
+      "artist": "Dixie Cups",
+      "title": "Chapel Of Love",
+      "album": "Chapel of Love • 1964"
+    },
     {
       "time": "6:07 pm",
       "artist": "Arcade Fire",
@@ -172,12 +178,6 @@
       "artist": "LCD Soundsystem",
       "title": "I Can Change",
       "album": "This Is Happening • 2010"
-    },
-    {
-      "time": "4:35 pm",
-      "artist": "Garnet Mimms & The Enchanters",
-      "title": "Cry Baby",
-      "album": "Cry Baby • 1963"
     }
   ]
 }
