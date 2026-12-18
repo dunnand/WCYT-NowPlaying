@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-18T11:50:26",
+  "updatedAt": "2026-12-18T11:55:23",
   "now": {
     "artist": "Radiohead",
-    "title": "True Love Waits",
-    "album": "I Might Be Wrong • 2001",
+    "title": "Let Down",
+    "album": "OK Computer • 1997",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "11:55 am",
-      "artist": "Radiohead",
-      "title": "Let Down"
-    },
     {
       "time": "12:00 pm",
       "artist": "Sleater",
@@ -23,12 +18,23 @@
       "title": "Male Loneliness Epidemic"
     },
     {
-      "time": "12:06 pm",
+      "time": "12:05 pm",
       "artist": "Dazy",
       "title": "Beat Change"
+    },
+    {
+      "time": "12:11 pm",
+      "artist": "Hovvdy",
+      "title": "Bad News"
     }
   ],
   "recent": [
+    {
+      "time": "11:55 am",
+      "artist": "Radiohead",
+      "title": "Let Down",
+      "album": "OK Computer • 1997"
+    },
     {
       "time": "11:50 am",
       "artist": "Radiohead",
@@ -154,11 +160,6 @@
       "time": "9:21 am",
       "artist": "Sunny Day Real Estate",
       "title": "Pillars"
-    },
-    {
-      "time": "9:16 am",
-      "artist": "Tame Impala",
-      "title": "Alter Ego"
     }
   ]
 }
