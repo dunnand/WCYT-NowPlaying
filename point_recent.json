@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-18T15:07:23",
+  "updatedAt": "2026-12-18T15:07:40",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Dummy",
+    "title": "Touch the Perfect Speed",
+    "album": "do you love the color of the sky? • 2026",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:07 pm",
-      "artist": "Dummy",
-      "title": "Touch the Perfect Speed"
-    },
     {
       "time": "3:12 pm",
       "artist": "Jungle",
@@ -26,9 +21,20 @@
       "time": "3:18 pm",
       "artist": "Cindy Lee",
       "title": "Diamond Jubilee"
+    },
+    {
+      "time": "3:23 pm",
+      "artist": "Dead Man's Bones",
+      "title": "Lost In The Night"
     }
   ],
   "recent": [
+    {
+      "time": "3:07 pm",
+      "artist": "Dummy",
+      "title": "Touch the Perfect Speed",
+      "album": "do you love the color of the sky? • 2026"
+    },
     {
       "time": "3:04 pm",
       "artist": "White Lies",
@@ -158,11 +164,6 @@
       "time": "12:57 pm",
       "artist": "Modest Mouse",
       "title": "Picking Dragons' Pockets"
-    },
-    {
-      "time": "12:53 pm",
-      "artist": "Beck",
-      "title": "Die Waiting"
     }
   ]
 }
