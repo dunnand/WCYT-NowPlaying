@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-18T11:55:23",
+  "updatedAt": "2026-12-18T11:59:17",
   "now": {
-    "artist": "Qt",
-    "title": "Hey QT",
-    "album": "single • 2014",
+    "artist": "Goo Goo Dolls",
+    "title": "Iris",
+    "album": "Dizzy Up the Girl • 1998",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "11:59 am",
-      "artist": "Goo Goo Dolls",
-      "title": "Iris"
-    },
     {
       "time": "12:04 pm",
       "artist": "Jewel",
@@ -21,9 +16,20 @@
       "time": "12:08 pm",
       "artist": "Tom Waits",
       "title": "Time"
+    },
+    {
+      "time": "12:12 pm",
+      "artist": "Tom Waits",
+      "title": "Way Down in the Hole"
     }
   ],
   "recent": [
+    {
+      "time": "11:59 am",
+      "artist": "Goo Goo Dolls",
+      "title": "Iris",
+      "album": "Dizzy Up the Girl • 1998"
+    },
     {
       "time": "11:55 am",
       "artist": "Qt",
@@ -162,11 +168,6 @@
       "time": "9:24 am",
       "artist": "Fastball",
       "title": "The Way"
-    },
-    {
-      "time": "9:18 am",
-      "artist": "LCD Soundsystem",
-      "title": "American Dream"
     }
   ]
 }
