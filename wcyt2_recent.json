@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-18T16:10:30",
+  "updatedAt": "2026-12-18T16:11:06",
   "now": {
     "artist": "The Beatles",
-    "title": "Maggie Mae",
+    "title": "For You Blue",
     "album": "Let It Be • 1970",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:11 pm",
-      "artist": "The Beatles",
-      "title": "For You Blue"
-    },
     {
       "time": "4:14 pm",
       "artist": "The Corrs",
@@ -26,9 +21,20 @@
       "time": "4:20 pm",
       "artist": "The Beatles",
       "title": "Get Back"
+    },
+    {
+      "time": "4:23 pm",
+      "artist": "Natalie Merchant",
+      "title": "Carnival"
     }
   ],
   "recent": [
+    {
+      "time": "4:11 pm",
+      "artist": "The Beatles",
+      "title": "For You Blue",
+      "album": "Let It Be • 1970"
+    },
     {
       "time": "4:10 pm",
       "artist": "The Beatles",
@@ -168,11 +174,6 @@
       "time": "2:25 pm",
       "artist": "The Beatles",
       "title": "You Know My Name (Look Up The Number)"
-    },
-    {
-      "time": "2:22 pm",
-      "artist": "The Beatles",
-      "title": "Across The Universe"
     }
   ]
 }
