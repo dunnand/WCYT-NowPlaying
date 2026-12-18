@@ -1,24 +1,30 @@
 {
-  "updatedAt": "2026-12-18T14:04:40",
+  "updatedAt": "2026-12-18T14:07:15",
   "now": {
-    "artist": "",
-    "title": "",
-    "album": "",
+    "artist": "Saint Etienne",
+    "title": "Glad",
+    "album": "t • 2025",
     "category": "AUDIO"
   },
   "comingUp": [
     {
-      "time": "2:07 pm",
-      "artist": "Saint Etienne",
-      "title": "Glad"
-    },
-    {
       "time": "2:14 pm",
       "artist": "Chastity Belt",
       "title": "Pavement"
+    },
+    {
+      "time": "2:20 pm",
+      "artist": "Weyes Blood",
+      "title": "Something to Believe"
     }
   ],
   "recent": [
+    {
+      "time": "2:07 pm",
+      "artist": "Saint Etienne",
+      "title": "Glad",
+      "album": "t • 2025"
+    },
     {
       "time": "2:01 pm",
       "artist": "Soccer Mommy",
@@ -162,12 +168,6 @@
       "artist": "Belle and Sebastian",
       "title": "Young And Stupid",
       "album": "A Bit of Previous • 2022"
-    },
-    {
-      "time": "12:09 pm",
-      "artist": "King Gizzard And The Lizard Wizard",
-      "title": "Rogue Wave",
-      "album": "Entropy • 2026"
     }
   ]
 }
