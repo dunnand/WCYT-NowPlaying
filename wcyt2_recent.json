@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-18T15:30:14",
+  "updatedAt": "2026-12-18T15:34:11",
   "now": {
-    "artist": "The Beatles",
-    "title": "Let It Be",
-    "album": "Let It Be • 1970",
+    "artist": "Morrissey",
+    "title": "That's Entertainment",
+    "album": "Single • 1991",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:34 pm",
-      "artist": "Morrissey",
-      "title": "That's Entertainment"
-    },
     {
       "time": "3:38 pm",
       "artist": "Bill Haley & His Comets",
@@ -21,9 +16,20 @@
       "time": "3:41 pm",
       "artist": "The Beta Band",
       "title": "Squares"
+    },
+    {
+      "time": "3:45 pm",
+      "artist": "Herman's Hermits",
+      "title": "Mrs. Brown You've Got A Lovely Daughter"
     }
   ],
   "recent": [
+    {
+      "time": "3:34 pm",
+      "artist": "Morrissey",
+      "title": "That's Entertainment",
+      "album": "Single • 1991"
+    },
     {
       "time": "3:30 pm",
       "artist": "The Beatles",
@@ -152,11 +158,6 @@
       "time": "1:41 pm",
       "artist": "Le Tigre",
       "title": "Hot Topic"
-    },
-    {
-      "time": "1:37 pm",
-      "artist": "The Band",
-      "title": "Stage Fright"
     }
   ]
 }
