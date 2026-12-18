@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-18T17:06:05",
+  "updatedAt": "2026-12-18T17:09:24",
   "now": {
     "artist": "The Beatles",
-    "title": "I've Got a Feeling",
+    "title": "One After 909",
     "album": "Let It Be • 1970",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:09 pm",
-      "artist": "The Beatles",
-      "title": "One After 909"
-    },
     {
       "time": "5:12 pm",
       "artist": "All",
@@ -26,9 +21,20 @@
       "time": "5:18 pm",
       "artist": "The Beatles",
       "title": "The Long and Winding Road"
+    },
+    {
+      "time": "5:22 pm",
+      "artist": "Ozzy Osbourne",
+      "title": "No More Tears"
     }
   ],
   "recent": [
+    {
+      "time": "5:09 pm",
+      "artist": "The Beatles",
+      "title": "One After 909",
+      "album": "Let It Be • 1970"
+    },
     {
       "time": "5:06 pm",
       "artist": "The Beatles",
@@ -157,11 +163,6 @@
       "time": "3:22 pm",
       "artist": "The Beatles",
       "title": "I Me Mine"
-    },
-    {
-      "time": "3:17 pm",
-      "artist": "Bright Eyes",
-      "title": "Lua"
     }
   ]
 }
