@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-18T17:18:03",
+  "updatedAt": "2026-12-18T17:21:34",
   "now": {
-    "artist": "The Beatles",
-    "title": "The Long and Winding Road",
-    "album": "Let It Be • 1970",
+    "artist": "Ozzy Osbourne",
+    "title": "No More Tears",
+    "album": "No More Tears • 1991",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:21 pm",
-      "artist": "Ozzy Osbourne",
-      "title": "No More Tears"
-    },
     {
       "time": "5:29 pm",
       "artist": "Buddy Holly",
@@ -21,9 +16,20 @@
       "time": "5:31 pm",
       "artist": "The Decemberists",
       "title": "O Valencia!"
+    },
+    {
+      "time": "5:35 pm",
+      "artist": "The Beach Boys",
+      "title": "Help Me, Rhonda"
     }
   ],
   "recent": [
+    {
+      "time": "5:21 pm",
+      "artist": "Ozzy Osbourne",
+      "title": "No More Tears",
+      "album": "No More Tears • 1991"
+    },
     {
       "time": "5:18 pm",
       "artist": "The Beatles",
@@ -156,11 +162,6 @@
       "time": "3:34 pm",
       "artist": "Morrissey",
       "title": "That's Entertainment"
-    },
-    {
-      "time": "3:30 pm",
-      "artist": "The Beatles",
-      "title": "Let It Be"
     }
   ]
 }
