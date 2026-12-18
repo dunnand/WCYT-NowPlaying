@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-18T12:37:15",
+  "updatedAt": "2026-12-18T12:40:35",
   "now": {
-    "artist": "",
-    "title": "",
-    "album": "",
+    "artist": "feeble little horse",
+    "title": "Rewind",
+    "album": "bitknot • 2026",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:40 pm",
-      "artist": "feeble little horse",
-      "title": "Rewind"
-    },
     {
       "time": "12:45 pm",
       "artist": "mary in the junkyard",
@@ -21,9 +16,20 @@
       "time": "12:50 pm",
       "artist": "beabadoobee",
       "title": "No Punctuation"
+    },
+    {
+      "time": "12:53 pm",
+      "artist": "Beck",
+      "title": "Die Waiting"
     }
   ],
   "recent": [
+    {
+      "time": "12:40 pm",
+      "artist": "feeble little horse",
+      "title": "Rewind",
+      "album": "bitknot • 2026"
+    },
     {
       "time": "12:34 pm",
       "artist": "black midi",
@@ -158,11 +164,6 @@
       "time": "10:34 am",
       "artist": "Whitmer Thomas",
       "title": "Green Room Blues"
-    },
-    {
-      "time": "10:30 am",
-      "artist": "Alabama Shakes",
-      "title": "Another Life"
     }
   ]
 }
