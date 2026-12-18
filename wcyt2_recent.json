@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-18T15:22:10",
+  "updatedAt": "2026-12-18T15:24:33",
   "now": {
-    "artist": "The Beatles",
-    "title": "I Me Mine",
-    "album": "Let It Be • 1970",
+    "artist": "Beyonce",
+    "title": "Single Ladies",
+    "album": "I Am... Sasha Fierce • 2008",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:24 pm",
-      "artist": "Beyonce",
-      "title": "Single Ladies"
-    },
     {
       "time": "3:27 pm",
       "artist": "Portugal The Man",
@@ -26,9 +21,20 @@
       "time": "3:34 pm",
       "artist": "Morrissey",
       "title": "That's Entertainment"
+    },
+    {
+      "time": "3:38 pm",
+      "artist": "Bill Haley & His Comets",
+      "title": "See You Later, Alligator"
     }
   ],
   "recent": [
+    {
+      "time": "3:24 pm",
+      "artist": "Beyonce",
+      "title": "Single Ladies",
+      "album": "I Am... Sasha Fierce • 2008"
+    },
     {
       "time": "3:22 pm",
       "artist": "The Beatles",
@@ -154,11 +160,6 @@
       "time": "1:29 pm",
       "artist": "Avenged Sevenfold",
       "title": "Bat Country"
-    },
-    {
-      "time": "1:25 pm",
-      "artist": "The Band",
-      "title": "Ophelia"
     }
   ]
 }
