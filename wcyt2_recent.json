@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-18T08:07:09",
+  "updatedAt": "2026-12-18T08:09:32",
   "now": {
-    "artist": "Jan & Dean",
-    "title": "Surf City",
-    "album": "Surf City and Other Swingin' Cities • 1963",
+    "artist": "Syd Barrett",
+    "title": "Baby Lemonade",
+    "album": "Barrett • 1970",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:09 am",
-      "artist": "Syd Barrett",
-      "title": "Baby Lemonade"
-    },
     {
       "time": "8:13 am",
       "artist": "Eagles",
@@ -26,9 +21,20 @@
       "time": "8:21 am",
       "artist": "Beyonce",
       "title": "Halo"
+    },
+    {
+      "time": "8:25 am",
+      "artist": "Death Cab for Cutie",
+      "title": "Title and Registration"
     }
   ],
   "recent": [
+    {
+      "time": "8:09 am",
+      "artist": "Syd Barrett",
+      "title": "Baby Lemonade",
+      "album": "Barrett • 1970"
+    },
     {
       "time": "8:07 am",
       "artist": "Jan & Dean",
@@ -170,11 +176,6 @@
       "time": "12:23 pm",
       "artist": "OK Go",
       "title": "I Wont Let You Down"
-    },
-    {
-      "time": "12:18 pm",
-      "artist": "Bonnie 'Prince' Billy",
-      "title": "Cursed Sleep"
     }
   ]
 }
