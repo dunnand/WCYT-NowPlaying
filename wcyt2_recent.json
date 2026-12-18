@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-18T14:22:14",
+  "updatedAt": "2026-12-18T14:25:38",
   "now": {
     "artist": "The Beatles",
-    "title": "Across The Universe",
-    "album": "Let It Be • 1970",
+    "title": "You Know My Name (Look Up The Number)",
+    "album": "single • 1970",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:26 pm",
-      "artist": "The Beatles",
-      "title": "You Know My Name (Look Up The Number)"
-    },
     {
       "time": "2:30 pm",
       "artist": "Arcade Fire",
@@ -26,9 +21,20 @@
       "time": "2:37 pm",
       "artist": "The Beatles",
       "title": "Dig a Pony"
+    },
+    {
+      "time": "2:41 pm",
+      "artist": "Megadeth",
+      "title": "Symphony of Destruction"
     }
   ],
   "recent": [
+    {
+      "time": "2:25 pm",
+      "artist": "The Beatles",
+      "title": "You Know My Name (Look Up The Number)",
+      "album": "single • 1970"
+    },
     {
       "time": "2:22 pm",
       "artist": "The Beatles",
@@ -172,12 +178,6 @@
       "artist": "Bloc Party",
       "title": "Banquet",
       "album": "Silent Alarm • 2005"
-    },
-    {
-      "time": "12:46 pm",
-      "artist": "Elvis Presley",
-      "title": "Hound Dog",
-      "album": "single • 1956"
     }
   ]
 }
