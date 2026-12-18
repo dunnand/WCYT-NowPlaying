@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-18T13:37:29",
+  "updatedAt": "2026-12-18T13:41:06",
   "now": {
-    "artist": "The Band",
-    "title": "Stage Fright",
-    "album": "Stage Fright • 1970",
-    "category": "AUDIO"
+    "artist": "Le Tigre",
+    "title": "Hot Topic",
+    "album": "Le Tigre • 1999",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "1:41 pm",
-      "artist": "Le Tigre",
-      "title": "Hot Topic"
-    },
     {
       "time": "1:45 pm",
       "artist": "Elton Britt",
@@ -21,9 +16,20 @@
       "time": "1:47 pm",
       "artist": "Bright Eyes",
       "title": "Haligh, Haligh, A Lie, Haligh"
+    },
+    {
+      "time": "1:52 pm",
+      "artist": "Bobby Bare",
+      "title": "Four Strong Winds"
     }
   ],
   "recent": [
+    {
+      "time": "1:41 pm",
+      "artist": "Le Tigre",
+      "title": "Hot Topic",
+      "album": "Le Tigre • 1999"
+    },
     {
       "time": "1:37 pm",
       "artist": "The Band",
@@ -167,12 +173,6 @@
       "artist": "Jewel",
       "title": "Who Will Save Your Soul",
       "album": "Pieces of You • 1995"
-    },
-    {
-      "time": "11:59 am",
-      "artist": "Goo Goo Dolls",
-      "title": "Iris",
-      "album": "Dizzy Up the Girl • 1998"
     }
   ]
 }
