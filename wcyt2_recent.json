@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-19T07:36:31",
+  "updatedAt": "2026-12-19T07:40:14",
   "now": {
-    "artist": "The Carpenters",
-    "title": "Goodbye To Love",
-    "album": "A Song for You • 1972",
+    "artist": "Johnny Cash",
+    "title": "A Boy Named Sue",
+    "album": "At San Quentin • 1969",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:40 am",
-      "artist": "Johnny Cash",
-      "title": "A Boy Named Sue"
-    },
     {
       "time": "7:44 am",
       "artist": "Eagles",
@@ -26,9 +21,20 @@
       "time": "7:51 am",
       "artist": "The Beach Boys",
       "title": "Cabin Essence"
+    },
+    {
+      "time": "7:55 am",
+      "artist": "Bon Iver",
+      "title": "Skinny Love"
     }
   ],
   "recent": [
+    {
+      "time": "7:40 am",
+      "artist": "Johnny Cash",
+      "title": "A Boy Named Sue",
+      "album": "At San Quentin • 1969"
+    },
     {
       "time": "7:36 am",
       "artist": "The Carpenters",
@@ -172,12 +178,6 @@
       "artist": "Thom Yorke",
       "title": "Dawn Chorus",
       "album": "ANIMA • 2019"
-    },
-    {
-      "time": "6:02 am",
-      "artist": "Rolling Stones",
-      "title": "Get Off My Cloud",
-      "album": "Single • 1965"
     }
   ]
 }
