@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-19T07:40:14",
+  "updatedAt": "2026-12-19T07:43:52",
   "now": {
-    "artist": "Johnny Cash",
-    "title": "A Boy Named Sue",
-    "album": "At San Quentin • 1969",
+    "artist": "Eagles",
+    "title": "One Of These Nights",
+    "album": "One of These Nights • 1975",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:44 am",
-      "artist": "Eagles",
-      "title": "One Of These Nights"
-    },
     {
       "time": "7:48 am",
       "artist": "The Olivia Tremor Control",
@@ -26,9 +21,20 @@
       "time": "7:55 am",
       "artist": "Bon Iver",
       "title": "Skinny Love"
+    },
+    {
+      "time": "7:59 am",
+      "artist": "Beck",
+      "title": "It's All in Your Mind"
     }
   ],
   "recent": [
+    {
+      "time": "7:43 am",
+      "artist": "Eagles",
+      "title": "One Of These Nights",
+      "album": "One of These Nights • 1975"
+    },
     {
       "time": "7:40 am",
       "artist": "Johnny Cash",
@@ -172,12 +178,6 @@
       "artist": "Tyrese Gibson",
       "title": "Sweet Lady",
       "album": "Tyrese • 1998"
-    },
-    {
-      "time": "6:05 am",
-      "artist": "Thom Yorke",
-      "title": "Dawn Chorus",
-      "album": "ANIMA • 2019"
     }
   ]
 }
