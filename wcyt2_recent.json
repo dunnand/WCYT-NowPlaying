@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-19T15:11:04",
+  "updatedAt": "2026-12-19T15:13:55",
   "now": {
-    "artist": "Superchunk",
-    "title": "Slack",
-    "album": "Superchunk •",
-    "category": "TUNES"
+    "artist": "Townes Van Zandt",
+    "title": "To Live Is to Fly",
+    "album": "The Late Great Townes Van Zandt • 1972",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:14 pm",
-      "artist": "Townes Van Zandt",
-      "title": "To Live Is to Fly"
-    },
     {
       "time": "3:17 pm",
       "artist": "Rolling Stones",
@@ -21,9 +16,25 @@
       "time": "3:20 pm",
       "artist": "T. Rex",
       "title": "Hot Love"
+    },
+    {
+      "time": "3:25 pm",
+      "artist": "Bob Dylan",
+      "title": "All I Really Want To Do"
+    },
+    {
+      "time": "3:29 pm",
+      "artist": "Pearl Jam",
+      "title": "Yellow Ledbetter"
     }
   ],
   "recent": [
+    {
+      "time": "3:13 pm",
+      "artist": "Townes Van Zandt",
+      "title": "To Live Is to Fly",
+      "album": "The Late Great Townes Van Zandt • 1972"
+    },
     {
       "time": "3:11 pm",
       "artist": "Superchunk",
@@ -167,12 +178,6 @@
       "artist": "Mickey & Sylvia",
       "title": "Love Is Strange",
       "album": "Single • 1956"
-    },
-    {
-      "time": "1:37 pm",
-      "artist": "Tom Petty",
-      "title": "You Wreck Me",
-      "album": "Wildflowers • 1994"
     }
   ]
 }
