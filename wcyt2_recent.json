@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-19T05:32:28",
+  "updatedAt": "2026-12-19T05:36:04",
   "now": {
-    "artist": "Bob Seger & The Silver Bullet Band",
-    "title": "Rock and Roll Never Forgets",
-    "album": "Night Moves • 1977",
+    "artist": "Peter, Paul & Mary",
+    "title": "Puff The Magic Dragon",
+    "album": "Moving • 1963",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:36 am",
-      "artist": "Peter, Paul & Mary",
-      "title": "Puff The Magic Dragon"
-    },
     {
       "time": "5:40 am",
       "artist": "Tom Petty and the Heartbreakers",
@@ -26,9 +21,20 @@
       "time": "5:46 am",
       "artist": "George Harrison",
       "title": "My Sweet Lord"
+    },
+    {
+      "time": "5:51 am",
+      "artist": "Mariah Carey",
+      "title": "Can't Let Go"
     }
   ],
   "recent": [
+    {
+      "time": "5:36 am",
+      "artist": "Peter, Paul & Mary",
+      "title": "Puff The Magic Dragon",
+      "album": "Moving • 1963"
+    },
     {
       "time": "5:32 am",
       "artist": "Bob Seger & The Silver Bullet Band",
@@ -172,12 +178,6 @@
       "artist": "Drake",
       "title": "Forever",
       "album": "Music Inspired by More than a Game • 2009"
-    },
-    {
-      "time": "3:56 am",
-      "artist": "Harry Belafonte",
-      "title": "Day-O (Banana Boat Song)",
-      "album": "Calypso • 1956"
     }
   ]
 }
