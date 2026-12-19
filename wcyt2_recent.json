@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-19T13:47:57",
+  "updatedAt": "2026-12-19T13:51:18",
   "now": {
-    "artist": "Peter, Paul & Mary",
-    "title": "Leaving On A Jet Plane",
-    "album": "Album 1700 • 1967",
+    "artist": "Beyoncé",
+    "title": "Countdown",
+    "album": "4 • 2011",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:51 pm",
-      "artist": "Beyoncé",
-      "title": "Countdown"
-    },
     {
       "time": "1:55 pm",
       "artist": "Ween",
@@ -21,9 +16,20 @@
       "time": "1:59 pm",
       "artist": "Aerosmith",
       "title": "Cryin'"
+    },
+    {
+      "time": "2:04 pm",
+      "artist": "D.O.A.",
+      "title": "World War 3"
     }
   ],
   "recent": [
+    {
+      "time": "1:51 pm",
+      "artist": "Beyoncé",
+      "title": "Countdown",
+      "album": "4 • 2011"
+    },
     {
       "time": "1:47 pm",
       "artist": "Peter, Paul & Mary",
@@ -152,11 +158,6 @@
       "time": "11:53 am",
       "artist": "Marvelettes",
       "title": "Playboy"
-    },
-    {
-      "time": "11:49 am",
-      "artist": "The Flaming Lips",
-      "title": "Ego Tripping at the Gates of Hell"
     }
   ]
 }
