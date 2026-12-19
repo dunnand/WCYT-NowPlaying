@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-19T16:09:19",
+  "updatedAt": "2026-12-19T16:12:41",
   "now": {
-    "artist": "Weezer",
-    "title": "All My Favorite Songs",
-    "album": "OK Human • 2021",
-    "category": "AUDIO"
+    "artist": "Arcade Fire",
+    "title": "Windowsill",
+    "album": "Neon Bible • 2007",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "4:13 pm",
-      "artist": "Arcade Fire",
-      "title": "Windowsill"
-    },
     {
       "time": "4:17 pm",
       "artist": "Boz Scaggs",
@@ -26,9 +21,20 @@
       "time": "4:26 pm",
       "artist": "The Beach Boys",
       "title": "Vega-Tables"
+    },
+    {
+      "time": "4:30 pm",
+      "artist": "The Velvet Underground",
+      "title": "Who Loves the Sun"
     }
   ],
   "recent": [
+    {
+      "time": "4:12 pm",
+      "artist": "Arcade Fire",
+      "title": "Windowsill",
+      "album": "Neon Bible • 2007"
+    },
     {
       "time": "4:09 pm",
       "artist": "Weezer",
@@ -172,12 +178,6 @@
       "artist": "Black Pumas",
       "title": "Colors",
       "album": "Black Pumas • 2019"
-    },
-    {
-      "time": "2:35 pm",
-      "artist": "Eagle-Eye Cherry",
-      "title": "Save Tonight",
-      "album": "Desireless • 1998"
     }
   ]
 }
