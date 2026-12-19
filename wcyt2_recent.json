@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-18T23:26:40",
+  "updatedAt": "2026-12-18T23:27:10",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "The Doors",
+    "title": "Peace Frog",
+    "album": "Morrison Hotel • 1970",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "11:27 pm",
-      "artist": "The Doors",
-      "title": "Peace Frog"
-    },
     {
       "time": "11:30 pm",
       "artist": "Elvis Presley",
@@ -26,9 +21,20 @@
       "time": "11:40 pm",
       "artist": "Bobby \"Boris\" Pickett",
       "title": "The Monster Mash"
+    },
+    {
+      "time": "11:43 pm",
+      "artist": "The Doors",
+      "title": "Roadhouse Blues"
     }
   ],
   "recent": [
+    {
+      "time": "11:27 pm",
+      "artist": "The Doors",
+      "title": "Peace Frog",
+      "album": "Morrison Hotel • 1970"
+    },
     {
       "time": "11:23 pm",
       "artist": "Toshiyuki Sudo",
@@ -161,11 +167,6 @@
       "time": "9:28 pm",
       "artist": "Barbra Streisand",
       "title": "People"
-    },
-    {
-      "time": "9:24 pm",
-      "artist": "The Clash",
-      "title": "Spanish Bombs"
     }
   ]
 }
