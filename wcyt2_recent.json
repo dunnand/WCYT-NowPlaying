@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-18T22:38:33",
+  "updatedAt": "2026-12-18T22:42:23",
   "now": {
-    "artist": "Cat Power",
-    "title": "Good Woman",
-    "album": "You Are Free • 2003",
-    "category": "TUNES"
+    "artist": "The Byrds",
+    "title": "Turn! Turn! Turn!",
+    "album": "Turn! Turn! Turn! • 1965",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:42 pm",
-      "artist": "The Byrds",
-      "title": "Turn! Turn! Turn!"
-    },
     {
       "time": "10:46 pm",
       "artist": "The Doors",
@@ -26,9 +21,20 @@
       "time": "10:53 pm",
       "artist": "The Lumineers",
       "title": "Ho Hey"
+    },
+    {
+      "time": "10:56 pm",
+      "artist": "Aesop Rock",
+      "title": "Labor"
     }
   ],
   "recent": [
+    {
+      "time": "10:42 pm",
+      "artist": "The Byrds",
+      "title": "Turn! Turn! Turn!",
+      "album": "Turn! Turn! Turn! • 1965"
+    },
     {
       "time": "10:38 pm",
       "artist": "Cat Power",
@@ -149,11 +155,6 @@
       "time": "8:51 pm",
       "artist": "Don Gibson",
       "title": "Lonesome Number One"
-    },
-    {
-      "time": "8:48 pm",
-      "artist": "The Clash",
-      "title": "London Calling"
     }
   ]
 }
