@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-19T15:07:23",
+  "updatedAt": "2026-12-19T15:11:04",
   "now": {
-    "artist": "The Fixx",
-    "title": "Secret Seperation",
-    "album": "Walkabout • 1986",
-    "category": "AUDIO"
+    "artist": "Superchunk",
+    "title": "Slack",
+    "album": "Superchunk •",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "3:11 pm",
-      "artist": "Superchunk",
-      "title": "Slack"
-    },
     {
       "time": "3:14 pm",
       "artist": "Townes Van Zandt",
@@ -21,9 +16,20 @@
       "time": "3:17 pm",
       "artist": "Rolling Stones",
       "title": "Paint It Black"
+    },
+    {
+      "time": "3:20 pm",
+      "artist": "T. Rex",
+      "title": "Hot Love"
     }
   ],
   "recent": [
+    {
+      "time": "3:11 pm",
+      "artist": "Superchunk",
+      "title": "Slack",
+      "album": "Superchunk •"
+    },
     {
       "time": "3:07 pm",
       "artist": "The Fixx",
@@ -167,12 +173,6 @@
       "artist": "Tom Petty",
       "title": "You Wreck Me",
       "album": "Wildflowers • 1994"
-    },
-    {
-      "time": "1:32 pm",
-      "artist": "John Denver",
-      "title": "Back Home Again",
-      "album": "Back Home Again • 1974"
     }
   ]
 }
