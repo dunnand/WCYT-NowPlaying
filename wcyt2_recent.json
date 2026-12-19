@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-19T09:10:34",
+  "updatedAt": "2026-12-19T09:15:15",
   "now": {
-    "artist": "Phil Collins",
-    "title": "Something Happened On The Way To Heaven",
-    "album": "...But Seriously • 1990",
+    "artist": "Alabama",
+    "title": "Love In The First Degree",
+    "album": "Feels So Right • 1981",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:15 am",
-      "artist": "Alabama",
-      "title": "Love In The First Degree"
-    },
     {
       "time": "9:19 am",
       "artist": "Elvis Costello & The Attractions",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "9:15 am",
+      "artist": "Alabama",
+      "title": "Love In The First Degree",
+      "album": "Feels So Right • 1981"
+    },
     {
       "time": "9:10 am",
       "artist": "Phil Collins",
@@ -152,11 +153,6 @@
       "time": "7:10 am",
       "artist": "Jon B.",
       "title": "Someone to Love (feat. Babyface)"
-    },
-    {
-      "time": "7:06 am",
-      "artist": "Taylor Swift",
-      "title": "Lover"
     }
   ]
 }
