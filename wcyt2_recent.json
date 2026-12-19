@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-18T20:15:51",
+  "updatedAt": "2026-12-18T20:21:03",
   "now": {
-    "artist": "Bjork",
-    "title": "Pagan Poetry",
-    "album": "Vespertine • 2001",
-    "category": "AUDIO"
+    "artist": "Broken Social Scene",
+    "title": "Cause = Time",
+    "album": "You Forgot It In People • 2002",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "8:21 pm",
-      "artist": "Broken Social Scene",
-      "title": "Cause = Time"
-    },
     {
       "time": "8:27 pm",
       "artist": "Nicki Minaj",
@@ -26,9 +21,20 @@
       "time": "8:34 pm",
       "artist": "Smog",
       "title": "Cold Blooded Old Times"
+    },
+    {
+      "time": "8:38 pm",
+      "artist": "XTC",
+      "title": "The Mayor of Simpleton"
     }
   ],
   "recent": [
+    {
+      "time": "8:21 pm",
+      "artist": "Broken Social Scene",
+      "title": "Cause = Time",
+      "album": "You Forgot It In People • 2002"
+    },
     {
       "time": "8:15 pm",
       "artist": "Bjork",
@@ -167,11 +173,6 @@
       "time": "6:35 pm",
       "artist": "Portishead",
       "title": "It Could Be Sweet"
-    },
-    {
-      "time": "6:32 pm",
-      "artist": "Psy",
-      "title": "Gangnam Style"
     }
   ]
 }
