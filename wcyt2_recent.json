@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-19T15:34:17",
+  "updatedAt": "2026-12-19T15:38:35",
   "now": {
-    "artist": "Garbage",
-    "title": "Stupid Girl",
-    "album": "Garbage • 1995",
+    "artist": "Louis Armstrong",
+    "title": "When The Saints Go Marching In",
+    "album": "single • 1954",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:38 pm",
-      "artist": "Louis Armstrong",
-      "title": "When The Saints Go Marching In"
-    },
     {
       "time": "3:42 pm",
       "artist": "Arctic Monkeys",
@@ -26,9 +21,20 @@
       "time": "3:48 pm",
       "artist": "Brandi Carlile",
       "title": "The Joke"
+    },
+    {
+      "time": "3:52 pm",
+      "artist": "Bonnie Raitt",
+      "title": "I Can't Make You Love Me"
     }
   ],
   "recent": [
+    {
+      "time": "3:38 pm",
+      "artist": "Louis Armstrong",
+      "title": "When The Saints Go Marching In",
+      "album": "single • 1954"
+    },
     {
       "time": "3:34 pm",
       "artist": "Garbage",
@@ -172,12 +178,6 @@
       "artist": "D.O.A.",
       "title": "World War 3",
       "album": "World War 3 • 1980"
-    },
-    {
-      "time": "1:58 pm",
-      "artist": "Aerosmith",
-      "title": "Cryin'",
-      "album": "Get a Grip • 1993"
     }
   ]
 }
