@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-18T19:29:30",
+  "updatedAt": "2026-12-18T19:33:09",
   "now": {
-    "artist": "OK Go",
-    "title": "I Wont Let You Down",
-    "album": "Hungry Ghosts • 2014",
+    "artist": "Rolling Stones",
+    "title": "Love Is Strong",
+    "album": "Voodoo Lounge • 1994",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:33 pm",
-      "artist": "Rolling Stones",
-      "title": "Love Is Strong"
-    },
     {
       "time": "7:37 pm",
       "artist": "Sarah McLachlan",
@@ -26,9 +21,20 @@
       "time": "7:44 pm",
       "artist": "XTC",
       "title": "Senses Working Overtime"
+    },
+    {
+      "time": "7:49 pm",
+      "artist": "BTS",
+      "title": "Dynamite"
     }
   ],
   "recent": [
+    {
+      "time": "7:33 pm",
+      "artist": "Rolling Stones",
+      "title": "Love Is Strong",
+      "album": "Voodoo Lounge • 1994"
+    },
     {
       "time": "7:29 pm",
       "artist": "OK Go",
@@ -154,11 +160,6 @@
       "time": "5:50 pm",
       "artist": "X",
       "title": "Sugarlight"
-    },
-    {
-      "time": "5:46 pm",
-      "artist": "Pete Rock & C.L. Smooth",
-      "title": "Straighten It Out"
     }
   ]
 }
