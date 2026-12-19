@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-19T05:55:21",
+  "updatedAt": "2026-12-19T05:55:33",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Bo Diddley",
+    "title": "I'm A Man",
+    "album": "Bo Diddley • 1958",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:55 am",
-      "artist": "Bo Diddley",
-      "title": "I'm A Man"
-    },
     {
       "time": "5:58 am",
       "artist": "Alicia Keys",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "5:55 am",
+      "artist": "Bo Diddley",
+      "title": "I'm A Man",
+      "album": "Bo Diddley • 1958"
+    },
     {
       "time": "5:50 am",
       "artist": "Mariah Carey",
@@ -150,11 +151,6 @@
       "time": "4:05 am",
       "artist": "Stevie Wonder",
       "title": "Uptight (Everything's Alright)"
-    },
-    {
-      "time": "4:00 am",
-      "artist": "Drake",
-      "title": "Forever"
     }
   ]
 }
