@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-19T03:18:48",
+  "updatedAt": "2026-12-19T03:23:32",
   "now": {
-    "artist": "Alice in Chains",
-    "title": "Man in the Box",
-    "album": "Facelift • 1990",
+    "artist": "Bow Wow Wow",
+    "title": "I Want Candy",
+    "album": "I Want Candy • 1982",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:23 am",
-      "artist": "Bow Wow Wow",
-      "title": "I Want Candy"
-    },
     {
       "time": "3:26 am",
       "artist": "Eddie Rabbitt",
@@ -21,9 +16,20 @@
       "time": "3:29 am",
       "artist": "Slayyyter",
       "title": "brand new chanel$"
+    },
+    {
+      "time": "3:33 am",
+      "artist": "Wire",
+      "title": "Strange"
     }
   ],
   "recent": [
+    {
+      "time": "3:23 am",
+      "artist": "Bow Wow Wow",
+      "title": "I Want Candy",
+      "album": "I Want Candy • 1982"
+    },
     {
       "time": "3:18 am",
       "artist": "Alice in Chains",
@@ -167,12 +173,6 @@
       "artist": "Righteous Brothers",
       "title": "Just Once In My Life",
       "album": "Just Once in My Life • 1965"
-    },
-    {
-      "time": "1:43 am",
-      "artist": "Townes Van Zandt",
-      "title": "If I Needed You",
-      "album": "The Late Great Townes Van Zandt • 1972"
     }
   ]
 }
