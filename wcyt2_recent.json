@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-18T19:20:22",
+  "updatedAt": "2026-12-18T19:20:32",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Dido",
+    "title": "Thank You",
+    "album": "No Angel • 2000",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:20 pm",
-      "artist": "Dido",
-      "title": "Thank You"
-    },
     {
       "time": "7:24 pm",
       "artist": "Bonnie 'Prince' Billy",
@@ -26,9 +21,20 @@
       "time": "7:33 pm",
       "artist": "Rolling Stones",
       "title": "Love Is Strong"
+    },
+    {
+      "time": "7:37 pm",
+      "artist": "Sarah McLachlan",
+      "title": "Angel"
     }
   ],
   "recent": [
+    {
+      "time": "7:20 pm",
+      "artist": "Dido",
+      "title": "Thank You",
+      "album": "No Angel • 2000"
+    },
     {
       "time": "7:16 pm",
       "artist": "Pitbull",
@@ -151,11 +157,6 @@
       "time": "5:38 pm",
       "artist": "Phoebe Bridgers",
       "title": "Motion Sickness"
-    },
-    {
-      "time": "5:35 pm",
-      "artist": "The Beach Boys",
-      "title": "Help Me, Rhonda"
     }
   ]
 }
