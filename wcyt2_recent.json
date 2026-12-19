@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-19T01:55:40",
+  "updatedAt": "2026-12-19T01:59:31",
   "now": {
-    "artist": "Tyrese Gibson",
-    "title": "Nobody Else",
-    "album": "Tyrese • 1998",
+    "artist": "Nina Simone",
+    "title": "My Baby Just Cares for Me",
+    "album": "Little Girl Blue • 1959",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:59 am",
-      "artist": "Nina Simone",
-      "title": "My Baby Just Cares for Me"
-    },
     {
       "time": "2:03 am",
       "artist": "Justin Timberlake",
@@ -26,9 +21,20 @@
       "time": "2:11 am",
       "artist": "MGMT",
       "title": "Little Dark Age"
+    },
+    {
+      "time": "2:15 am",
+      "artist": "En Vogue",
+      "title": "Don't Let Go (Love)"
     }
   ],
   "recent": [
+    {
+      "time": "1:59 am",
+      "artist": "Nina Simone",
+      "title": "My Baby Just Cares for Me",
+      "album": "Little Girl Blue • 1959"
+    },
     {
       "time": "1:55 am",
       "artist": "Tyrese Gibson",
@@ -164,11 +170,6 @@
       "time": "12:01 am",
       "artist": "Bobby Darin",
       "title": "Mack The Knife"
-    },
-    {
-      "time": "11:58 pm",
-      "artist": "10,000 Maniacs",
-      "title": "These Are Days"
     }
   ]
 }
