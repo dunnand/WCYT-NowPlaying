@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-19T13:05:04",
+  "updatedAt": "2026-12-19T13:05:17",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Chaka Khan",
+    "title": "I Feel For You",
+    "album": "I Feel for You • 1984",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:05 pm",
-      "artist": "Chaka Khan",
-      "title": "I Feel For You"
-    },
     {
       "time": "1:09 pm",
       "artist": "George Clinton",
@@ -26,9 +21,20 @@
       "time": "1:18 pm",
       "artist": "DEVO",
       "title": "Mongoloid"
+    },
+    {
+      "time": "1:22 pm",
+      "artist": "Sparks",
+      "title": "Amateur Hour"
     }
   ],
   "recent": [
+    {
+      "time": "1:05 pm",
+      "artist": "Chaka Khan",
+      "title": "I Feel For You",
+      "album": "I Feel for You • 1984"
+    },
     {
       "time": "1:00 pm",
       "artist": "Wallflowers",
@@ -172,12 +178,6 @@
       "artist": "Bob Dylan",
       "title": "Balad of a Thin Man",
       "album": "Highway 61 Revisited • 1965"
-    },
-    {
-      "time": "11:28 am",
-      "artist": "Air",
-      "title": "Cherry Blossom Girl",
-      "album": "Talkie Walkie • 2004"
     }
   ]
 }
