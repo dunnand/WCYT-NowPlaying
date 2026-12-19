@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-19T13:32:58",
+  "updatedAt": "2026-12-19T13:37:38",
   "now": {
-    "artist": "John Denver",
-    "title": "Back Home Again",
-    "album": "Back Home Again • 1974",
+    "artist": "Tom Petty",
+    "title": "You Wreck Me",
+    "album": "Wildflowers • 1994",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:38 pm",
-      "artist": "Tom Petty",
-      "title": "You Wreck Me"
-    },
     {
       "time": "1:41 pm",
       "artist": "Mickey & Sylvia",
@@ -21,9 +16,20 @@
       "time": "1:44 pm",
       "artist": "At the Drive",
       "title": "In - One Armed Scissor"
+    },
+    {
+      "time": "1:48 pm",
+      "artist": "Peter, Paul & Mary",
+      "title": "Leaving On A Jet Plane"
     }
   ],
   "recent": [
+    {
+      "time": "1:37 pm",
+      "artist": "Tom Petty",
+      "title": "You Wreck Me",
+      "album": "Wildflowers • 1994"
+    },
     {
       "time": "1:32 pm",
       "artist": "John Denver",
@@ -148,11 +154,6 @@
       "time": "11:38 am",
       "artist": "Joni Mitchell",
       "title": "Don't Interrupt the Sorrow"
-    },
-    {
-      "time": "11:32 am",
-      "artist": "Bob Dylan",
-      "title": "Balad of a Thin Man"
     }
   ]
 }
