@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-19T14:23:50",
+  "updatedAt": "2026-12-19T14:27:00",
   "now": {
-    "artist": "Alicia Keys",
-    "title": "Fallin'",
-    "album": "Songs in A Minor • 2001",
+    "artist": "Muddy Waters",
+    "title": "Mannish Boy",
+    "album": "Electric Mud • 1968",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:27 pm",
-      "artist": "Muddy Waters",
-      "title": "Mannish Boy"
-    },
     {
       "time": "2:31 pm",
       "artist": "Belle and Sebastian",
@@ -26,9 +21,20 @@
       "time": "2:39 pm",
       "artist": "Black Pumas",
       "title": "Colors"
+    },
+    {
+      "time": "2:44 pm",
+      "artist": "Beck",
+      "title": "Guess I'm Doing Fine"
     }
   ],
   "recent": [
+    {
+      "time": "2:27 pm",
+      "artist": "Muddy Waters",
+      "title": "Mannish Boy",
+      "album": "Electric Mud • 1968"
+    },
     {
       "time": "2:23 pm",
       "artist": "Alicia Keys",
@@ -166,11 +172,6 @@
       "time": "12:26 pm",
       "artist": "Deftones",
       "title": "Digital Bath"
-    },
-    {
-      "time": "12:23 pm",
-      "artist": "Cat Stevens",
-      "title": "Peace Train"
     }
   ]
 }
