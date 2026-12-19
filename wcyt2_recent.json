@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-19T05:46:25",
+  "updatedAt": "2026-12-19T05:50:53",
   "now": {
-    "artist": "George Harrison",
-    "title": "My Sweet Lord",
-    "album": "All Things Must Pass • 1970",
+    "artist": "Mariah Carey",
+    "title": "Can't Let Go",
+    "album": "Emotions • 1991",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:51 am",
-      "artist": "Mariah Carey",
-      "title": "Can't Let Go"
-    },
     {
       "time": "5:55 am",
       "artist": "Bo Diddley",
@@ -21,9 +16,20 @@
       "time": "5:58 am",
       "artist": "Alicia Keys",
       "title": "If I Ain't Got You"
+    },
+    {
+      "time": "6:02 am",
+      "artist": "Rolling Stones",
+      "title": "Get Off My Cloud"
     }
   ],
   "recent": [
+    {
+      "time": "5:50 am",
+      "artist": "Mariah Carey",
+      "title": "Can't Let Go",
+      "album": "Emotions • 1991"
+    },
     {
       "time": "5:46 am",
       "artist": "George Harrison",
@@ -144,11 +150,6 @@
       "time": "4:00 am",
       "artist": "Drake",
       "title": "Forever"
-    },
-    {
-      "time": "3:57 am",
-      "artist": "Harry Belafonte",
-      "title": "Day-O (Banana Boat Song)"
     }
   ]
 }
