@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-19T17:41:15",
+  "updatedAt": "2026-12-19T17:41:27",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Peter, Paul & Mary",
+    "title": "Blowin' In The Wind",
+    "album": "Peter, Paul and Mary • 1962",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:41 pm",
-      "artist": "Peter, Paul & Mary",
-      "title": "Blowin' In The Wind"
-    },
     {
       "time": "5:44 pm",
       "artist": "Charles Bradley",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "5:41 pm",
+      "artist": "Peter, Paul & Mary",
+      "title": "Blowin' In The Wind",
+      "album": "Peter, Paul and Mary • 1962"
+    },
     {
       "time": "5:37 pm",
       "artist": "Linkin Park",
@@ -172,12 +173,6 @@
       "artist": "Weezer",
       "title": "All My Favorite Songs",
       "album": "OK Human • 2021"
-    },
-    {
-      "time": "4:05 pm",
-      "artist": "John Cougar Mellencamp",
-      "title": "Small Town",
-      "album": "Scarecrow • 1985"
     }
   ]
 }
