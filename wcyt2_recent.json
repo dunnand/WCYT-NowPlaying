@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-20T02:45:24",
+  "updatedAt": "2026-12-20T02:50:00",
   "now": {
-    "artist": "Bob Dylan",
-    "title": "Boots of Spanish Leather",
-    "album": "The Times They Are A-Changin • 1964",
+    "artist": "Eric Clapton",
+    "title": "I Shot The Sheriff",
+    "album": "461 Ocean Boulevard • 1974",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:50 am",
-      "artist": "Eric Clapton",
-      "title": "I Shot The Sheriff"
-    },
     {
       "time": "2:54 am",
       "artist": "The Magnetic Fields",
@@ -26,9 +21,20 @@
       "time": "3:03 am",
       "artist": "Electric Six",
       "title": "Danger! High Voltage"
+    },
+    {
+      "time": "3:06 am",
+      "artist": "Monkees",
+      "title": "I'm A Believer"
     }
   ],
   "recent": [
+    {
+      "time": "2:50 am",
+      "artist": "Eric Clapton",
+      "title": "I Shot The Sheriff",
+      "album": "461 Ocean Boulevard • 1974"
+    },
     {
       "time": "2:45 am",
       "artist": "Bob Dylan",
@@ -167,11 +173,6 @@
       "time": "12:48 am",
       "artist": "Childish Gambino",
       "title": "Sober"
-    },
-    {
-      "time": "12:44 am",
-      "artist": "The Decemberists",
-      "title": "Here I Dreamt I Was an Architect"
     }
   ]
 }
