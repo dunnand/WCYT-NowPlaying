@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-20T00:56:50",
+  "updatedAt": "2026-12-20T01:00:01",
   "now": {
-    "artist": "Neutral Milk Hotel",
-    "title": "The King of Carrot Flowers, Parts Two & Three",
-    "album": "In The Aeroplane Over The Sea • 1998",
-    "category": "TUNES"
+    "artist": "Moonglows",
+    "title": "Sincerely",
+    "album": "Single • 1954",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:00 am",
-      "artist": "Moonglows",
-      "title": "Sincerely"
-    },
     {
       "time": "1:03 am",
       "artist": "The Black Keys",
@@ -21,9 +16,20 @@
       "time": "1:06 am",
       "artist": "The Jimi Hendrix Experience",
       "title": "Foxy Lady"
+    },
+    {
+      "time": "1:09 am",
+      "artist": "Coldplay",
+      "title": "Paradise"
     }
   ],
   "recent": [
+    {
+      "time": "1:00 am",
+      "artist": "Moonglows",
+      "title": "Sincerely",
+      "album": "Single • 1954"
+    },
     {
       "time": "12:56 am",
       "artist": "Neutral Milk Hotel",
@@ -148,11 +154,6 @@
       "time": "10:23 pm",
       "artist": "Guided by Voices",
       "title": "The Official Ironmen Rally Song"
-    },
-    {
-      "time": "10:17 pm",
-      "artist": "Black Sabbath",
-      "title": "Black Sabbath"
     }
   ]
 }
