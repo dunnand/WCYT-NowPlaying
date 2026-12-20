@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-20T18:26:46",
+  "updatedAt": "2026-12-20T18:26:56",
   "now": {
-    "artist": "",
-    "title": "",
-    "album": "",
-    "category": "PRE"
+    "artist": "Vampire Weekend",
+    "title": "Bryn",
+    "album": "Vampire Weekend • 2008",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "6:27 pm",
-      "artist": "Vampire Weekend",
-      "title": "Bryn"
-    },
     {
       "time": "6:30 pm",
       "artist": "Ken Park",
@@ -19,6 +14,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "6:26 pm",
+      "artist": "Vampire Weekend",
+      "title": "Bryn",
+      "album": "Vampire Weekend • 2008"
+    },
     {
       "time": "6:22 pm",
       "artist": "glass beach",
@@ -153,11 +154,6 @@
       "time": "4:44 pm",
       "artist": "Mitski",
       "title": "Lightning"
-    },
-    {
-      "time": "4:40 pm",
-      "artist": "Radiohead",
-      "title": "Lucky"
     }
   ]
 }
