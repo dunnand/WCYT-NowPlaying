@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-20T15:13:29",
+  "updatedAt": "2026-12-20T15:19:01",
   "now": {
-    "artist": "The Black Keys",
-    "title": "Everywhere I Go",
-    "album": "Thickfreakness • 2003",
-    "category": "TUNES"
+    "artist": "David Bowie",
+    "title": "I Can't Give Everything Away",
+    "album": "Blackstar • 2016",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:19 pm",
-      "artist": "David Bowie",
-      "title": "I Can't Give Everything Away"
-    },
     {
       "time": "3:25 pm",
       "artist": "Kool & The Gang",
@@ -26,9 +21,20 @@
       "time": "3:31 pm",
       "artist": "Lana Del Rey",
       "title": "Summertime Sadness"
+    },
+    {
+      "time": "3:35 pm",
+      "artist": "Bloc Party",
+      "title": "Helicopter"
     }
   ],
   "recent": [
+    {
+      "time": "3:19 pm",
+      "artist": "David Bowie",
+      "title": "I Can't Give Everything Away",
+      "album": "Blackstar • 2016"
+    },
     {
       "time": "3:13 pm",
       "artist": "The Black Keys",
@@ -159,11 +165,6 @@
       "time": "1:08 pm",
       "artist": "Turnstile",
       "title": "NEVER ENOUGH"
-    },
-    {
-      "time": "1:03 pm",
-      "artist": "Lionel Richie",
-      "title": "All Night Long (All Night)"
     }
   ]
 }
