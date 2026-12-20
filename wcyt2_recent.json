@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-20T06:38:17",
+  "updatedAt": "2026-12-20T06:42:13",
   "now": {
-    "artist": "Cream",
-    "title": "I'm So Glad",
-    "album": "Fresh Cream • 1966",
+    "artist": "Radiohead",
+    "title": "Let Down",
+    "album": "OK Computer • 1997",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "6:42 am",
-      "artist": "Radiohead",
-      "title": "Let Down"
-    },
     {
       "time": "6:47 am",
       "artist": "Chubb Rock",
@@ -26,9 +21,20 @@
       "time": "6:57 am",
       "artist": "Common",
       "title": "Testify"
+    },
+    {
+      "time": "6:59 am",
+      "artist": "Feist",
+      "title": "1234"
     }
   ],
   "recent": [
+    {
+      "time": "6:42 am",
+      "artist": "Radiohead",
+      "title": "Let Down",
+      "album": "OK Computer • 1997"
+    },
     {
       "time": "6:38 am",
       "artist": "Cream",
@@ -172,11 +178,6 @@
       "artist": "Des'ree",
       "title": "You Gotta Be",
       "album": "I Ain't Movin' • 1994"
-    },
-    {
-      "time": "4:38 am",
-      "artist": "Arcade Fire",
-      "title": "Une année sans lumière"
     }
   ]
 }
