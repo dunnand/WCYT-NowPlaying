@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-20T01:35:28",
+  "updatedAt": "2026-12-20T01:39:02",
   "now": {
-    "artist": "Andy Gibb",
-    "title": "I Just Want To Be Your Everything",
-    "album": "Flowing Rivers • 1977",
+    "artist": "Queen",
+    "title": "Fat Bottomed Girls",
+    "album": "Jazz • 1978",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:39 am",
-      "artist": "Queen",
-      "title": "Fat Bottomed Girls"
-    },
     {
       "time": "1:43 am",
       "artist": "Foo Fighters",
@@ -26,9 +21,20 @@
       "time": "1:51 am",
       "artist": "De La Soul",
       "title": "Ring Ring Ring (Ha Ha Hey)"
+    },
+    {
+      "time": "1:56 am",
+      "artist": "Chapterhouse",
+      "title": "Pearl"
     }
   ],
   "recent": [
+    {
+      "time": "1:39 am",
+      "artist": "Queen",
+      "title": "Fat Bottomed Girls",
+      "album": "Jazz • 1978"
+    },
     {
       "time": "1:35 am",
       "artist": "Andy Gibb",
@@ -149,11 +155,6 @@
       "time": "11:00 pm",
       "artist": "Rod Stewart",
       "title": "Gasoline Alley"
-    },
-    {
-      "time": "10:56 pm",
-      "artist": "The Killers",
-      "title": "Caution"
     }
   ]
 }
