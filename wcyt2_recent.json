@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-20T07:55:07",
+  "updatedAt": "2026-12-20T07:55:25",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "The Beach Boys",
+    "title": "Here Today",
+    "album": "Pet Sounds • 1966",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:55 am",
-      "artist": "The Beach Boys",
-      "title": "Here Today"
-    },
     {
       "time": "7:58 am",
       "artist": "Justin Timberlake",
@@ -26,9 +21,20 @@
       "time": "8:05 am",
       "artist": "Savage Garden",
       "title": "To the Moon & Back"
+    },
+    {
+      "time": "8:11 am",
+      "artist": "U2",
+      "title": "Drowning man"
     }
   ],
   "recent": [
+    {
+      "time": "7:55 am",
+      "artist": "The Beach Boys",
+      "title": "Here Today",
+      "album": "Pet Sounds • 1966"
+    },
     {
       "time": "7:51 am",
       "artist": "Bon Iver",
@@ -159,11 +165,6 @@
       "time": "6:02 am",
       "artist": "Gorillaz",
       "title": "Andromeda feat. D.R.A.M."
-    },
-    {
-      "time": "5:59 am",
-      "artist": "Arctic Monkeys",
-      "title": "Fluorescent Adolescent"
     }
   ]
 }
