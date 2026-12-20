@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-20T17:53:02",
+  "updatedAt": "2026-12-20T17:56:03",
   "now": {
-    "artist": "Dinosaur Jr.",
-    "title": "Little Fury Things",
-    "album": "You're Living All Over Me • 1987",
-    "category": "TUNES"
+    "artist": "Taylor Swift",
+    "title": "Anti-Hero",
+    "album": "Midnights • 2022",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:56 pm",
-      "artist": "Taylor Swift",
-      "title": "Anti-Hero"
-    },
     {
       "time": "5:59 pm",
       "artist": "Contortions",
@@ -21,9 +16,20 @@
       "time": "6:04 pm",
       "artist": "James Brown",
       "title": "It's a Man's Man's World"
+    },
+    {
+      "time": "6:08 pm",
+      "artist": "Aerosmith",
+      "title": "Sweet Emotion"
     }
   ],
   "recent": [
+    {
+      "time": "5:56 pm",
+      "artist": "Taylor Swift",
+      "title": "Anti-Hero",
+      "album": "Midnights • 2022"
+    },
     {
       "time": "5:53 pm",
       "artist": "Dinosaur Jr.",
@@ -145,11 +151,6 @@
       "time": "3:59 pm",
       "artist": "Bon Jovi",
       "title": "Wanted Dead Or Alive"
-    },
-    {
-      "time": "3:54 pm",
-      "artist": "Billy Joel",
-      "title": "You May Be Right"
     }
   ]
 }
