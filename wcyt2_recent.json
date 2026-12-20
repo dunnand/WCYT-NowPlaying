@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-20T05:01:44",
+  "updatedAt": "2026-12-20T05:05:15",
   "now": {
-    "artist": "Ray Charles",
-    "title": "Georgia On My Mind",
-    "album": "The Genius Hits the Road • 1960",
+    "artist": "Childish Gambino",
+    "title": "This Is America",
+    "album": "Guava Island • 2019",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:05 am",
-      "artist": "Childish Gambino",
-      "title": "This Is America"
-    },
     {
       "time": "5:09 am",
       "artist": "Des'ree",
@@ -21,9 +16,20 @@
       "time": "5:13 am",
       "artist": "R.E.M.",
       "title": "Low"
+    },
+    {
+      "time": "5:18 am",
+      "artist": "Kate Bush",
+      "title": "All We Ever Look For"
     }
   ],
   "recent": [
+    {
+      "time": "5:05 am",
+      "artist": "Childish Gambino",
+      "title": "This Is America",
+      "album": "Guava Island • 2019"
+    },
     {
       "time": "5:01 am",
       "artist": "Ray Charles",
@@ -156,11 +162,6 @@
       "time": "3:09 am",
       "artist": "Erykah Badu",
       "title": "Window Seat"
-    },
-    {
-      "time": "3:06 am",
-      "artist": "Monkees",
-      "title": "I'm A Believer"
     }
   ]
 }
