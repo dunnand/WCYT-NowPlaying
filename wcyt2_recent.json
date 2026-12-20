@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-20T07:32:29",
+  "updatedAt": "2026-12-20T07:36:08",
   "now": {
-    "artist": "Doobie Brothers",
-    "title": "Listen To The Music",
-    "album": "Toulouse Street • 1972",
+    "artist": "Bob Dylan",
+    "title": "I Don't Believe You",
+    "album": "Another Side of Bob Dylan • 1964",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:36 am",
-      "artist": "Bob Dylan",
-      "title": "I Don't Believe You"
-    },
     {
       "time": "7:40 am",
       "artist": "The Smashing Pumpkins",
@@ -34,6 +29,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "7:36 am",
+      "artist": "Bob Dylan",
+      "title": "I Don't Believe You",
+      "album": "Another Side of Bob Dylan • 1964"
+    },
     {
       "time": "7:32 am",
       "artist": "Doobie Brothers",
@@ -159,11 +160,6 @@
       "time": "5:44 am",
       "artist": "The Prodigy",
       "title": "Out Of Space"
-    },
-    {
-      "time": "5:40 am",
-      "artist": "Grateful Dead",
-      "title": "St. Stephen"
     }
   ]
 }
