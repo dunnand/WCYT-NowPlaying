@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-20T02:05:49",
+  "updatedAt": "2026-12-20T02:08:24",
   "now": {
-    "artist": "Arctic Monkeys",
-    "title": "Teddy Picker",
-    "album": "Favourite Worst Nightmare • 2007",
-    "category": "TUNES"
+    "artist": "Beyonce",
+    "title": "Irreplaceable",
+    "album": "B-Day • 2006",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:08 am",
-      "artist": "Beyonce",
-      "title": "Irreplaceable"
-    },
     {
       "time": "2:12 am",
       "artist": "David Bowie",
@@ -26,9 +21,20 @@
       "time": "2:20 am",
       "artist": "Yo La Tengo",
       "title": "Sugarcube"
+    },
+    {
+      "time": "2:23 am",
+      "artist": "Billy Ocean",
+      "title": "Get Outta My Dreams, Get Into My Car"
     }
   ],
   "recent": [
+    {
+      "time": "2:08 am",
+      "artist": "Beyonce",
+      "title": "Irreplaceable",
+      "album": "B-Day • 2006"
+    },
     {
       "time": "2:05 am",
       "artist": "Arctic Monkeys",
@@ -156,11 +162,6 @@
       "time": "12:05 am",
       "artist": "Dilated Peoples",
       "title": "Worst Comes To Worst"
-    },
-    {
-      "time": "12:02 am",
-      "artist": "Ray Charles",
-      "title": "Take These Chains From My Heart"
     }
   ]
 }
