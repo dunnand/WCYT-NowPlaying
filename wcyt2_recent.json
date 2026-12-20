@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-20T05:44:05",
+  "updatedAt": "2026-12-20T05:49:03",
   "now": {
-    "artist": "The Prodigy",
-    "title": "Out Of Space",
-    "album": "Experience • 1992",
+    "artist": "Big Audio Dynamite II",
+    "title": "Rush",
+    "album": "The Globe • 1991",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:49 am",
-      "artist": "Big Audio Dynamite II",
-      "title": "Rush"
-    },
     {
       "time": "5:52 am",
       "artist": "Foo Fighters",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "5:49 am",
+      "artist": "Big Audio Dynamite II",
+      "title": "Rush",
+      "album": "The Globe • 1991"
+    },
     {
       "time": "5:44 am",
       "artist": "The Prodigy",
@@ -158,11 +159,6 @@
       "time": "3:49 am",
       "artist": "Joy Division",
       "title": "Transmission"
-    },
-    {
-      "time": "3:45 am",
-      "artist": "Florence + The Machine",
-      "title": "Shake It Out"
     }
   ]
 }
