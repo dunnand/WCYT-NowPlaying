@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-20T02:12:17",
+  "updatedAt": "2026-12-20T02:16:19",
   "now": {
-    "artist": "David Bowie",
-    "title": "Where Are We Now?",
-    "album": "The Next Day • 2013",
-    "category": "AUDIO"
+    "artist": "Sleater-Kinney",
+    "title": "One More Hour",
+    "album": "Dig Me Out • 1997",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "2:16 am",
-      "artist": "Sleater",
-      "title": "Kinney - One More Hour"
-    },
     {
       "time": "2:20 am",
       "artist": "Yo La Tengo",
@@ -26,9 +21,20 @@
       "time": "2:27 am",
       "artist": "Madonna",
       "title": "Who's That Girl"
+    },
+    {
+      "time": "2:31 am",
+      "artist": "Grimes",
+      "title": "Delete Forever."
     }
   ],
   "recent": [
+    {
+      "time": "2:16 am",
+      "artist": "Sleater-Kinney",
+      "title": "One More Hour",
+      "album": "Dig Me Out • 1997"
+    },
     {
       "time": "2:12 am",
       "artist": "David Bowie",
@@ -158,11 +164,6 @@
       "time": "12:11 am",
       "artist": "Charles Bradley",
       "title": "Strictly Reserved For You"
-    },
-    {
-      "time": "12:08 am",
-      "artist": "Kyu Sakamoto",
-      "title": "Sukiyaki"
     }
   ]
 }
