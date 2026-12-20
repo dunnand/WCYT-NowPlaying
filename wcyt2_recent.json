@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-20T01:43:19",
+  "updatedAt": "2026-12-20T01:47:42",
   "now": {
-    "artist": "Foo Fighters",
-    "title": "All My Life",
-    "album": "One by One • 2002",
+    "artist": "The Mamas & The Papas",
+    "title": "Monday, Monday",
+    "album": "If You Can Believe Your Eyes and Ears • 1966",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:48 am",
-      "artist": "The Mamas & The Papas",
-      "title": "Monday, Monday"
-    },
     {
       "time": "1:51 am",
       "artist": "De La Soul",
@@ -26,9 +21,20 @@
       "time": "2:01 am",
       "artist": "Curtis Harding",
       "title": "Next Time"
+    },
+    {
+      "time": "2:06 am",
+      "artist": "Arctic Monkeys",
+      "title": "Teddy Picker"
     }
   ],
   "recent": [
+    {
+      "time": "1:47 am",
+      "artist": "The Mamas & The Papas",
+      "title": "Monday, Monday",
+      "album": "If You Can Believe Your Eyes and Ears • 1966"
+    },
     {
       "time": "1:43 am",
       "artist": "Foo Fighters",
@@ -151,11 +157,6 @@
       "time": "11:07 pm",
       "artist": "Birdman",
       "title": "Money To Blow Feat. Lil Wayne & Drake"
-    },
-    {
-      "time": "11:04 pm",
-      "artist": "Bobby Bland",
-      "title": "Ain't No Love In the Heart of the City"
     }
   ]
 }
