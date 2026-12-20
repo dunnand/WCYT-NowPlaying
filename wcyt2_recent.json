@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-20T10:56:54",
+  "updatedAt": "2026-12-20T11:01:42",
   "now": {
-    "artist": "Neutral Milk Hotel",
-    "title": "Two-Headed Boy, Part Two",
-    "album": "In The Aeroplane Over The Sea • 1998",
-    "category": "TUNES"
+    "artist": "Aerosmith",
+    "title": "Love In An Elevator",
+    "album": "Pump • 1989",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "11:02 am",
-      "artist": "Aerosmith",
-      "title": "Love In An Elevator"
-    },
     {
       "time": "11:07 am",
       "artist": "A",
@@ -21,9 +16,25 @@
       "time": "11:11 am",
       "artist": "The Killers",
       "title": "Bright Lights"
+    },
+    {
+      "time": "11:15 am",
+      "artist": "Fleetwood Mac",
+      "title": "Songbird"
+    },
+    {
+      "time": "11:18 am",
+      "artist": "Billy Joel",
+      "title": "Big Shot"
     }
   ],
   "recent": [
+    {
+      "time": "11:01 am",
+      "artist": "Aerosmith",
+      "title": "Love In An Elevator",
+      "album": "Pump • 1989"
+    },
     {
       "time": "10:56 am",
       "artist": "Neutral Milk Hotel",
@@ -167,12 +178,6 @@
       "artist": "James Brown",
       "title": "Say It Loud: I'm Black and I'm Proud, Part 1",
       "album": "A Soulful Christmas • 1968"
-    },
-    {
-      "time": "9:25 am",
-      "artist": "Donnie & Joe Emerson",
-      "title": "Baby",
-      "album": "Dreamin' Wild • 1979"
     }
   ]
 }
