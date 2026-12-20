@@ -1,19 +1,30 @@
 {
-  "updatedAt": "2026-12-19T23:11:36",
+  "updatedAt": "2026-12-19T23:15:42",
   "now": {
-    "artist": "Cream",
-    "title": "Sunshine of Your Love",
-    "album": "Disraeli Gears • 1967",
+    "artist": "Spacehog",
+    "title": "In the Meantime",
+    "album": "",
     "category": "AUDIO"
   },
   "comingUp": [
     {
-      "time": "11:16 pm",
+      "time": "11:21 pm",
+      "artist": "Cream",
+      "title": "Sunshine of Your Love"
+    },
+    {
+      "time": "11:25 pm",
       "artist": "Spacehog",
       "title": "In the Meantime"
     }
   ],
   "recent": [
+    {
+      "time": "11:15 pm",
+      "artist": "Spacehog",
+      "title": "In the Meantime",
+      "album": ""
+    },
     {
       "time": "11:11 pm",
       "artist": "Cream",
@@ -156,11 +167,6 @@
       "time": "9:12 pm",
       "artist": "Circulatory System",
       "title": "Yesterday's World"
-    },
-    {
-      "time": "9:09 pm",
-      "artist": "Olivia Newton",
-      "title": "John - Hopelessly Devoted To You"
     }
   ]
 }
