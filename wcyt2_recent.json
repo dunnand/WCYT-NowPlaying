@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-20T01:00:01",
+  "updatedAt": "2026-12-20T01:03:09",
   "now": {
-    "artist": "Moonglows",
-    "title": "Sincerely",
-    "album": "Single • 1954",
-    "category": "AUDIO"
+    "artist": "The Black Keys",
+    "title": "10 A.M. Automatic",
+    "album": "Rubber Factory • 2004",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "1:03 am",
-      "artist": "The Black Keys",
-      "title": "10 A.M. Automatic"
-    },
     {
       "time": "1:06 am",
       "artist": "The Jimi Hendrix Experience",
@@ -21,9 +16,20 @@
       "time": "1:09 am",
       "artist": "Coldplay",
       "title": "Paradise"
+    },
+    {
+      "time": "1:14 am",
+      "artist": "Blessid Union of Souls",
+      "title": "Hey Leonardo"
     }
   ],
   "recent": [
+    {
+      "time": "1:03 am",
+      "artist": "The Black Keys",
+      "title": "10 A.M. Automatic",
+      "album": "Rubber Factory • 2004"
+    },
     {
       "time": "1:00 am",
       "artist": "Moonglows",
@@ -149,11 +155,6 @@
       "time": "10:26 pm",
       "artist": "McGuire Sisters",
       "title": "Sincerely"
-    },
-    {
-      "time": "10:23 pm",
-      "artist": "Guided by Voices",
-      "title": "The Official Ironmen Rally Song"
     }
   ]
 }
