@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-20T16:06:21",
+  "updatedAt": "2026-12-20T16:06:32",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Santana",
+    "title": "Evil Ways",
+    "album": "Santana • 1970",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:06 pm",
-      "artist": "Santana",
-      "title": "Evil Ways"
-    },
     {
       "time": "4:09 pm",
       "artist": "Bob Dylan",
@@ -26,9 +21,20 @@
       "time": "4:17 pm",
       "artist": "Dusty Springfield",
       "title": "The Look Of Love"
+    },
+    {
+      "time": "4:21 pm",
+      "artist": "Queen",
+      "title": "Somebody To Love"
     }
   ],
   "recent": [
+    {
+      "time": "4:06 pm",
+      "artist": "Santana",
+      "title": "Evil Ways",
+      "album": "Santana • 1970"
+    },
     {
       "time": "4:03 pm",
       "artist": "Grimes",
@@ -171,11 +177,6 @@
       "time": "1:58 pm",
       "artist": "Rod Stewart",
       "title": "Downtown Train"
-    },
-    {
-      "time": "1:55 pm",
-      "artist": "PJ Harvey",
-      "title": "Sheela-Na-Gig"
     }
   ]
 }
