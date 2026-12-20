@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-20T12:20:24",
+  "updatedAt": "2026-12-20T12:24:28",
   "now": {
-    "artist": "Enrique Iglesias",
-    "title": "Hero",
-    "album": "Escape • 2001",
+    "artist": "Daft Punk",
+    "title": "Get Lucky feat. Pharrell Williams",
+    "album": "Random Access Memories • 2013",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:24 pm",
-      "artist": "Daft Punk",
-      "title": "Get Lucky feat. Pharrell Williams"
-    },
     {
       "time": "12:30 pm",
       "artist": "Steely Dan",
@@ -26,9 +21,20 @@
       "time": "12:39 pm",
       "artist": "Johnny Cash",
       "title": "I Walk The Line"
+    },
+    {
+      "time": "12:42 pm",
+      "artist": "Arcade Fire",
+      "title": "Neighborhood #1 (Tunnels)"
     }
   ],
   "recent": [
+    {
+      "time": "12:24 pm",
+      "artist": "Daft Punk",
+      "title": "Get Lucky feat. Pharrell Williams",
+      "album": "Random Access Memories • 2013"
+    },
     {
       "time": "12:20 pm",
       "artist": "Enrique Iglesias",
@@ -164,11 +170,6 @@
       "time": "10:28 am",
       "artist": "Thom Yorke",
       "title": "The Mother Lode"
-    },
-    {
-      "time": "10:24 am",
-      "artist": "Alicia Keys",
-      "title": "Un Thinkable"
     }
   ]
 }
