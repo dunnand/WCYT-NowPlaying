@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-20T03:57:54",
+  "updatedAt": "2026-12-20T04:00:33",
   "now": {
-    "artist": "Sam Cooke",
-    "title": "You Send Me",
-    "album": "Sam Cooke • 1957",
-    "category": "AUDIO"
+    "artist": "Beck",
+    "title": "The Golden Age",
+    "album": "Sea Change • 2002",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "4:00 am",
-      "artist": "Beck",
-      "title": "The Golden Age"
-    },
     {
       "time": "4:05 am",
       "artist": "Solomon Burke",
@@ -21,9 +16,20 @@
       "time": "4:08 am",
       "artist": "Charles Bradley",
       "title": "The World (Is Going Up in Flames)"
+    },
+    {
+      "time": "4:11 am",
+      "artist": "U2",
+      "title": "Zoo Station"
     }
   ],
   "recent": [
+    {
+      "time": "4:00 am",
+      "artist": "Beck",
+      "title": "The Golden Age",
+      "album": "Sea Change • 2002"
+    },
     {
       "time": "3:57 am",
       "artist": "Sam Cooke",
@@ -145,11 +151,6 @@
       "time": "2:01 am",
       "artist": "Curtis Harding",
       "title": "Next Time"
-    },
-    {
-      "time": "1:56 am",
-      "artist": "Chapterhouse",
-      "title": "Pearl"
     }
   ]
 }
