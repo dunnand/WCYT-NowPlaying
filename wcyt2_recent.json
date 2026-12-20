@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-20T17:41:55",
+  "updatedAt": "2026-12-20T17:44:50",
   "now": {
-    "artist": "Green Day",
-    "title": "When I Come Around",
-    "album": "Dookie • 1994",
-    "category": "AUDIO"
+    "artist": "Yo La Tengo",
+    "title": "Tom Courtenay",
+    "album": "Electropura • 1995",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "5:45 pm",
-      "artist": "Yo La Tengo",
-      "title": "Tom Courtenay"
-    },
     {
       "time": "5:48 pm",
       "artist": "Dead Kennedys",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "5:44 pm",
+      "artist": "Yo La Tengo",
+      "title": "Tom Courtenay",
+      "album": "Electropura • 1995"
+    },
     {
       "time": "5:41 pm",
       "artist": "Green Day",
@@ -166,11 +167,6 @@
       "time": "3:43 pm",
       "artist": "Jason Isbell and the 400 Unit",
       "title": "Hope the High Road"
-    },
-    {
-      "time": "3:39 pm",
-      "artist": "Bright Eyes",
-      "title": "Lover I Don't Have To Love"
     }
   ]
 }
