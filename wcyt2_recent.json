@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-20T12:30:27",
+  "updatedAt": "2026-12-20T12:34:29",
   "now": {
-    "artist": "Steely Dan",
-    "title": "Do It Again",
-    "album": "Cant Buy a Thrill • 1973",
+    "artist": "Breathe",
+    "title": "Hands To Heaven",
+    "album": "All That Jazz • 1990",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:34 pm",
-      "artist": "Breathe",
-      "title": "Hands To Heaven"
-    },
     {
       "time": "12:39 pm",
       "artist": "Johnny Cash",
@@ -21,9 +16,20 @@
       "time": "12:41 pm",
       "artist": "Arcade Fire",
       "title": "Neighborhood #1 (Tunnels)"
+    },
+    {
+      "time": "12:46 pm",
+      "artist": "Righteous Brothers",
+      "title": "Ebb Tide"
     }
   ],
   "recent": [
+    {
+      "time": "12:34 pm",
+      "artist": "Breathe",
+      "title": "Hands To Heaven",
+      "album": "All That Jazz • 1990"
+    },
     {
       "time": "12:30 pm",
       "artist": "Steely Dan",
@@ -161,11 +167,6 @@
       "time": "10:38 am",
       "artist": "Sebadoh",
       "title": "Beauty Of The Ride"
-    },
-    {
-      "time": "10:34 am",
-      "artist": "Eagles",
-      "title": "Peaceful Easy Feeling"
     }
   ]
 }
