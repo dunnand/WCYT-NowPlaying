@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-20T05:49:03",
+  "updatedAt": "2026-12-20T05:52:06",
   "now": {
-    "artist": "Big Audio Dynamite II",
-    "title": "Rush",
-    "album": "The Globe • 1991",
+    "artist": "Foo Fighters",
+    "title": "Rope",
+    "album": "Wasting Light • 2011",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:52 am",
-      "artist": "Foo Fighters",
-      "title": "Rope"
-    },
     {
       "time": "5:56 am",
       "artist": "Animal Collective",
@@ -21,9 +16,20 @@
       "time": "5:59 am",
       "artist": "Arctic Monkeys",
       "title": "Fluorescent Adolescent"
+    },
+    {
+      "time": "6:02 am",
+      "artist": "Gorillaz",
+      "title": "Andromeda feat. D.R.A.M."
     }
   ],
   "recent": [
+    {
+      "time": "5:52 am",
+      "artist": "Foo Fighters",
+      "title": "Rope",
+      "album": "Wasting Light • 2011"
+    },
     {
       "time": "5:49 am",
       "artist": "Big Audio Dynamite II",
@@ -154,11 +160,6 @@
       "time": "3:53 am",
       "artist": "Superchunk",
       "title": "Like a Fool"
-    },
-    {
-      "time": "3:49 am",
-      "artist": "Joy Division",
-      "title": "Transmission"
     }
   ]
 }
