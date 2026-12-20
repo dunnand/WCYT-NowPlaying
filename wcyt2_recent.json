@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-20T02:41:45",
+  "updatedAt": "2026-12-20T02:45:24",
   "now": {
-    "artist": "Barry Manilow",
-    "title": "I Write The Songs",
-    "album": "Tryin' to Get the Feeling • 1975",
+    "artist": "Bob Dylan",
+    "title": "Boots of Spanish Leather",
+    "album": "The Times They Are A-Changin • 1964",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:45 am",
-      "artist": "Bob Dylan",
-      "title": "Boots of Spanish Leather"
-    },
     {
       "time": "2:50 am",
       "artist": "Eric Clapton",
@@ -34,6 +29,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "2:45 am",
+      "artist": "Bob Dylan",
+      "title": "Boots of Spanish Leather",
+      "album": "The Times They Are A-Changin • 1964"
+    },
     {
       "time": "2:41 am",
       "artist": "Barry Manilow",
@@ -171,11 +172,6 @@
       "time": "12:44 am",
       "artist": "The Decemberists",
       "title": "Here I Dreamt I Was an Architect"
-    },
-    {
-      "time": "12:40 am",
-      "artist": "T. Rex",
-      "title": "Mambo Sun"
     }
   ]
 }
