@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-20T12:57:03",
+  "updatedAt": "2026-12-20T13:00:19",
   "now": {
-    "artist": "Cat Power",
-    "title": "Top Expert",
-    "album": "Myra Lee • 1996",
-    "category": "TUNES"
+    "artist": "Genesis",
+    "title": "Invisible Touch",
+    "album": "Invisible Touch • 1986",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:00 pm",
-      "artist": "Genesis",
-      "title": "Invisible Touch"
-    },
     {
       "time": "1:04 pm",
       "artist": "Lionel Richie",
@@ -21,9 +16,20 @@
       "time": "1:08 pm",
       "artist": "Turnstile",
       "title": "NEVER ENOUGH"
+    },
+    {
+      "time": "1:14 pm",
+      "artist": "Carly Simon",
+      "title": "That's The Way I've Always Heard It Should Be"
     }
   ],
   "recent": [
+    {
+      "time": "1:00 pm",
+      "artist": "Genesis",
+      "title": "Invisible Touch",
+      "album": "Invisible Touch • 1986"
+    },
     {
       "time": "12:57 pm",
       "artist": "Cat Power",
@@ -167,12 +173,6 @@
       "artist": "Bob Dylan",
       "title": "Don't Think Twice, It's All Right",
       "album": "The Freewheelin Bob Dylan • 1963"
-    },
-    {
-      "time": "11:22 am",
-      "artist": "Animal Collective",
-      "title": "My Girls",
-      "album": "Merriweather Post Pavilion • 2009"
     }
   ]
 }
