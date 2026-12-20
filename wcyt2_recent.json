@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-20T07:40:28",
+  "updatedAt": "2026-12-20T07:45:25",
   "now": {
-    "artist": "The Smashing Pumpkins",
-    "title": "Cherub Rock",
-    "album": "Siamese Dream • 1993",
-    "category": "AUDIO"
+    "artist": "Built to Spill",
+    "title": "The Plan",
+    "album": "Keep It Like A Secret • 1999",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "7:45 am",
-      "artist": "Built to Spill",
-      "title": "The Plan"
-    },
     {
       "time": "7:49 am",
       "artist": "Jerry Lee Lewis",
@@ -26,9 +21,20 @@
       "time": "7:55 am",
       "artist": "The Beach Boys",
       "title": "Here Today"
+    },
+    {
+      "time": "7:58 am",
+      "artist": "Justin Timberlake",
+      "title": "CAN'T STOP THE FEELING!"
     }
   ],
   "recent": [
+    {
+      "time": "7:45 am",
+      "artist": "Built to Spill",
+      "title": "The Plan",
+      "album": "Keep It Like A Secret • 1999"
+    },
     {
       "time": "7:40 am",
       "artist": "The Smashing Pumpkins",
@@ -156,11 +162,6 @@
       "time": "5:52 am",
       "artist": "Foo Fighters",
       "title": "Rope"
-    },
-    {
-      "time": "5:49 am",
-      "artist": "Big Audio Dynamite II",
-      "title": "Rush"
     }
   ]
 }
