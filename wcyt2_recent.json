@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-20T13:23:01",
+  "updatedAt": "2026-12-20T13:28:10",
   "now": {
-    "artist": "The Jimi Hendrix Experience",
-    "title": "Voodoo Child (Slight Return)",
-    "album": "Electric Ladyland • 1968",
+    "artist": "Willie Nelson",
+    "title": "Georgia On My Mind",
+    "album": "Stardust • 1978",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:28 pm",
-      "artist": "Willie Nelson",
-      "title": "Georgia On My Mind"
-    },
     {
       "time": "1:32 pm",
       "artist": "Dave Matthews Band",
@@ -26,9 +21,20 @@
       "time": "1:40 pm",
       "artist": "Califone",
       "title": "The Orchids"
+    },
+    {
+      "time": "1:43 pm",
+      "artist": "Cream",
+      "title": "I Feel Free"
     }
   ],
   "recent": [
+    {
+      "time": "1:28 pm",
+      "artist": "Willie Nelson",
+      "title": "Georgia On My Mind",
+      "album": "Stardust • 1978"
+    },
     {
       "time": "1:23 pm",
       "artist": "The Jimi Hendrix Experience",
@@ -172,12 +178,6 @@
       "artist": "Jason Isbell and the 400 Unit",
       "title": "Alabama Pines",
       "album": "Here We Rest • 2011"
-    },
-    {
-      "time": "11:45 am",
-      "artist": "Aretha Franklin",
-      "title": "Do Right Woman, Do Right Man",
-      "album": "I Never Loved A Man The Way I Love You • 1967"
     }
   ]
 }
