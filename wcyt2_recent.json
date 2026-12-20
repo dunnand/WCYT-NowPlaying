@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-20T06:56:45",
+  "updatedAt": "2026-12-20T06:59:18",
   "now": {
-    "artist": "Common",
-    "title": "Testify",
-    "album": "Be • 2005",
+    "artist": "Feist",
+    "title": "1234",
+    "album": "The Reminder • 2008",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "6:59 am",
-      "artist": "Feist",
-      "title": "1234"
-    },
     {
       "time": "7:02 am",
       "artist": "Johnny Cash",
@@ -26,9 +21,20 @@
       "time": "7:10 am",
       "artist": "Everything But The Girl",
       "title": "Missing"
+    },
+    {
+      "time": "7:14 am",
+      "artist": "Huey Lewis & The News",
+      "title": "Do You Believe In Love"
     }
   ],
   "recent": [
+    {
+      "time": "6:59 am",
+      "artist": "Feist",
+      "title": "1234",
+      "album": "The Reminder • 2008"
+    },
     {
       "time": "6:56 am",
       "artist": "Common",
@@ -172,12 +178,6 @@
       "artist": "Malcolm Todd",
       "title": "Roommates",
       "album": "Single • 2023"
-    },
-    {
-      "time": "5:21 am",
-      "artist": "Al Jarreau",
-      "title": "We're In This Love Together",
-      "album": "Breakin' Away • 1981"
     }
   ]
 }
