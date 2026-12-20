@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-20T04:00:33",
+  "updatedAt": "2026-12-20T04:05:19",
   "now": {
-    "artist": "Beck",
-    "title": "The Golden Age",
-    "album": "Sea Change • 2002",
-    "category": "TUNES"
+    "artist": "Solomon Burke",
+    "title": "Everybody Needs Somebody to Love",
+    "album": "single • 1964",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:05 am",
-      "artist": "Solomon Burke",
-      "title": "Everybody Needs Somebody to Love"
-    },
     {
       "time": "4:08 am",
       "artist": "Charles Bradley",
@@ -21,9 +16,20 @@
       "time": "4:11 am",
       "artist": "U2",
       "title": "Zoo Station"
+    },
+    {
+      "time": "4:16 am",
+      "artist": "Dinosaur Jr",
+      "title": "Feel The Pain"
     }
   ],
   "recent": [
+    {
+      "time": "4:05 am",
+      "artist": "Solomon Burke",
+      "title": "Everybody Needs Somebody to Love",
+      "album": "single • 1964"
+    },
     {
       "time": "4:00 am",
       "artist": "Beck",
@@ -146,11 +152,6 @@
       "time": "2:06 am",
       "artist": "Arctic Monkeys",
       "title": "Teddy Picker"
-    },
-    {
-      "time": "2:01 am",
-      "artist": "Curtis Harding",
-      "title": "Next Time"
     }
   ]
 }
