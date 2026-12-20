@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-20T04:31:04",
+  "updatedAt": "2026-12-20T04:31:17",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Kenny Rogers",
+    "title": "You Decorated My Life",
+    "album": "Kenny • 1979",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:31 am",
-      "artist": "Kenny Rogers",
-      "title": "You Decorated My Life"
-    },
     {
       "time": "4:35 am",
       "artist": "Nilsson",
@@ -26,9 +21,20 @@
       "time": "4:42 am",
       "artist": "Donovan",
       "title": "Season of the Witch"
+    },
+    {
+      "time": "4:47 am",
+      "artist": "Sugar",
+      "title": "Changes"
     }
   ],
   "recent": [
+    {
+      "time": "4:31 am",
+      "artist": "Kenny Rogers",
+      "title": "You Decorated My Life",
+      "album": "Kenny • 1979"
+    },
     {
       "time": "4:27 am",
       "artist": "Bleachers",
@@ -152,11 +158,6 @@
       "time": "2:35 am",
       "artist": "ABBA",
       "title": "Mamma Mia"
-    },
-    {
-      "time": "2:31 am",
-      "artist": "Grimes",
-      "title": "Delete Forever."
     }
   ]
 }
