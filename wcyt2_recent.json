@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-19T19:22:20",
+  "updatedAt": "2026-12-19T19:27:10",
   "now": {
-    "artist": "Bob Dylan",
-    "title": "Forever Young",
-    "album": "Planet Waves • 1974",
+    "artist": "Bryan Adams Rod Stewart, Sting",
+    "title": "All For Love",
+    "album": "So Far So Good • 1993",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:27 pm",
-      "artist": "Bryan Adams Rod Stewart, Sting",
-      "title": "All For Love"
-    },
     {
       "time": "7:32 pm",
       "artist": "Muddy Waters",
@@ -26,9 +21,20 @@
       "time": "7:38 pm",
       "artist": "Marvin Gaye",
       "title": "You're All I Need to Get By"
+    },
+    {
+      "time": "7:41 pm",
+      "artist": "Curtis Harding",
+      "title": "Need Your Love"
     }
   ],
   "recent": [
+    {
+      "time": "7:27 pm",
+      "artist": "Bryan Adams Rod Stewart, Sting",
+      "title": "All For Love",
+      "album": "So Far So Good • 1993"
+    },
     {
       "time": "7:22 pm",
       "artist": "Bob Dylan",
@@ -149,11 +155,6 @@
       "time": "5:41 pm",
       "artist": "Peter, Paul & Mary",
       "title": "Blowin' In The Wind"
-    },
-    {
-      "time": "5:38 pm",
-      "artist": "Linkin Park",
-      "title": "Crawling"
     }
   ]
 }
