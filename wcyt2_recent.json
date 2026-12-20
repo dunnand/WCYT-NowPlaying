@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-20T00:52:38",
+  "updatedAt": "2026-12-20T00:56:50",
   "now": {
-    "artist": "Mariah Carey",
-    "title": "Hero",
-    "album": "Music Box • 1993",
-    "category": "AUDIO"
+    "artist": "Neutral Milk Hotel",
+    "title": "The King of Carrot Flowers, Parts Two & Three",
+    "album": "In The Aeroplane Over The Sea • 1998",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "12:57 am",
-      "artist": "Neutral Milk Hotel",
-      "title": "The King of Carrot Flowers, Parts Two & Three"
-    },
     {
       "time": "1:00 am",
       "artist": "Moonglows",
@@ -21,9 +16,20 @@
       "time": "1:03 am",
       "artist": "The Black Keys",
       "title": "10 A.M. Automatic"
+    },
+    {
+      "time": "1:06 am",
+      "artist": "The Jimi Hendrix Experience",
+      "title": "Foxy Lady"
     }
   ],
   "recent": [
+    {
+      "time": "12:56 am",
+      "artist": "Neutral Milk Hotel",
+      "title": "The King of Carrot Flowers, Parts Two & Three",
+      "album": "In The Aeroplane Over The Sea • 1998"
+    },
     {
       "time": "12:52 am",
       "artist": "Mariah Carey",
@@ -147,11 +153,6 @@
       "time": "10:17 pm",
       "artist": "Black Sabbath",
       "title": "Black Sabbath"
-    },
-    {
-      "time": "10:13 pm",
-      "artist": "Nancy Sinatra & Lee Hazlewood",
-      "title": "Some Velvet Morning"
     }
   ]
 }
