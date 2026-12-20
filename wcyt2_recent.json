@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-20T12:38:49",
+  "updatedAt": "2026-12-20T12:41:24",
   "now": {
-    "artist": "Johnny Cash",
-    "title": "I Walk The Line",
-    "album": "I Walk The Line • 1956",
-    "category": "AUDIO"
+    "artist": "Arcade Fire",
+    "title": "Neighborhood #1 (Tunnels)",
+    "album": "Funeral • 2004",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "12:41 pm",
-      "artist": "Arcade Fire",
-      "title": "Neighborhood #1 (Tunnels)"
-    },
     {
       "time": "12:46 pm",
       "artist": "Righteous Brothers",
@@ -21,9 +16,20 @@
       "time": "12:49 pm",
       "artist": "Charles Bradley featuring Menahan Street Band",
       "title": "I Feel a Change"
+    },
+    {
+      "time": "12:53 pm",
+      "artist": "Alanis Morissette",
+      "title": "Ironic"
     }
   ],
   "recent": [
+    {
+      "time": "12:41 pm",
+      "artist": "Arcade Fire",
+      "title": "Neighborhood #1 (Tunnels)",
+      "album": "Funeral • 2004"
+    },
     {
       "time": "12:38 pm",
       "artist": "Johnny Cash",
@@ -163,11 +169,6 @@
       "time": "10:44 am",
       "artist": "Arctic Monkeys",
       "title": "Old Yellow Bricks"
-    },
-    {
-      "time": "10:41 am",
-      "artist": "The Orioles",
-      "title": "Crying in the Chapel"
     }
   ]
 }
