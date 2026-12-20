@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-19T19:14:24",
+  "updatedAt": "2026-12-19T19:14:34",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "T. Rex",
+    "title": "Jeepster",
+    "album": "Electric Warrior • 1971",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:14 pm",
-      "artist": "T. Rex",
-      "title": "Jeepster"
-    },
     {
       "time": "7:19 pm",
       "artist": "Simon & Garfunkel",
@@ -31,9 +26,20 @@
       "time": "7:32 pm",
       "artist": "Muddy Waters",
       "title": "Got My Mojo Working"
+    },
+    {
+      "time": "7:34 pm",
+      "artist": "Franz Ferdinand",
+      "title": "Do You Want To"
     }
   ],
   "recent": [
+    {
+      "time": "7:14 pm",
+      "artist": "T. Rex",
+      "title": "Jeepster",
+      "album": "Electric Warrior • 1971"
+    },
     {
       "time": "7:11 pm",
       "artist": "Rolling Stones",
@@ -177,12 +183,6 @@
       "artist": "Peter, Paul & Mary",
       "title": "Blowin' In The Wind",
       "album": "Peter, Paul and Mary • 1962"
-    },
-    {
-      "time": "5:37 pm",
-      "artist": "Linkin Park",
-      "title": "Crawling",
-      "album": "Hybrid Theory • 2000"
     }
   ]
 }
