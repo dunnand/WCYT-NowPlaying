@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-20T02:05:22",
+  "updatedAt": "2026-12-20T02:05:49",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
-    "category": "AUDIO"
+    "artist": "Arctic Monkeys",
+    "title": "Teddy Picker",
+    "album": "Favourite Worst Nightmare • 2007",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "2:06 am",
-      "artist": "Arctic Monkeys",
-      "title": "Teddy Picker"
-    },
     {
       "time": "2:08 am",
       "artist": "Beyonce",
@@ -26,9 +21,20 @@
       "time": "2:16 am",
       "artist": "Sleater",
       "title": "Kinney - One More Hour"
+    },
+    {
+      "time": "2:20 am",
+      "artist": "Yo La Tengo",
+      "title": "Sugarcube"
     }
   ],
   "recent": [
+    {
+      "time": "2:05 am",
+      "artist": "Arctic Monkeys",
+      "title": "Teddy Picker",
+      "album": "Favourite Worst Nightmare • 2007"
+    },
     {
       "time": "2:01 am",
       "artist": "Curtis Harding",
@@ -155,11 +161,6 @@
       "time": "12:02 am",
       "artist": "Ray Charles",
       "title": "Take These Chains From My Heart"
-    },
-    {
-      "time": "11:58 pm",
-      "artist": "Duncan Sheik",
-      "title": "Barely Breathing"
     }
   ]
 }
