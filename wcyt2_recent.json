@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-20T18:07:33",
+  "updatedAt": "2026-12-20T18:07:47",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Aerosmith",
+    "title": "Sweet Emotion",
+    "album": "Toys in the Attic • 1975",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "6:08 pm",
-      "artist": "Aerosmith",
-      "title": "Sweet Emotion"
-    },
     {
       "time": "6:12 pm",
       "artist": "The Jimi Hendrix Experience",
@@ -31,9 +26,20 @@
       "time": "6:27 pm",
       "artist": "John Lee Hooker",
       "title": "I'm in the Mood"
+    },
+    {
+      "time": "6:29 pm",
+      "artist": "Death Cab For Cutie",
+      "title": "Company Calls"
     }
   ],
   "recent": [
+    {
+      "time": "6:07 pm",
+      "artist": "Aerosmith",
+      "title": "Sweet Emotion",
+      "album": "Toys in the Attic • 1975"
+    },
     {
       "time": "6:03 pm",
       "artist": "James Brown",
@@ -158,11 +164,6 @@
       "time": "4:09 pm",
       "artist": "Bob Dylan",
       "title": "Dear Landlord"
-    },
-    {
-      "time": "4:06 pm",
-      "artist": "Santana",
-      "title": "Evil Ways"
     }
   ]
 }
