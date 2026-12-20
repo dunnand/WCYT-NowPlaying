@@ -1,29 +1,40 @@
 {
-  "updatedAt": "2026-12-20T13:50:37",
+  "updatedAt": "2026-12-20T13:54:45",
   "now": {
-    "artist": "Janet Jackson",
-    "title": "That's The Way Love Goes",
-    "album": "Janet • 1993",
-    "category": "AUDIO"
+    "artist": "PJ Harvey",
+    "title": "Sheela-Na-Gig",
+    "album": "Dry • 1992",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "1:55 pm",
-      "artist": "PJ Harvey",
-      "title": "Sheela-Na-Gig"
-    },
     {
       "time": "1:58 pm",
       "artist": "Rod Stewart",
       "title": "Downtown Train"
     },
     {
-      "time": "2:03 pm",
+      "time": "2:02 pm",
       "artist": "The Fall",
       "title": "The Classical"
+    },
+    {
+      "time": "2:08 pm",
+      "artist": "Bleachers",
+      "title": "Me Before You"
+    },
+    {
+      "time": "2:11 pm",
+      "artist": "Counting Crows",
+      "title": "She Don't Want Nobody Near"
     }
   ],
   "recent": [
+    {
+      "time": "1:54 pm",
+      "artist": "PJ Harvey",
+      "title": "Sheela-Na-Gig",
+      "album": "Dry • 1992"
+    },
     {
       "time": "1:50 pm",
       "artist": "Janet Jackson",
@@ -167,12 +178,6 @@
       "artist": "Bob Seger & The Silver Bullet Band",
       "title": "Fire Down Below",
       "album": "Night Moves • 1976"
-    },
-    {
-      "time": "12:12 pm",
-      "artist": "Circulatory System",
-      "title": "The Lovely Universe",
-      "album": "Circulatory System • 2001"
     }
   ]
 }
