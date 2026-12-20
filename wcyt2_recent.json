@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-20T03:53:09",
+  "updatedAt": "2026-12-20T03:57:54",
   "now": {
-    "artist": "Superchunk",
-    "title": "Like a Fool",
-    "album": "Foolish • 1994",
-    "category": "TUNES"
+    "artist": "Sam Cooke",
+    "title": "You Send Me",
+    "album": "Sam Cooke • 1957",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:58 am",
-      "artist": "Sam Cooke",
-      "title": "You Send Me"
-    },
     {
       "time": "4:00 am",
       "artist": "Beck",
@@ -21,9 +16,20 @@
       "time": "4:05 am",
       "artist": "Solomon Burke",
       "title": "Everybody Needs Somebody to Love"
+    },
+    {
+      "time": "4:08 am",
+      "artist": "Charles Bradley",
+      "title": "The World (Is Going Up in Flames)"
     }
   ],
   "recent": [
+    {
+      "time": "3:57 am",
+      "artist": "Sam Cooke",
+      "title": "You Send Me",
+      "album": "Sam Cooke • 1957"
+    },
     {
       "time": "3:53 am",
       "artist": "Superchunk",
@@ -144,11 +150,6 @@
       "time": "1:56 am",
       "artist": "Chapterhouse",
       "title": "Pearl"
-    },
-    {
-      "time": "1:51 am",
-      "artist": "De La Soul",
-      "title": "Ring Ring Ring (Ha Ha Hey)"
     }
   ]
 }
