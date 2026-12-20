@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-20T01:39:02",
+  "updatedAt": "2026-12-20T01:43:19",
   "now": {
-    "artist": "Queen",
-    "title": "Fat Bottomed Girls",
-    "album": "Jazz • 1978",
+    "artist": "Foo Fighters",
+    "title": "All My Life",
+    "album": "One by One • 2002",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:43 am",
-      "artist": "Foo Fighters",
-      "title": "All My Life"
-    },
     {
       "time": "1:48 am",
       "artist": "The Mamas & The Papas",
@@ -26,9 +21,20 @@
       "time": "1:56 am",
       "artist": "Chapterhouse",
       "title": "Pearl"
+    },
+    {
+      "time": "2:01 am",
+      "artist": "Curtis Harding",
+      "title": "Next Time"
     }
   ],
   "recent": [
+    {
+      "time": "1:43 am",
+      "artist": "Foo Fighters",
+      "title": "All My Life",
+      "album": "One by One • 2002"
+    },
     {
       "time": "1:39 am",
       "artist": "Queen",
@@ -150,11 +156,6 @@
       "time": "11:04 pm",
       "artist": "Bobby Bland",
       "title": "Ain't No Love In the Heart of the City"
-    },
-    {
-      "time": "11:00 pm",
-      "artist": "Rod Stewart",
-      "title": "Gasoline Alley"
     }
   ]
 }
