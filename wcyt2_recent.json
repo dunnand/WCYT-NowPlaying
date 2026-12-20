@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-20T07:36:08",
+  "updatedAt": "2026-12-20T07:40:28",
   "now": {
-    "artist": "Bob Dylan",
-    "title": "I Don't Believe You",
-    "album": "Another Side of Bob Dylan • 1964",
+    "artist": "The Smashing Pumpkins",
+    "title": "Cherub Rock",
+    "album": "Siamese Dream • 1993",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:40 am",
-      "artist": "The Smashing Pumpkins",
-      "title": "Cherub Rock"
-    },
     {
       "time": "7:45 am",
       "artist": "Built to Spill",
@@ -26,9 +21,20 @@
       "time": "7:52 am",
       "artist": "Bon Iver",
       "title": "Flume"
+    },
+    {
+      "time": "7:55 am",
+      "artist": "The Beach Boys",
+      "title": "Here Today"
     }
   ],
   "recent": [
+    {
+      "time": "7:40 am",
+      "artist": "The Smashing Pumpkins",
+      "title": "Cherub Rock",
+      "album": "Siamese Dream • 1993"
+    },
     {
       "time": "7:36 am",
       "artist": "Bob Dylan",
@@ -155,11 +161,6 @@
       "time": "5:49 am",
       "artist": "Big Audio Dynamite II",
       "title": "Rush"
-    },
-    {
-      "time": "5:44 am",
-      "artist": "The Prodigy",
-      "title": "Out Of Space"
     }
   ]
 }
