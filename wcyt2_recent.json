@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-20T04:54:12",
+  "updatedAt": "2026-12-20T04:54:22",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Billie Holiday",
+    "title": "I'll Be Seeing You",
+    "album": "Billie Holiday • 1957",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:54 am",
-      "artist": "Billie Holiday",
-      "title": "I'll Be Seeing You"
-    },
     {
       "time": "4:58 am",
       "artist": "Del the Funky Homosapien",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "4:54 am",
+      "artist": "Billie Holiday",
+      "title": "I'll Be Seeing You",
+      "album": "Billie Holiday • 1957"
+    },
     {
       "time": "4:51 am",
       "artist": "Pavement",
@@ -158,11 +159,6 @@
       "time": "2:58 am",
       "artist": "Coleman Hawkins",
       "title": "La Rosita"
-    },
-    {
-      "time": "2:54 am",
-      "artist": "The Magnetic Fields",
-      "title": "Promises of Eternity"
     }
   ]
 }
