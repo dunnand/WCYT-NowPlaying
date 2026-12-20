@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-20T12:08:37",
+  "updatedAt": "2026-12-20T12:12:30",
   "now": {
-    "artist": "Taylor Swift",
-    "title": "cardigan",
-    "album": "Folklore • 2020",
-    "category": "AUDIO"
+    "artist": "Circulatory System",
+    "title": "The Lovely Universe",
+    "album": "Circulatory System • 2001",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "12:12 pm",
-      "artist": "Circulatory System",
-      "title": "The Lovely Universe"
-    },
     {
       "time": "12:16 pm",
       "artist": "Bob Seger & The Silver Bullet Band",
@@ -26,9 +21,20 @@
       "time": "12:24 pm",
       "artist": "Daft Punk",
       "title": "Get Lucky feat. Pharrell Williams"
+    },
+    {
+      "time": "12:31 pm",
+      "artist": "Steely Dan",
+      "title": "Do It Again"
     }
   ],
   "recent": [
+    {
+      "time": "12:12 pm",
+      "artist": "Circulatory System",
+      "title": "The Lovely Universe",
+      "album": "Circulatory System • 2001"
+    },
     {
       "time": "12:08 pm",
       "artist": "Taylor Swift",
@@ -161,11 +167,6 @@
       "time": "10:16 am",
       "artist": "Broken Social Scene",
       "title": "Stars and Sons"
-    },
-    {
-      "time": "10:12 am",
-      "artist": "Toosii",
-      "title": "Favorite Song"
     }
   ]
 }
