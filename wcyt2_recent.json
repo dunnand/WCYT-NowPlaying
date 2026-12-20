@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-20T12:53:26",
+  "updatedAt": "2026-12-20T12:57:03",
   "now": {
-    "artist": "Alanis Morissette",
-    "title": "Ironic",
-    "album": "Jagged Little Pill • 1996",
-    "category": "AUDIO"
+    "artist": "Cat Power",
+    "title": "Top Expert",
+    "album": "Myra Lee • 1996",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "12:57 pm",
-      "artist": "Cat Power",
-      "title": "Top Expert"
-    },
     {
       "time": "1:00 pm",
       "artist": "Genesis",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "12:57 pm",
+      "artist": "Cat Power",
+      "title": "Top Expert",
+      "album": "Myra Lee • 1996"
+    },
     {
       "time": "12:53 pm",
       "artist": "Alanis Morissette",
@@ -172,11 +173,6 @@
       "artist": "Animal Collective",
       "title": "My Girls",
       "album": "Merriweather Post Pavilion • 2009"
-    },
-    {
-      "time": "10:53 am",
-      "artist": "Modest Mouse",
-      "title": "Polar Oppo"
     }
   ]
 }
