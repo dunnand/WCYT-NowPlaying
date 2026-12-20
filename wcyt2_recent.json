@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-20T12:04:24",
+  "updatedAt": "2026-12-20T12:04:38",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "De La Soul",
+    "title": "Eye Know",
+    "album": "3 Feet High and Rising • 1989",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:04 pm",
-      "artist": "De La Soul",
-      "title": "Eye Know"
-    },
     {
       "time": "12:09 pm",
       "artist": "Taylor Swift",
@@ -26,9 +21,20 @@
       "time": "12:16 pm",
       "artist": "Bob Seger & The Silver Bullet Band",
       "title": "Fire Down Below"
+    },
+    {
+      "time": "12:20 pm",
+      "artist": "Enrique Iglesias",
+      "title": "Hero"
     }
   ],
   "recent": [
+    {
+      "time": "12:04 pm",
+      "artist": "De La Soul",
+      "title": "Eye Know",
+      "album": "3 Feet High and Rising • 1989"
+    },
     {
       "time": "12:00 pm",
       "artist": "Tom Waits",
@@ -159,11 +165,6 @@
       "time": "10:09 am",
       "artist": "General Public",
       "title": "Tenderness"
-    },
-    {
-      "time": "10:05 am",
-      "artist": "Berlin",
-      "title": "The Metro"
     }
   ]
 }
