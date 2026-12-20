@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-20T01:06:04",
+  "updatedAt": "2026-12-20T01:06:14",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "The Jimi Hendrix Experience",
+    "title": "Foxy Lady",
+    "album": "Are You Experienced • 1967",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:06 am",
-      "artist": "The Jimi Hendrix Experience",
-      "title": "Foxy Lady"
-    },
     {
       "time": "1:09 am",
       "artist": "Coldplay",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "1:06 am",
+      "artist": "The Jimi Hendrix Experience",
+      "title": "Foxy Lady",
+      "album": "Are You Experienced • 1967"
+    },
     {
       "time": "1:03 am",
       "artist": "The Black Keys",
@@ -155,11 +156,6 @@
       "time": "10:29 pm",
       "artist": "Linkin Park",
       "title": "Forgotten"
-    },
-    {
-      "time": "10:26 pm",
-      "artist": "McGuire Sisters",
-      "title": "Sincerely"
     }
   ]
 }
