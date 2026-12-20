@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-20T13:32:22",
+  "updatedAt": "2026-12-20T13:37:30",
   "now": {
-    "artist": "Dave Matthews Band",
-    "title": "Crash into Me",
-    "album": "Crash • 1996",
+    "artist": "Elvis Presley",
+    "title": "Love Me",
+    "album": "Elvis • 1956",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:37 pm",
-      "artist": "Elvis Presley",
-      "title": "Love Me"
-    },
     {
       "time": "1:40 pm",
       "artist": "Califone",
@@ -26,9 +21,20 @@
       "time": "1:46 pm",
       "artist": "Justin Timberlake",
       "title": "Say Something feat. Chris Stapleton"
+    },
+    {
+      "time": "1:50 pm",
+      "artist": "Janet Jackson",
+      "title": "That's The Way Love Goes"
     }
   ],
   "recent": [
+    {
+      "time": "1:37 pm",
+      "artist": "Elvis Presley",
+      "title": "Love Me",
+      "album": "Elvis • 1956"
+    },
     {
       "time": "1:32 pm",
       "artist": "Dave Matthews Band",
@@ -172,12 +178,6 @@
       "artist": "Common",
       "title": "I Used to Love H.E.R.",
       "album": "Resurrection • 1994"
-    },
-    {
-      "time": "11:52 am",
-      "artist": "Dr. Octagon",
-      "title": "Blue Flowers",
-      "album": "Dr. Octagon • 1996"
     }
   ]
 }
