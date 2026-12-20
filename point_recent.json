@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-20T00:34:19",
+  "updatedAt": "2026-12-20T00:34:34",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "The Strokes",
+    "title": "Going Shopping",
+    "album": "Reality Awaits • 2026",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:34 am",
-      "artist": "The Strokes",
-      "title": "Going Shopping"
-    },
     {
       "time": "12:39 am",
       "artist": "Phoebe Bridgers",
@@ -26,9 +21,20 @@
       "time": "12:46 am",
       "artist": "Iggy Pop",
       "title": "Some Weird Sin"
+    },
+    {
+      "time": "12:49 am",
+      "artist": "Sebadoh",
+      "title": "Skull"
     }
   ],
   "recent": [
+    {
+      "time": "12:34 am",
+      "artist": "The Strokes",
+      "title": "Going Shopping",
+      "album": "Reality Awaits • 2026"
+    },
     {
       "time": "12:30 am",
       "artist": "Sharp Pins",
@@ -158,11 +164,6 @@
       "time": "10:44 pm",
       "artist": "Beck",
       "title": "Nausea"
-    },
-    {
-      "time": "10:38 pm",
-      "artist": "Big Thief",
-      "title": "Not"
     }
   ]
 }
