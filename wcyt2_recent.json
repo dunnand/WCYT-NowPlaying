@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-20T07:32:03",
+  "updatedAt": "2026-12-20T07:32:29",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Doobie Brothers",
+    "title": "Listen To The Music",
+    "album": "Toulouse Street • 1972",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:32 am",
-      "artist": "Doobie Brothers",
-      "title": "Listen To The Music"
-    },
     {
       "time": "7:36 am",
       "artist": "Bob Dylan",
@@ -31,9 +26,20 @@
       "time": "7:49 am",
       "artist": "Jerry Lee Lewis",
       "title": "Whole Lotta Shakin' Going on"
+    },
+    {
+      "time": "7:52 am",
+      "artist": "Bon Iver",
+      "title": "Flume"
     }
   ],
   "recent": [
+    {
+      "time": "7:32 am",
+      "artist": "Doobie Brothers",
+      "title": "Listen To The Music",
+      "album": "Toulouse Street • 1972"
+    },
     {
       "time": "7:28 am",
       "artist": "Aretha Franklin",
@@ -158,11 +164,6 @@
       "time": "5:40 am",
       "artist": "Grateful Dead",
       "title": "St. Stephen"
-    },
-    {
-      "time": "5:36 am",
-      "artist": "CSS",
-      "title": "Let's Make Love and Listen to Death From Above"
     }
   ]
 }
