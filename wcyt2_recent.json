@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-20T21:07:55",
+  "updatedAt": "2026-12-20T21:12:41",
   "now": {
-    "artist": "John Lennon",
-    "title": "Give Peace a Chance",
-    "album": "Give Peace a Chance • 1969",
+    "artist": "The Cars",
+    "title": "Good Times Roll",
+    "album": "The Cars • 1979",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:13 pm",
-      "artist": "The Cars",
-      "title": "Good Times Roll"
-    },
     {
       "time": "9:16 pm",
       "artist": "Hootie & The Blowfish",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "9:12 pm",
+      "artist": "The Cars",
+      "title": "Good Times Roll",
+      "album": "The Cars • 1979"
+    },
     {
       "time": "9:07 pm",
       "artist": "John Lennon",
@@ -150,11 +151,6 @@
       "time": "7:24 pm",
       "artist": "Penguins",
       "title": "Earth Angel (Will You Be Mine)"
-    },
-    {
-      "time": "7:20 pm",
-      "artist": "Pavement",
-      "title": "Carrot Rope"
     }
   ]
 }
