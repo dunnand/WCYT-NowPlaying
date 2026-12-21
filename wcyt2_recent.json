@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-21T14:22:48",
+  "updatedAt": "2026-12-21T14:22:58",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
+    "artist": "Frank Sinatra",
+    "title": "My Way",
     "album": "",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:23 pm",
-      "artist": "Frank Sinatra",
-      "title": "My Way"
-    },
     {
       "time": "2:27 pm",
       "artist": "Nina Simone",
@@ -26,9 +21,20 @@
       "time": "2:36 pm",
       "artist": "The Magnetic Fields",
       "title": "The Book of Love"
+    },
+    {
+      "time": "2:39 pm",
+      "artist": "Louis Armstrong & His All",
+      "title": "Stars - Ain't Misbehavin'"
     }
   ],
   "recent": [
+    {
+      "time": "2:22 pm",
+      "artist": "Frank Sinatra",
+      "title": "My Way",
+      "album": ""
+    },
     {
       "time": "2:19 pm",
       "artist": "Bob Dylan",
@@ -153,11 +159,6 @@
       "time": "12:21 pm",
       "artist": "Joni Mitchell",
       "title": "Cactus Tree"
-    },
-    {
-      "time": "12:16 pm",
-      "artist": "Bob Marley and the Wailers",
-      "title": "Stir It Up"
     }
   ]
 }
