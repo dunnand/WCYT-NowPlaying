@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-21T17:31:29",
+  "updatedAt": "2026-12-21T17:35:12",
   "now": {
-    "artist": "Beck",
-    "title": "Mixed Bizness",
-    "album": "Midnite Vultures • 1999",
-    "category": "TUNES"
+    "artist": "Johnny Cash",
+    "title": "Folsom Prison Blues",
+    "album": "Folsom Prison Blues • 1955",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:35 pm",
-      "artist": "Johnny Cash",
-      "title": "Folsom Prison Blues"
-    },
     {
       "time": "5:38 pm",
       "artist": "Joanna Newsom",
@@ -26,9 +21,20 @@
       "time": "5:45 pm",
       "artist": "The Killers",
       "title": "Runaways"
+    },
+    {
+      "time": "5:49 pm",
+      "artist": "Bjork",
+      "title": "Venus as a Boy"
     }
   ],
   "recent": [
+    {
+      "time": "5:35 pm",
+      "artist": "Johnny Cash",
+      "title": "Folsom Prison Blues",
+      "album": "Folsom Prison Blues • 1955"
+    },
     {
       "time": "5:31 pm",
       "artist": "Beck",
@@ -172,12 +178,6 @@
       "artist": "Huey Lewis & The News",
       "title": "Walking On A Thin Line",
       "album": "Sports • 1983"
-    },
-    {
-      "time": "3:57 pm",
-      "artist": "Neutral Milk Hotel",
-      "title": "Two-Headed Boy",
-      "album": "In The Aeroplane Over The Sea • 1998"
     }
   ]
 }
