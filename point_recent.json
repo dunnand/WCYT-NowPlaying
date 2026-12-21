@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-21T06:12:50",
+  "updatedAt": "2026-12-21T06:13:17",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "julie",
+    "title": "flutter",
+    "album": "flutter • 2020",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "6:13 am",
-      "artist": "julie",
-      "title": "flutter"
-    },
     {
       "time": "6:18 am",
       "artist": "2nd Grade",
@@ -23,12 +18,23 @@
       "title": "Fables (feat. Beck)"
     },
     {
-      "time": "6:24 am",
+      "time": "6:25 am",
       "artist": "Lex Walton",
       "title": "Ultimate Love 4Ever"
+    },
+    {
+      "time": "6:28 am",
+      "artist": "Lael Neale",
+      "title": "I Am The River"
     }
   ],
   "recent": [
+    {
+      "time": "6:13 am",
+      "artist": "julie",
+      "title": "flutter",
+      "album": "flutter • 2020"
+    },
     {
       "time": "6:09 am",
       "artist": "Waxahatchee & Kevin Morby",
@@ -151,11 +157,6 @@
       "time": "4:36 am",
       "artist": "Mercury",
       "title": "The Fly"
-    },
-    {
-      "time": "4:31 am",
-      "artist": "Car Seat Headrest",
-      "title": "Vincent"
     }
   ]
 }
