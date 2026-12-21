@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-20T19:14:51",
+  "updatedAt": "2026-12-20T19:20:03",
   "now": {
-    "artist": "Rod Stewart",
-    "title": "Hot Legs",
-    "album": "Foot Loose & Fancy Free • 1978",
-    "category": "AUDIO"
+    "artist": "Pavement",
+    "title": "Carrot Rope",
+    "album": "Terror Twilight • 1999",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "7:20 pm",
-      "artist": "Pavement",
-      "title": "Carrot Rope"
-    },
     {
       "time": "7:24 pm",
       "artist": "Penguins",
@@ -21,9 +16,20 @@
       "time": "7:27 pm",
       "artist": "The Black Keys",
       "title": "All Hands Against His Own"
+    },
+    {
+      "time": "7:30 pm",
+      "artist": "Donovan",
+      "title": "Catch the Wind"
     }
   ],
   "recent": [
+    {
+      "time": "7:20 pm",
+      "artist": "Pavement",
+      "title": "Carrot Rope",
+      "album": "Terror Twilight • 1999"
+    },
     {
       "time": "7:14 pm",
       "artist": "Rod Stewart",
@@ -156,11 +162,6 @@
       "time": "5:21 pm",
       "artist": "Wire",
       "title": "Mannequin"
-    },
-    {
-      "time": "5:16 pm",
-      "artist": "Daft Punk",
-      "title": "Lose Yourself to Dance (feat. Pharrell Williams)"
     }
   ]
 }
