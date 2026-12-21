@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-21T04:16:34",
+  "updatedAt": "2026-12-21T04:16:46",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Frida",
+    "title": "I Know There's Something Going On",
+    "album": "Something's Going On • 1982",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:17 am",
-      "artist": "Frida",
-      "title": "I Know There's Something Going On"
-    },
     {
       "time": "4:21 am",
       "artist": "Erasure",
@@ -26,9 +21,20 @@
       "time": "4:27 am",
       "artist": "Elvis Costello",
       "title": "This Year's Girl"
+    },
+    {
+      "time": "4:31 am",
+      "artist": "Fleetwood Mac",
+      "title": "Rhiannon"
     }
   ],
   "recent": [
+    {
+      "time": "4:16 am",
+      "artist": "Frida",
+      "title": "I Know There's Something Going On",
+      "album": "Something's Going On • 1982"
+    },
     {
       "time": "3:50 am",
       "artist": "Everclear",
@@ -148,11 +154,6 @@
       "time": "2:22 am",
       "artist": "Cheap Trick",
       "title": "Tonight It's You"
-    },
-    {
-      "time": "2:18 am",
-      "artist": "Neutral Milk Hotel",
-      "title": "In the Aeroplane Over the Sea"
     }
   ]
 }
