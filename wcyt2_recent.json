@@ -1,19 +1,14 @@
 {
-  "updatedAt": "2026-12-20T22:05:48",
+  "updatedAt": "2026-12-20T22:09:42",
   "now": {
-    "artist": "The Jimi Hendrix Experience",
-    "title": "All Along the Watchtower",
-    "album": "Electric Ladyland • 1968",
-    "category": "AUDIO"
+    "artist": "Fiona Apple",
+    "title": "A Mistake",
+    "album": "When the Pawn • 1999",
+    "category": "TUNES"
   },
   "comingUp": [
     {
-      "time": "10:10 pm",
-      "artist": "Fiona Apple",
-      "title": "A Mistake"
-    },
-    {
-      "time": "10:15 pm",
+      "time": "10:14 pm",
       "artist": "Aerosmith",
       "title": "Crazy"
     },
@@ -26,9 +21,20 @@
       "time": "10:24 pm",
       "artist": "Elliott Smith",
       "title": "Son of Sam"
+    },
+    {
+      "time": "10:27 pm",
+      "artist": "The Beach Boys",
+      "title": "Don't Worry Baby"
     }
   ],
   "recent": [
+    {
+      "time": "10:09 pm",
+      "artist": "Fiona Apple",
+      "title": "A Mistake",
+      "album": "When the Pawn • 1999"
+    },
     {
       "time": "10:05 pm",
       "artist": "The Jimi Hendrix Experience",
@@ -165,11 +171,6 @@
       "time": "8:22 pm",
       "artist": "Bobby Darin",
       "title": "Beyond the Sea"
-    },
-    {
-      "time": "8:18 pm",
-      "artist": "Madonna",
-      "title": "Beautiful Stranger"
     }
   ]
 }
