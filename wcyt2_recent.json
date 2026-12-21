@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-20T22:09:42",
+  "updatedAt": "2026-12-20T22:14:36",
   "now": {
-    "artist": "Fiona Apple",
-    "title": "A Mistake",
-    "album": "When the Pawn • 1999",
-    "category": "TUNES"
+    "artist": "Aerosmith",
+    "title": "Crazy",
+    "album": "Get a Grip • 1994",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:14 pm",
-      "artist": "Aerosmith",
-      "title": "Crazy"
-    },
     {
       "time": "10:19 pm",
       "artist": "Ray Charles",
@@ -26,9 +21,20 @@
       "time": "10:27 pm",
       "artist": "The Beach Boys",
       "title": "Don't Worry Baby"
+    },
+    {
+      "time": "10:29 pm",
+      "artist": "Kendrick Lamar",
+      "title": "i"
     }
   ],
   "recent": [
+    {
+      "time": "10:14 pm",
+      "artist": "Aerosmith",
+      "title": "Crazy",
+      "album": "Get a Grip • 1994"
+    },
     {
       "time": "10:09 pm",
       "artist": "Fiona Apple",
@@ -166,11 +172,6 @@
       "time": "8:25 pm",
       "artist": "Damien Jurado",
       "title": "Bad Dreams"
-    },
-    {
-      "time": "8:22 pm",
-      "artist": "Bobby Darin",
-      "title": "Beyond the Sea"
     }
   ]
 }
