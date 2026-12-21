@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-21T08:18:39",
+  "updatedAt": "2026-12-21T08:22:19",
   "now": {
-    "artist": "Neil Young",
-    "title": "Shut It Down 2020",
-    "album": "Shut It Down 2020 • 2020",
-    "category": "AUDIO"
+    "artist": "The Black Keys",
+    "title": "When The Lights Go Out",
+    "album": "Rubber Factory • 2004",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "8:22 am",
-      "artist": "The Black Keys",
-      "title": "When The Lights Go Out"
-    },
     {
       "time": "8:26 am",
       "artist": "Bee Gees",
@@ -26,9 +21,20 @@
       "time": "8:34 am",
       "artist": "One Direction",
       "title": "If I Could Fly"
+    },
+    {
+      "time": "8:38 am",
+      "artist": "My Bloody Valentine",
+      "title": "Sometimes"
     }
   ],
   "recent": [
+    {
+      "time": "8:22 am",
+      "artist": "The Black Keys",
+      "title": "When The Lights Go Out",
+      "album": "Rubber Factory • 2004"
+    },
     {
       "time": "8:18 am",
       "artist": "Neil Young",
@@ -150,11 +156,6 @@
       "time": "6:28 am",
       "artist": "Billy Paul",
       "title": "Me and Mrs. Jones"
-    },
-    {
-      "time": "6:24 am",
-      "artist": "Britney Spears",
-      "title": "Toxic"
     }
   ]
 }
