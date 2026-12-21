@@ -1,24 +1,30 @@
 {
-  "updatedAt": "2026-12-21T08:42:47",
+  "updatedAt": "2026-12-21T08:42:59",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "TV on the Radio",
+    "title": "Staring at the Sun",
+    "album": "Young Liars • 2003",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:43 am",
-      "artist": "TV on the Radio",
-      "title": "Staring at the Sun"
-    },
     {
       "time": "8:46 am",
       "artist": "Baby Berserk",
       "title": "French Manicure"
+    },
+    {
+      "time": "8:50 am",
+      "artist": "Andrew Bird",
+      "title": "When That Helicopter Comes"
     }
   ],
   "recent": [
+    {
+      "time": "8:42 am",
+      "artist": "TV on the Radio",
+      "title": "Staring at the Sun",
+      "album": "Young Liars • 2003"
+    },
     {
       "time": "8:38 am",
       "artist": "Neutral Milk Hotel",
@@ -147,11 +153,6 @@
       "time": "6:55 am",
       "artist": "Big Thief",
       "title": "Two Hands"
-    },
-    {
-      "time": "6:52 am",
-      "artist": "Fontaines D.C.",
-      "title": "Favourite"
     }
   ]
 }

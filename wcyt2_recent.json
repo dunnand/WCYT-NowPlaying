@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-21T08:38:10",
+  "updatedAt": "2026-12-21T08:43:03",
   "now": {
-    "artist": "My Bloody Valentine",
-    "title": "Sometimes",
-    "album": "Loveless • 1991",
-    "category": "TUNES"
+    "artist": "Suede",
+    "title": "Metal Mickey",
+    "album": "Suede • 1993",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:43 am",
-      "artist": "Suede",
-      "title": "Metal Mickey"
-    },
     {
       "time": "8:46 am",
       "artist": "Five Satins",
@@ -23,12 +18,23 @@
       "title": "We Laugh Indoors"
     },
     {
-      "time": "8:55 am",
+      "time": "8:54 am",
       "artist": "Albert King",
       "title": "Born Under a Bad Sign"
+    },
+    {
+      "time": "8:57 am",
+      "artist": "Leon Bridges",
+      "title": "River"
     }
   ],
   "recent": [
+    {
+      "time": "8:43 am",
+      "artist": "Suede",
+      "title": "Metal Mickey",
+      "album": "Suede • 1993"
+    },
     {
       "time": "8:38 am",
       "artist": "My Bloody Valentine",
@@ -155,11 +161,6 @@
       "time": "6:50 am",
       "artist": "Little Willie John",
       "title": "Fever"
-    },
-    {
-      "time": "6:46 am",
-      "artist": "Gin Blossoms",
-      "title": "Follow You Down"
     }
   ]
 }
