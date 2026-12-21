@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-20T20:40:51",
+  "updatedAt": "2026-12-20T20:45:01",
   "now": {
-    "artist": "Built to Spill",
-    "title": "Big Dipper",
-    "album": "There's Nothing Wrong With Love • 1994",
-    "category": "TUNES"
+    "artist": "Neil Diamond",
+    "title": "Love On The Rocks",
+    "album": "The Jazz Singer • 1980",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:45 pm",
-      "artist": "Neil Diamond",
-      "title": "Love On The Rocks"
-    },
     {
       "time": "8:48 pm",
       "artist": "The B",
@@ -21,9 +16,25 @@
       "time": "8:54 pm",
       "artist": "Yola",
       "title": "Shady Grove"
+    },
+    {
+      "time": "8:57 pm",
+      "artist": "Bryan Ferry",
+      "title": "Let's Stick Together"
+    },
+    {
+      "time": "9:00 pm",
+      "artist": "Blondie",
+      "title": "Atomic"
     }
   ],
   "recent": [
+    {
+      "time": "8:45 pm",
+      "artist": "Neil Diamond",
+      "title": "Love On The Rocks",
+      "album": "The Jazz Singer • 1980"
+    },
     {
       "time": "8:40 pm",
       "artist": "Built to Spill",
@@ -158,11 +169,6 @@
       "time": "6:47 pm",
       "artist": "Don Henley",
       "title": "The Heart Of The Matter"
-    },
-    {
-      "time": "6:43 pm",
-      "artist": "DJ Jazzy Jeff & The Fresh Prince",
-      "title": "Summertime"
     }
   ]
 }
