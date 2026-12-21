@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-21T09:33:59",
+  "updatedAt": "2026-12-21T09:39:06",
   "now": {
-    "artist": "Radiohead",
-    "title": "Bloom",
-    "album": "The King of Limbs • 2011",
+    "artist": "T. Rex",
+    "title": "Ride a White Swan",
+    "album": "T. Rex • 1970",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:39 am",
-      "artist": "T. Rex",
-      "title": "Ride a White Swan"
-    },
     {
       "time": "9:41 am",
       "artist": "Busta Rhymes",
@@ -26,9 +21,20 @@
       "time": "9:47 am",
       "artist": "Aphex Twin",
       "title": "Vordhosbn"
+    },
+    {
+      "time": "9:52 am",
+      "artist": "Bob Dylan",
+      "title": "I Want You"
     }
   ],
   "recent": [
+    {
+      "time": "9:39 am",
+      "artist": "T. Rex",
+      "title": "Ride a White Swan",
+      "album": "T. Rex • 1970"
+    },
     {
       "time": "9:33 am",
       "artist": "Radiohead",
@@ -149,11 +155,6 @@
       "time": "7:44 am",
       "artist": "Matchbox Twenty",
       "title": "Push"
-    },
-    {
-      "time": "7:39 am",
-      "artist": "Madonna",
-      "title": "Frozen"
     }
   ]
 }
