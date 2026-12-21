@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-20T20:03:58",
+  "updatedAt": "2026-12-20T20:08:30",
   "now": {
-    "artist": "Audioslave",
-    "title": "Show Me How to Live",
-    "album": "Audioslave • 2002",
+    "artist": "Bob Dylan",
+    "title": "I Shall Be Free",
+    "album": "The Freewheelin Bob Dylan • 1963",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:08 pm",
-      "artist": "Bob Dylan",
-      "title": "I Shall Be Free"
-    },
     {
       "time": "8:13 pm",
       "artist": "Blur",
@@ -26,9 +21,20 @@
       "time": "8:22 pm",
       "artist": "Bobby Darin",
       "title": "Beyond the Sea"
+    },
+    {
+      "time": "8:25 pm",
+      "artist": "Damien Jurado",
+      "title": "Bad Dreams"
     }
   ],
   "recent": [
+    {
+      "time": "8:08 pm",
+      "artist": "Bob Dylan",
+      "title": "I Shall Be Free",
+      "album": "The Freewheelin Bob Dylan • 1963"
+    },
     {
       "time": "8:03 pm",
       "artist": "Audioslave",
@@ -154,11 +160,6 @@
       "time": "6:12 pm",
       "artist": "The Jimi Hendrix Experience",
       "title": "1983...(A Merman I Should Turn to Be)"
-    },
-    {
-      "time": "6:08 pm",
-      "artist": "Aerosmith",
-      "title": "Sweet Emotion"
     }
   ]
 }
