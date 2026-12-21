@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-21T01:19:21",
+  "updatedAt": "2026-12-21T01:23:43",
   "now": {
-    "artist": "Red Hot Chili Peppers",
-    "title": "Under The Bridge",
-    "album": "Blood Sugar Sex Magik • 1992",
+    "artist": "Annie Lennox & Al Green",
+    "title": "Put A Little Love In Your Heart",
+    "album": "Scrooged • 1988",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:24 am",
-      "artist": "Annie Lennox & Al Green",
-      "title": "Put A Little Love In Your Heart"
-    },
     {
       "time": "1:28 am",
       "artist": "Bruce Springsteen",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "1:23 am",
+      "artist": "Annie Lennox & Al Green",
+      "title": "Put A Little Love In Your Heart",
+      "album": "Scrooged • 1988"
+    },
     {
       "time": "1:19 am",
       "artist": "Red Hot Chili Peppers",
@@ -172,12 +173,6 @@
       "artist": "Kamasi Washington",
       "title": "Street Fighter Mas",
       "album": "Heaven and Earth • 2018"
-    },
-    {
-      "time": "11:00 pm",
-      "artist": "Alanis Morissette",
-      "title": "Hands Clean",
-      "album": "Under Rug Swept • 2002"
     }
   ]
 }
