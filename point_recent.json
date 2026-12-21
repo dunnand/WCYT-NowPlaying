@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-21T08:38:00",
+  "updatedAt": "2026-12-21T08:38:18",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Neutral Milk Hotel",
+    "title": "Two-Headed Boy",
+    "album": "In The Aeroplane Over The Sea • 1998",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:38 am",
-      "artist": "Neutral Milk Hotel",
-      "title": "Two-Headed Boy"
-    },
     {
       "time": "8:43 am",
       "artist": "TV on the Radio",
@@ -24,6 +19,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "8:38 am",
+      "artist": "Neutral Milk Hotel",
+      "title": "Two-Headed Boy",
+      "album": "In The Aeroplane Over The Sea • 1998"
+    },
     {
       "time": "8:34 am",
       "artist": "Phoebe Bridgers",
@@ -151,11 +152,6 @@
       "time": "6:52 am",
       "artist": "Fontaines D.C.",
       "title": "Favourite"
-    },
-    {
-      "time": "6:49 am",
-      "artist": "Metavari",
-      "title": "Infinite Dark"
     }
   ]
 }
