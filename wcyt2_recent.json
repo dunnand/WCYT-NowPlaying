@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-20T21:53:38",
+  "updatedAt": "2026-12-20T21:53:48",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Commodores",
+    "title": "Brick House",
+    "album": "Commodores • 1977",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:54 pm",
-      "artist": "Commodores",
-      "title": "Brick House"
-    },
     {
       "time": "9:57 pm",
       "artist": "Curtis Mayfield",
@@ -26,9 +21,20 @@
       "time": "10:06 pm",
       "artist": "The Jimi Hendrix Experience",
       "title": "All Along the Watchtower"
+    },
+    {
+      "time": "10:10 pm",
+      "artist": "Fiona Apple",
+      "title": "A Mistake"
     }
   ],
   "recent": [
+    {
+      "time": "9:53 pm",
+      "artist": "Commodores",
+      "title": "Brick House",
+      "album": "Commodores • 1977"
+    },
     {
       "time": "9:50 pm",
       "artist": "Turnstile",
@@ -161,11 +167,6 @@
       "time": "8:04 pm",
       "artist": "Audioslave",
       "title": "Show Me How to Live"
-    },
-    {
-      "time": "8:00 pm",
-      "artist": "Elton John",
-      "title": "Your Song"
     }
   ]
 }
