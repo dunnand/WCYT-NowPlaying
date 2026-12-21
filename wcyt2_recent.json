@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-21T15:21:49",
+  "updatedAt": "2026-12-21T15:25:17",
   "now": {
-    "artist": "Modest Mouse",
-    "title": "Float On",
-    "album": "Good News for People Who Love Bad News • 2004",
-    "category": "TUNES"
+    "artist": "Os Mutantes",
+    "title": "A Minha Menina",
+    "album": "Os Mutantes • 1968",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:25 pm",
-      "artist": "Os Mutantes",
-      "title": "A Minha Menina"
-    },
     {
       "time": "3:30 pm",
       "artist": "Neil Young",
@@ -26,9 +21,20 @@
       "time": "3:39 pm",
       "artist": "Thao And The Get Down Stay Down",
       "title": "Temple"
+    },
+    {
+      "time": "3:43 pm",
+      "artist": "Jimmy Eat World",
+      "title": "Sweetness"
     }
   ],
   "recent": [
+    {
+      "time": "3:25 pm",
+      "artist": "Os Mutantes",
+      "title": "A Minha Menina",
+      "album": "Os Mutantes • 1968"
+    },
     {
       "time": "3:21 pm",
       "artist": "Modest Mouse",
@@ -150,11 +156,6 @@
       "time": "1:32 pm",
       "artist": "Tori Amos",
       "title": "Crucify"
-    },
-    {
-      "time": "1:28 pm",
-      "artist": "Nick Drake",
-      "title": "River Man"
     }
   ]
 }
