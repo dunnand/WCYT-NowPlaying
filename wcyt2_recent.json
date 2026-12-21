@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-21T00:50:20",
+  "updatedAt": "2026-12-21T00:56:20",
   "now": {
-    "artist": "Curtis Mayfield",
-    "title": "We the People Who Are Darker Than Blue",
-    "album": "Curtis • 1970",
-    "category": "AUDIO"
+    "artist": "Beck",
+    "title": "Deadweight",
+    "album": "Odelay • 1996",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "12:56 am",
-      "artist": "Beck",
-      "title": "Deadweight"
-    },
     {
       "time": "1:01 am",
       "artist": "Howlin' Wolf",
@@ -26,9 +21,20 @@
       "time": "1:07 am",
       "artist": "Donovan",
       "title": "Hurdy Gurdy Man"
+    },
+    {
+      "time": "1:10 am",
+      "artist": "Leon Bridges",
+      "title": "Beyond"
     }
   ],
   "recent": [
+    {
+      "time": "12:56 am",
+      "artist": "Beck",
+      "title": "Deadweight",
+      "album": "Odelay • 1996"
+    },
     {
       "time": "12:50 am",
       "artist": "Curtis Mayfield",
@@ -166,11 +172,6 @@
       "time": "10:24 pm",
       "artist": "Elliott Smith",
       "title": "Son of Sam"
-    },
-    {
-      "time": "10:18 pm",
-      "artist": "Ray Charles",
-      "title": "What'd I Say, Pt. 1 & 2"
     }
   ]
 }
