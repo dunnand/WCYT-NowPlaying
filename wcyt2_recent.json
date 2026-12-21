@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-21T00:34:25",
+  "updatedAt": "2026-12-21T00:34:37",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "The Velvet Underground",
+    "title": "Rock & Roll",
+    "album": "Loaded • 1970",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:34 am",
-      "artist": "The Velvet Underground",
-      "title": "Rock & Roll"
-    },
     {
       "time": "12:39 am",
       "artist": "Bob Dylan",
@@ -26,9 +21,20 @@
       "time": "12:46 am",
       "artist": "The Jimi Hendrix Experience",
       "title": "Are You Experienced?"
+    },
+    {
+      "time": "12:50 am",
+      "artist": "Curtis Mayfield",
+      "title": "We the People Who Are Darker Than Blue"
     }
   ],
   "recent": [
+    {
+      "time": "12:34 am",
+      "artist": "The Velvet Underground",
+      "title": "Rock & Roll",
+      "album": "Loaded • 1970"
+    },
     {
       "time": "12:31 am",
       "artist": "Bleachers",
@@ -161,11 +167,6 @@
       "time": "10:02 pm",
       "artist": "Dave Matthews",
       "title": "Save Me"
-    },
-    {
-      "time": "9:57 pm",
-      "artist": "Curtis Mayfield",
-      "title": "Future Shock"
     }
   ]
 }
