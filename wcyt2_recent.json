@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-20T21:36:04",
+  "updatedAt": "2026-12-20T21:40:26",
   "now": {
-    "artist": "Phil Collins",
-    "title": "Do You Remember?",
-    "album": "...But Seriously • 1990",
+    "artist": "Extreme",
+    "title": "More Than Words",
+    "album": "Extreme II • 1991",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:40 pm",
-      "artist": "Extreme",
-      "title": "More Than Words"
-    },
     {
       "time": "9:44 pm",
       "artist": "Joy Division",
@@ -23,12 +18,18 @@
       "title": "Dirty Old Town"
     },
     {
-      "time": "9:51 pm",
+      "time": "9:50 pm",
       "artist": "Turnstile",
       "title": "SEEIN' STARS"
     }
   ],
   "recent": [
+    {
+      "time": "9:40 pm",
+      "artist": "Extreme",
+      "title": "More Than Words",
+      "album": "Extreme II • 1991"
+    },
     {
       "time": "9:36 pm",
       "artist": "Phil Collins",
@@ -157,11 +158,6 @@
       "time": "7:48 pm",
       "artist": "Men At Work",
       "title": "Overkill"
-    },
-    {
-      "time": "7:45 pm",
-      "artist": "John Cougar",
-      "title": "Hurts So Good"
     }
   ]
 }
