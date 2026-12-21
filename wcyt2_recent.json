@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-21T00:56:20",
+  "updatedAt": "2026-12-21T01:00:58",
   "now": {
-    "artist": "Beck",
-    "title": "Deadweight",
-    "album": "Odelay • 1996",
-    "category": "TUNES"
+    "artist": "Howlin' Wolf",
+    "title": "Smokestack Lightnin'",
+    "album": "Moanin' in the Moonlight • 1959",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:01 am",
-      "artist": "Howlin' Wolf",
-      "title": "Smokestack Lightnin'"
-    },
     {
       "time": "1:04 am",
       "artist": "Arctic Monkeys",
@@ -26,9 +21,20 @@
       "time": "1:10 am",
       "artist": "Leon Bridges",
       "title": "Beyond"
+    },
+    {
+      "time": "1:14 am",
+      "artist": "CAKE",
+      "title": "I Will Survive"
     }
   ],
   "recent": [
+    {
+      "time": "1:00 am",
+      "artist": "Howlin' Wolf",
+      "title": "Smokestack Lightnin'",
+      "album": "Moanin' in the Moonlight • 1959"
+    },
     {
       "time": "12:56 am",
       "artist": "Beck",
@@ -167,11 +173,6 @@
       "time": "10:27 pm",
       "artist": "The Beach Boys",
       "title": "Don't Worry Baby"
-    },
-    {
-      "time": "10:24 pm",
-      "artist": "Elliott Smith",
-      "title": "Son of Sam"
     }
   ]
 }
