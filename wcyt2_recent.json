@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-21T09:51:45",
+  "updatedAt": "2026-12-21T09:51:55",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Bob Dylan",
+    "title": "I Want You",
+    "album": "Blonde on Blonde • 1966",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:52 am",
-      "artist": "Bob Dylan",
-      "title": "I Want You"
-    },
     {
       "time": "9:55 am",
       "artist": "Paul McCartney",
@@ -26,9 +21,20 @@
       "time": "10:03 am",
       "artist": "Concrete Blonde",
       "title": "Joey"
+    },
+    {
+      "time": "10:07 am",
+      "artist": "Donna Summer",
+      "title": "State of Independence"
     }
   ],
   "recent": [
+    {
+      "time": "9:51 am",
+      "artist": "Bob Dylan",
+      "title": "I Want You",
+      "album": "Blonde on Blonde • 1966"
+    },
     {
       "time": "9:47 am",
       "artist": "Aphex Twin",
@@ -153,11 +159,6 @@
       "time": "7:58 am",
       "artist": "OK Go",
       "title": "White Knuckles"
-    },
-    {
-      "time": "7:55 am",
-      "artist": "Four Tops",
-      "title": "Reach Out I'll Be There"
     }
   ]
 }
