@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-21T04:48:54",
+  "updatedAt": "2026-12-21T04:52:37",
   "now": {
-    "artist": "Blur",
-    "title": "Country House",
-    "album": "The Great Escape • 1995",
-    "category": "TUNES"
+    "artist": "The Flamingos",
+    "title": "I Only Have Eyes for You",
+    "album": "Flamingo Serenade • 1959",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:53 am",
-      "artist": "The Flamingos",
-      "title": "I Only Have Eyes for You"
-    },
     {
       "time": "4:56 am",
       "artist": "Beck",
@@ -26,9 +21,20 @@
       "time": "5:03 am",
       "artist": "Leon Bridges",
       "title": "Coming Home"
+    },
+    {
+      "time": "5:06 am",
+      "artist": "Celine Dion",
+      "title": "My Heart Will Go On"
     }
   ],
   "recent": [
+    {
+      "time": "4:52 am",
+      "artist": "The Flamingos",
+      "title": "I Only Have Eyes for You",
+      "album": "Flamingo Serenade • 1959"
+    },
     {
       "time": "4:48 am",
       "artist": "Blur",
@@ -157,11 +163,6 @@
       "time": "2:56 am",
       "artist": "Muddy Waters",
       "title": "Hoochie Coochie Man"
-    },
-    {
-      "time": "2:52 am",
-      "artist": "Brian McKnight",
-      "title": "Back At One"
     }
   ]
 }
