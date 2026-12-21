@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-21T09:04:37",
+  "updatedAt": "2026-12-21T09:08:25",
   "now": {
-    "artist": "Annie Lennox",
-    "title": "Walking On Broken Glass",
-    "album": "Diva • 1992",
+    "artist": "Fleetwood Mac",
+    "title": "Hold Me",
+    "album": "Mirage • 1982",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:08 am",
-      "artist": "Fleetwood Mac",
-      "title": "Hold Me"
-    },
     {
       "time": "9:12 am",
       "artist": "U2",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "9:08 am",
+      "artist": "Fleetwood Mac",
+      "title": "Hold Me",
+      "album": "Mirage • 1982"
+    },
     {
       "time": "9:04 am",
       "artist": "Annie Lennox",
@@ -162,11 +163,6 @@
       "time": "7:16 am",
       "artist": "Boston",
       "title": "Amanda"
-    },
-    {
-      "time": "7:10 am",
-      "artist": "David Bowie",
-      "title": "China Girl"
     }
   ]
 }
