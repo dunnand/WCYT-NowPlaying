@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-21T12:29:29",
+  "updatedAt": "2026-12-21T12:33:59",
   "now": {
-    "artist": "Led Zeppelin",
-    "title": "What Is and What Should Never Be",
-    "album": "Led Zeppelin II • 1969",
-    "category": "AUDIO"
+    "artist": "Superchunk",
+    "title": "The First Part",
+    "album": "Foolish • 1994",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "12:34 pm",
-      "artist": "Superchunk",
-      "title": "The First Part"
-    },
     {
       "time": "12:39 pm",
       "artist": "Elliott Smith",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "12:33 pm",
+      "artist": "Superchunk",
+      "title": "The First Part",
+      "album": "Foolish • 1994"
+    },
     {
       "time": "12:29 pm",
       "artist": "Led Zeppelin",
@@ -152,11 +153,6 @@
       "time": "10:36 am",
       "artist": "Alanis Morissette",
       "title": "Uninvited"
-    },
-    {
-      "time": "10:31 am",
-      "artist": "Red Hot Chili Peppers",
-      "title": "Dark Necessities"
     }
   ]
 }
