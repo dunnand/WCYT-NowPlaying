@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-21T14:22:58",
+  "updatedAt": "2026-12-21T14:27:30",
   "now": {
-    "artist": "Frank Sinatra",
-    "title": "My Way",
-    "album": "",
+    "artist": "Nina Simone",
+    "title": "Four Women",
+    "album": "Wild Is the Wind • 1966",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:27 pm",
-      "artist": "Nina Simone",
-      "title": "Four Women"
-    },
     {
       "time": "2:32 pm",
       "artist": "Van Morrison",
@@ -26,9 +21,20 @@
       "time": "2:39 pm",
       "artist": "Louis Armstrong & His All",
       "title": "Stars - Ain't Misbehavin'"
+    },
+    {
+      "time": "2:43 pm",
+      "artist": "MGMT",
+      "title": "Electric Feel"
     }
   ],
   "recent": [
+    {
+      "time": "2:27 pm",
+      "artist": "Nina Simone",
+      "title": "Four Women",
+      "album": "Wild Is the Wind • 1966"
+    },
     {
       "time": "2:22 pm",
       "artist": "Frank Sinatra",
@@ -154,11 +160,6 @@
       "time": "12:26 pm",
       "artist": "John Lennon",
       "title": "Instant Karma! (We All Shine On)"
-    },
-    {
-      "time": "12:21 pm",
-      "artist": "Joni Mitchell",
-      "title": "Cactus Tree"
     }
   ]
 }
