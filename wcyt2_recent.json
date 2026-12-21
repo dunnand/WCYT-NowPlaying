@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-21T12:41:28",
+  "updatedAt": "2026-12-21T12:44:27",
   "now": {
-    "artist": "Chuck Berry",
-    "title": "Sweet Little Sixteen",
-    "album": "One Dozen Berrys • 1958",
-    "category": "AUDIO"
+    "artist": "The Black Keys",
+    "title": "Girl Is On My Mind",
+    "album": "Rubber Factory • 2004",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "12:44 pm",
-      "artist": "The Black Keys",
-      "title": "Girl Is On My Mind"
-    },
     {
       "time": "12:48 pm",
       "artist": "Leonard Cohen",
@@ -21,9 +16,20 @@
       "time": "12:51 pm",
       "artist": "SAULT",
       "title": "Don't Waste My Time"
+    },
+    {
+      "time": "12:55 pm",
+      "artist": "Black Crowes",
+      "title": "She Talks To Angels"
     }
   ],
   "recent": [
+    {
+      "time": "12:44 pm",
+      "artist": "The Black Keys",
+      "title": "Girl Is On My Mind",
+      "album": "Rubber Factory • 2004"
+    },
     {
       "time": "12:41 pm",
       "artist": "Chuck Berry",
@@ -150,11 +156,6 @@
       "time": "10:46 am",
       "artist": "Grandaddy",
       "title": "Now It's On"
-    },
-    {
-      "time": "10:43 am",
-      "artist": "Elvis Presley",
-      "title": "Don't"
     }
   ]
 }
