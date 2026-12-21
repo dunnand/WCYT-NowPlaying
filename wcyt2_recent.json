@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-21T13:52:04",
+  "updatedAt": "2026-12-21T13:55:39",
   "now": {
-    "artist": "Radiohead",
-    "title": "Burn the Witch",
-    "album": "A Moon Shaped Pool • 2016",
-    "category": "AUDIO"
+    "artist": "Ride",
+    "title": "Taste",
+    "album": "Nowhere • 1990",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "1:56 pm",
-      "artist": "Ride",
-      "title": "Taste"
-    },
     {
       "time": "1:59 pm",
       "artist": "Soundgarden",
@@ -26,9 +21,20 @@
       "time": "2:08 pm",
       "artist": "Adolescents",
       "title": "Amoeba"
+    },
+    {
+      "time": "2:11 pm",
+      "artist": "Arctic Monkeys",
+      "title": "Body Paint"
     }
   ],
   "recent": [
+    {
+      "time": "1:55 pm",
+      "artist": "Ride",
+      "title": "Taste",
+      "album": "Nowhere • 1990"
+    },
     {
       "time": "1:52 pm",
       "artist": "Radiohead",
@@ -172,12 +178,6 @@
       "artist": "Joni Mitchell",
       "title": "Cactus Tree",
       "album": "Song to a Seagull • 1968"
-    },
-    {
-      "time": "12:15 pm",
-      "artist": "Bob Marley and the Wailers",
-      "title": "Stir It Up",
-      "album": "Catch A Fire • 1973"
     }
   ]
 }
