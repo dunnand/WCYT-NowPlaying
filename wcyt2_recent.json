@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-21T07:31:02",
+  "updatedAt": "2026-12-21T07:35:24",
   "now": {
-    "artist": "Fruit Bats",
-    "title": "When U Love Somebody",
-    "album": "Mouthfuls • 2003",
-    "category": "TUNES"
+    "artist": "The Jimi Hendrix Experience",
+    "title": "Bold as Love",
+    "album": "Axis: Bold as Love • 1967",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:35 am",
-      "artist": "The Jimi Hendrix Experience",
-      "title": "Bold as Love"
-    },
     {
       "time": "7:39 am",
       "artist": "Madonna",
@@ -34,6 +29,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "7:35 am",
+      "artist": "The Jimi Hendrix Experience",
+      "title": "Bold as Love",
+      "album": "Axis: Bold as Love • 1967"
+    },
     {
       "time": "7:31 am",
       "artist": "Fruit Bats",
@@ -177,12 +178,6 @@
       "artist": "Muse",
       "title": "Madness",
       "album": "The 2nd Law • 2012"
-    },
-    {
-      "time": "5:57 am",
-      "artist": "Donovan",
-      "title": "Mellow Yellow",
-      "album": "Mellow Yellow • 1967"
     }
   ]
 }
