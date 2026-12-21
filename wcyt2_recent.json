@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-20T22:14:36",
+  "updatedAt": "2026-12-20T22:18:34",
   "now": {
-    "artist": "Aerosmith",
-    "title": "Crazy",
-    "album": "Get a Grip • 1994",
+    "artist": "Ray Charles",
+    "title": "What'd I Say, Pt. 1 & 2",
+    "album": "single • 1959",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:19 pm",
-      "artist": "Ray Charles",
-      "title": "What'd I Say, Pt. 1 & 2"
-    },
     {
       "time": "10:24 pm",
       "artist": "Elliott Smith",
@@ -26,9 +21,20 @@
       "time": "10:29 pm",
       "artist": "Kendrick Lamar",
       "title": "i"
+    },
+    {
+      "time": "10:32 pm",
+      "artist": "The Flaming Lips",
+      "title": "This Here Giraffe"
     }
   ],
   "recent": [
+    {
+      "time": "10:18 pm",
+      "artist": "Ray Charles",
+      "title": "What'd I Say, Pt. 1 & 2",
+      "album": "single • 1959"
+    },
     {
       "time": "10:14 pm",
       "artist": "Aerosmith",
@@ -167,11 +173,6 @@
       "time": "8:29 pm",
       "artist": "Standells",
       "title": "Dirty Water"
-    },
-    {
-      "time": "8:25 pm",
-      "artist": "Damien Jurado",
-      "title": "Bad Dreams"
     }
   ]
 }
