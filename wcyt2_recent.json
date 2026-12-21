@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-20T20:03:48",
+  "updatedAt": "2026-12-20T20:03:58",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Audioslave",
+    "title": "Show Me How to Live",
+    "album": "Audioslave • 2002",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:04 pm",
-      "artist": "Audioslave",
-      "title": "Show Me How to Live"
-    },
     {
       "time": "8:08 pm",
       "artist": "Bob Dylan",
@@ -26,9 +21,20 @@
       "time": "8:18 pm",
       "artist": "Madonna",
       "title": "Beautiful Stranger"
+    },
+    {
+      "time": "8:22 pm",
+      "artist": "Bobby Darin",
+      "title": "Beyond the Sea"
     }
   ],
   "recent": [
+    {
+      "time": "8:03 pm",
+      "artist": "Audioslave",
+      "title": "Show Me How to Live",
+      "album": "Audioslave • 2002"
+    },
     {
       "time": "7:59 pm",
       "artist": "Elton John",
@@ -153,11 +159,6 @@
       "time": "6:08 pm",
       "artist": "Aerosmith",
       "title": "Sweet Emotion"
-    },
-    {
-      "time": "6:04 pm",
-      "artist": "James Brown",
-      "title": "It's a Man's Man's World"
     }
   ]
 }
