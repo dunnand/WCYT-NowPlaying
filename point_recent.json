@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-21T05:27:03",
+  "updatedAt": "2026-12-21T05:27:17",
   "now": {
-    "artist": "",
-    "title": "",
-    "album": "",
-    "category": "PRE"
+    "artist": "Unknown Mortal Orchestra",
+    "title": "Layla",
+    "album": "V • 2023",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:27 am",
-      "artist": "Unknown Mortal Orchestra",
-      "title": "Layla"
-    },
     {
       "time": "5:31 am",
       "artist": "Cindy Lee",
@@ -26,9 +21,20 @@
       "time": "5:42 am",
       "artist": "The White Stripes",
       "title": "There's No Home for You Here"
+    },
+    {
+      "time": "5:46 am",
+      "artist": "brakence",
+      "title": "cbd"
     }
   ],
   "recent": [
+    {
+      "time": "5:27 am",
+      "artist": "Unknown Mortal Orchestra",
+      "title": "Layla",
+      "album": "V • 2023"
+    },
     {
       "time": "5:23 am",
       "artist": "Andy Shauf",
@@ -157,11 +163,6 @@
       "time": "3:49 am",
       "artist": "Militarie Gun",
       "title": "B A D I D E A"
-    },
-    {
-      "time": "3:46 am",
-      "artist": "Toro y Moi",
-      "title": "Fading"
     }
   ]
 }
