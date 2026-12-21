@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-21T17:37:51",
+  "updatedAt": "2026-12-21T17:42:17",
   "now": {
-    "artist": "Joanna Newsom",
-    "title": "Sprout and the Bean",
-    "album": "The Milk Eyed Mender • 2004",
-    "category": "TUNES"
+    "artist": "Leonard Cohen",
+    "title": "Hey, That's No Way to Say Goodbye",
+    "album": "Songs of Leonard Cohen • 1967",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:42 pm",
-      "artist": "Leonard Cohen",
-      "title": "Hey, That's No Way to Say Goodbye"
-    },
     {
       "time": "5:45 pm",
       "artist": "The Killers",
@@ -21,9 +16,25 @@
       "time": "5:49 pm",
       "artist": "Bjork",
       "title": "Venus as a Boy"
+    },
+    {
+      "time": "5:54 pm",
+      "artist": "Cat Power",
+      "title": "Nude as the News"
+    },
+    {
+      "time": "5:58 pm",
+      "artist": "Sonic Youth",
+      "title": "Death Valley '69 (feat. Lydia Lunch)"
     }
   ],
   "recent": [
+    {
+      "time": "5:42 pm",
+      "artist": "Leonard Cohen",
+      "title": "Hey, That's No Way to Say Goodbye",
+      "album": "Songs of Leonard Cohen • 1967"
+    },
     {
       "time": "5:37 pm",
       "artist": "Joanna Newsom",
@@ -167,12 +178,6 @@
       "artist": "Lizzo",
       "title": "Special",
       "album": "Special • 2022"
-    },
-    {
-      "time": "4:07 pm",
-      "artist": "The Dead Milkmen",
-      "title": "Punk Rock Girl",
-      "album": "Beelzebubba • 1988"
     }
   ]
 }
