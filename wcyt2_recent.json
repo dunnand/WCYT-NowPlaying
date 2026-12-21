@@ -1,19 +1,30 @@
 {
-  "updatedAt": "2026-12-20T23:04:45",
+  "updatedAt": "2026-12-20T23:10:36",
   "now": {
-    "artist": "Kamasi Washington",
-    "title": "Street Fighter Mas",
-    "album": "Heaven and Earth • 2018",
+    "artist": "T. Rex",
+    "title": "Metal Guru",
+    "album": "The Slider • 1972",
     "category": "AUDIO"
   },
   "comingUp": [
     {
-      "time": "11:11 pm",
+      "time": "11:13 pm",
+      "artist": "Kamasi Washington",
+      "title": "Street Fighter Mas"
+    },
+    {
+      "time": "11:19 pm",
       "artist": "T. Rex",
       "title": "Metal Guru"
     }
   ],
   "recent": [
+    {
+      "time": "11:10 pm",
+      "artist": "T. Rex",
+      "title": "Metal Guru",
+      "album": "The Slider • 1972"
+    },
     {
       "time": "11:04 pm",
       "artist": "Kamasi Washington",
@@ -135,11 +146,6 @@
       "time": "9:20 pm",
       "artist": "Sister Rosetta Tharpe",
       "title": "Precious Memories"
-    },
-    {
-      "time": "9:16 pm",
-      "artist": "Hootie & The Blowfish",
-      "title": "Only Wanna Be With You"
     }
   ]
 }
