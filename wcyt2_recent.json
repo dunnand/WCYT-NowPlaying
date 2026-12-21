@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-20T19:51:53",
+  "updatedAt": "2026-12-20T19:55:52",
   "now": {
-    "artist": "Weezer",
-    "title": "Hero",
-    "album": "Van Weezer • 2021",
+    "artist": "Dave Loggins",
+    "title": "Please Come To Boston",
+    "album": "Apprentice • 1974",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:56 pm",
-      "artist": "Dave Loggins",
-      "title": "Please Come To Boston"
-    },
     {
       "time": "8:00 pm",
       "artist": "Elton John",
@@ -21,9 +16,25 @@
       "time": "8:04 pm",
       "artist": "Audioslave",
       "title": "Show Me How to Live"
+    },
+    {
+      "time": "8:08 pm",
+      "artist": "Bob Dylan",
+      "title": "I Shall Be Free"
+    },
+    {
+      "time": "8:13 pm",
+      "artist": "Blur",
+      "title": "Coffee & TV"
     }
   ],
   "recent": [
+    {
+      "time": "7:55 pm",
+      "artist": "Dave Loggins",
+      "title": "Please Come To Boston",
+      "album": "Apprentice • 1974"
+    },
     {
       "time": "7:51 pm",
       "artist": "Weezer",
@@ -146,11 +157,6 @@
       "time": "5:59 pm",
       "artist": "Contortions",
       "title": "Contort Yourself"
-    },
-    {
-      "time": "5:56 pm",
-      "artist": "Taylor Swift",
-      "title": "Anti-Hero"
     }
   ]
 }
