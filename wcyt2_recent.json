@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-21T07:10:20",
+  "updatedAt": "2026-12-21T07:10:32",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "David Bowie",
+    "title": "China Girl",
+    "album": "Lets Dance • 1983",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:10 am",
-      "artist": "David Bowie",
-      "title": "China Girl"
-    },
     {
       "time": "7:16 am",
       "artist": "Boston",
@@ -26,9 +21,20 @@
       "time": "7:25 am",
       "artist": "Bellamy Brothers",
       "title": "Let Your Love Flow"
+    },
+    {
+      "time": "7:28 am",
+      "artist": "Ace",
+      "title": "How Long"
     }
   ],
   "recent": [
+    {
+      "time": "7:10 am",
+      "artist": "David Bowie",
+      "title": "China Girl",
+      "album": "Lets Dance • 1983"
+    },
     {
       "time": "7:06 am",
       "artist": "Lenny Kravitz",
@@ -172,12 +178,6 @@
       "artist": "Lana Del Rey",
       "title": "Brooklyn Baby",
       "album": "Ultraviolence • 2014"
-    },
-    {
-      "time": "5:34 am",
-      "artist": "Avril Lavigne",
-      "title": "Complicated",
-      "album": "Let Go • 2002"
     }
   ]
 }
