@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-21T16:12:51",
+  "updatedAt": "2026-12-21T16:17:01",
   "now": {
-    "artist": "Wire",
-    "title": "Eardrum Buzz",
-    "album": "Pink Flag • 1977",
+    "artist": "The Jimi Hendrix Experience",
+    "title": "Hey Joe",
+    "album": "Are You Experienced • 1967",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:17 pm",
-      "artist": "The Jimi Hendrix Experience",
-      "title": "Hey Joe"
-    },
     {
       "time": "4:20 pm",
       "artist": "AC/DC",
@@ -26,9 +21,20 @@
       "time": "4:28 pm",
       "artist": "Nirvana.",
       "title": "Smells Like Teen Spirit"
+    },
+    {
+      "time": "4:33 pm",
+      "artist": "311",
+      "title": "Down"
     }
   ],
   "recent": [
+    {
+      "time": "4:16 pm",
+      "artist": "The Jimi Hendrix Experience",
+      "title": "Hey Joe",
+      "album": "Are You Experienced • 1967"
+    },
     {
       "time": "4:12 pm",
       "artist": "Wire",
@@ -163,11 +169,6 @@
       "time": "2:23 pm",
       "artist": "Frank Sinatra",
       "title": "My Way"
-    },
-    {
-      "time": "2:19 pm",
-      "artist": "Bob Dylan",
-      "title": "It Ain't Me Babe"
     }
   ]
 }
