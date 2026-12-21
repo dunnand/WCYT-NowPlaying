@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-21T11:31:47",
+  "updatedAt": "2026-12-21T11:34:28",
   "now": {
-    "artist": "The Jimi Hendrix Experience",
-    "title": "Purple Haze",
-    "album": "Are You Experienced • 1967",
+    "artist": "David Bowie",
+    "title": "I'm Afraid of Americans",
+    "album": "",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "11:34 am",
-      "artist": "David Bowie",
-      "title": "I'm Afraid of Americans"
-    },
     {
       "time": "11:39 am",
       "artist": "Pavement",
@@ -26,9 +21,20 @@
       "time": "11:45 am",
       "artist": "Missy Elliott",
       "title": "Get Ur Freak On"
+    },
+    {
+      "time": "11:49 am",
+      "artist": "The Decemberists",
+      "title": "Sons & Daughters"
     }
   ],
   "recent": [
+    {
+      "time": "11:34 am",
+      "artist": "David Bowie",
+      "title": "I'm Afraid of Americans",
+      "album": ""
+    },
     {
       "time": "11:31 am",
       "artist": "The Jimi Hendrix Experience",
@@ -172,12 +178,6 @@
       "artist": "The Chemical Brothers",
       "title": "Setting Sun",
       "album": "Dig Your Own Hole • 1997"
-    },
-    {
-      "time": "9:54 am",
-      "artist": "Paul McCartney",
-      "title": "New",
-      "album": "New • 2013"
     }
   ]
 }
