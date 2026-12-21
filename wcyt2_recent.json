@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-20T21:57:09",
+  "updatedAt": "2026-12-20T22:02:21",
   "now": {
-    "artist": "Curtis Mayfield",
-    "title": "Future Shock",
-    "album": "Back to the World • 1973",
+    "artist": "Dave Matthews",
+    "title": "Save Me",
+    "album": "Some Devil • 2003",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:02 pm",
-      "artist": "Dave Matthews",
-      "title": "Save Me"
-    },
     {
       "time": "10:06 pm",
       "artist": "The Jimi Hendrix Experience",
@@ -31,9 +26,20 @@
       "time": "10:19 pm",
       "artist": "Ray Charles",
       "title": "What'd I Say, Pt. 1 & 2"
+    },
+    {
+      "time": "10:24 pm",
+      "artist": "Elliott Smith",
+      "title": "Son of Sam"
     }
   ],
   "recent": [
+    {
+      "time": "10:02 pm",
+      "artist": "Dave Matthews",
+      "title": "Save Me",
+      "album": "Some Devil • 2003"
+    },
     {
       "time": "9:57 pm",
       "artist": "Curtis Mayfield",
@@ -168,11 +174,6 @@
       "time": "8:13 pm",
       "artist": "Blur",
       "title": "Coffee & TV"
-    },
-    {
-      "time": "8:08 pm",
-      "artist": "Bob Dylan",
-      "title": "I Shall Be Free"
     }
   ]
 }
