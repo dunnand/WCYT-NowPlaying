@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-21T09:11:58",
+  "updatedAt": "2026-12-21T09:12:09",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "U2",
+    "title": "With Or Without You",
+    "album": "The Joshua Tree • 1987",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:12 am",
-      "artist": "U2",
-      "title": "With Or Without You"
-    },
     {
       "time": "9:17 am",
       "artist": "Beyonce",
@@ -26,9 +21,20 @@
       "time": "9:25 am",
       "artist": "Elton John",
       "title": "Levon"
+    },
+    {
+      "time": "9:31 am",
+      "artist": "Arctic Monkeys",
+      "title": "When the Sun Goes Down"
     }
   ],
   "recent": [
+    {
+      "time": "9:12 am",
+      "artist": "U2",
+      "title": "With Or Without You",
+      "album": "The Joshua Tree • 1987"
+    },
     {
       "time": "9:08 am",
       "artist": "Fleetwood Mac",
@@ -163,11 +169,6 @@
       "time": "7:20 am",
       "artist": "Christine and the Queens",
       "title": "People, I've been sad"
-    },
-    {
-      "time": "7:16 am",
-      "artist": "Boston",
-      "title": "Amanda"
     }
   ]
 }
