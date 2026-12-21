@@ -1,19 +1,14 @@
 {
-  "updatedAt": "2026-12-21T00:27:27",
+  "updatedAt": "2026-12-21T00:31:19",
   "now": {
-    "artist": "ZZ Top",
-    "title": "Gimme All Your Lovin'",
-    "album": "Eliminator • 1983",
+    "artist": "Bleachers",
+    "title": "Rollercoaster",
+    "album": "",
     "category": "AUDIO"
   },
   "comingUp": [
     {
-      "time": "12:31 am",
-      "artist": "Bleachers",
-      "title": "Rollercoaster"
-    },
-    {
-      "time": "12:35 am",
+      "time": "12:34 am",
       "artist": "The Velvet Underground",
       "title": "Rock & Roll"
     },
@@ -21,9 +16,20 @@
       "time": "12:39 am",
       "artist": "Bob Dylan",
       "title": "Girl From the North Country"
+    },
+    {
+      "time": "12:43 am",
+      "artist": "David Soul",
+      "title": "Don't Give Up On Us"
     }
   ],
   "recent": [
+    {
+      "time": "12:31 am",
+      "artist": "Bleachers",
+      "title": "Rollercoaster",
+      "album": ""
+    },
     {
       "time": "12:27 am",
       "artist": "ZZ Top",
@@ -155,11 +161,6 @@
       "time": "9:57 pm",
       "artist": "Curtis Mayfield",
       "title": "Future Shock"
-    },
-    {
-      "time": "9:54 pm",
-      "artist": "Commodores",
-      "title": "Brick House"
     }
   ]
 }
