@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-21T00:04:53",
+  "updatedAt": "2026-12-21T00:05:03",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Audioslave",
+    "title": "Like a Stone",
+    "album": "Audioslave • 2002",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:05 am",
-      "artist": "Audioslave",
-      "title": "Like a Stone"
-    },
     {
       "time": "12:10 am",
       "artist": "The Black Keys",
@@ -26,9 +21,20 @@
       "time": "12:18 am",
       "artist": "The Magnetic Fields",
       "title": "All My Little Words"
+    },
+    {
+      "time": "12:20 am",
+      "artist": "A Tribe Called Quest",
+      "title": "Buggin' Out"
     }
   ],
   "recent": [
+    {
+      "time": "12:05 am",
+      "artist": "Audioslave",
+      "title": "Like a Stone",
+      "album": "Audioslave • 2002"
+    },
     {
       "time": "12:01 am",
       "artist": "Gorillaz",
@@ -153,11 +159,6 @@
       "time": "9:31 pm",
       "artist": "Moses Sumney",
       "title": "Bless Me"
-    },
-    {
-      "time": "9:28 pm",
-      "artist": "MC5",
-      "title": "Kick Out the Jams"
     }
   ]
 }
