@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-21T05:50:54",
+  "updatedAt": "2026-12-21T05:53:35",
   "now": {
-    "artist": "Elvis Presley",
-    "title": "Love Me Tender",
-    "album": "Love Me Tender • 1956",
-    "category": "AUDIO"
+    "artist": "Cat Power",
+    "title": "Lived in Bars",
+    "album": "The Greatest • 2006",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "5:53 am",
-      "artist": "Cat Power",
-      "title": "Lived in Bars"
-    },
     {
       "time": "5:57 am",
       "artist": "Donovan",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "5:53 am",
+      "artist": "Cat Power",
+      "title": "Lived in Bars",
+      "album": "The Greatest • 2006"
+    },
     {
       "time": "5:50 am",
       "artist": "Elvis Presley",
@@ -158,11 +159,6 @@
       "time": "3:54 am",
       "artist": "Nat King Cole",
       "title": "It's Only A Paper Moon"
-    },
-    {
-      "time": "3:50 am",
-      "artist": "Everclear",
-      "title": "So Much For The Afterglow"
     }
   ]
 }
