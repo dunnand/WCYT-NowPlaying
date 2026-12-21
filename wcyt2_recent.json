@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-21T05:02:38",
+  "updatedAt": "2026-12-21T05:05:55",
   "now": {
-    "artist": "Leon Bridges",
-    "title": "Coming Home",
-    "album": "Coming Home • 2015",
+    "artist": "Celine Dion",
+    "title": "My Heart Will Go On",
+    "album": "Let's Talk About Love • 1997",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:06 am",
-      "artist": "Celine Dion",
-      "title": "My Heart Will Go On"
-    },
     {
       "time": "5:11 am",
       "artist": "Dinosaur Jr.",
@@ -21,9 +16,20 @@
       "time": "5:15 am",
       "artist": "Gang Starr",
       "title": "Words I Manifest"
+    },
+    {
+      "time": "5:20 am",
+      "artist": "Barry Manilow",
+      "title": "I Made It Through The Rain"
     }
   ],
   "recent": [
+    {
+      "time": "5:05 am",
+      "artist": "Celine Dion",
+      "title": "My Heart Will Go On",
+      "album": "Let's Talk About Love • 1997"
+    },
     {
       "time": "5:02 am",
       "artist": "Leon Bridges",
@@ -156,11 +162,6 @@
       "time": "3:10 am",
       "artist": "The Brian Jonestown Massacre",
       "title": "Anenome"
-    },
-    {
-      "time": "3:05 am",
-      "artist": "Moses Sumney",
-      "title": "Virile"
     }
   ]
 }
