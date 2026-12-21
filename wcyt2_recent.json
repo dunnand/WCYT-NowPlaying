@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-21T12:15:31",
+  "updatedAt": "2026-12-21T12:15:58",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Bob Marley and the Wailers",
+    "title": "Stir It Up",
+    "album": "Catch A Fire • 1973",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:16 pm",
-      "artist": "Bob Marley and the Wailers",
-      "title": "Stir It Up"
-    },
     {
       "time": "12:21 pm",
       "artist": "Joni Mitchell",
@@ -26,9 +21,20 @@
       "time": "12:29 pm",
       "artist": "Led Zeppelin",
       "title": "What Is and What Should Never Be"
+    },
+    {
+      "time": "12:34 pm",
+      "artist": "Superchunk",
+      "title": "The First Part"
     }
   ],
   "recent": [
+    {
+      "time": "12:15 pm",
+      "artist": "Bob Marley and the Wailers",
+      "title": "Stir It Up",
+      "album": "Catch A Fire • 1973"
+    },
     {
       "time": "11:49 am",
       "artist": "The Decemberists",
@@ -148,11 +154,6 @@
       "time": "10:19 am",
       "artist": "Boards of Canada",
       "title": "1969"
-    },
-    {
-      "time": "10:15 am",
-      "artist": "American Football",
-      "title": "Uncomfortably Numb (feat. Hayley Williams)"
     }
   ]
 }
