@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-21T01:00:58",
+  "updatedAt": "2026-12-21T01:04:00",
   "now": {
-    "artist": "Howlin' Wolf",
-    "title": "Smokestack Lightnin'",
-    "album": "Moanin' in the Moonlight • 1959",
-    "category": "AUDIO"
+    "artist": "Arctic Monkeys",
+    "title": "Brianstorm",
+    "album": "Favourite Worst Nightmare • 2007",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "1:04 am",
-      "artist": "Arctic Monkeys",
-      "title": "Brianstorm"
-    },
     {
       "time": "1:07 am",
       "artist": "Donovan",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "1:04 am",
+      "artist": "Arctic Monkeys",
+      "title": "Brianstorm",
+      "album": "Favourite Worst Nightmare • 2007"
+    },
     {
       "time": "1:00 am",
       "artist": "Howlin' Wolf",
@@ -168,11 +169,6 @@
       "time": "10:29 pm",
       "artist": "Kendrick Lamar",
       "title": "i"
-    },
-    {
-      "time": "10:27 pm",
-      "artist": "The Beach Boys",
-      "title": "Don't Worry Baby"
     }
   ]
 }
