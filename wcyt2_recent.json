@@ -1,29 +1,35 @@
 {
-  "updatedAt": "2026-12-22T04:54:00",
+  "updatedAt": "2026-12-22T04:57:00",
   "now": {
-    "artist": "Kingston Trio",
-    "title": "Tom Dooley",
-    "album": "Tom Dooley • 1958",
-    "category": "AUDIO"
+    "artist": "Interpol",
+    "title": "Roland",
+    "album": "Turn on the Bright Lights • 2002",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "4:57 am",
-      "artist": "Interpol",
-      "title": "Roland"
-    },
     {
       "time": "5:01 am",
       "artist": "Bob Dylan",
       "title": "John Wesley Harding"
     },
     {
-      "time": "5:04 am",
+      "time": "5:03 am",
       "artist": "Train",
       "title": "Drive By"
+    },
+    {
+      "time": "5:07 am",
+      "artist": "Sting",
+      "title": "If I Ever Lose My Faith In You"
     }
   ],
   "recent": [
+    {
+      "time": "4:57 am",
+      "artist": "Interpol",
+      "title": "Roland",
+      "album": "Turn on the Bright Lights • 2002"
+    },
     {
       "time": "4:53 am",
       "artist": "Kingston Trio",
@@ -150,11 +156,6 @@
       "time": "3:05 am",
       "artist": "Buffalo Springfield",
       "title": "Mr. Soul"
-    },
-    {
-      "time": "3:01 am",
-      "artist": "Phoenix",
-      "title": "If I Ever Feel Better"
     }
   ]
 }
