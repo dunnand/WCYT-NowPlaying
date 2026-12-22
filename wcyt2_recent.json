@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-22T11:34:12",
+  "updatedAt": "2026-12-22T11:39:15",
   "now": {
-    "artist": "Weezer",
-    "title": "Undone - The Sweater Song",
-    "album": "Weezer • 1994",
-    "category": "AUDIO"
+    "artist": "Blur",
+    "title": "Parklife",
+    "album": "Parklife • 1994",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "11:39 am",
-      "artist": "Blur",
-      "title": "Parklife"
-    },
     {
       "time": "11:42 am",
       "artist": "Taylor Swift",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "11:39 am",
+      "artist": "Blur",
+      "title": "Parklife",
+      "album": "Parklife • 1994"
+    },
     {
       "time": "11:34 am",
       "artist": "Weezer",
@@ -172,12 +173,6 @@
       "artist": "Grandaddy",
       "title": "A.M. 180",
       "album": "Under the Western Freeway • 1997"
-    },
-    {
-      "time": "9:58 am",
-      "artist": "Green Day",
-      "title": "Welcome to Paradise",
-      "album": "Dookie • 1994"
     }
   ]
 }
