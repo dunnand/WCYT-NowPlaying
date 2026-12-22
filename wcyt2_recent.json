@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-22T00:35:22",
+  "updatedAt": "2026-12-22T00:35:32",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Don Cherry",
+    "title": "Brown Rice",
+    "album": "Don Cherry • 1975",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:35 am",
-      "artist": "Don Cherry",
-      "title": "Brown Rice"
-    },
     {
       "time": "12:41 am",
       "artist": "Queen",
@@ -26,9 +21,20 @@
       "time": "12:49 am",
       "artist": "Paul Anka",
       "title": "Puppy Love"
+    },
+    {
+      "time": "12:52 am",
+      "artist": "Pearl Jam",
+      "title": "Immortality"
     }
   ],
   "recent": [
+    {
+      "time": "12:35 am",
+      "artist": "Don Cherry",
+      "title": "Brown Rice",
+      "album": "Don Cherry • 1975"
+    },
     {
       "time": "12:31 am",
       "artist": "Beyonce",
@@ -166,11 +172,6 @@
       "time": "10:02 pm",
       "artist": "Weezer",
       "title": "A Little Bit Of Love"
-    },
-    {
-      "time": "9:57 pm",
-      "artist": "Foreigner",
-      "title": "Waiting For A Girl Like You"
     }
   ]
 }
