@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-22T16:20:54",
+  "updatedAt": "2026-12-22T16:26:51",
   "now": {
-    "artist": "Bob Dylan",
-    "title": "Like a Rolling Stone",
-    "album": "Highway 61 Revisited • 1965",
+    "artist": "The Four Seasons",
+    "title": "December, 1963 (Oh, What a Night)",
+    "album": "Who Loves You • 1975",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:27 pm",
-      "artist": "The Four Seasons",
-      "title": "December, 1963 (Oh, What a Night)"
-    },
     {
       "time": "4:30 pm",
       "artist": "Rod Stewart",
@@ -26,9 +21,20 @@
       "time": "4:37 pm",
       "artist": "*NSYNC",
       "title": "It's Gonna Be Me"
+    },
+    {
+      "time": "4:41 pm",
+      "artist": "The Hold Steady",
+      "title": "Stuck Between Stations"
     }
   ],
   "recent": [
+    {
+      "time": "4:26 pm",
+      "artist": "The Four Seasons",
+      "title": "December, 1963 (Oh, What a Night)",
+      "album": "Who Loves You • 1975"
+    },
     {
       "time": "4:20 pm",
       "artist": "Bob Dylan",
@@ -152,11 +158,6 @@
       "time": "2:30 pm",
       "artist": "Kenny Loggins",
       "title": "Whenever I Call You \"Friend\""
-    },
-    {
-      "time": "2:25 pm",
-      "artist": "The Band",
-      "title": "Tears of Rage"
     }
   ]
 }
