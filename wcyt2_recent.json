@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-22T08:30:50",
+  "updatedAt": "2026-12-22T08:35:18",
   "now": {
-    "artist": "Peter Bjorn and John",
-    "title": "Young Folk",
-    "album": "Writer's Block • 2006",
-    "category": "TUNES"
+    "artist": "Os Mutantes",
+    "title": "Panis et circenses",
+    "album": "Os Mutantes • 1968",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:35 am",
-      "artist": "Os Mutantes",
-      "title": "Panis et circenses"
-    },
     {
       "time": "8:39 am",
       "artist": "The Band",
@@ -26,9 +21,20 @@
       "time": "8:48 am",
       "artist": "Jerry Butler And The Impressions",
       "title": "For Your Precious Love"
+    },
+    {
+      "time": "8:51 am",
+      "artist": "Modest Mouse",
+      "title": "Paper Thin Walls"
     }
   ],
   "recent": [
+    {
+      "time": "8:35 am",
+      "artist": "Os Mutantes",
+      "title": "Panis et circenses",
+      "album": "Os Mutantes • 1968"
+    },
     {
       "time": "8:30 am",
       "artist": "Peter Bjorn and John",
@@ -149,11 +155,6 @@
       "time": "6:46 am",
       "artist": "Luther Vandross",
       "title": "Power Of Love/Love Power"
-    },
-    {
-      "time": "6:43 am",
-      "artist": "Chicago",
-      "title": "25 Or 6 To 4"
     }
   ]
 }
