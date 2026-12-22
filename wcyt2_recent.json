@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-21T19:15:37",
+  "updatedAt": "2026-12-21T19:20:09",
   "now": {
-    "artist": "Modest Mouse",
-    "title": "The World At Large",
-    "album": "Good News for People Who Love Bad News • 2004",
-    "category": "TUNES"
+    "artist": "Nick Drake",
+    "title": "Time Has Told Me",
+    "album": "Five Leaves Left • 1969",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:20 pm",
-      "artist": "Nick Drake",
-      "title": "Time Has Told Me"
-    },
     {
       "time": "7:24 pm",
       "artist": "Labi Siffre",
@@ -26,9 +21,20 @@
       "time": "7:34 pm",
       "artist": "Dell",
       "title": "Vikings - Come Go With Me"
+    },
+    {
+      "time": "7:37 pm",
+      "artist": "Mew",
+      "title": "Special"
     }
   ],
   "recent": [
+    {
+      "time": "7:20 pm",
+      "artist": "Nick Drake",
+      "title": "Time Has Told Me",
+      "album": "Five Leaves Left • 1969"
+    },
     {
       "time": "7:15 pm",
       "artist": "Modest Mouse",
@@ -172,12 +178,6 @@
       "artist": "The Killers",
       "title": "Runaways",
       "album": "Battle Born • 2012"
-    },
-    {
-      "time": "5:42 pm",
-      "artist": "Leonard Cohen",
-      "title": "Hey, That's No Way to Say Goodbye",
-      "album": "Songs of Leonard Cohen • 1967"
     }
   ]
 }
