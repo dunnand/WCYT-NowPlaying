@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-22T15:58:18",
+  "updatedAt": "2026-12-22T15:58:28",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "James Brown",
+    "title": "Living In America",
+    "album": "Rocky IV Soundtrack • 1985",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:58 pm",
-      "artist": "James Brown",
-      "title": "Living In America"
-    },
     {
       "time": "4:02 pm",
       "artist": "De La Soul",
@@ -26,9 +21,20 @@
       "time": "4:09 pm",
       "artist": "The Guess Who",
       "title": "American Woman"
+    },
+    {
+      "time": "4:13 pm",
+      "artist": "Manfred Mann's Earth Band",
+      "title": "Blinded By The Light"
     }
   ],
   "recent": [
+    {
+      "time": "3:58 pm",
+      "artist": "James Brown",
+      "title": "Living In America",
+      "album": "Rocky IV Soundtrack • 1985"
+    },
     {
       "time": "3:53 pm",
       "artist": "Phil Collins",
@@ -170,11 +176,6 @@
       "time": "2:04 pm",
       "artist": "Ministry",
       "title": "Stigmata"
-    },
-    {
-      "time": "2:00 pm",
-      "artist": "Paul Young",
-      "title": "Oh Girl"
     }
   ]
 }
