@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-22T16:37:23",
+  "updatedAt": "2026-12-22T16:40:34",
   "now": {
-    "artist": "*NSYNC",
-    "title": "It's Gonna Be Me",
-    "album": "No Strings Attached • 2000",
-    "category": "AUDIO"
+    "artist": "The Hold Steady",
+    "title": "Stuck Between Stations",
+    "album": "Boys and Girls in America • 2006",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "4:40 pm",
-      "artist": "The Hold Steady",
-      "title": "Stuck Between Stations"
-    },
     {
       "time": "4:45 pm",
       "artist": "Radiohead",
@@ -26,9 +21,20 @@
       "time": "4:51 pm",
       "artist": "Elliott Smith",
       "title": "Cupid's Trick"
+    },
+    {
+      "time": "4:54 pm",
+      "artist": "Genesis",
+      "title": "Land Of Confusion"
     }
   ],
   "recent": [
+    {
+      "time": "4:40 pm",
+      "artist": "The Hold Steady",
+      "title": "Stuck Between Stations",
+      "album": "Boys and Girls in America • 2006"
+    },
     {
       "time": "4:37 pm",
       "artist": "*NSYNC",
@@ -156,11 +162,6 @@
       "time": "2:44 pm",
       "artist": "of Montreal",
       "title": "Suffer for Fashion"
-    },
-    {
-      "time": "2:41 pm",
-      "artist": "Phoenix",
-      "title": "1901"
     }
   ]
 }
