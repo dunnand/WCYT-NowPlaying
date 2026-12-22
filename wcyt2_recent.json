@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-22T01:43:33",
+  "updatedAt": "2026-12-22T01:47:01",
   "now": {
-    "artist": "Van Halen",
-    "title": "Runnin' With The Devil",
-    "album": "Van Halen • 1978",
+    "artist": "Led Zeppelin",
+    "title": "Whole Lotta Love",
+    "album": "Led Zeppelin II • 1969",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:47 am",
-      "artist": "Led Zeppelin",
-      "title": "Whole Lotta Love"
-    },
     {
       "time": "1:52 am",
       "artist": "Sly and the Family Stone",
@@ -34,6 +29,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "1:47 am",
+      "artist": "Led Zeppelin",
+      "title": "Whole Lotta Love",
+      "album": "Led Zeppelin II • 1969"
+    },
     {
       "time": "1:43 am",
       "artist": "Van Halen",
@@ -177,12 +178,6 @@
       "artist": "Radiohead",
       "title": "Desert Island Disk",
       "album": "A Moon Shaped Pool • 2016"
-    },
-    {
-      "time": "12:08 am",
-      "artist": "Bob Dylan",
-      "title": "Blowin' in the Wind",
-      "album": "The Freewheelin Bob Dylan • 1963"
     }
   ]
 }
