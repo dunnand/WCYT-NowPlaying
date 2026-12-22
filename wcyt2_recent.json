@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-21T22:11:42",
+  "updatedAt": "2026-12-21T22:15:37",
   "now": {
-    "artist": "Interpol",
-    "title": "Leif Erikson",
-    "album": "Turn on the Bright Lights • 2002",
-    "category": "TUNES"
+    "artist": "Leonard Cohen",
+    "title": "Master Song",
+    "album": "Songs of Leonard Cohen • 1967",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:15 pm",
-      "artist": "Leonard Cohen",
-      "title": "Master Song"
-    },
     {
       "time": "10:21 pm",
       "artist": "Dr. John",
@@ -26,9 +21,20 @@
       "time": "10:28 pm",
       "artist": "Thundercat",
       "title": "Them Changes"
+    },
+    {
+      "time": "10:31 pm",
+      "artist": "The Magnetic Fields",
+      "title": "I Don't Believe You"
     }
   ],
   "recent": [
+    {
+      "time": "10:15 pm",
+      "artist": "Leonard Cohen",
+      "title": "Master Song",
+      "album": "Songs of Leonard Cohen • 1967"
+    },
     {
       "time": "10:11 pm",
       "artist": "Interpol",
@@ -172,12 +178,6 @@
       "artist": "SAULT",
       "title": "Why Why Why Why Why",
       "album": "5 • 2019"
-    },
-    {
-      "time": "8:38 pm",
-      "artist": "Katy Perry",
-      "title": "Hot N Cold",
-      "album": "Hot N Cold • 2008"
     }
   ]
 }
