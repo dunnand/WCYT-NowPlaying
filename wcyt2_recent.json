@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-22T12:44:33",
+  "updatedAt": "2026-12-22T12:44:51",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Jimmy Eat World",
+    "title": "Bleed American",
+    "album": "Bleed American • 2001",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:45 pm",
-      "artist": "Jimmy Eat World",
-      "title": "Bleed American"
-    },
     {
       "time": "12:48 pm",
       "artist": "Sharon Jones and the Dap",
@@ -26,9 +21,20 @@
       "time": "12:56 pm",
       "artist": "Pavement",
       "title": "Here"
+    },
+    {
+      "time": "1:00 pm",
+      "artist": "Modest Mouse",
+      "title": "Interstate 8"
     }
   ],
   "recent": [
+    {
+      "time": "12:44 pm",
+      "artist": "Jimmy Eat World",
+      "title": "Bleed American",
+      "album": "Bleed American • 2001"
+    },
     {
       "time": "12:39 pm",
       "artist": "St. Vincent",
@@ -172,12 +178,6 @@
       "artist": "John Waite",
       "title": "Missing You",
       "album": "No Brakes • 1984"
-    },
-    {
-      "time": "11:04 am",
-      "artist": "U2",
-      "title": "Where The Streets Have No Name",
-      "album": "The Joshua Tree • 1987"
     }
   ]
 }
