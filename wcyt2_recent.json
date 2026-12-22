@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-21T20:48:57",
+  "updatedAt": "2026-12-21T20:52:37",
   "now": {
-    "artist": "Ace Of Base",
-    "title": "Don't Turn Around",
-    "album": "Happy Nation • 1994",
+    "artist": "AC/DC",
+    "title": "You Shook Me All Night Long",
+    "album": "Back in Black • 1980",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:53 pm",
-      "artist": "AC/DC",
-      "title": "You Shook Me All Night Long"
-    },
     {
       "time": "8:56 pm",
       "artist": "Elton John",
@@ -21,9 +16,20 @@
       "time": "9:01 pm",
       "artist": "Chappell Roan",
       "title": "HOT TO GO!"
+    },
+    {
+      "time": "9:04 pm",
+      "artist": "Roxy Music",
+      "title": "In Every Dream Home a Heartache"
     }
   ],
   "recent": [
+    {
+      "time": "8:52 pm",
+      "artist": "AC/DC",
+      "title": "You Shook Me All Night Long",
+      "album": "Back in Black • 1980"
+    },
     {
       "time": "8:48 pm",
       "artist": "Ace Of Base",
@@ -167,12 +173,6 @@
       "artist": "Nick Drake",
       "title": "Time Has Told Me",
       "album": "Five Leaves Left • 1969"
-    },
-    {
-      "time": "7:15 pm",
-      "artist": "Modest Mouse",
-      "title": "The World At Large",
-      "album": "Good News for People Who Love Bad News • 2004"
     }
   ]
 }
