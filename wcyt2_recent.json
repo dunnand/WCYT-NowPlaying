@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-21T22:15:37",
+  "updatedAt": "2026-12-21T22:21:26",
   "now": {
-    "artist": "Leonard Cohen",
-    "title": "Master Song",
-    "album": "Songs of Leonard Cohen • 1967",
+    "artist": "Dr. John",
+    "title": "Right Place Wrong Time",
+    "album": "In the Right Place • 1973",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:21 pm",
-      "artist": "Dr. John",
-      "title": "Right Place Wrong Time"
-    },
     {
       "time": "10:24 pm",
       "artist": "Bush",
@@ -26,9 +21,20 @@
       "time": "10:31 pm",
       "artist": "The Magnetic Fields",
       "title": "I Don't Believe You"
+    },
+    {
+      "time": "10:35 pm",
+      "artist": "Portishead",
+      "title": "The Rip"
     }
   ],
   "recent": [
+    {
+      "time": "10:21 pm",
+      "artist": "Dr. John",
+      "title": "Right Place Wrong Time",
+      "album": "In the Right Place • 1973"
+    },
     {
       "time": "10:15 pm",
       "artist": "Leonard Cohen",
@@ -172,12 +178,6 @@
       "artist": "Spiritualized",
       "title": "Run",
       "album": "Lazer Guided Melodies • 1992"
-    },
-    {
-      "time": "8:42 pm",
-      "artist": "SAULT",
-      "title": "Why Why Why Why Why",
-      "album": "5 • 2019"
     }
   ]
 }
