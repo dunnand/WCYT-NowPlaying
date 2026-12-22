@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-22T09:19:57",
+  "updatedAt": "2026-12-22T09:25:18",
   "now": {
-    "artist": "Rod Stewart",
-    "title": "Da Ya Think I'm Sexy?",
-    "album": "Blondes Have More Fun • 1979",
+    "artist": "Rolling Stones",
+    "title": "Wild Horses",
+    "album": "Sticky Fingers • 1971",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:25 am",
-      "artist": "Rolling Stones",
-      "title": "Wild Horses"
-    },
     {
       "time": "9:31 am",
       "artist": "Orange Juice",
@@ -26,9 +21,20 @@
       "time": "9:39 am",
       "artist": "Esther Williams",
       "title": "Last Night Changed It All"
+    },
+    {
+      "time": "9:42 am",
+      "artist": "Elliott Smith",
+      "title": "Angeles"
     }
   ],
   "recent": [
+    {
+      "time": "9:25 am",
+      "artist": "Rolling Stones",
+      "title": "Wild Horses",
+      "album": "Sticky Fingers • 1971"
+    },
     {
       "time": "9:19 am",
       "artist": "Rod Stewart",
@@ -162,11 +168,6 @@
       "time": "7:38 am",
       "artist": "Weezer",
       "title": "California Kids"
-    },
-    {
-      "time": "7:33 am",
-      "artist": "Justice",
-      "title": "Stress"
     }
   ]
 }
