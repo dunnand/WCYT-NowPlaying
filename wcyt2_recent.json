@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-22T02:58:07",
+  "updatedAt": "2026-12-22T03:00:46",
   "now": {
-    "artist": "Chuck Berry",
-    "title": "School Days",
-    "album": "After School Session • 1957",
-    "category": "AUDIO"
+    "artist": "Phoenix",
+    "title": "If I Ever Feel Better",
+    "album": "United • 2000",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "3:01 am",
-      "artist": "Phoenix",
-      "title": "If I Ever Feel Better"
-    },
     {
       "time": "3:05 am",
       "artist": "Buffalo Springfield",
@@ -21,9 +16,20 @@
       "time": "3:08 am",
       "artist": "Wilco",
       "title": "Born Alone"
+    },
+    {
+      "time": "3:12 am",
+      "artist": "Jeff Buckley",
+      "title": "Grace"
     }
   ],
   "recent": [
+    {
+      "time": "3:00 am",
+      "artist": "Phoenix",
+      "title": "If I Ever Feel Better",
+      "album": "United • 2000"
+    },
     {
       "time": "2:58 am",
       "artist": "Chuck Berry",
@@ -167,12 +173,6 @@
       "artist": "Kool & The Gang",
       "title": "Get Down On It",
       "album": "Something Special • 1981"
-    },
-    {
-      "time": "1:24 am",
-      "artist": "Kenny Loggins",
-      "title": "Footloose",
-      "album": "Footloose: Original Soundtrack • 1984"
     }
   ]
 }
