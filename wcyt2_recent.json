@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-22T16:16:59",
+  "updatedAt": "2026-12-22T16:17:09",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
-    "category": "AUDIO"
+    "artist": "The Microphones",
+    "title": "Something",
+    "album": "It Was Hot, We Stayed in the Water • 2000",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "4:17 pm",
-      "artist": "The Microphones",
-      "title": "Something"
-    },
     {
       "time": "4:21 pm",
       "artist": "Bob Dylan",
@@ -34,6 +29,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "4:17 pm",
+      "artist": "The Microphones",
+      "title": "Something",
+      "album": "It Was Hot, We Stayed in the Water • 2000"
+    },
     {
       "time": "4:13 pm",
       "artist": "Manfred Mann's Earth Band",
@@ -155,11 +156,6 @@
       "time": "2:21 pm",
       "artist": "Lenny Kravitz",
       "title": "Stillness Of Heart"
-    },
-    {
-      "time": "2:18 pm",
-      "artist": "M",
-      "title": "Pop Muzik"
     }
   ]
 }
