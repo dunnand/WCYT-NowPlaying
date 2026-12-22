@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-21T22:44:14",
+  "updatedAt": "2026-12-21T22:48:40",
   "now": {
-    "artist": "Counting Crows",
-    "title": "Mr. Jones",
-    "album": "August and Everything After • 1994",
-    "category": "AUDIO"
+    "artist": "Elliott Smith",
+    "title": "The Biggest Lie",
+    "album": "Elliott Smith • 1995",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "10:49 pm",
-      "artist": "Elliott Smith",
-      "title": "The Biggest Lie"
-    },
     {
       "time": "10:51 pm",
       "artist": "Jackson Browne",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "10:48 pm",
+      "artist": "Elliott Smith",
+      "title": "The Biggest Lie",
+      "album": "Elliott Smith • 1995"
+    },
     {
       "time": "10:44 pm",
       "artist": "Counting Crows",
@@ -172,12 +173,6 @@
       "artist": "Shuggie Otis",
       "title": "Sweet Thang",
       "album": "Freedom Flight • 1971"
-    },
-    {
-      "time": "9:09 pm",
-      "artist": "The Jimi Hendrix Experience",
-      "title": "The Wind Cries Mary",
-      "album": "Are You Experienced • 1967"
     }
   ]
 }
