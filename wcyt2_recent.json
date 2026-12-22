@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-22T12:23:25",
+  "updatedAt": "2026-12-22T12:27:39",
   "now": {
-    "artist": "Steely Dan",
-    "title": "Josie",
-    "album": "Aja • 1978",
+    "artist": "Led Zeppelin",
+    "title": "Dazed and Confused",
+    "album": "Led Zeppelin • 1969",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:28 pm",
-      "artist": "Led Zeppelin",
-      "title": "Dazed and Confused"
-    },
     {
       "time": "12:34 pm",
       "artist": "Bread",
@@ -26,9 +21,20 @@
       "time": "12:40 pm",
       "artist": "St. Vincent",
       "title": "Los Ageless"
+    },
+    {
+      "time": "12:45 pm",
+      "artist": "Jimmy Eat World",
+      "title": "Bleed American"
     }
   ],
   "recent": [
+    {
+      "time": "12:27 pm",
+      "artist": "Led Zeppelin",
+      "title": "Dazed and Confused",
+      "album": "Led Zeppelin • 1969"
+    },
     {
       "time": "12:23 pm",
       "artist": "Steely Dan",
@@ -172,12 +178,6 @@
       "artist": "will.i.am",
       "title": "#thatPOWER",
       "album": "#willpower • 2013"
-    },
-    {
-      "time": "10:49 am",
-      "artist": "M83",
-      "title": "Run Into Flowers",
-      "album": "Dead Cities, Red Seas & Lost Ghosts • 2003"
     }
   ]
 }
