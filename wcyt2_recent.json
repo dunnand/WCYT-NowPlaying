@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-21T19:15:20",
+  "updatedAt": "2026-12-21T19:15:37",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
-    "category": "AUDIO"
+    "artist": "Modest Mouse",
+    "title": "The World At Large",
+    "album": "Good News for People Who Love Bad News • 2004",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "7:15 pm",
-      "artist": "Modest Mouse",
-      "title": "The World At Large"
-    },
     {
       "time": "7:20 pm",
       "artist": "Nick Drake",
@@ -26,9 +21,20 @@
       "time": "7:29 pm",
       "artist": "Mazzy Star",
       "title": "Fade Into You"
+    },
+    {
+      "time": "7:34 pm",
+      "artist": "Dell",
+      "title": "Vikings - Come Go With Me"
     }
   ],
   "recent": [
+    {
+      "time": "7:15 pm",
+      "artist": "Modest Mouse",
+      "title": "The World At Large",
+      "album": "Good News for People Who Love Bad News • 2004"
+    },
     {
       "time": "7:11 pm",
       "artist": "Chic",
@@ -172,12 +178,6 @@
       "artist": "Leonard Cohen",
       "title": "Hey, That's No Way to Say Goodbye",
       "album": "Songs of Leonard Cohen • 1967"
-    },
-    {
-      "time": "5:37 pm",
-      "artist": "Joanna Newsom",
-      "title": "Sprout and the Bean",
-      "album": "The Milk Eyed Mender • 2004"
     }
   ]
 }
