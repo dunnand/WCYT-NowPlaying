@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-22T15:49:02",
+  "updatedAt": "2026-12-22T15:49:13",
   "now": {
-    "artist": "",
-    "title": "",
-    "album": "",
-    "category": "PRE"
+    "artist": "Beck",
+    "title": "Cold Brains",
+    "album": "Mutations • 1998",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:49 pm",
-      "artist": "Beck",
-      "title": "Cold Brains"
-    },
     {
       "time": "3:53 pm",
       "artist": "Star Moles",
@@ -24,6 +19,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "3:49 pm",
+      "artist": "Beck",
+      "title": "Cold Brains",
+      "album": "Mutations • 1998"
+    },
     {
       "time": "3:45 pm",
       "artist": "King Krule",
@@ -167,12 +168,6 @@
       "artist": "Avalon Emerson",
       "title": "Happy Birthday",
       "album": "Written into Changes • 2026"
-    },
-    {
-      "time": "12:15 pm",
-      "artist": "Future Islands",
-      "title": "Before The Bridge",
-      "album": "On The Water • 2011"
     }
   ]
 }
