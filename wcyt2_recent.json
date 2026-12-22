@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-22T01:04:39",
+  "updatedAt": "2026-12-22T01:08:36",
   "now": {
-    "artist": "Neko Case",
-    "title": "Deep Red Bells",
-    "album": "Blacklisted • 2002",
-    "category": "TUNES"
+    "artist": "Joe",
+    "title": "I Wanna Know",
+    "album": "My Name Is Joe • 2000",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:09 am",
-      "artist": "Joe",
-      "title": "I Wanna Know"
-    },
     {
       "time": "1:14 am",
       "artist": "Son Little",
@@ -26,9 +21,20 @@
       "time": "1:20 am",
       "artist": "Fugees",
       "title": "Fu-Gee-La"
+    },
+    {
+      "time": "1:24 am",
+      "artist": "Kenny Loggins",
+      "title": "Footloose"
     }
   ],
   "recent": [
+    {
+      "time": "1:08 am",
+      "artist": "Joe",
+      "title": "I Wanna Know",
+      "album": "My Name Is Joe • 2000"
+    },
     {
       "time": "1:04 am",
       "artist": "Neko Case",
@@ -172,12 +178,6 @@
       "artist": "Beyonce",
       "title": "HEATED",
       "album": "RENAISSANCE • 2022"
-    },
-    {
-      "time": "10:55 pm",
-      "artist": "J. Geils Band",
-      "title": "Freeze-Frame",
-      "album": "Freeze-Frame • 1982"
     }
   ]
 }
