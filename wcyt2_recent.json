@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-21T23:03:23",
+  "updatedAt": "2026-12-21T23:03:33",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Elvis Presley",
+    "title": "Burning Love",
+    "album": "single • 1972",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "11:03 pm",
-      "artist": "Elvis Presley",
-      "title": "Burning Love"
-    },
     {
       "time": "11:06 pm",
       "artist": "Bob Dylan",
@@ -26,9 +21,20 @@
       "time": "11:14 pm",
       "artist": "Pink Floyd",
       "title": "Astronomy Domine"
+    },
+    {
+      "time": "11:18 pm",
+      "artist": "Oasis",
+      "title": "Morning Glory"
     }
   ],
   "recent": [
+    {
+      "time": "11:03 pm",
+      "artist": "Elvis Presley",
+      "title": "Burning Love",
+      "album": "single • 1972"
+    },
     {
       "time": "10:59 pm",
       "artist": "Beyonce",
@@ -151,11 +157,6 @@
       "time": "9:01 pm",
       "artist": "Chappell Roan",
       "title": "HOT TO GO!"
-    },
-    {
-      "time": "8:56 pm",
-      "artist": "Elton John",
-      "title": "I Guess That's Why They Call It The Blues"
     }
   ]
 }
