@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-22T16:17:09",
+  "updatedAt": "2026-12-22T16:20:54",
   "now": {
-    "artist": "The Microphones",
-    "title": "Something",
-    "album": "It Was Hot, We Stayed in the Water • 2000",
-    "category": "TUNES"
+    "artist": "Bob Dylan",
+    "title": "Like a Rolling Stone",
+    "album": "Highway 61 Revisited • 1965",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:21 pm",
-      "artist": "Bob Dylan",
-      "title": "Like a Rolling Stone"
-    },
     {
       "time": "4:27 pm",
       "artist": "The Four Seasons",
@@ -26,9 +21,20 @@
       "time": "4:34 pm",
       "artist": "Wilco",
       "title": "Everyone Hides"
+    },
+    {
+      "time": "4:37 pm",
+      "artist": "*NSYNC",
+      "title": "It's Gonna Be Me"
     }
   ],
   "recent": [
+    {
+      "time": "4:20 pm",
+      "artist": "Bob Dylan",
+      "title": "Like a Rolling Stone",
+      "album": "Highway 61 Revisited • 1965"
+    },
     {
       "time": "4:17 pm",
       "artist": "The Microphones",
@@ -151,11 +157,6 @@
       "time": "2:25 pm",
       "artist": "The Band",
       "title": "Tears of Rage"
-    },
-    {
-      "time": "2:21 pm",
-      "artist": "Lenny Kravitz",
-      "title": "Stillness Of Heart"
     }
   ]
 }
