@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-22T12:27:39",
+  "updatedAt": "2026-12-22T12:34:02",
   "now": {
-    "artist": "Led Zeppelin",
-    "title": "Dazed and Confused",
-    "album": "Led Zeppelin • 1969",
+    "artist": "Bread",
+    "title": "Lost Without Your Love",
+    "album": "Lost Without Your Love • 1977",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:34 pm",
-      "artist": "Bread",
-      "title": "Lost Without Your Love"
-    },
     {
       "time": "12:37 pm",
       "artist": "Goldfinger",
@@ -26,9 +21,20 @@
       "time": "12:45 pm",
       "artist": "Jimmy Eat World",
       "title": "Bleed American"
+    },
+    {
+      "time": "12:48 pm",
+      "artist": "Sharon Jones and the Dap",
+      "title": "Kings - 100 Days, 100 Nights"
     }
   ],
   "recent": [
+    {
+      "time": "12:34 pm",
+      "artist": "Bread",
+      "title": "Lost Without Your Love",
+      "album": "Lost Without Your Love • 1977"
+    },
     {
       "time": "12:27 pm",
       "artist": "Led Zeppelin",
@@ -172,12 +178,6 @@
       "artist": "Liz Phair",
       "title": "Divorce Song",
       "album": "Exile in Guyville • 1993"
-    },
-    {
-      "time": "10:53 am",
-      "artist": "will.i.am",
-      "title": "#thatPOWER",
-      "album": "#willpower • 2013"
     }
   ]
 }
