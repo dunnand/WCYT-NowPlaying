@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-22T01:43:23",
+  "updatedAt": "2026-12-22T01:43:33",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Van Halen",
+    "title": "Runnin' With The Devil",
+    "album": "Van Halen • 1978",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:43 am",
-      "artist": "Van Halen",
-      "title": "Runnin' With The Devil"
-    },
     {
       "time": "1:47 am",
       "artist": "Led Zeppelin",
@@ -31,9 +26,20 @@
       "time": "1:59 am",
       "artist": "James Brown and The Famous Flames",
       "title": "Please, Please, Please"
+    },
+    {
+      "time": "2:02 am",
+      "artist": "John Mayer",
+      "title": "Daughters"
     }
   ],
   "recent": [
+    {
+      "time": "1:43 am",
+      "artist": "Van Halen",
+      "title": "Runnin' With The Devil",
+      "album": "Van Halen • 1978"
+    },
     {
       "time": "1:40 am",
       "artist": "Aretha Franklin",
@@ -177,12 +183,6 @@
       "artist": "Bob Dylan",
       "title": "Blowin' in the Wind",
       "album": "The Freewheelin Bob Dylan • 1963"
-    },
-    {
-      "time": "12:05 am",
-      "artist": "Modest Mouse",
-      "title": "Tiny Cities Made of Ashes",
-      "album": "The Moon & Antarctica • 2000"
     }
   ]
 }
