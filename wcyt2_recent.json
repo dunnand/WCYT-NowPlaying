@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-22T11:39:15",
+  "updatedAt": "2026-12-22T11:42:19",
   "now": {
-    "artist": "Blur",
-    "title": "Parklife",
-    "album": "Parklife • 1994",
-    "category": "TUNES"
+    "artist": "Taylor Swift",
+    "title": "Blank Space",
+    "album": "1989 • 2014",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "11:42 am",
-      "artist": "Taylor Swift",
-      "title": "Blank Space"
-    },
     {
       "time": "11:46 am",
       "artist": "Justin Timberlake",
@@ -21,9 +16,20 @@
       "time": "11:50 am",
       "artist": "Justice",
       "title": "Let There Be Light"
+    },
+    {
+      "time": "11:55 am",
+      "artist": "Wilco",
+      "title": "Cold Slope"
     }
   ],
   "recent": [
+    {
+      "time": "11:42 am",
+      "artist": "Taylor Swift",
+      "title": "Blank Space",
+      "album": "1989 • 2014"
+    },
     {
       "time": "11:39 am",
       "artist": "Blur",
@@ -167,12 +173,6 @@
       "artist": "Kim Wilde",
       "title": "Kids in America",
       "album": "Kim Wilde • 1981"
-    },
-    {
-      "time": "10:02 am",
-      "artist": "Grandaddy",
-      "title": "A.M. 180",
-      "album": "Under the Western Freeway • 1997"
     }
   ]
 }
