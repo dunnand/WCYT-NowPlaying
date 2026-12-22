@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-22T05:00:43",
+  "updatedAt": "2026-12-22T05:03:35",
   "now": {
-    "artist": "Bob Dylan",
-    "title": "John Wesley Harding",
-    "album": "John Wesley Harding • 1967",
+    "artist": "Train",
+    "title": "Drive By",
+    "album": "California 37 • 2011",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:04 am",
-      "artist": "Train",
-      "title": "Drive By"
-    },
     {
       "time": "5:07 am",
       "artist": "Sting",
@@ -21,9 +16,20 @@
       "time": "5:11 am",
       "artist": "Sugar Ray",
       "title": "Every Morning"
+    },
+    {
+      "time": "5:15 am",
+      "artist": "The Sugarcubes",
+      "title": "Birthday"
     }
   ],
   "recent": [
+    {
+      "time": "5:03 am",
+      "artist": "Train",
+      "title": "Drive By",
+      "album": "California 37 • 2011"
+    },
     {
       "time": "5:00 am",
       "artist": "Bob Dylan",
@@ -152,11 +158,6 @@
       "time": "3:12 am",
       "artist": "Jeff Buckley",
       "title": "Grace"
-    },
-    {
-      "time": "3:08 am",
-      "artist": "Wilco",
-      "title": "Born Alone"
     }
   ]
 }
