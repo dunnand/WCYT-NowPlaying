@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-22T09:31:05",
+  "updatedAt": "2026-12-22T09:33:57",
   "now": {
-    "artist": "Orange Juice",
-    "title": "Blue Boy",
-    "album": "The Glasgow School • 2005",
+    "artist": "Bob Dylan",
+    "title": "Just Like a Woman",
+    "album": "Blonde on Blonde • 1966",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:34 am",
-      "artist": "Bob Dylan",
-      "title": "Just Like a Woman"
-    },
     {
       "time": "9:39 am",
       "artist": "Esther Williams",
@@ -26,9 +21,20 @@
       "time": "9:45 am",
       "artist": "Louis Armstrong",
       "title": "A Kiss to Build a Dream On"
+    },
+    {
+      "time": "9:50 am",
+      "artist": "Klaxons",
+      "title": "Golden Skans"
     }
   ],
   "recent": [
+    {
+      "time": "9:33 am",
+      "artist": "Bob Dylan",
+      "title": "Just Like a Woman",
+      "album": "Blonde on Blonde • 1966"
+    },
     {
       "time": "9:31 am",
       "artist": "Orange Juice",
@@ -164,11 +170,6 @@
       "time": "7:46 am",
       "artist": "Prince and the New Power Generation",
       "title": "Diamonds And Pearls"
-    },
-    {
-      "time": "7:41 am",
-      "artist": "Goodie Mob",
-      "title": "Cell Therapy"
     }
   ]
 }
