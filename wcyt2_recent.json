@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-22T12:23:12",
+  "updatedAt": "2026-12-22T12:23:25",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Steely Dan",
+    "title": "Josie",
+    "album": "Aja • 1978",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:23 pm",
-      "artist": "Steely Dan",
-      "title": "Josie"
-    },
     {
       "time": "12:28 pm",
       "artist": "Led Zeppelin",
@@ -34,6 +29,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "12:23 pm",
+      "artist": "Steely Dan",
+      "title": "Josie",
+      "album": "Aja • 1978"
+    },
     {
       "time": "12:19 pm",
       "artist": "Nina Simone",
@@ -177,12 +178,6 @@
       "artist": "M83",
       "title": "Run Into Flowers",
       "album": "Dead Cities, Red Seas & Lost Ghosts • 2003"
-    },
-    {
-      "time": "10:46 am",
-      "artist": "Johnny Cash",
-      "title": "I'm Free From the Chain Gang Now",
-      "album": "American V: A Hundred Highways • 2006"
     }
   ]
 }
