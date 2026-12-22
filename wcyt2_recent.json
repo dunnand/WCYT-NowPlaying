@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-22T04:21:26",
+  "updatedAt": "2026-12-22T04:25:30",
   "now": {
-    "artist": "Stevie Wonder",
-    "title": "Lately",
-    "album": "Hotter Than July • 1980",
+    "artist": "Deftones",
+    "title": "Genesis",
+    "album": "Ohms • 2020",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:25 am",
-      "artist": "Deftones",
-      "title": "Genesis"
-    },
     {
       "time": "4:30 am",
       "artist": "Modest Mouse",
@@ -26,9 +21,20 @@
       "time": "4:38 am",
       "artist": "Guided by Voices",
       "title": "Glad Girls"
+    },
+    {
+      "time": "4:42 am",
+      "artist": "Radiohead",
+      "title": "Ful Stop"
     }
   ],
   "recent": [
+    {
+      "time": "4:25 am",
+      "artist": "Deftones",
+      "title": "Genesis",
+      "album": "Ohms • 2020"
+    },
     {
       "time": "4:21 am",
       "artist": "Stevie Wonder",
@@ -172,12 +178,6 @@
       "artist": "Jamiroquai",
       "title": "Alright",
       "album": "Travelling Without Moving • 1996"
-    },
-    {
-      "time": "2:49 am",
-      "artist": "Engelbert Humperdinck",
-      "title": "After The Lovin'",
-      "album": "After the Lovin' • 1976"
     }
   ]
 }
