@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-22T08:56:31",
+  "updatedAt": "2026-12-22T08:59:44",
   "now": {
-    "artist": "Radiohead",
-    "title": "Feral",
-    "album": "The King of Limbs • 2011",
-    "category": "AUDIO"
+    "artist": "The Flaming Lips",
+    "title": "The Spiderbite Song",
+    "album": "The Soft Bulletin • 1999",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "9:00 am",
-      "artist": "The Flaming Lips",
-      "title": "The Spiderbite Song"
-    },
     {
       "time": "9:04 am",
       "artist": "Leaders Of The New School",
@@ -21,9 +16,25 @@
       "time": "9:08 am",
       "artist": "My Bloody Valentine",
       "title": "Honey Power"
+    },
+    {
+      "time": "9:13 am",
+      "artist": "The Pastels",
+      "title": "I'm Alright With You"
+    },
+    {
+      "time": "9:16 am",
+      "artist": "Deftones",
+      "title": "Ohms"
     }
   ],
   "recent": [
+    {
+      "time": "8:59 am",
+      "artist": "The Flaming Lips",
+      "title": "The Spiderbite Song",
+      "album": "The Soft Bulletin • 1999"
+    },
     {
       "time": "8:56 am",
       "artist": "Radiohead",
@@ -151,11 +162,6 @@
       "time": "7:12 am",
       "artist": "Van Halen",
       "title": "I'll Wait"
-    },
-    {
-      "time": "7:08 am",
-      "artist": "Mr. Big",
-      "title": "To Be With You"
     }
   ]
 }
