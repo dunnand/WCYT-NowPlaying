@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-22T11:55:23",
+  "updatedAt": "2026-12-22T11:58:32",
   "now": {
-    "artist": "Wilco",
-    "title": "Cold Slope",
-    "album": "Star Wars • 2015",
+    "artist": "Portishead",
+    "title": "Strangers",
+    "album": "Dummy • 1994",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "11:58 am",
-      "artist": "Portishead",
-      "title": "Strangers"
-    },
     {
       "time": "12:02 pm",
       "artist": "Macy Gray",
@@ -26,9 +21,20 @@
       "time": "12:09 pm",
       "artist": "R.E.M.",
       "title": "Stand"
+    },
+    {
+      "time": "12:12 pm",
+      "artist": "Maggie Rogers",
+      "title": "That's Where I Am"
     }
   ],
   "recent": [
+    {
+      "time": "11:58 am",
+      "artist": "Portishead",
+      "title": "Strangers",
+      "album": "Dummy • 1994"
+    },
     {
       "time": "11:55 am",
       "artist": "Wilco",
@@ -172,12 +178,6 @@
       "artist": "Billy Joel",
       "title": "My Life",
       "album": "52nd Street • 1979"
-    },
-    {
-      "time": "10:18 am",
-      "artist": "Nitty Gritty Dirt Band",
-      "title": "Mr. Bojangles",
-      "album": "Uncle Charlie & His Dog Teddy • 1970"
     }
   ]
 }
