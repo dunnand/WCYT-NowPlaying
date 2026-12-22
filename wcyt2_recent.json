@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-21T22:31:19",
+  "updatedAt": "2026-12-21T22:31:32",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
-    "category": "AUDIO"
+    "artist": "The Magnetic Fields",
+    "title": "I Don't Believe You",
+    "album": "i • 2004",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "10:31 pm",
-      "artist": "The Magnetic Fields",
-      "title": "I Don't Believe You"
-    },
     {
       "time": "10:35 pm",
       "artist": "Portishead",
@@ -26,9 +21,20 @@
       "time": "10:44 pm",
       "artist": "Counting Crows",
       "title": "Mr. Jones"
+    },
+    {
+      "time": "10:49 pm",
+      "artist": "Elliott Smith",
+      "title": "The Biggest Lie"
     }
   ],
   "recent": [
+    {
+      "time": "10:31 pm",
+      "artist": "The Magnetic Fields",
+      "title": "I Don't Believe You",
+      "album": "i • 2004"
+    },
     {
       "time": "10:28 pm",
       "artist": "Thundercat",
@@ -172,12 +178,6 @@
       "artist": "Elton John",
       "title": "I Guess That's Why They Call It The Blues",
       "album": "Too Low for Zero • 1983"
-    },
-    {
-      "time": "8:52 pm",
-      "artist": "AC/DC",
-      "title": "You Shook Me All Night Long",
-      "album": "Back in Black • 1980"
     }
   ]
 }
