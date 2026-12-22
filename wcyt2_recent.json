@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-22T08:50:42",
+  "updatedAt": "2026-12-22T08:53:43",
   "now": {
-    "artist": "Modest Mouse",
-    "title": "Paper Thin Walls",
-    "album": "The Moon & Antarctica • 2000",
-    "category": "TUNES"
+    "artist": "Otis Redding",
+    "title": "I've Been Loving You Too Long",
+    "album": "Otis Blue • 1965",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:54 am",
-      "artist": "Otis Redding",
-      "title": "I've Been Loving You Too Long"
-    },
     {
       "time": "8:57 am",
       "artist": "Radiohead",
@@ -21,9 +16,20 @@
       "time": "9:00 am",
       "artist": "The Flaming Lips",
       "title": "The Spiderbite Song"
+    },
+    {
+      "time": "9:04 am",
+      "artist": "Leaders Of The New School",
+      "title": "International Zone Coaster"
     }
   ],
   "recent": [
+    {
+      "time": "8:53 am",
+      "artist": "Otis Redding",
+      "title": "I've Been Loving You Too Long",
+      "album": "Otis Blue • 1965"
+    },
     {
       "time": "8:50 am",
       "artist": "Modest Mouse",
@@ -149,11 +155,6 @@
       "time": "7:05 am",
       "artist": "Jimmy Cliff",
       "title": "I Can See Clearly Now"
-    },
-    {
-      "time": "7:00 am",
-      "artist": "Travis Scott",
-      "title": "SICKO MODE"
     }
   ]
 }
