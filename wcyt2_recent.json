@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-21T22:39:37",
+  "updatedAt": "2026-12-21T22:44:14",
   "now": {
-    "artist": "Radiohead",
-    "title": "Decks Dark",
-    "album": "A Moon Shaped Pool • 2016",
+    "artist": "Counting Crows",
+    "title": "Mr. Jones",
+    "album": "August and Everything After • 1994",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:44 pm",
-      "artist": "Counting Crows",
-      "title": "Mr. Jones"
-    },
     {
       "time": "10:49 pm",
       "artist": "Elliott Smith",
@@ -26,9 +21,20 @@
       "time": "10:55 pm",
       "artist": "J. Geils Band",
       "title": "Freeze-Frame"
+    },
+    {
+      "time": "10:59 pm",
+      "artist": "Beyonce",
+      "title": "HEATED"
     }
   ],
   "recent": [
+    {
+      "time": "10:44 pm",
+      "artist": "Counting Crows",
+      "title": "Mr. Jones",
+      "album": "August and Everything After • 1994"
+    },
     {
       "time": "10:39 pm",
       "artist": "Radiohead",
@@ -172,12 +178,6 @@
       "artist": "The Jimi Hendrix Experience",
       "title": "The Wind Cries Mary",
       "album": "Are You Experienced • 1967"
-    },
-    {
-      "time": "9:04 pm",
-      "artist": "Roxy Music",
-      "title": "In Every Dream Home a Heartache",
-      "album": "For Your Pleasure • 1973"
     }
   ]
 }
