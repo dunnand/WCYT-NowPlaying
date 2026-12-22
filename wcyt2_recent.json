@@ -1,29 +1,35 @@
 {
-  "updatedAt": "2026-12-22T00:11:22",
+  "updatedAt": "2026-12-22T00:15:03",
   "now": {
-    "artist": "Radiohead",
-    "title": "Desert Island Disk",
-    "album": "A Moon Shaped Pool • 2016",
-    "category": "AUDIO"
+    "artist": "Death Cab for Cutie",
+    "title": "President of What?",
+    "album": "Something About Airplanes • 1998",
+    "category": "TUNES"
   },
   "comingUp": [
     {
-      "time": "12:15 am",
+      "time": "12:19 am",
+      "artist": "Radiohead",
+      "title": "Desert Island Disk"
+    },
+    {
+      "time": "12:23 am",
       "artist": "Death Cab for Cutie",
       "title": "President of What?"
     },
     {
-      "time": "12:19 am",
+      "time": "12:27 am",
       "artist": "The Dismemberment Plan",
       "title": "What Do You Want Me to Say?"
-    },
-    {
-      "time": "12:23 am",
-      "artist": "Julee Cruise",
-      "title": "Falling"
     }
   ],
   "recent": [
+    {
+      "time": "12:15 am",
+      "artist": "Death Cab for Cutie",
+      "title": "President of What?",
+      "album": "Something About Airplanes • 1998"
+    },
     {
       "time": "12:11 am",
       "artist": "Radiohead",
@@ -156,11 +162,6 @@
       "time": "9:40 pm",
       "artist": "The Killers",
       "title": "The Man"
-    },
-    {
-      "time": "9:38 pm",
-      "artist": "Aretha Franklin",
-      "title": "(You Make Me Feel Like) A Natural Woman"
     }
   ]
 }
