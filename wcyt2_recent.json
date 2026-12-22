@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-22T12:16:13",
+  "updatedAt": "2026-12-22T12:16:23",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "The Carpenters",
+    "title": "Rainy Days And Mondays",
+    "album": "Carpenters • 1971",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:16 pm",
-      "artist": "The Carpenters",
-      "title": "Rainy Days And Mondays"
-    },
     {
       "time": "12:20 pm",
       "artist": "Nina Simone",
@@ -26,9 +21,20 @@
       "time": "12:28 pm",
       "artist": "Led Zeppelin",
       "title": "Dazed and Confused"
+    },
+    {
+      "time": "12:34 pm",
+      "artist": "Bread",
+      "title": "Lost Without Your Love"
     }
   ],
   "recent": [
+    {
+      "time": "12:16 pm",
+      "artist": "The Carpenters",
+      "title": "Rainy Days And Mondays",
+      "album": "Carpenters • 1971"
+    },
     {
       "time": "12:12 pm",
       "artist": "Maggie Rogers",
@@ -172,12 +178,6 @@
       "artist": "Vampire Weekend",
       "title": "White Sky",
       "album": "Contra • 2010"
-    },
-    {
-      "time": "10:40 am",
-      "artist": "Sleater-Kinney",
-      "title": "Be Yr Mama",
-      "album": "Sleater Kinney • 1995"
     }
   ]
 }
