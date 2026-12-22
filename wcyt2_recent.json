@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-22T13:00:10",
+  "updatedAt": "2026-12-22T13:04:46",
   "now": {
-    "artist": "Modest Mouse",
-    "title": "Interstate 8",
-    "album": "Building Nothing out of Something • 1999",
-    "category": "TUNES"
+    "artist": "Avengers",
+    "title": "We Are the One",
+    "album": "Avengers • 1983",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:05 pm",
-      "artist": "Avengers",
-      "title": "We Are the One"
-    },
     {
       "time": "1:07 pm",
       "artist": "Michael Bolton",
@@ -21,9 +16,20 @@
       "time": "1:11 pm",
       "artist": "Pearl Jam",
       "title": "Dance Of The Clairvoyants"
+    },
+    {
+      "time": "1:16 pm",
+      "artist": "The O'Jays",
+      "title": "Love Train"
     }
   ],
   "recent": [
+    {
+      "time": "1:04 pm",
+      "artist": "Avengers",
+      "title": "We Are the One",
+      "album": "Avengers • 1983"
+    },
     {
       "time": "1:00 pm",
       "artist": "Modest Mouse",
@@ -167,12 +173,6 @@
       "artist": "The Stooges",
       "title": "1969",
       "album": "The Stooges • 1969"
-    },
-    {
-      "time": "11:25 am",
-      "artist": "Bob Seger & The Silver Bullet Band",
-      "title": "Hollywood Nights",
-      "album": "Stranger in Town • 1978"
     }
   ]
 }
