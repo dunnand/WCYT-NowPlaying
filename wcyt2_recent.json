@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-22T09:38:46",
+  "updatedAt": "2026-12-22T09:42:17",
   "now": {
-    "artist": "Esther Williams",
-    "title": "Last Night Changed It All",
-    "album": "Let Me Show You • 1976",
-    "category": "AUDIO"
+    "artist": "Elliott Smith",
+    "title": "Angeles",
+    "album": "Either Or • 1997",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "9:42 am",
-      "artist": "Elliott Smith",
-      "title": "Angeles"
-    },
     {
       "time": "9:45 am",
       "artist": "Louis Armstrong",
@@ -21,9 +16,20 @@
       "time": "9:50 am",
       "artist": "Klaxons",
       "title": "Golden Skans"
+    },
+    {
+      "time": "9:52 am",
+      "artist": "Pink Floyd",
+      "title": "See Emily Play"
     }
   ],
   "recent": [
+    {
+      "time": "9:42 am",
+      "artist": "Elliott Smith",
+      "title": "Angeles",
+      "album": "Either Or • 1997"
+    },
     {
       "time": "9:38 am",
       "artist": "Esther Williams",
@@ -161,11 +167,6 @@
       "time": "7:53 am",
       "artist": "My Morning Jacket",
       "title": "Just Because I Do"
-    },
-    {
-      "time": "7:50 am",
-      "artist": "Chuck Berry",
-      "title": "Too Much Monkey Business"
     }
   ]
 }
