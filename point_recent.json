@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-23T15:07:39",
+  "updatedAt": "2026-12-23T15:07:48",
   "now": {
-    "artist": "",
-    "title": "",
-    "album": "",
-    "category": "PRE"
+    "artist": "Death Cab For Cutie",
+    "title": "Punching The Flowers",
+    "album": "I Built You A Tower • 2026",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:08 pm",
-      "artist": "Death Cab For Cutie",
-      "title": "Punching The Flowers"
-    },
     {
       "time": "3:11 pm",
       "artist": "Wilco",
@@ -21,9 +16,20 @@
       "time": "3:15 pm",
       "artist": "Jesu",
       "title": "Silver"
+    },
+    {
+      "time": "3:22 pm",
+      "artist": "Caroline Rose",
+      "title": "Yip Yip Yow"
     }
   ],
   "recent": [
+    {
+      "time": "3:07 pm",
+      "artist": "Death Cab For Cutie",
+      "title": "Punching The Flowers",
+      "album": "I Built You A Tower • 2026"
+    },
     {
       "time": "3:03 pm",
       "artist": "Panda Bear",
@@ -151,11 +157,6 @@
       "time": "1:20 pm",
       "artist": "Geese",
       "title": "Exploding House"
-    },
-    {
-      "time": "1:16 pm",
-      "artist": "Toro y Moi",
-      "title": "Omaha"
     }
   ]
 }
