@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-23T00:12:22",
+  "updatedAt": "2026-12-23T00:12:37",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Weezer",
+    "title": "Feels Like Summer",
+    "album": "Pacific Daydream • 2017",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:12 am",
-      "artist": "Weezer",
-      "title": "Feels Like Summer"
-    },
     {
       "time": "12:16 am",
       "artist": "Beck",
@@ -26,9 +21,20 @@
       "time": "12:25 am",
       "artist": "Kenny Rogers & Dolly Parton",
       "title": "Islands In The Stream"
+    },
+    {
+      "time": "12:30 am",
+      "artist": "Men Without Hats",
+      "title": "The Safety Dance"
     }
   ],
   "recent": [
+    {
+      "time": "12:12 am",
+      "artist": "Weezer",
+      "title": "Feels Like Summer",
+      "album": "Pacific Daydream • 2017"
+    },
     {
       "time": "12:08 am",
       "artist": "Nine Inch Nails",
@@ -160,11 +166,6 @@
       "time": "9:42 pm",
       "artist": "A Tribe Called Quest",
       "title": "Can I Kick It?"
-    },
-    {
-      "time": "9:38 pm",
-      "artist": "Grimes",
-      "title": "Flesh Without Blood"
     }
   ]
 }
