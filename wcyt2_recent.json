@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-23T03:35:48",
+  "updatedAt": "2026-12-23T03:39:14",
   "now": {
-    "artist": "Electric Light Orchestra",
-    "title": "Livin' Thing",
-    "album": "A New World Record • 1976",
+    "artist": "John Mayer",
+    "title": "No Such Thing",
+    "album": "Room for Squares • 2001",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:39 am",
-      "artist": "John Mayer",
-      "title": "No Such Thing"
-    },
     {
       "time": "3:43 am",
       "artist": "Kamasi Washington",
@@ -26,9 +21,20 @@
       "time": "3:52 am",
       "artist": "House of Pain",
       "title": "Jump Around"
+    },
+    {
+      "time": "3:56 am",
+      "artist": "Nina Simone",
+      "title": "My Baby Just Cares for Me"
     }
   ],
   "recent": [
+    {
+      "time": "3:39 am",
+      "artist": "John Mayer",
+      "title": "No Such Thing",
+      "album": "Room for Squares • 2001"
+    },
     {
       "time": "3:35 am",
       "artist": "Electric Light Orchestra",
@@ -161,11 +167,6 @@
       "time": "1:47 am",
       "artist": "The Beatles",
       "title": "Dear Prudence"
-    },
-    {
-      "time": "1:42 am",
-      "artist": "Outkast",
-      "title": "The Whole World (feat. Killer Mike)"
     }
   ]
 }
