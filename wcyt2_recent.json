@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-23T05:01:59",
+  "updatedAt": "2026-12-23T05:04:30",
   "now": {
-    "artist": "The Jimi Hendrix Experience",
-    "title": "Fire",
-    "album": "Are You Experienced • 1967",
+    "artist": "Weezer",
+    "title": "L.A. Girlz",
+    "album": "Weezer • 2016",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:05 am",
-      "artist": "Weezer",
-      "title": "L.A. Girlz"
-    },
     {
       "time": "5:08 am",
       "artist": "Medicine",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "5:04 am",
+      "artist": "Weezer",
+      "title": "L.A. Girlz",
+      "album": "Weezer • 2016"
+    },
     {
       "time": "5:01 am",
       "artist": "The Jimi Hendrix Experience",
@@ -150,11 +151,6 @@
       "time": "3:01 am",
       "artist": "Gorillaz",
       "title": "19-2000"
-    },
-    {
-      "time": "2:58 am",
-      "artist": "Bobby Darin",
-      "title": "Mack The Knife"
     }
   ]
 }
