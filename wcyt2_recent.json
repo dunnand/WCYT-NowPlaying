@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-23T05:11:46",
+  "updatedAt": "2026-12-23T05:12:00",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
-    "category": "AUDIO"
+    "artist": "Elliott Smith",
+    "title": "Alameda",
+    "album": "Either Or • 1997",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "5:12 am",
-      "artist": "Elliott Smith",
-      "title": "Alameda"
-    },
     {
       "time": "5:16 am",
       "artist": "Journey",
@@ -26,9 +21,20 @@
       "time": "5:25 am",
       "artist": "Haim",
       "title": "Gasoline"
+    },
+    {
+      "time": "5:28 am",
+      "artist": "Joanna Newsom",
+      "title": "Peach, Plum, Pear"
     }
   ],
   "recent": [
+    {
+      "time": "5:12 am",
+      "artist": "Elliott Smith",
+      "title": "Alameda",
+      "album": "Either Or • 1997"
+    },
     {
       "time": "5:07 am",
       "artist": "Medicine",
@@ -152,11 +158,6 @@
       "time": "3:08 am",
       "artist": "Grimes",
       "title": "So Heavy I Fell Through the Earth"
-    },
-    {
-      "time": "3:05 am",
-      "artist": "Small Faces",
-      "title": "Itchycoo Park"
     }
   ]
 }
