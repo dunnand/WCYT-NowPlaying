@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-22T22:35:32",
+  "updatedAt": "2026-12-22T22:36:02",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Dummy",
+    "title": "Touch the Perfect Speed",
+    "album": "do you love the color of the sky? • 2026",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:36 pm",
-      "artist": "Dummy",
-      "title": "Touch the Perfect Speed"
-    },
     {
       "time": "10:40 pm",
       "artist": "The Replacements",
@@ -21,9 +16,20 @@
       "time": "10:44 pm",
       "artist": "Whitmer Thomas",
       "title": "Green Room Blues"
+    },
+    {
+      "time": "10:48 pm",
+      "artist": "Ween",
+      "title": "Birthday Boy"
     }
   ],
   "recent": [
+    {
+      "time": "10:36 pm",
+      "artist": "Dummy",
+      "title": "Touch the Perfect Speed",
+      "album": "do you love the color of the sky? • 2026"
+    },
     {
       "time": "10:32 pm",
       "artist": "Dinosaur Jr.",
@@ -161,11 +167,6 @@
       "time": "7:08 pm",
       "artist": "Twisted Teens",
       "title": "Stalks"
-    },
-    {
-      "time": "7:04 pm",
-      "artist": "R.E.M.",
-      "title": "Me in Honey"
     }
   ]
 }
