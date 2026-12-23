@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-23T14:51:18",
+  "updatedAt": "2026-12-23T14:51:28",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Eric Clapton",
+    "title": "Layla",
+    "album": "Unplugged • 1992",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:51 pm",
-      "artist": "Eric Clapton",
-      "title": "Layla"
-    },
     {
       "time": "2:56 pm",
       "artist": "The Cure",
@@ -26,9 +21,20 @@
       "time": "3:04 pm",
       "artist": "Nena",
       "title": "99 Luftballoons"
+    },
+    {
+      "time": "3:07 pm",
+      "artist": "Weezer  Best Coast",
+      "title": "Go Away"
     }
   ],
   "recent": [
+    {
+      "time": "2:51 pm",
+      "artist": "Eric Clapton",
+      "title": "Layla",
+      "album": "Unplugged • 1992"
+    },
     {
       "time": "2:47 pm",
       "artist": "Wilco",
@@ -150,11 +156,6 @@
       "time": "12:58 pm",
       "artist": "Coolio",
       "title": "Gangsta Paradise"
-    },
-    {
-      "time": "12:54 pm",
-      "artist": "Cocteau Twins",
-      "title": "Crushed"
     }
   ]
 }
