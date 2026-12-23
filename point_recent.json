@@ -1,24 +1,30 @@
 {
-  "updatedAt": "2026-12-23T00:48:50",
+  "updatedAt": "2026-12-23T00:49:08",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Iron & Wine",
+    "title": "Wait Up",
+    "album": "Hen's Teeth • 2026",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:49 am",
-      "artist": "Iron & Wine",
-      "title": "Wait Up"
-    },
     {
       "time": "12:53 am",
       "artist": "Spoon",
       "title": "Chateau Blues"
+    },
+    {
+      "time": "12:56 am",
+      "artist": "Phoebe Bridgers",
+      "title": "Liberty Tree"
     }
   ],
   "recent": [
+    {
+      "time": "12:49 am",
+      "artist": "Iron & Wine",
+      "title": "Wait Up",
+      "album": "Hen's Teeth • 2026"
+    },
     {
       "time": "12:45 am",
       "artist": "Broken Social Scene",
@@ -162,12 +168,6 @@
       "artist": "Angel Olsen",
       "title": "Hi-Five",
       "album": "Burn Your Fire For No Witness • 2014"
-    },
-    {
-      "time": "11:11 pm",
-      "artist": "Atlas Sound",
-      "title": "Octoberland",
-      "album": "Thanatos • 2026"
     }
   ]
 }
