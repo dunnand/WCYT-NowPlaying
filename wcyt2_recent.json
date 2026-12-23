@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-22T22:29:31",
+  "updatedAt": "2026-12-22T22:29:41",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
-    "category": "AUDIO"
+    "artist": "The Mountain Goats",
+    "title": "No Children",
+    "album": "Tallahassee • 2003",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "10:30 pm",
-      "artist": "The Mountain Goats",
-      "title": "No Children"
-    },
     {
       "time": "10:32 pm",
       "artist": "The New Pornographers",
@@ -26,9 +21,20 @@
       "time": "10:40 pm",
       "artist": "Red Hot Chili Peppers",
       "title": "Soul To Squeeze"
+    },
+    {
+      "time": "10:45 pm",
+      "artist": "Superchunk",
+      "title": "Hyper Enough"
     }
   ],
   "recent": [
+    {
+      "time": "10:29 pm",
+      "artist": "The Mountain Goats",
+      "title": "No Children",
+      "album": "Tallahassee • 2003"
+    },
     {
       "time": "10:24 pm",
       "artist": "Slowdive",
@@ -172,12 +178,6 @@
       "artist": "Flying Lizards",
       "title": "Money (That's What I Want)",
       "album": "The Flying Lizards • 1980"
-    },
-    {
-      "time": "8:52 pm",
-      "artist": "Rod Stewart",
-      "title": "Young Turks",
-      "album": "Tonight Im Yours • 1981"
     }
   ]
 }
