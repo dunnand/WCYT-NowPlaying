@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-23T13:13:00",
+  "updatedAt": "2026-12-23T13:18:00",
   "now": {
-    "artist": "Eagles",
-    "title": "New Kid In Town",
-    "album": "Hotel California • 1976",
+    "artist": "The Beatles",
+    "title": "Maxwell's Silver Hammer",
+    "album": "Abbey Road • 1969",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:18 pm",
-      "artist": "The Beatles",
-      "title": "Maxwell's Silver Hammer"
-    },
     {
       "time": "1:22 pm",
       "artist": "Billy Joel",
@@ -26,9 +21,20 @@
       "time": "1:30 pm",
       "artist": "Dinosaur Jr.",
       "title": "The Wagon"
+    },
+    {
+      "time": "1:35 pm",
+      "artist": "Cranberries",
+      "title": "Linger"
     }
   ],
   "recent": [
+    {
+      "time": "1:18 pm",
+      "artist": "The Beatles",
+      "title": "Maxwell's Silver Hammer",
+      "album": "Abbey Road • 1969"
+    },
     {
       "time": "1:13 pm",
       "artist": "Eagles",
@@ -172,12 +178,6 @@
       "artist": "The Postal Service",
       "title": "Such Great Heights",
       "album": "Give Up • 2003"
-    },
-    {
-      "time": "11:40 am",
-      "artist": "The Crests",
-      "title": "Sixteen Candles",
-      "album": "single • 1958"
     }
   ]
 }
