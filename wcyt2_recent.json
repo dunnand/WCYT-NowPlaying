@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-23T02:39:20",
+  "updatedAt": "2026-12-23T02:39:32",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Fleetwood Mac",
+    "title": "Sara",
+    "album": "Tusk • 1979",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:39 am",
-      "artist": "Fleetwood Mac",
-      "title": "Sara"
-    },
     {
       "time": "2:46 am",
       "artist": "Bob Dylan",
@@ -31,9 +26,20 @@
       "time": "2:59 am",
       "artist": "Bobby Darin",
       "title": "Mack The Knife"
+    },
+    {
+      "time": "3:02 am",
+      "artist": "Gorillaz",
+      "title": "19-2000"
     }
   ],
   "recent": [
+    {
+      "time": "2:39 am",
+      "artist": "Fleetwood Mac",
+      "title": "Sara",
+      "album": "Tusk • 1979"
+    },
     {
       "time": "2:35 am",
       "artist": "Bob Dylan",
@@ -177,12 +183,6 @@
       "artist": "Otis Redding",
       "title": "The Glory of Love",
       "album": "The Dock of the Bay • 1968"
-    },
-    {
-      "time": "1:02 am",
-      "artist": "Half Man Half Biscuit",
-      "title": "Joy Division Oven Gloves",
-      "album": "Achtung Bono • 2005"
     }
   ]
 }
