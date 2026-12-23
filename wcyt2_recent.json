@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-23T14:19:35",
+  "updatedAt": "2026-12-23T14:19:49",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Paul McCartney and Wings",
+    "title": "Band On The Run",
+    "album": "Band on the Run • 1973",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:20 pm",
-      "artist": "Paul McCartney and Wings",
-      "title": "Band On The Run"
-    },
     {
       "time": "2:25 pm",
       "artist": "The Beatles",
@@ -26,9 +21,20 @@
       "time": "2:33 pm",
       "artist": "Deftones",
       "title": "Bored"
+    },
+    {
+      "time": "2:38 pm",
+      "artist": "Mickey & Sylvia",
+      "title": "Love Is Strange"
     }
   ],
   "recent": [
+    {
+      "time": "2:19 pm",
+      "artist": "Paul McCartney and Wings",
+      "title": "Band On The Run",
+      "album": "Band on the Run • 1973"
+    },
     {
       "time": "2:16 pm",
       "artist": "The Band",
@@ -172,12 +178,6 @@
       "artist": "The Mountain Goats",
       "title": "Letter From Belgium",
       "album": "We Shall All Be Healed • 2004"
-    },
-    {
-      "time": "12:44 pm",
-      "artist": "The Strokes",
-      "title": "Trying Your Luck.",
-      "album": "Is This It • 2001"
     }
   ]
 }
