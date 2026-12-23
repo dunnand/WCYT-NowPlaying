@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-23T01:14:13",
+  "updatedAt": "2026-12-23T01:17:43",
   "now": {
-    "artist": "Elliott Smith",
-    "title": "Roman Candle",
-    "album": "Roman Candle • 1994",
-    "category": "TUNES"
+    "artist": "Opus III",
+    "title": "It's A Fine Day",
+    "album": "Mind Fruit • 1992",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:18 am",
-      "artist": "Opus III",
-      "title": "It's A Fine Day"
-    },
     {
       "time": "1:21 am",
       "artist": "Modern English",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "1:17 am",
+      "artist": "Opus III",
+      "title": "It's A Fine Day",
+      "album": "Mind Fruit • 1992"
+    },
     {
       "time": "1:14 am",
       "artist": "Elliott Smith",
@@ -159,11 +160,6 @@
       "time": "10:36 pm",
       "artist": "Taylor Swift",
       "title": "I Knew You Were Trouble"
-    },
-    {
-      "time": "10:32 pm",
-      "artist": "The New Pornographers",
-      "title": "Letter From an Occupant"
     }
   ]
 }
