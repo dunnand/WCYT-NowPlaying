@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-23T05:28:00",
+  "updatedAt": "2026-12-23T05:31:34",
   "now": {
-    "artist": "Joanna Newsom",
-    "title": "Peach, Plum, Pear",
-    "album": "The Milk Eyed Mender • 2004",
-    "category": "TUNES"
+    "artist": "Elton John",
+    "title": "Goodbye Yellow Brick Road",
+    "album": "Goodbye Yellow Brick Road • 1973",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:31 am",
-      "artist": "Elton John",
-      "title": "Goodbye Yellow Brick Road"
-    },
     {
       "time": "5:35 am",
       "artist": "Goldfrapp",
@@ -26,9 +21,25 @@
       "time": "5:45 am",
       "artist": "Doobie Brothers",
       "title": "China Grove"
+    },
+    {
+      "time": "5:48 am",
+      "artist": "The Flaming Lips",
+      "title": "Slow Motion"
+    },
+    {
+      "time": "5:52 am",
+      "artist": "Bo Diddley",
+      "title": "I'm A Man"
     }
   ],
   "recent": [
+    {
+      "time": "5:31 am",
+      "artist": "Elton John",
+      "title": "Goodbye Yellow Brick Road",
+      "album": "Goodbye Yellow Brick Road • 1973"
+    },
     {
       "time": "5:28 am",
       "artist": "Joanna Newsom",
@@ -157,11 +168,6 @@
       "time": "3:29 am",
       "artist": "GENER8ION",
       "title": "STORM II  (ft. Yung Lean)"
-    },
-    {
-      "time": "3:24 am",
-      "artist": "Duran Duran",
-      "title": "Save A Prayer"
     }
   ]
 }
