@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-22T22:02:35",
+  "updatedAt": "2026-12-22T22:05:18",
   "now": {
-    "artist": "George McCrae",
-    "title": "I Get Lifted",
-    "album": "Rock Your Baby • 1974",
+    "artist": "The Beatles",
+    "title": "All You Need Is Love",
+    "album": "Yellow Submarine • 1969",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:05 pm",
-      "artist": "The Beatles",
-      "title": "All You Need Is Love"
-    },
     {
       "time": "10:09 pm",
       "artist": "Van Morrison",
@@ -26,9 +21,20 @@
       "time": "10:17 pm",
       "artist": "Swervedriver",
       "title": "Rave Down"
+    },
+    {
+      "time": "10:22 pm",
+      "artist": "Mase",
+      "title": "Feels So Good"
     }
   ],
   "recent": [
+    {
+      "time": "10:05 pm",
+      "artist": "The Beatles",
+      "title": "All You Need Is Love",
+      "album": "Yellow Submarine • 1969"
+    },
     {
       "time": "10:02 pm",
       "artist": "George McCrae",
@@ -172,12 +178,6 @@
       "artist": "Matchbox Twenty",
       "title": "If You're Gone",
       "album": "Mad Season • 2000"
-    },
-    {
-      "time": "8:29 pm",
-      "artist": "Platters",
-      "title": "The Great Pretender",
-      "album": "single • 1955"
     }
   ]
 }
