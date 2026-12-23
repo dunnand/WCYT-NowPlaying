@@ -1,34 +1,40 @@
 {
-  "updatedAt": "2026-12-22T20:07:10",
+  "updatedAt": "2026-12-22T20:10:42",
   "now": {
-    "artist": "Linda Ronstadt",
-    "title": "You're No Good",
-    "album": "Heart Like a Wheel • 1974",
-    "category": "AUDIO"
+    "artist": "Interpol",
+    "title": "The New",
+    "album": "Turn on the Bright Lights • 2002",
+    "category": "TUNES"
   },
   "comingUp": [
     {
-      "time": "8:11 pm",
+      "time": "8:17 pm",
+      "artist": "Linda Ronstadt",
+      "title": "You're No Good"
+    },
+    {
+      "time": "8:20 pm",
       "artist": "Interpol",
       "title": "The New"
     },
     {
-      "time": "8:17 pm",
+      "time": "8:26 pm",
       "artist": "The Stooges",
       "title": "I Wanna Be Your Dog"
     },
     {
-      "time": "8:20 pm",
+      "time": "8:29 pm",
       "artist": "Nick Cave and the Bad Seeds",
       "title": "The Ship Song"
-    },
-    {
-      "time": "8:25 pm",
-      "artist": "New Order",
-      "title": "Regret"
     }
   ],
   "recent": [
+    {
+      "time": "8:10 pm",
+      "artist": "Interpol",
+      "title": "The New",
+      "album": "Turn on the Bright Lights • 2002"
+    },
     {
       "time": "8:07 pm",
       "artist": "Linda Ronstadt",
@@ -153,11 +159,6 @@
       "time": "6:19 pm",
       "artist": "Small Faces",
       "title": "Tin Soldier"
-    },
-    {
-      "time": "6:13 pm",
-      "artist": "LCD Soundsystem",
-      "title": "Someone Great"
     }
   ]
 }
