@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-23T00:59:59",
+  "updatedAt": "2026-12-23T01:02:34",
   "now": {
-    "artist": "Chuck Berry",
-    "title": "Johnny B. Goode",
-    "album": "Berry Is on Top • 1959",
+    "artist": "Half Man Half Biscuit",
+    "title": "Joy Division Oven Gloves",
+    "album": "Achtung Bono • 2005",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:02 am",
-      "artist": "Half Man Half Biscuit",
-      "title": "Joy Division Oven Gloves"
-    },
     {
       "time": "1:06 am",
       "artist": "Otis Redding",
@@ -21,9 +16,20 @@
       "time": "1:09 am",
       "artist": "Washed Out",
       "title": "All I Know"
+    },
+    {
+      "time": "1:14 am",
+      "artist": "Elliott Smith",
+      "title": "Roman Candle"
     }
   ],
   "recent": [
+    {
+      "time": "1:02 am",
+      "artist": "Half Man Half Biscuit",
+      "title": "Joy Division Oven Gloves",
+      "album": "Achtung Bono • 2005"
+    },
     {
       "time": "12:59 am",
       "artist": "Chuck Berry",
@@ -150,11 +156,6 @@
       "time": "10:22 pm",
       "artist": "Mase",
       "title": "Feels So Good"
-    },
-    {
-      "time": "10:16 pm",
-      "artist": "Swervedriver",
-      "title": "Rave Down"
     }
   ]
 }
