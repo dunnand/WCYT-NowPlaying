@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-22T21:46:41",
+  "updatedAt": "2026-12-22T21:50:39",
   "now": {
-    "artist": "Bjork",
-    "title": "I Miss You",
-    "album": "Post • 1995",
-    "category": "TUNES"
+    "artist": "Ozzy Osbourne",
+    "title": "Mr. Crowley",
+    "album": "Blizzard of Ozz • 1980",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:51 pm",
-      "artist": "Ozzy Osbourne",
-      "title": "Mr. Crowley"
-    },
     {
       "time": "9:56 pm",
       "artist": "Peabo Bryson",
@@ -21,9 +16,20 @@
       "time": "10:00 pm",
       "artist": "Malcolm Todd",
       "title": "Earrings"
+    },
+    {
+      "time": "10:03 pm",
+      "artist": "George McCrae",
+      "title": "I Get Lifted"
     }
   ],
   "recent": [
+    {
+      "time": "9:50 pm",
+      "artist": "Ozzy Osbourne",
+      "title": "Mr. Crowley",
+      "album": "Blizzard of Ozz • 1980"
+    },
     {
       "time": "9:46 pm",
       "artist": "Bjork",
@@ -167,12 +173,6 @@
       "artist": "The Stooges",
       "title": "I Wanna Be Your Dog",
       "album": "The Stooges • 1969"
-    },
-    {
-      "time": "8:10 pm",
-      "artist": "Interpol",
-      "title": "The New",
-      "album": "Turn on the Bright Lights • 2002"
     }
   ]
 }
