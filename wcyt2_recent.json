@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-23T03:39:14",
+  "updatedAt": "2026-12-23T03:43:00",
   "now": {
-    "artist": "John Mayer",
-    "title": "No Such Thing",
-    "album": "Room for Squares • 2001",
+    "artist": "Kamasi Washington",
+    "title": "Final Thought",
+    "album": "The Epic • 2015",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:43 am",
-      "artist": "Kamasi Washington",
-      "title": "Final Thought"
-    },
     {
       "time": "3:49 am",
       "artist": "Blondie",
@@ -26,9 +21,20 @@
       "time": "3:56 am",
       "artist": "Nina Simone",
       "title": "My Baby Just Cares for Me"
+    },
+    {
+      "time": "3:59 am",
+      "artist": "Miley Cyrus",
+      "title": "Party in the USA"
     }
   ],
   "recent": [
+    {
+      "time": "3:43 am",
+      "artist": "Kamasi Washington",
+      "title": "Final Thought",
+      "album": "The Epic • 2015"
+    },
     {
       "time": "3:39 am",
       "artist": "John Mayer",
@@ -162,11 +168,6 @@
       "time": "1:50 am",
       "artist": "Blur",
       "title": "Beetlebum"
-    },
-    {
-      "time": "1:47 am",
-      "artist": "The Beatles",
-      "title": "Dear Prudence"
     }
   ]
 }
