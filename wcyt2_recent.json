@@ -1,24 +1,19 @@
 {
-  "updatedAt": "2026-12-23T17:19:24",
+  "updatedAt": "2026-12-23T17:25:16",
   "now": {
-    "artist": "The Beatles",
-    "title": "It's All Too Much",
-    "album": "Yellow Submarine • 1969",
+    "artist": "Stevie Wonder",
+    "title": "Signed, Sealed, Delivered I'm Yours",
+    "album": "Signed, Sealed & Delivered • 1970",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:25 pm",
-      "artist": "Stevie Wonder",
-      "title": "Signed, Sealed, Delivered I'm Yours"
-    },
     {
       "time": "5:28 pm",
       "artist": "Dinosaur Jr.",
       "title": "I Don't Think So"
     },
     {
-      "time": "5:32 pm",
+      "time": "5:31 pm",
       "artist": "Vince Staples",
       "title": "Black&Blue"
     },
@@ -26,9 +21,20 @@
       "time": "5:35 pm",
       "artist": "Interpol",
       "title": "Slow Hands"
+    },
+    {
+      "time": "5:38 pm",
+      "artist": "Phoenix",
+      "title": "Long Distance Call"
     }
   ],
   "recent": [
+    {
+      "time": "5:25 pm",
+      "artist": "Stevie Wonder",
+      "title": "Signed, Sealed, Delivered I'm Yours",
+      "album": "Signed, Sealed & Delivered • 1970"
+    },
     {
       "time": "5:19 pm",
       "artist": "The Beatles",
@@ -168,11 +174,6 @@
       "time": "3:32 pm",
       "artist": "Eels",
       "title": "3 Speed"
-    },
-    {
-      "time": "3:27 pm",
-      "artist": "Depeche Mode",
-      "title": "Policy of Truth"
     }
   ]
 }
