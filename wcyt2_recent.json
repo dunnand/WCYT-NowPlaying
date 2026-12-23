@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-23T00:59:49",
+  "updatedAt": "2026-12-23T00:59:59",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Chuck Berry",
+    "title": "Johnny B. Goode",
+    "album": "Berry Is on Top • 1959",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:00 am",
-      "artist": "Chuck Berry",
-      "title": "Johnny B. Goode"
-    },
     {
       "time": "1:02 am",
       "artist": "Half Man Half Biscuit",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "12:59 am",
+      "artist": "Chuck Berry",
+      "title": "Johnny B. Goode",
+      "album": "Berry Is on Top • 1959"
+    },
     {
       "time": "12:56 am",
       "artist": "Kristin Hersh",
@@ -154,11 +155,6 @@
       "time": "10:16 pm",
       "artist": "Swervedriver",
       "title": "Rave Down"
-    },
-    {
-      "time": "10:12 pm",
-      "artist": "Bob Dylan",
-      "title": "My Back Pages"
     }
   ]
 }
