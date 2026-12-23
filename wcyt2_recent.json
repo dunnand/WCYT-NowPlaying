@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-22T23:06:27",
+  "updatedAt": "2026-12-22T23:06:37",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Fleetwood Mac",
+    "title": "Say You Love Me",
+    "album": "Fleetwood Mac • 1975",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "11:06 pm",
-      "artist": "Fleetwood Mac",
-      "title": "Say You Love Me"
-    },
     {
       "time": "11:11 pm",
       "artist": "Bob Dylan",
@@ -24,6 +19,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "11:06 pm",
+      "artist": "Fleetwood Mac",
+      "title": "Say You Love Me",
+      "album": "Fleetwood Mac • 1975"
+    },
     {
       "time": "11:01 pm",
       "artist": "Bob Dylan",
@@ -148,11 +149,6 @@
       "time": "9:13 pm",
       "artist": "Bob Dylan",
       "title": "Mr. Tambourine Man"
-    },
-    {
-      "time": "9:10 pm",
-      "artist": "Lady Gaga",
-      "title": "Just Dance feat. Colby Odonis"
     }
   ]
 }
