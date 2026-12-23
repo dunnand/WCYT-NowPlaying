@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-22T21:13:36",
+  "updatedAt": "2026-12-22T21:19:03",
   "now": {
-    "artist": "Bob Dylan",
-    "title": "Mr. Tambourine Man",
-    "album": "Bringing It All Back Home • 1965",
+    "artist": "The Clash",
+    "title": "Death or Glory",
+    "album": "London Calling • 1979",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:19 pm",
-      "artist": "The Clash",
-      "title": "Death or Glory"
-    },
     {
       "time": "9:23 pm",
       "artist": "The Magnetic Fields",
@@ -26,9 +21,20 @@
       "time": "9:31 pm",
       "artist": "The Strokes",
       "title": "When It Started."
+    },
+    {
+      "time": "9:34 pm",
+      "artist": "Nelly Furtado",
+      "title": "I'm Like A Bird"
     }
   ],
   "recent": [
+    {
+      "time": "9:19 pm",
+      "artist": "The Clash",
+      "title": "Death or Glory",
+      "album": "London Calling • 1979"
+    },
     {
       "time": "9:13 pm",
       "artist": "Bob Dylan",
@@ -170,11 +176,6 @@
       "time": "7:26 pm",
       "artist": "Mariah Carey",
       "title": "Dreamlover"
-    },
-    {
-      "time": "7:21 pm",
-      "artist": "Stereo MC's",
-      "title": "Connected"
     }
   ]
 }
