@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-23T07:31:00",
+  "updatedAt": "2026-12-23T07:31:28",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
-    "category": "AUDIO"
+    "artist": "The National",
+    "title": "Abel",
+    "album": "Alligator • 2005",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "7:31 am",
-      "artist": "The National",
-      "title": "Abel"
-    },
     {
       "time": "7:35 am",
       "artist": "The Beatles",
@@ -26,9 +21,20 @@
       "time": "7:44 am",
       "artist": "Dave Matthews Band",
       "title": "Satellite"
+    },
+    {
+      "time": "7:49 am",
+      "artist": "Elvis Presley",
+      "title": "I Want You, I Need You, I Love You"
     }
   ],
   "recent": [
+    {
+      "time": "7:31 am",
+      "artist": "The National",
+      "title": "Abel",
+      "album": "Alligator • 2005"
+    },
     {
       "time": "7:27 am",
       "artist": "LaBelle",
@@ -172,12 +178,6 @@
       "artist": "The Band",
       "title": "Across the Great Divide",
       "album": "The Band • 1969"
-    },
-    {
-      "time": "5:54 am",
-      "artist": "of Montreal",
-      "title": "Lysergic Bliss",
-      "album": "Satanic Panic in the Attic • 2004"
     }
   ]
 }
