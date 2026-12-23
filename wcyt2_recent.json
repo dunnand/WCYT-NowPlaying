@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-23T00:42:49",
+  "updatedAt": "2026-12-23T00:48:30",
   "now": {
-    "artist": "Styx",
-    "title": "Come Sail Away",
-    "album": "The Grand Illusion • 1977",
+    "artist": "The Band",
+    "title": "I Shall Be Released",
+    "album": "Music from Big Pink • 1968",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:49 am",
-      "artist": "The Band",
-      "title": "I Shall Be Released"
-    },
     {
       "time": "12:52 am",
       "artist": "Wilco",
@@ -26,9 +21,20 @@
       "time": "1:00 am",
       "artist": "Chuck Berry",
       "title": "Johnny B. Goode"
+    },
+    {
+      "time": "1:03 am",
+      "artist": "Half Man Half Biscuit",
+      "title": "Joy Division Oven Gloves"
     }
   ],
   "recent": [
+    {
+      "time": "12:48 am",
+      "artist": "The Band",
+      "title": "I Shall Be Released",
+      "album": "Music from Big Pink • 1968"
+    },
     {
       "time": "12:42 am",
       "artist": "Styx",
@@ -151,11 +157,6 @@
       "time": "10:05 pm",
       "artist": "The Beatles",
       "title": "All You Need Is Love"
-    },
-    {
-      "time": "10:02 pm",
-      "artist": "George McCrae",
-      "title": "I Get Lifted"
     }
   ]
 }
