@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-23T08:09:36",
+  "updatedAt": "2026-12-23T08:09:47",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Rick Springfield",
+    "title": "Love Somebody",
+    "album": "Living in Oz • 1984",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:10 am",
-      "artist": "Rick Springfield",
-      "title": "Love Somebody"
-    },
     {
       "time": "8:13 am",
       "artist": "Tears For Fears",
@@ -26,9 +21,20 @@
       "time": "8:20 am",
       "artist": "Gilbert O'Sullivan",
       "title": "Alone Again (Naturally)"
+    },
+    {
+      "time": "8:24 am",
+      "artist": "Rod Stewart",
+      "title": "Reason To Believe"
     }
   ],
   "recent": [
+    {
+      "time": "8:09 am",
+      "artist": "Rick Springfield",
+      "title": "Love Somebody",
+      "album": "Living in Oz • 1984"
+    },
     {
       "time": "8:06 am",
       "artist": "PJ Harvey",
@@ -156,11 +162,6 @@
       "time": "6:17 am",
       "artist": "The Police",
       "title": "Wrapped Around Your Finger"
-    },
-    {
-      "time": "6:13 am",
-      "artist": "Orchestral Manoeuvres in the Dark",
-      "title": "If You Leave"
     }
   ]
 }
