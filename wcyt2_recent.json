@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-23T00:42:39",
+  "updatedAt": "2026-12-23T00:42:49",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Styx",
+    "title": "Come Sail Away",
+    "album": "The Grand Illusion • 1977",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:43 am",
-      "artist": "Styx",
-      "title": "Come Sail Away"
-    },
     {
       "time": "12:49 am",
       "artist": "The Band",
@@ -26,9 +21,20 @@
       "time": "12:57 am",
       "artist": "Kristin Hersh",
       "title": "Your Ghost"
+    },
+    {
+      "time": "1:00 am",
+      "artist": "Chuck Berry",
+      "title": "Johnny B. Goode"
     }
   ],
   "recent": [
+    {
+      "time": "12:42 am",
+      "artist": "Styx",
+      "title": "Come Sail Away",
+      "album": "The Grand Illusion • 1977"
+    },
     {
       "time": "12:39 am",
       "artist": "Bob Dylan",
@@ -150,11 +156,6 @@
       "time": "10:02 pm",
       "artist": "George McCrae",
       "title": "I Get Lifted"
-    },
-    {
-      "time": "10:00 pm",
-      "artist": "Malcolm Todd",
-      "title": "Earrings"
     }
   ]
 }
