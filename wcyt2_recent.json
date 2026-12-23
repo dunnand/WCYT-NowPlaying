@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-23T05:12:00",
+  "updatedAt": "2026-12-23T05:15:40",
   "now": {
-    "artist": "Elliott Smith",
-    "title": "Alameda",
-    "album": "Either Or • 1997",
-    "category": "TUNES"
+    "artist": "Journey",
+    "title": "Who's Crying Now",
+    "album": "Escape • 1981",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:16 am",
-      "artist": "Journey",
-      "title": "Who's Crying Now"
-    },
     {
       "time": "5:21 am",
       "artist": "Midnight Oil",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "5:15 am",
+      "artist": "Journey",
+      "title": "Who's Crying Now",
+      "album": "Escape • 1981"
+    },
     {
       "time": "5:12 am",
       "artist": "Elliott Smith",
@@ -153,11 +154,6 @@
       "time": "3:11 am",
       "artist": "Neutral Milk Hotel",
       "title": "Naomi"
-    },
-    {
-      "time": "3:08 am",
-      "artist": "Grimes",
-      "title": "So Heavy I Fell Through the Earth"
     }
   ]
 }
