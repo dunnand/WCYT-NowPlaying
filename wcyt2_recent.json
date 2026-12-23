@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-23T00:36:02",
+  "updatedAt": "2026-12-23T00:39:27",
   "now": {
-    "artist": "Eagles",
-    "title": "Take It Easy",
-    "album": "Eagles • 1972",
+    "artist": "Bob Dylan",
+    "title": "Lay Lady Lay",
+    "album": "Lay Lady Lay • 1969",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:39 am",
-      "artist": "Bob Dylan",
-      "title": "Lay Lady Lay"
-    },
     {
       "time": "12:43 am",
       "artist": "Styx",
@@ -26,9 +21,20 @@
       "time": "12:52 am",
       "artist": "Wilco",
       "title": "Via Chicago"
+    },
+    {
+      "time": "12:57 am",
+      "artist": "Kristin Hersh",
+      "title": "Your Ghost"
     }
   ],
   "recent": [
+    {
+      "time": "12:39 am",
+      "artist": "Bob Dylan",
+      "title": "Lay Lady Lay",
+      "album": "Lay Lady Lay • 1969"
+    },
     {
       "time": "12:36 am",
       "artist": "Eagles",
@@ -149,11 +155,6 @@
       "time": "10:00 pm",
       "artist": "Malcolm Todd",
       "title": "Earrings"
-    },
-    {
-      "time": "9:55 pm",
-      "artist": "Peabo Bryson",
-      "title": "If Ever You're In My Arms Again"
     }
   ]
 }
