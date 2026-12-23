@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-23T11:28:43",
+  "updatedAt": "2026-12-23T11:32:47",
   "now": {
-    "artist": "The Beatles",
-    "title": "Come Together",
-    "album": "Abbey Road • 1969",
-    "category": "AUDIO"
+    "artist": "Bjork",
+    "title": "Joga",
+    "album": "Homogenic • 1997",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "11:33 am",
-      "artist": "Bjork",
-      "title": "Joga"
-    },
     {
       "time": "11:38 am",
       "artist": "Blaze Foley",
@@ -23,12 +18,23 @@
       "title": "Sixteen Candles"
     },
     {
-      "time": "11:44 am",
+      "time": "11:43 am",
       "artist": "The Postal Service",
       "title": "Such Great Heights"
+    },
+    {
+      "time": "11:48 am",
+      "artist": "Smokey Robinson & The Miracles",
+      "title": "The Tracks of My Tears"
     }
   ],
   "recent": [
+    {
+      "time": "11:32 am",
+      "artist": "Bjork",
+      "title": "Joga",
+      "album": "Homogenic • 1997"
+    },
     {
       "time": "11:28 am",
       "artist": "The Beatles",
@@ -172,12 +178,6 @@
       "artist": "All-4-One",
       "title": "I Can Love You Like That",
       "album": "And the Music Speaks • 1995"
-    },
-    {
-      "time": "9:55 am",
-      "artist": "Wilco",
-      "title": "If I Ever Was A Child",
-      "album": "Schmilco • 2016"
     }
   ]
 }
