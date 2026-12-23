@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-22T21:31:00",
+  "updatedAt": "2026-12-22T21:31:11",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
-    "category": "AUDIO"
+    "artist": "The Strokes",
+    "title": "When It Started.",
+    "album": "Is This It • 2001",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "9:31 pm",
-      "artist": "The Strokes",
-      "title": "When It Started."
-    },
     {
       "time": "9:34 pm",
       "artist": "Nelly Furtado",
@@ -26,9 +21,20 @@
       "time": "9:42 pm",
       "artist": "A Tribe Called Quest",
       "title": "Can I Kick It?"
+    },
+    {
+      "time": "9:47 pm",
+      "artist": "Bjork",
+      "title": "I Miss You"
     }
   ],
   "recent": [
+    {
+      "time": "9:31 pm",
+      "artist": "The Strokes",
+      "title": "When It Started.",
+      "album": "Is This It • 2001"
+    },
     {
       "time": "9:26 pm",
       "artist": "Radiohead",
@@ -172,12 +178,6 @@
       "artist": "Whitney Houston",
       "title": "How Will I Know",
       "album": "Whitney Houston • 1985"
-    },
-    {
-      "time": "7:51 pm",
-      "artist": "The Fall",
-      "title": "Totally Wired",
-      "album": "1980 • 1980"
     }
   ]
 }
