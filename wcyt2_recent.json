@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-23T03:07:48",
+  "updatedAt": "2026-12-23T03:11:36",
   "now": {
-    "artist": "Grimes",
-    "title": "So Heavy I Fell Through the Earth",
-    "album": "Miss Anthropocene • 2019",
-    "category": "AUDIO"
+    "artist": "Neutral Milk Hotel",
+    "title": "Naomi",
+    "album": "On Avery Island • 1996",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "3:11 am",
-      "artist": "Neutral Milk Hotel",
-      "title": "Naomi"
-    },
     {
       "time": "3:16 am",
       "artist": "Missy Elliott",
@@ -21,9 +16,20 @@
       "time": "3:20 am",
       "artist": "Cyndi Lauper",
       "title": "Girls Just Want To Have Fun"
+    },
+    {
+      "time": "3:24 am",
+      "artist": "Duran Duran",
+      "title": "Save A Prayer"
     }
   ],
   "recent": [
+    {
+      "time": "3:11 am",
+      "artist": "Neutral Milk Hotel",
+      "title": "Naomi",
+      "album": "On Avery Island • 1996"
+    },
     {
       "time": "3:07 am",
       "artist": "Grimes",
@@ -149,11 +155,6 @@
       "time": "1:18 am",
       "artist": "Opus III",
       "title": "It's A Fine Day"
-    },
-    {
-      "time": "1:14 am",
-      "artist": "Elliott Smith",
-      "title": "Roman Candle"
     }
   ]
 }
