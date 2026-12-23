@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-23T16:12:29",
+  "updatedAt": "2026-12-23T16:15:00",
   "now": {
-    "artist": "Bobby Goldsboro",
-    "title": "Watchin' Scotty Grow",
-    "album": "We Gotta Start Lovin' • 1970",
+    "artist": "The Beatles",
+    "title": "Baby You're a Rich Man",
+    "album": "single • 1967",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:15 pm",
-      "artist": "The Beatles",
-      "title": "Baby You're a Rich Man"
-    },
     {
       "time": "4:18 pm",
       "artist": "Chicago",
@@ -26,9 +21,20 @@
       "time": "4:26 pm",
       "artist": "Marvin Gaye",
       "title": "Let's Get It On"
+    },
+    {
+      "time": "4:30 pm",
+      "artist": "Gloria Estefan",
+      "title": "Turn The Beat Around"
     }
   ],
   "recent": [
+    {
+      "time": "4:15 pm",
+      "artist": "The Beatles",
+      "title": "Baby You're a Rich Man",
+      "album": "single • 1967"
+    },
     {
       "time": "4:12 pm",
       "artist": "Bobby Goldsboro",
@@ -150,11 +156,6 @@
       "time": "2:20 pm",
       "artist": "Paul McCartney and Wings",
       "title": "Band On The Run"
-    },
-    {
-      "time": "2:16 pm",
-      "artist": "The Band",
-      "title": "To Kingdom Come"
     }
   ]
 }
