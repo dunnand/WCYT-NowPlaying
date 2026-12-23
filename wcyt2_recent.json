@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-22T21:22:57",
+  "updatedAt": "2026-12-22T21:26:42",
   "now": {
-    "artist": "The Magnetic Fields",
-    "title": "Born on a Train",
-    "album": "The Charm of the Highway Strip • 1994",
-    "category": "TUNES"
+    "artist": "Radiohead",
+    "title": "Identikit",
+    "album": "A Moon Shaped Pool • 2016",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:27 pm",
-      "artist": "Radiohead",
-      "title": "Identikit"
-    },
     {
       "time": "9:31 pm",
       "artist": "The Strokes",
@@ -21,9 +16,20 @@
       "time": "9:34 pm",
       "artist": "Nelly Furtado",
       "title": "I'm Like A Bird"
+    },
+    {
+      "time": "9:38 pm",
+      "artist": "Grimes",
+      "title": "Flesh Without Blood"
     }
   ],
   "recent": [
+    {
+      "time": "9:26 pm",
+      "artist": "Radiohead",
+      "title": "Identikit",
+      "album": "A Moon Shaped Pool • 2016"
+    },
     {
       "time": "9:22 pm",
       "artist": "The Magnetic Fields",
@@ -167,11 +173,6 @@
       "artist": "The Fall",
       "title": "Totally Wired",
       "album": "1980 • 1980"
-    },
-    {
-      "time": "7:30 pm",
-      "artist": "Nina Simone",
-      "title": "I Loves You, Porgy"
     }
   ]
 }
