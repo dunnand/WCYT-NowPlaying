@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-23T03:55:47",
+  "updatedAt": "2026-12-23T03:59:19",
   "now": {
-    "artist": "Nina Simone",
-    "title": "My Baby Just Cares for Me",
-    "album": "Little Girl Blue • 1959",
+    "artist": "Miley Cyrus",
+    "title": "Party in the USA",
+    "album": "The Time of Our Lives • 2009",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:59 am",
-      "artist": "Miley Cyrus",
-      "title": "Party in the USA"
-    },
     {
       "time": "4:03 am",
       "artist": "Smokey Robinson & The Miracles",
@@ -21,9 +16,20 @@
       "time": "4:06 am",
       "artist": "Radiohead",
       "title": "Lotus Flower"
+    },
+    {
+      "time": "4:11 am",
+      "artist": "Lisa Loeb",
+      "title": "I Do"
     }
   ],
   "recent": [
+    {
+      "time": "3:59 am",
+      "artist": "Miley Cyrus",
+      "title": "Party in the USA",
+      "album": "The Time of Our Lives • 2009"
+    },
     {
       "time": "3:55 am",
       "artist": "Nina Simone",
@@ -161,11 +167,6 @@
       "time": "2:06 am",
       "artist": "The Hold Steady",
       "title": "Stay Positive"
-    },
-    {
-      "time": "2:03 am",
-      "artist": "Lightning Bolt",
-      "title": "Assassins"
     }
   ]
 }
