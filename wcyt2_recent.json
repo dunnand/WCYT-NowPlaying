@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-23T05:01:49",
+  "updatedAt": "2026-12-23T05:01:59",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "The Jimi Hendrix Experience",
+    "title": "Fire",
+    "album": "Are You Experienced • 1967",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:02 am",
-      "artist": "The Jimi Hendrix Experience",
-      "title": "Fire"
-    },
     {
       "time": "5:05 am",
       "artist": "Weezer",
@@ -26,9 +21,20 @@
       "time": "5:12 am",
       "artist": "Elliott Smith",
       "title": "Alameda"
+    },
+    {
+      "time": "5:16 am",
+      "artist": "Journey",
+      "title": "Who's Crying Now"
     }
   ],
   "recent": [
+    {
+      "time": "5:01 am",
+      "artist": "The Jimi Hendrix Experience",
+      "title": "Fire",
+      "album": "Are You Experienced • 1967"
+    },
     {
       "time": "4:56 am",
       "artist": "Nine Inch Nails",
@@ -149,11 +155,6 @@
       "time": "2:58 am",
       "artist": "Bobby Darin",
       "title": "Mack The Knife"
-    },
-    {
-      "time": "2:54 am",
-      "artist": "Modest Mouse",
-      "title": "Head South"
     }
   ]
 }
