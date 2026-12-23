@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-23T11:17:42",
+  "updatedAt": "2026-12-23T11:22:03",
   "now": {
-    "artist": "Queen",
-    "title": "A Kind of Magic",
-    "album": "",
+    "artist": "Bob Dylan",
+    "title": "The Times They Are A-Changin'",
+    "album": "The Times They Are A-Changin' • 1964",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "11:22 am",
-      "artist": "Bob Dylan",
-      "title": "The Times They Are A-Changin'"
-    },
     {
       "time": "11:25 am",
       "artist": "Fleetwood Mac",
@@ -26,9 +21,20 @@
       "time": "11:33 am",
       "artist": "Bjork",
       "title": "Joga"
+    },
+    {
+      "time": "11:38 am",
+      "artist": "Blaze Foley",
+      "title": "Clay Pigeons"
     }
   ],
   "recent": [
+    {
+      "time": "11:22 am",
+      "artist": "Bob Dylan",
+      "title": "The Times They Are A-Changin'",
+      "album": "The Times They Are A-Changin' • 1964"
+    },
     {
       "time": "11:17 am",
       "artist": "Queen",
@@ -172,12 +178,6 @@
       "artist": "Nine Inch Nails",
       "title": "The Beginning of the End",
       "album": "Year Zero • 2007"
-    },
-    {
-      "time": "9:45 am",
-      "artist": "Weezer",
-      "title": "Memories",
-      "album": "Hurley • 2010"
     }
   ]
 }
