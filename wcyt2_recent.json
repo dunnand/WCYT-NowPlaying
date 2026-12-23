@@ -1,24 +1,19 @@
 {
-  "updatedAt": "2026-12-23T01:46:45",
+  "updatedAt": "2026-12-23T01:50:23",
   "now": {
-    "artist": "The Beatles",
-    "title": "Dear Prudence",
-    "album": "The Beatles • 1968",
-    "category": "AUDIO"
+    "artist": "Blur",
+    "title": "Beetlebum",
+    "album": "Blur • 1997",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "1:50 am",
-      "artist": "Blur",
-      "title": "Beetlebum"
-    },
     {
       "time": "1:55 am",
       "artist": "Jennifer Paige",
       "title": "Crush"
     },
     {
-      "time": "1:59 am",
+      "time": "1:58 am",
       "artist": "Usher",
       "title": "OMG feat. will.i.am"
     },
@@ -26,9 +21,20 @@
       "time": "2:03 am",
       "artist": "Lightning Bolt",
       "title": "Assassins"
+    },
+    {
+      "time": "2:06 am",
+      "artist": "The Hold Steady",
+      "title": "Stay Positive"
     }
   ],
   "recent": [
+    {
+      "time": "1:50 am",
+      "artist": "Blur",
+      "title": "Beetlebum",
+      "album": "Blur • 1997"
+    },
     {
       "time": "1:46 am",
       "artist": "The Beatles",
@@ -167,11 +173,6 @@
       "time": "11:06 pm",
       "artist": "Fleetwood Mac",
       "title": "Say You Love Me"
-    },
-    {
-      "time": "11:02 pm",
-      "artist": "Bob Dylan",
-      "title": "One of Us Must Know (Sooner or Later)"
     }
   ]
 }
