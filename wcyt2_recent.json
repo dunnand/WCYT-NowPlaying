@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-23T14:24:57",
+  "updatedAt": "2026-12-23T14:28:17",
   "now": {
-    "artist": "The Beatles",
-    "title": "Lucy In The Sky With Diamonds",
-    "album": "Sgt. Pepper's Lonely Hearts Club Band • 1967",
-    "category": "AUDIO"
+    "artist": "Sonic Youth",
+    "title": "Dirty Boots",
+    "album": "Goo • 1990",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "2:28 pm",
-      "artist": "Sonic Youth",
-      "title": "Dirty Boots"
-    },
     {
       "time": "2:33 pm",
       "artist": "Deftones",
@@ -23,12 +18,18 @@
       "title": "Love Is Strange"
     },
     {
-      "time": "2:41 pm",
+      "time": "2:40 pm",
       "artist": "Nine Inch Nails",
       "title": "Survivalism"
     }
   ],
   "recent": [
+    {
+      "time": "2:28 pm",
+      "artist": "Sonic Youth",
+      "title": "Dirty Boots",
+      "album": "Goo • 1990"
+    },
     {
       "time": "2:24 pm",
       "artist": "The Beatles",
@@ -172,12 +173,6 @@
       "artist": "Cocteau Twins",
       "title": "Crushed",
       "album": "The Box Set • 1991"
-    },
-    {
-      "time": "12:51 pm",
-      "artist": "Ride",
-      "title": "Home Is a Feeling",
-      "album": "Weather Diaries • 2017"
     }
   ]
 }
