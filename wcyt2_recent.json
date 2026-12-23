@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-23T01:05:53",
+  "updatedAt": "2026-12-23T01:08:43",
   "now": {
-    "artist": "Otis Redding",
-    "title": "The Glory of Love",
-    "album": "The Dock of the Bay • 1968",
-    "category": "AUDIO"
+    "artist": "Washed Out",
+    "title": "All I Know",
+    "album": "Paracosm • 2013",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "1:09 am",
-      "artist": "Washed Out",
-      "title": "All I Know"
-    },
     {
       "time": "1:14 am",
       "artist": "Elliott Smith",
@@ -21,9 +16,20 @@
       "time": "1:18 am",
       "artist": "Opus III",
       "title": "It's A Fine Day"
+    },
+    {
+      "time": "1:21 am",
+      "artist": "Modern English",
+      "title": "I Melt With You"
     }
   ],
   "recent": [
+    {
+      "time": "1:08 am",
+      "artist": "Washed Out",
+      "title": "All I Know",
+      "album": "Paracosm • 2013"
+    },
     {
       "time": "1:05 am",
       "artist": "Otis Redding",
@@ -152,11 +158,6 @@
       "time": "10:30 pm",
       "artist": "The Mountain Goats",
       "title": "No Children"
-    },
-    {
-      "time": "10:25 pm",
-      "artist": "Slowdive",
-      "title": "Don't Know Why"
     }
   ]
 }
