@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-23T16:48:53",
+  "updatedAt": "2026-12-23T16:49:07",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Goo Goo Dolls",
+    "title": "Name",
+    "album": "A Boy Named Goo • 1995",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:49 pm",
-      "artist": "Goo Goo Dolls",
-      "title": "Name"
-    },
     {
       "time": "4:53 pm",
       "artist": "Jewel",
@@ -26,9 +21,20 @@
       "time": "5:02 pm",
       "artist": "Cocteau Twins",
       "title": "Ivo"
+    },
+    {
+      "time": "5:06 pm",
+      "artist": "Olivia Rodrigo",
+      "title": "drop dead"
     }
   ],
   "recent": [
+    {
+      "time": "4:49 pm",
+      "artist": "Goo Goo Dolls",
+      "title": "Name",
+      "album": "A Boy Named Goo • 1995"
+    },
     {
       "time": "4:44 pm",
       "artist": "Vampire Weekend",
@@ -159,11 +165,6 @@
       "time": "2:56 pm",
       "artist": "The Cure",
       "title": "Friday I'm in Love"
-    },
-    {
-      "time": "2:51 pm",
-      "artist": "Eric Clapton",
-      "title": "Layla"
     }
   ]
 }
