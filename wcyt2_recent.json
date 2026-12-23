@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-23T02:54:08",
+  "updatedAt": "2026-12-23T02:58:26",
   "now": {
-    "artist": "Modest Mouse",
-    "title": "Head South",
-    "album": "This is a Long Drive for Someone with Nothing to Think About • 1996",
-    "category": "TUNES"
+    "artist": "Bobby Darin",
+    "title": "Mack The Knife",
+    "album": "That's All • 1959",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:58 am",
-      "artist": "Bobby Darin",
-      "title": "Mack The Knife"
-    },
     {
       "time": "3:01 am",
       "artist": "Gorillaz",
@@ -26,9 +21,20 @@
       "time": "3:08 am",
       "artist": "Grimes",
       "title": "So Heavy I Fell Through the Earth"
+    },
+    {
+      "time": "3:12 am",
+      "artist": "Neutral Milk Hotel",
+      "title": "Naomi"
     }
   ],
   "recent": [
+    {
+      "time": "2:58 am",
+      "artist": "Bobby Darin",
+      "title": "Mack The Knife",
+      "album": "That's All • 1959"
+    },
     {
       "time": "2:54 am",
       "artist": "Modest Mouse",
@@ -150,11 +156,6 @@
       "time": "1:02 am",
       "artist": "Half Man Half Biscuit",
       "title": "Joy Division Oven Gloves"
-    },
-    {
-      "time": "1:00 am",
-      "artist": "Chuck Berry",
-      "title": "Johnny B. Goode"
     }
   ]
 }
