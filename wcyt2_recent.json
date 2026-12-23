@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-23T06:58:24",
+  "updatedAt": "2026-12-23T07:01:04",
   "now": {
-    "artist": "Bob Dylan",
-    "title": "Corrina, Corrina",
-    "album": "The Freewheelin Bob Dylan • 1963",
-    "category": "AUDIO"
+    "artist": "Vampire Weekend",
+    "title": "Run",
+    "album": "Contra • 2010",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "7:01 am",
-      "artist": "Vampire Weekend",
-      "title": "Run"
-    },
     {
       "time": "7:05 am",
       "artist": "Alanis Morissette",
@@ -21,9 +16,20 @@
       "time": "7:09 am",
       "artist": "Cat Power",
       "title": "Cross Bones Style"
+    },
+    {
+      "time": "7:14 am",
+      "artist": "Pretenders",
+      "title": "Middle Of The Road"
     }
   ],
   "recent": [
+    {
+      "time": "7:01 am",
+      "artist": "Vampire Weekend",
+      "title": "Run",
+      "album": "Contra • 2010"
+    },
     {
       "time": "6:58 am",
       "artist": "Bob Dylan",
@@ -161,11 +167,6 @@
       "time": "4:57 am",
       "artist": "Nine Inch Nails",
       "title": "Every Day Is Exactly the Same"
-    },
-    {
-      "time": "4:54 am",
-      "artist": "Harry Belafonte",
-      "title": "Day-O (Banana Boat Song)"
     }
   ]
 }
