@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-23T17:15:58",
+  "updatedAt": "2026-12-23T17:19:24",
   "now": {
-    "artist": "The Strokes",
-    "title": "The Modern Age.",
-    "album": "Is This It • 2001",
-    "category": "TUNES"
+    "artist": "The Beatles",
+    "title": "It's All Too Much",
+    "album": "Yellow Submarine • 1969",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:19 pm",
-      "artist": "The Beatles",
-      "title": "It's All Too Much"
-    },
     {
       "time": "5:25 pm",
       "artist": "Stevie Wonder",
@@ -26,9 +21,20 @@
       "time": "5:32 pm",
       "artist": "Vince Staples",
       "title": "Black&Blue"
+    },
+    {
+      "time": "5:35 pm",
+      "artist": "Interpol",
+      "title": "Slow Hands"
     }
   ],
   "recent": [
+    {
+      "time": "5:19 pm",
+      "artist": "The Beatles",
+      "title": "It's All Too Much",
+      "album": "Yellow Submarine • 1969"
+    },
     {
       "time": "5:15 pm",
       "artist": "The Strokes",
@@ -167,11 +173,6 @@
       "time": "3:27 pm",
       "artist": "Depeche Mode",
       "title": "Policy of Truth"
-    },
-    {
-      "time": "3:24 pm",
-      "artist": "The Band",
-      "title": "This Wheel's on Fire"
     }
   ]
 }
