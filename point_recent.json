@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-23T00:40:56",
+  "updatedAt": "2026-12-23T00:41:08",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Snail Mail",
+    "title": "My Maker",
+    "album": "Ricochet • 2026",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:41 am",
-      "artist": "Snail Mail",
-      "title": "My Maker"
-    },
     {
       "time": "12:45 am",
       "artist": "Broken Social Scene",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "12:41 am",
+      "artist": "Snail Mail",
+      "title": "My Maker",
+      "album": "Ricochet • 2026"
+    },
     {
       "time": "12:34 am",
       "artist": "Joanna Newsom",
@@ -172,12 +173,6 @@
       "artist": "Mazzy Star",
       "title": "Blue Light",
       "album": "So Tonight That I Might See • 1993"
-    },
-    {
-      "time": "11:02 pm",
-      "artist": "The Clash",
-      "title": "Somebody Got Murdered",
-      "album": "Sandinista! • 1980"
     }
   ]
 }
