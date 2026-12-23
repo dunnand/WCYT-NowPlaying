@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-23T06:09:09",
+  "updatedAt": "2026-12-23T06:09:23",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Greg Freeman",
+    "title": "Point and Shoot",
+    "album": "Burnover • 2025",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "6:09 am",
-      "artist": "Greg Freeman",
-      "title": "Point and Shoot"
-    },
     {
       "time": "6:12 am",
       "artist": "Way Dynamic",
@@ -26,9 +21,20 @@
       "time": "6:20 am",
       "artist": "Babe Rainbow",
       "title": "Waterfall"
+    },
+    {
+      "time": "6:22 am",
+      "artist": "The Flaming Lips",
+      "title": "Sunrise (Eyes of the Young)"
     }
   ],
   "recent": [
+    {
+      "time": "6:09 am",
+      "artist": "Greg Freeman",
+      "title": "Point and Shoot",
+      "album": "Burnover • 2025"
+    },
     {
       "time": "6:06 am",
       "artist": "The White Stripes",
@@ -159,11 +165,6 @@
       "time": "4:13 am",
       "artist": "Rebounder",
       "title": "Downtown People"
-    },
-    {
-      "time": "4:10 am",
-      "artist": "Nick Cave & The Bad Seeds",
-      "title": "Song of the Lake"
     }
   ]
 }
