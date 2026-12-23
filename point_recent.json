@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-22T23:42:32",
+  "updatedAt": "2026-12-22T23:42:49",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Radiohead",
+    "title": "(Nice Dream)",
+    "album": "The Bends • 1995",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "11:43 pm",
-      "artist": "Radiohead",
-      "title": "(Nice Dream)"
-    },
     {
       "time": "11:47 pm",
       "artist": "Big Thief",
@@ -21,9 +16,20 @@
       "time": "11:51 pm",
       "artist": "Bon Iver",
       "title": "Hey, Ma"
+    },
+    {
+      "time": "11:54 pm",
+      "artist": "Sharon Van Etten",
+      "title": "Seventeen"
     }
   ],
   "recent": [
+    {
+      "time": "11:42 pm",
+      "artist": "Radiohead",
+      "title": "(Nice Dream)",
+      "album": "The Bends • 1995"
+    },
     {
       "time": "11:37 pm",
       "artist": "New Order",
@@ -167,12 +173,6 @@
       "artist": "King Gizzard & The Lizard Wizard",
       "title": "Beginner's Luck",
       "album": "Gumboot Soup • 2017"
-    },
-    {
-      "time": "10:04 pm",
-      "artist": "Bjork",
-      "title": "Human Behaviour",
-      "album": "Debut • 1993"
     }
   ]
 }
