@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-23T06:41:10",
+  "updatedAt": "2026-12-23T06:46:04",
   "now": {
-    "artist": "Sunny Day Real Estate",
-    "title": "In Circles",
-    "album": "Diary • 1994",
-    "category": "AUDIO"
+    "artist": "Pavement",
+    "title": "Grounded",
+    "album": "Wowee Zowee • 1995",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "6:46 am",
-      "artist": "Pavement",
-      "title": "Grounded"
-    },
     {
       "time": "6:50 am",
       "artist": "Platters",
@@ -21,9 +16,20 @@
       "time": "6:53 am",
       "artist": "Lightning Bolt",
       "title": "Dracula Mountain"
+    },
+    {
+      "time": "6:58 am",
+      "artist": "Bob Dylan",
+      "title": "Corrina, Corrina"
     }
   ],
   "recent": [
+    {
+      "time": "6:46 am",
+      "artist": "Pavement",
+      "title": "Grounded",
+      "album": "Wowee Zowee • 1995"
+    },
     {
       "time": "6:41 am",
       "artist": "Sunny Day Real Estate",
@@ -157,11 +163,6 @@
       "time": "4:40 am",
       "artist": "Led Zeppelin",
       "title": "Babe I'm Gonna Leave You"
-    },
-    {
-      "time": "4:36 am",
-      "artist": "The Strokes",
-      "title": "Barely Legal."
     }
   ]
 }
