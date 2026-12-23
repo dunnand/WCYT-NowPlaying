@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-23T18:45:28",
+  "updatedAt": "2026-12-23T18:45:38",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
-    "category": "AUDIO"
+    "artist": "Le Tigre",
+    "title": "Deceptacon",
+    "album": "Le Tigre • 1999",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "6:46 pm",
-      "artist": "Le Tigre",
-      "title": "Deceptacon"
-    },
     {
       "time": "6:49 pm",
       "artist": "Matchbox Twenty",
@@ -26,9 +21,20 @@
       "time": "6:56 pm",
       "artist": "Phil Collins",
       "title": "I Wish It Would Rain Down"
+    },
+    {
+      "time": "7:01 pm",
+      "artist": "Sabrina Carpenter",
+      "title": "Espresso"
     }
   ],
   "recent": [
+    {
+      "time": "6:45 pm",
+      "artist": "Le Tigre",
+      "title": "Deceptacon",
+      "album": "Le Tigre • 1999"
+    },
     {
       "time": "6:40 pm",
       "artist": "Radiohead",
@@ -161,11 +167,6 @@
       "time": "4:49 pm",
       "artist": "Goo Goo Dolls",
       "title": "Name"
-    },
-    {
-      "time": "4:44 pm",
-      "artist": "Vampire Weekend",
-      "title": "This Life"
     }
   ]
 }
