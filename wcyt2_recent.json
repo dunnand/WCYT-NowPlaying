@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-22T19:09:16",
+  "updatedAt": "2026-12-22T19:12:30",
   "now": {
-    "artist": "Sam Cooke",
-    "title": "A Change Is Gonna Come",
-    "album": "Aint That Good News • 1964",
+    "artist": "Kenny Rogers",
+    "title": "She Believes In Me",
+    "album": "The Gambler • 1978",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:12 pm",
-      "artist": "Kenny Rogers",
-      "title": "She Believes In Me"
-    },
     {
       "time": "7:17 pm",
       "artist": "The Band",
@@ -26,9 +21,20 @@
       "time": "7:26 pm",
       "artist": "Mariah Carey",
       "title": "Dreamlover"
+    },
+    {
+      "time": "7:30 pm",
+      "artist": "Nina Simone",
+      "title": "I Loves You, Porgy"
     }
   ],
   "recent": [
+    {
+      "time": "7:12 pm",
+      "artist": "Kenny Rogers",
+      "title": "She Believes In Me",
+      "album": "The Gambler • 1978"
+    },
     {
       "time": "7:09 pm",
       "artist": "Sam Cooke",
@@ -160,11 +166,6 @@
       "time": "5:14 pm",
       "artist": "James Taylor",
       "title": "You've Got A Friend"
-    },
-    {
-      "time": "5:10 pm",
-      "artist": "Bob Dylan",
-      "title": "Maggie's Farm"
     }
   ]
 }
