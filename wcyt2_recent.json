@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-23T14:44:53",
+  "updatedAt": "2026-12-23T14:47:37",
   "now": {
-    "artist": "Led Zeppelin",
-    "title": "Good Times Bad Times",
-    "album": "Led Zeppelin • 1969",
+    "artist": "Wilco",
+    "title": "Random Name Generator",
+    "album": "Star Wars • 2015",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:48 pm",
-      "artist": "Wilco",
-      "title": "Random Name Generator"
-    },
     {
       "time": "2:51 pm",
       "artist": "Eric Clapton",
@@ -21,9 +16,20 @@
       "time": "2:56 pm",
       "artist": "The Cure",
       "title": "Friday I'm in Love"
+    },
+    {
+      "time": "2:59 pm",
+      "artist": "Bruce Springsteen",
+      "title": "One Step Up"
     }
   ],
   "recent": [
+    {
+      "time": "2:47 pm",
+      "artist": "Wilco",
+      "title": "Random Name Generator",
+      "album": "Star Wars • 2015"
+    },
     {
       "time": "2:44 pm",
       "artist": "Led Zeppelin",
@@ -144,11 +150,6 @@
       "time": "12:54 pm",
       "artist": "Cocteau Twins",
       "title": "Crushed"
-    },
-    {
-      "time": "12:51 pm",
-      "artist": "Ride",
-      "title": "Home Is a Feeling"
     }
   ]
 }
