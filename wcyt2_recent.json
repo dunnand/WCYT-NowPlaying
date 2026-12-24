@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-24T10:16:15",
+  "updatedAt": "2026-12-24T10:16:30",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "ABC",
+    "title": "Poison Arrow",
+    "album": "The Lexicon of Love • 1982",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:16 am",
-      "artist": "ABC",
-      "title": "Poison Arrow"
-    },
     {
       "time": "10:20 am",
       "artist": "Muna",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "10:16 am",
+      "artist": "ABC",
+      "title": "Poison Arrow",
+      "album": "The Lexicon of Love • 1982"
+    },
     {
       "time": "10:11 am",
       "artist": "Whitney Houston",
@@ -172,12 +173,6 @@
       "artist": "Kool & The Gang",
       "title": "Summer Madness",
       "album": "Light of Worlds • 1974"
-    },
-    {
-      "time": "8:37 am",
-      "artist": "Still Corners",
-      "title": "The Trip",
-      "album": "Strange Pleasures • 2013"
     }
   ]
 }
