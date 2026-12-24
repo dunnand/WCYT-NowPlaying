@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-24T01:39:35",
+  "updatedAt": "2026-12-24T01:39:59",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "The White Stripes",
+    "title": "Hello Operator",
+    "album": "De Stijl • 2000",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:40 am",
-      "artist": "The White Stripes",
-      "title": "Hello Operator"
-    },
     {
       "time": "1:42 am",
       "artist": "Quadeca",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "1:39 am",
+      "artist": "The White Stripes",
+      "title": "Hello Operator",
+      "album": "De Stijl • 2000"
+    },
     {
       "time": "1:35 am",
       "artist": "Whitmer Thomas",
@@ -168,11 +169,6 @@
       "time": "11:04 pm",
       "artist": "Being Dead",
       "title": "Man or Myth"
-    },
-    {
-      "time": "11:02 pm",
-      "artist": "R.E.M.",
-      "title": "Get Up"
     }
   ]
 }
