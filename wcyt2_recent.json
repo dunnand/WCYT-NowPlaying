@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-23T21:30:58",
+  "updatedAt": "2026-12-23T21:33:45",
   "now": {
-    "artist": "The Beatles",
-    "title": "Tomorrow Never Knows",
-    "album": "Revolver • 1966",
+    "artist": "Weezer",
+    "title": "Turning Up the Radio",
+    "album": "Death to False Metal • 2010",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:34 pm",
-      "artist": "Weezer",
-      "title": "Turning Up the Radio"
-    },
     {
       "time": "9:37 pm",
       "artist": "Ozzy Osbourne",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "9:33 pm",
+      "artist": "Weezer",
+      "title": "Turning Up the Radio",
+      "album": "Death to False Metal • 2010"
+    },
     {
       "time": "9:30 pm",
       "artist": "The Beatles",
@@ -163,11 +164,6 @@
       "time": "7:37 pm",
       "artist": "Ke$ha",
       "title": "Tik Tok"
-    },
-    {
-      "time": "7:33 pm",
-      "artist": "The Postal Service",
-      "title": "Sleeping In"
     }
   ]
 }
