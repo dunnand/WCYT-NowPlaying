@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-23T20:09:55",
+  "updatedAt": "2026-12-23T20:14:21",
   "now": {
-    "artist": "Bruce Springsteen",
-    "title": "Born To Run",
-    "album": "Born to Run • 1975",
+    "artist": "Crosby, Stills & Nash",
+    "title": "Suite: Judy Blue Eyes",
+    "album": "Crosby, Stills & Nash • 1969",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:14 pm",
-      "artist": "Crosby, Stills & Nash",
-      "title": "Suite: Judy Blue Eyes"
-    },
     {
       "time": "8:22 pm",
       "artist": "T. Rex",
@@ -26,9 +21,20 @@
       "time": "8:27 pm",
       "artist": "Rihanna",
       "title": "Work"
+    },
+    {
+      "time": "8:31 pm",
+      "artist": "Kasabian",
+      "title": "Club Foot"
     }
   ],
   "recent": [
+    {
+      "time": "8:14 pm",
+      "artist": "Crosby, Stills & Nash",
+      "title": "Suite: Judy Blue Eyes",
+      "album": "Crosby, Stills & Nash • 1969"
+    },
     {
       "time": "8:09 pm",
       "artist": "Bruce Springsteen",
@@ -149,11 +155,6 @@
       "time": "6:23 pm",
       "artist": "Talking Heads",
       "title": "Memories Can't Wait"
-    },
-    {
-      "time": "6:16 pm",
-      "artist": "Bob Dylan",
-      "title": "A Hard Rain's A-Gonna Fall"
     }
   ]
 }
