@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-23T21:05:57",
+  "updatedAt": "2026-12-23T21:09:03",
   "now": {
-    "artist": "The Beatles",
-    "title": "Love You To",
-    "album": "Revolver • 1966",
+    "artist": "Christopher Cross",
+    "title": "Sailing",
+    "album": "Christopher Cross • 1979",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:09 pm",
-      "artist": "Christopher Cross",
-      "title": "Sailing"
-    },
     {
       "time": "9:13 pm",
       "artist": "Otis Redding",
@@ -26,9 +21,25 @@
       "time": "9:21 pm",
       "artist": "No Doubt",
       "title": "Don't Speak"
+    },
+    {
+      "time": "9:25 pm",
+      "artist": "Muddy Waters",
+      "title": "Got My Mojo Working"
+    },
+    {
+      "time": "9:28 pm",
+      "artist": "The Strokes",
+      "title": "Last Nite."
     }
   ],
   "recent": [
+    {
+      "time": "9:09 pm",
+      "artist": "Christopher Cross",
+      "title": "Sailing",
+      "album": "Christopher Cross • 1979"
+    },
     {
       "time": "9:05 pm",
       "artist": "The Beatles",
@@ -156,11 +167,6 @@
       "time": "7:08 pm",
       "artist": "Bachman",
       "title": "Turner Overdrive - You Ain't Seen Nothing Yet"
-    },
-    {
-      "time": "7:04 pm",
-      "artist": "America",
-      "title": "A Horse With No Name"
     }
   ]
 }
