@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-24T02:05:00",
+  "updatedAt": "2026-12-24T02:07:47",
   "now": {
-    "artist": "The Beatles",
-    "title": "Julia",
-    "album": "The Beatles • 1968",
-    "category": "AUDIO"
+    "artist": "Thom Yorke",
+    "title": "Suspirium",
+    "album": "Suspiria • 2018",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "2:08 am",
-      "artist": "Thom Yorke",
-      "title": "Suspirium"
-    },
     {
       "time": "2:11 am",
       "artist": "Rolling Stones",
@@ -21,9 +16,20 @@
       "time": "2:17 am",
       "artist": "Songs Ohia",
       "title": "Trans Am (this time anything finite at all)"
+    },
+    {
+      "time": "2:21 am",
+      "artist": "New Edition",
+      "title": "Candy Girl"
     }
   ],
   "recent": [
+    {
+      "time": "2:07 am",
+      "artist": "Thom Yorke",
+      "title": "Suspirium",
+      "album": "Suspiria • 2018"
+    },
     {
       "time": "2:04 am",
       "artist": "The Beatles",
@@ -159,11 +165,6 @@
       "time": "12:04 am",
       "artist": "The Strokes",
       "title": "Take It or Leave It."
-    },
-    {
-      "time": "12:01 am",
-      "artist": "Ray Charles",
-      "title": "Mess Around"
     }
   ]
 }
