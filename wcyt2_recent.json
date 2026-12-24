@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-24T05:30:01",
+  "updatedAt": "2026-12-24T05:30:09",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Jackson Browne",
+    "title": "Running On Empty",
+    "album": "Running on Empty • 1978",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:30 am",
-      "artist": "Jackson Browne",
-      "title": "Running On Empty"
-    },
     {
       "time": "5:35 am",
       "artist": "Charlie Rich",
@@ -26,9 +21,20 @@
       "time": "5:44 am",
       "artist": "Smokey Robinson & The Miracles",
       "title": "I Second That Emotion"
+    },
+    {
+      "time": "5:46 am",
+      "artist": "R.E.M.",
+      "title": "Man On The Moon"
     }
   ],
   "recent": [
+    {
+      "time": "5:30 am",
+      "artist": "Jackson Browne",
+      "title": "Running On Empty",
+      "album": "Running on Empty • 1978"
+    },
     {
       "time": "5:26 am",
       "artist": "Bruno Mars",
@@ -172,12 +178,6 @@
       "artist": "Ray Charles",
       "title": "Take These Chains From My Heart",
       "album": "single • 1955"
-    },
-    {
-      "time": "3:52 am",
-      "artist": "Stereolab",
-      "title": "French Disko",
-      "album": "single • 1993"
     }
   ]
 }
