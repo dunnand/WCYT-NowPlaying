@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-24T07:58:49",
+  "updatedAt": "2026-12-24T07:59:03",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "The Beatles",
+    "title": "I'm Only Sleeping",
+    "album": "Revolver • 1966",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:59 am",
-      "artist": "The Beatles",
-      "title": "I'm Only Sleeping"
-    },
     {
       "time": "8:02 am",
       "artist": "Thom Yorke",
@@ -26,9 +21,20 @@
       "time": "8:11 am",
       "artist": "Jane Child",
       "title": "Don't Wanna Fall In Love"
+    },
+    {
+      "time": "8:15 am",
+      "artist": "Queen",
+      "title": "Another One Bites The Dust"
     }
   ],
   "recent": [
+    {
+      "time": "7:59 am",
+      "artist": "The Beatles",
+      "title": "I'm Only Sleeping",
+      "album": "Revolver • 1966"
+    },
     {
       "time": "7:55 am",
       "artist": "The Strokes",
@@ -154,11 +160,6 @@
       "time": "6:04 am",
       "artist": "Martha Reeves & The Vandellas",
       "title": "Dancing In The Street"
-    },
-    {
-      "time": "6:00 am",
-      "artist": "Outkast",
-      "title": "So Fresh, So Clean"
     }
   ]
 }
