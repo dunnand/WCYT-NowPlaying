@@ -1,34 +1,40 @@
 {
-  "updatedAt": "2026-12-24T12:28:20",
+  "updatedAt": "2026-12-24T12:28:32",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Smokey Robinson",
+    "title": "Cruisin'",
+    "album": "Where There's Smoke... • 1979",
     "category": "AUDIO"
   },
   "comingUp": [
     {
-      "time": "12:28 pm",
+      "time": "12:34 pm",
+      "artist": "The Beatles",
+      "title": "Hello Goodbye"
+    },
+    {
+      "time": "12:38 pm",
       "artist": "Smokey Robinson",
       "title": "Cruisin'"
     },
     {
-      "time": "12:34 pm",
+      "time": "12:44 pm",
       "artist": "The Beatles",
       "title": "The Continuing Story Of Bungalow Bill"
     },
     {
-      "time": "12:37 pm",
+      "time": "12:47 pm",
       "artist": "DJ Shadow",
       "title": "Midnight In A Perfect World"
-    },
-    {
-      "time": "12:42 pm",
-      "artist": "The Cure",
-      "title": "A Letter to Elise (7\" Remix Edit)"
     }
   ],
   "recent": [
+    {
+      "time": "12:28 pm",
+      "artist": "Smokey Robinson",
+      "title": "Cruisin'",
+      "album": "Where There's Smoke... • 1979"
+    },
     {
       "time": "12:25 pm",
       "artist": "The Beatles",
@@ -172,12 +178,6 @@
       "artist": "The Beatles",
       "title": "Dizzy Miss Lizzy",
       "album": "Help! • 1965"
-    },
-    {
-      "time": "10:50 am",
-      "artist": "Black Pumas",
-      "title": "I'm Ready",
-      "album": "Black Pumas • 2021"
     }
   ]
 }
