@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-24T03:38:53",
+  "updatedAt": "2026-12-24T03:39:07",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Boston",
+    "title": "Don't Look Back",
+    "album": "Don’t Look Back • 1978",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:39 am",
-      "artist": "Boston",
-      "title": "Don't Look Back"
-    },
     {
       "time": "3:45 am",
       "artist": "The Beatles",
@@ -31,9 +26,20 @@
       "time": "3:57 am",
       "artist": "Ray Charles",
       "title": "Take These Chains From My Heart"
+    },
+    {
+      "time": "3:59 am",
+      "artist": "The Strokes",
+      "title": "New York City Cop.s"
     }
   ],
   "recent": [
+    {
+      "time": "3:39 am",
+      "artist": "Boston",
+      "title": "Don't Look Back",
+      "album": "Don’t Look Back • 1978"
+    },
     {
       "time": "3:35 am",
       "artist": "The Beatles",
@@ -161,11 +167,6 @@
       "time": "1:42 am",
       "artist": "Dire Straits",
       "title": "Sultans Of Swing"
-    },
-    {
-      "time": "1:39 am",
-      "artist": "The Beatles",
-      "title": "Cry Baby Cry"
     }
   ]
 }
