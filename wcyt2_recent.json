@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-24T12:53:03",
+  "updatedAt": "2026-12-24T12:53:13",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "The Beatles",
+    "title": "Mother Nature's Son",
+    "album": "The Beatles • 1968",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:53 pm",
-      "artist": "The Beatles",
-      "title": "Mother Nature's Son"
-    },
     {
       "time": "12:56 pm",
       "artist": "Sturgill Simpson",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "12:53 pm",
+      "artist": "The Beatles",
+      "title": "Mother Nature's Son",
+      "album": "The Beatles • 1968"
+    },
     {
       "time": "12:49 pm",
       "artist": "Kings of Leon",
@@ -150,11 +151,6 @@
       "time": "11:02 am",
       "artist": "Lisa Loeb & Nine Stories",
       "title": "Stay"
-    },
-    {
-      "time": "10:58 am",
-      "artist": "Vampire Weekend",
-      "title": "Harmony Hall"
     }
   ]
 }
