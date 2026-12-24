@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-24T16:23:18",
+  "updatedAt": "2026-12-24T16:27:08",
   "now": {
-    "artist": "The Beatles",
-    "title": "Strawberry Fields Forever",
-    "album": "Magical Mystery Tour • 1967",
+    "artist": "Golden Smog",
+    "title": "Until You Came Along",
+    "album": "Weird Tales • 1998",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:27 pm",
-      "artist": "Golden Smog",
-      "title": "Until You Came Along"
-    },
     {
       "time": "4:32 pm",
       "artist": "Beat Happening",
@@ -26,9 +21,20 @@
       "time": "4:38 pm",
       "artist": "Bob Dylan",
       "title": "Summer Days"
+    },
+    {
+      "time": "4:43 pm",
+      "artist": "Kings of Leon",
+      "title": "Red Morning Light"
     }
   ],
   "recent": [
+    {
+      "time": "4:27 pm",
+      "artist": "Golden Smog",
+      "title": "Until You Came Along",
+      "album": "Weird Tales • 1998"
+    },
     {
       "time": "4:23 pm",
       "artist": "The Beatles",
@@ -164,11 +170,6 @@
       "time": "2:40 pm",
       "artist": "Liz Phair",
       "title": "Supernova"
-    },
-    {
-      "time": "2:35 pm",
-      "artist": "Throbbing Gristle",
-      "title": "Hamburger Lady"
     }
   ]
 }
