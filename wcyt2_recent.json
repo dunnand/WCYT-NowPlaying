@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-23T19:20:24",
+  "updatedAt": "2026-12-23T19:25:24",
   "now": {
-    "artist": "The Magnetic Fields",
-    "title": "Papa Was a Rodeo",
-    "album": "69 Love Songs • 1999",
-    "category": "TUNES"
+    "artist": "The Cure",
+    "title": "Never Enough",
+    "album": "single • 1990",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:25 pm",
-      "artist": "The Cure",
-      "title": "Never Enough"
-    },
     {
       "time": "7:30 pm",
       "artist": "Wilco",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "7:25 pm",
+      "artist": "The Cure",
+      "title": "Never Enough",
+      "album": "single • 1990"
+    },
     {
       "time": "7:20 pm",
       "artist": "The Magnetic Fields",
@@ -171,11 +172,6 @@
       "time": "5:28 pm",
       "artist": "Dinosaur Jr.",
       "title": "I Don't Think So"
-    },
-    {
-      "time": "5:25 pm",
-      "artist": "Stevie Wonder",
-      "title": "Signed, Sealed, Delivered I'm Yours"
     }
   ]
 }
