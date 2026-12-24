@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-23T21:41:22",
+  "updatedAt": "2026-12-23T21:41:32",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Pantera",
+    "title": "Cowboys from Hell",
+    "album": "Cowboys From Hell • 1990",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:41 pm",
-      "artist": "Pantera",
-      "title": "Cowboys from Hell"
-    },
     {
       "time": "9:45 pm",
       "artist": "Pointer Sisters",
@@ -26,9 +21,20 @@
       "time": "9:53 pm",
       "artist": "Olivia Rodrigo",
       "title": "stupid song"
+    },
+    {
+      "time": "9:57 pm",
+      "artist": "My Morning Jacket",
+      "title": "Dancefloors"
     }
   ],
   "recent": [
+    {
+      "time": "9:41 pm",
+      "artist": "Pantera",
+      "title": "Cowboys from Hell",
+      "album": "Cowboys From Hell • 1990"
+    },
     {
       "time": "9:37 pm",
       "artist": "Ozzy Osbourne",
@@ -165,11 +171,6 @@
       "time": "7:44 pm",
       "artist": "Melissa Etheridge",
       "title": "Come To My Window"
-    },
-    {
-      "time": "7:40 pm",
-      "artist": "Yola",
-      "title": "Love All Night (Work All Day)"
     }
   ]
 }
