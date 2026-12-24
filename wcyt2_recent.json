@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-24T08:01:55",
+  "updatedAt": "2026-12-24T08:06:45",
   "now": {
-    "artist": "Thom Yorke",
-    "title": "Has Ended",
-    "album": "Suspiria • 2018",
-    "category": "TUNES"
+    "artist": "Paula Cole",
+    "title": "I Don't Want To Wait",
+    "album": "This Fire • 1997",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:07 am",
-      "artist": "Paula Cole",
-      "title": "I Don't Want To Wait"
-    },
     {
       "time": "8:11 am",
       "artist": "Jane Child",
@@ -21,9 +16,20 @@
       "time": "8:15 am",
       "artist": "Queen",
       "title": "Another One Bites The Dust"
+    },
+    {
+      "time": "8:19 am",
+      "artist": "Van Halen",
+      "title": "Jump"
     }
   ],
   "recent": [
+    {
+      "time": "8:06 am",
+      "artist": "Paula Cole",
+      "title": "I Don't Want To Wait",
+      "album": "This Fire • 1997"
+    },
     {
       "time": "8:01 am",
       "artist": "Thom Yorke",
@@ -151,11 +157,6 @@
       "time": "6:11 am",
       "artist": "Vanessa Williams",
       "title": "Colors Of The Wind"
-    },
-    {
-      "time": "6:07 am",
-      "artist": "Grimes",
-      "title": "Vowels = Space and Time"
     }
   ]
 }
