@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-24T04:02:44",
+  "updatedAt": "2026-12-24T04:02:56",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "The Beatles",
+    "title": "Anna (Go To Him)",
+    "album": "Please Please Me • 1963",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:03 am",
-      "artist": "The Beatles",
-      "title": "Anna (Go To Him)"
-    },
     {
       "time": "4:06 am",
       "artist": "Blood Orange",
@@ -26,9 +21,20 @@
       "time": "4:14 am",
       "artist": "Temple of the Dog",
       "title": "Hunger Strike"
+    },
+    {
+      "time": "4:18 am",
+      "artist": "Husker Du",
+      "title": "Diane"
     }
   ],
   "recent": [
+    {
+      "time": "4:02 am",
+      "artist": "The Beatles",
+      "title": "Anna (Go To Him)",
+      "album": "Please Please Me • 1963"
+    },
     {
       "time": "3:59 am",
       "artist": "The Strokes",
@@ -162,11 +168,6 @@
       "time": "2:05 am",
       "artist": "The Beatles",
       "title": "Julia"
-    },
-    {
-      "time": "2:01 am",
-      "artist": "Owl City",
-      "title": "Fireflies"
     }
   ]
 }
