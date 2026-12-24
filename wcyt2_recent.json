@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-23T19:17:04",
+  "updatedAt": "2026-12-23T19:20:24",
   "now": {
-    "artist": "The Beatles",
-    "title": "Oh! Darling",
-    "album": "Abbey Road • 1969",
-    "category": "AUDIO"
+    "artist": "The Magnetic Fields",
+    "title": "Papa Was a Rodeo",
+    "album": "69 Love Songs • 1999",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "7:20 pm",
-      "artist": "The Magnetic Fields",
-      "title": "Papa Was a Rodeo"
-    },
     {
       "time": "7:25 pm",
       "artist": "The Cure",
@@ -26,9 +21,20 @@
       "time": "7:33 pm",
       "artist": "The Postal Service",
       "title": "Sleeping In"
+    },
+    {
+      "time": "7:37 pm",
+      "artist": "Ke$ha",
+      "title": "Tik Tok"
     }
   ],
   "recent": [
+    {
+      "time": "7:20 pm",
+      "artist": "The Magnetic Fields",
+      "title": "Papa Was a Rodeo",
+      "album": "69 Love Songs • 1999"
+    },
     {
       "time": "7:17 pm",
       "artist": "The Beatles",
@@ -170,11 +176,6 @@
       "time": "5:25 pm",
       "artist": "Stevie Wonder",
       "title": "Signed, Sealed, Delivered I'm Yours"
-    },
-    {
-      "time": "5:19 pm",
-      "artist": "The Beatles",
-      "title": "It's All Too Much"
     }
   ]
 }
