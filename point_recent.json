@@ -1,24 +1,30 @@
 {
-  "updatedAt": "2026-12-24T05:43:43",
+  "updatedAt": "2026-12-24T05:43:53",
   "now": {
-    "artist": "",
-    "title": "",
-    "album": "",
-    "category": "PRE"
+    "artist": "The Black Keys",
+    "title": "Strange Times",
+    "album": "Attack and Release • 2008",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:44 am",
-      "artist": "The Black Keys",
-      "title": "Strange Times"
-    },
     {
       "time": "5:48 am",
       "artist": "HUNNY",
       "title": "action --- reaction"
+    },
+    {
+      "time": "5:51 am",
+      "artist": "L'Rain",
+      "title": "Two Face"
     }
   ],
   "recent": [
+    {
+      "time": "5:43 am",
+      "artist": "The Black Keys",
+      "title": "Strange Times",
+      "album": "Attack and Release • 2008"
+    },
     {
       "time": "5:36 am",
       "artist": "Amber Arcades",
@@ -152,11 +158,6 @@
       "time": "3:59 am",
       "artist": "Baby Berserk",
       "title": "French Manicure"
-    },
-    {
-      "time": "3:55 am",
-      "artist": "Snapped Ankles",
-      "title": "Tailpipe"
     }
   ]
 }
