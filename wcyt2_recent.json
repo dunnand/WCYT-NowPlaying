@@ -1,34 +1,40 @@
 {
-  "updatedAt": "2026-12-23T21:03:04",
+  "updatedAt": "2026-12-23T21:05:57",
   "now": {
-    "artist": "Styx",
-    "title": "Lady",
-    "album": "Styx II • 1975",
+    "artist": "The Beatles",
+    "title": "Love You To",
+    "album": "Revolver • 1966",
     "category": "AUDIO"
   },
   "comingUp": [
     {
-      "time": "9:06 pm",
-      "artist": "Styx",
-      "title": "Lady"
-    },
-    {
       "time": "9:09 pm",
-      "artist": "The Beatles",
-      "title": "Love You To"
-    },
-    {
-      "time": "9:12 pm",
       "artist": "Christopher Cross",
       "title": "Sailing"
     },
     {
-      "time": "9:16 pm",
+      "time": "9:13 pm",
       "artist": "Otis Redding",
       "title": "Fa-Fa-Fa-Fa-Fa (Sad Song)"
+    },
+    {
+      "time": "9:16 pm",
+      "artist": "Sonic Youth",
+      "title": "Disappearer"
+    },
+    {
+      "time": "9:21 pm",
+      "artist": "No Doubt",
+      "title": "Don't Speak"
     }
   ],
   "recent": [
+    {
+      "time": "9:05 pm",
+      "artist": "The Beatles",
+      "title": "Love You To",
+      "album": "Revolver • 1966"
+    },
     {
       "time": "9:03 pm",
       "artist": "Styx",
@@ -155,11 +161,6 @@
       "time": "7:04 pm",
       "artist": "America",
       "title": "A Horse With No Name"
-    },
-    {
-      "time": "7:01 pm",
-      "artist": "Sabrina Carpenter",
-      "title": "Espresso"
     }
   ]
 }
