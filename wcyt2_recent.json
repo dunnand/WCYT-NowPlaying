@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-23T21:15:52",
+  "updatedAt": "2026-12-23T21:20:45",
   "now": {
-    "artist": "Sonic Youth",
-    "title": "Disappearer",
-    "album": "Goo • 1990",
-    "category": "TUNES"
+    "artist": "No Doubt",
+    "title": "Don't Speak",
+    "album": "Tragic Kingdom • 1996",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:21 pm",
-      "artist": "No Doubt",
-      "title": "Don't Speak"
-    },
     {
       "time": "9:25 pm",
       "artist": "Muddy Waters",
@@ -26,9 +21,20 @@
       "time": "9:31 pm",
       "artist": "The Beatles",
       "title": "Tomorrow Never Knows"
+    },
+    {
+      "time": "9:34 pm",
+      "artist": "Weezer",
+      "title": "Turning Up the Radio"
     }
   ],
   "recent": [
+    {
+      "time": "9:20 pm",
+      "artist": "No Doubt",
+      "title": "Don't Speak",
+      "album": "Tragic Kingdom • 1996"
+    },
     {
       "time": "9:15 pm",
       "artist": "Sonic Youth",
@@ -159,11 +165,6 @@
       "time": "7:20 pm",
       "artist": "The Magnetic Fields",
       "title": "Papa Was a Rodeo"
-    },
-    {
-      "time": "7:17 pm",
-      "artist": "The Beatles",
-      "title": "Oh! Darling"
     }
   ]
 }
