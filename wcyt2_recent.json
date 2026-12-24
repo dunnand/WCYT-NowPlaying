@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-24T17:40:53",
+  "updatedAt": "2026-12-24T17:41:03",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "The Beatles",
+    "title": "Octopus's Garden",
+    "album": "Abbey Road • 1969",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:41 pm",
-      "artist": "The Beatles",
-      "title": "Octopus's Garden"
-    },
     {
       "time": "5:44 pm",
       "artist": "Wilco",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "5:41 pm",
+      "artist": "The Beatles",
+      "title": "Octopus's Garden",
+      "album": "Abbey Road • 1969"
+    },
     {
       "time": "5:37 pm",
       "artist": "OK Go",
@@ -172,12 +173,6 @@
       "artist": "Crosby, Stills & Nash",
       "title": "Southern Cross",
       "album": "Daylight Again • 1982"
-    },
-    {
-      "time": "4:03 pm",
-      "artist": "Commodores",
-      "title": "Lady (You Bring Me Up)",
-      "album": "In the Pocket • 1981"
     }
   ]
 }
