@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-24T16:23:08",
+  "updatedAt": "2026-12-24T16:23:18",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "The Beatles",
+    "title": "Strawberry Fields Forever",
+    "album": "Magical Mystery Tour • 1967",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:23 pm",
-      "artist": "The Beatles",
-      "title": "Strawberry Fields Forever"
-    },
     {
       "time": "4:27 pm",
       "artist": "Golden Smog",
@@ -26,9 +21,20 @@
       "time": "4:35 pm",
       "artist": "Songs Ohia",
       "title": "Hot Black Silk"
+    },
+    {
+      "time": "4:38 pm",
+      "artist": "Bob Dylan",
+      "title": "Summer Days"
     }
   ],
   "recent": [
+    {
+      "time": "4:23 pm",
+      "artist": "The Beatles",
+      "title": "Strawberry Fields Forever",
+      "album": "Magical Mystery Tour • 1967"
+    },
     {
       "time": "4:18 pm",
       "artist": "Marianne Faithfull",
@@ -163,11 +169,6 @@
       "time": "2:35 pm",
       "artist": "Throbbing Gristle",
       "title": "Hamburger Lady"
-    },
-    {
-      "time": "2:30 pm",
-      "artist": "Radiohead",
-      "title": "The Numbers"
     }
   ]
 }
