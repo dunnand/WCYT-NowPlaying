@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-23T23:01:44",
+  "updatedAt": "2026-12-23T23:04:48",
   "now": {
-    "artist": "Cheap Trick",
-    "title": "I Want You to Want Me",
-    "album": "In Color • 1977",
-    "category": "AUDIO"
+    "artist": "LCD Soundsystem",
+    "title": "Daft Punk Is Playing At My House",
+    "album": "LCD Soundsystem • 2005",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "11:05 pm",
-      "artist": "LCD Soundsystem",
-      "title": "Daft Punk Is Playing At My House"
-    },
     {
       "time": "11:10 pm",
       "artist": "Taylor Swift",
@@ -24,6 +19,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "11:04 pm",
+      "artist": "LCD Soundsystem",
+      "title": "Daft Punk Is Playing At My House",
+      "album": "LCD Soundsystem • 2005"
+    },
     {
       "time": "11:01 pm",
       "artist": "Cheap Trick",
@@ -167,12 +168,6 @@
       "artist": "The Beatles",
       "title": "Tomorrow Never Knows",
       "album": "Revolver • 1966"
-    },
-    {
-      "time": "9:27 pm",
-      "artist": "The Strokes",
-      "title": "Last Nite.",
-      "album": "Is This It • 2001"
     }
   ]
 }
