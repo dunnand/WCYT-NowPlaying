@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-24T02:20:45",
+  "updatedAt": "2026-12-24T02:24:33",
   "now": {
-    "artist": "New Edition",
-    "title": "Candy Girl",
-    "album": "Candy Girl • 1983",
+    "artist": "The Power Station",
+    "title": "Some Like It Hot",
+    "album": "The Power Station • 1985",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:25 am",
-      "artist": "The Power Station",
-      "title": "Some Like It Hot"
-    },
     {
       "time": "2:30 am",
       "artist": "Weezer",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "2:24 am",
+      "artist": "The Power Station",
+      "title": "Some Like It Hot",
+      "album": "The Power Station • 1985"
+    },
     {
       "time": "2:20 am",
       "artist": "New Edition",
@@ -168,11 +169,6 @@
       "time": "12:18 am",
       "artist": "Rage Against the Machine",
       "title": "No Shelter"
-    },
-    {
-      "time": "12:14 am",
-      "artist": "Pulp",
-      "title": "Babies"
     }
   ]
 }
