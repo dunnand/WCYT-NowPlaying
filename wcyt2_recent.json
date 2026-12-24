@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-24T05:22:33",
+  "updatedAt": "2026-12-24T05:26:29",
   "now": {
-    "artist": "Lionel Richie",
-    "title": "You Are",
-    "album": "Lionel Richie • 1982",
+    "artist": "Bruno Mars",
+    "title": "I Just Might",
+    "album": "",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:27 am",
-      "artist": "Bruno Mars",
-      "title": "I Just Might"
-    },
     {
       "time": "5:30 am",
       "artist": "Jackson Browne",
@@ -21,9 +16,20 @@
       "time": "5:35 am",
       "artist": "Charlie Rich",
       "title": "Behind Closed Doors"
+    },
+    {
+      "time": "5:38 am",
+      "artist": "Iron & Wine",
+      "title": "Upward Over the Mountain"
     }
   ],
   "recent": [
+    {
+      "time": "5:26 am",
+      "artist": "Bruno Mars",
+      "title": "I Just Might",
+      "album": ""
+    },
     {
       "time": "5:22 am",
       "artist": "Lionel Richie",
@@ -167,12 +173,6 @@
       "artist": "Stereolab",
       "title": "French Disko",
       "album": "single • 1993"
-    },
-    {
-      "time": "3:48 am",
-      "artist": "Mazzy Star",
-      "title": "Flowers in December",
-      "album": "Among My Swan • 1996"
     }
   ]
 }
