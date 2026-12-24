@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-24T10:23:12",
+  "updatedAt": "2026-12-24T10:28:10",
   "now": {
-    "artist": "Rose Royce",
-    "title": "Car Wash",
-    "album": "Car Wash • 1976",
+    "artist": "The Beatles",
+    "title": "Don't Pass Me By",
+    "album": "The Beatles • 1968",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:28 am",
-      "artist": "The Beatles",
-      "title": "Don't Pass Me By"
-    },
     {
       "time": "10:32 am",
       "artist": "The Bar",
@@ -26,9 +21,20 @@
       "time": "10:40 am",
       "artist": "Bruce Springsteen",
       "title": "Human Touch"
+    },
+    {
+      "time": "10:46 am",
+      "artist": "Nine Inch Nails",
+      "title": "March Of The Pigs (Clean Version)"
     }
   ],
   "recent": [
+    {
+      "time": "10:28 am",
+      "artist": "The Beatles",
+      "title": "Don't Pass Me By",
+      "album": "The Beatles • 1968"
+    },
     {
       "time": "10:23 am",
       "artist": "Rose Royce",
@@ -172,12 +178,6 @@
       "artist": "Muse",
       "title": "Supermassive Black Hole",
       "album": "Black Holes and Revelations • 2006"
-    },
-    {
-      "time": "8:51 am",
-      "artist": "Solange",
-      "title": "Cranes in the Sky",
-      "album": "A Seat at the Table • 2016"
     }
   ]
 }
