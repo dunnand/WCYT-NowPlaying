@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-24T15:16:55",
+  "updatedAt": "2026-12-24T15:20:35",
   "now": {
-    "artist": "Todd Rundgren",
-    "title": "Hello It's Me",
-    "album": "Something/Anything? • 1973",
+    "artist": "The Beatles",
+    "title": "Revolution",
+    "album": "single • 1968",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:21 pm",
-      "artist": "The Beatles",
-      "title": "Revolution"
-    },
     {
       "time": "3:24 pm",
       "artist": "Gary Wright",
@@ -26,9 +21,20 @@
       "time": "3:33 pm",
       "artist": "Fugees",
       "title": "Killing Me Softly"
+    },
+    {
+      "time": "3:38 pm",
+      "artist": "Bad Religion",
+      "title": "American Jesus"
     }
   ],
   "recent": [
+    {
+      "time": "3:20 pm",
+      "artist": "The Beatles",
+      "title": "Revolution",
+      "album": "single • 1968"
+    },
     {
       "time": "3:16 pm",
       "artist": "Todd Rundgren",
@@ -164,11 +170,6 @@
       "time": "1:33 pm",
       "artist": "The Beatles",
       "title": "Only A Northern Song"
-    },
-    {
-      "time": "1:26 pm",
-      "artist": "Interpol",
-      "title": "Stella Was a Diver and She Was Always Down"
     }
   ]
 }
