@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-24T01:47:31",
+  "updatedAt": "2026-12-24T01:50:27",
   "now": {
-    "artist": "The Beatles",
-    "title": "Something",
-    "album": "Abbey Road • 1969",
+    "artist": "Stone Temple Pilots",
+    "title": "Big Empty",
+    "album": "The Crow soundtrack • 1994",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:50 am",
-      "artist": "Stone Temple Pilots",
-      "title": "Big Empty"
-    },
     {
       "time": "1:55 am",
       "artist": "Smog",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "1:50 am",
+      "artist": "Stone Temple Pilots",
+      "title": "Big Empty",
+      "album": "The Crow soundtrack • 1994"
+    },
     {
       "time": "1:47 am",
       "artist": "The Beatles",
@@ -159,11 +160,6 @@
       "time": "11:05 pm",
       "artist": "LCD Soundsystem",
       "title": "Daft Punk Is Playing At My House"
-    },
-    {
-      "time": "11:02 pm",
-      "artist": "Cheap Trick",
-      "title": "I Want You to Want Me"
     }
   ]
 }
