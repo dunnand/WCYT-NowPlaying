@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-24T03:07:31",
+  "updatedAt": "2026-12-24T03:07:48",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Taylor Swift",
+    "title": "Shake It Off",
+    "album": "1989 • 2014",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:08 am",
-      "artist": "Taylor Swift",
-      "title": "Shake It Off"
-    },
     {
       "time": "3:11 am",
       "artist": "Spin Doctors",
@@ -26,9 +21,20 @@
       "time": "3:19 am",
       "artist": "Miami Sound Machine",
       "title": "Conga"
+    },
+    {
+      "time": "3:23 am",
+      "artist": "Genesis",
+      "title": "Throwing It All Away"
     }
   ],
   "recent": [
+    {
+      "time": "3:07 am",
+      "artist": "Taylor Swift",
+      "title": "Shake It Off",
+      "album": "1989 • 2014"
+    },
     {
       "time": "2:42 am",
       "artist": "Interpol",
@@ -148,11 +154,6 @@
       "time": "1:13 am",
       "artist": "Jamie Foxx",
       "title": "Fly Love"
-    },
-    {
-      "time": "1:09 am",
-      "artist": "The New Pornographers",
-      "title": "Mass Romantic"
     }
   ]
 }
