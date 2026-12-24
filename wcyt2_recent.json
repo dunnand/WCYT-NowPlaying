@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-24T00:01:01",
+  "updatedAt": "2026-12-24T00:03:38",
   "now": {
-    "artist": "Ray Charles",
-    "title": "Mess Around",
-    "album": "single • 1953",
-    "category": "AUDIO"
+    "artist": "The Strokes",
+    "title": "Take It or Leave It.",
+    "album": "Is This It • 2001",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "12:04 am",
-      "artist": "The Strokes",
-      "title": "Take It or Leave It."
-    },
     {
       "time": "12:07 am",
       "artist": "The Beatles",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "12:03 am",
+      "artist": "The Strokes",
+      "title": "Take It or Leave It.",
+      "album": "Is This It • 2001"
+    },
     {
       "time": "12:01 am",
       "artist": "Ray Charles",
@@ -172,12 +173,6 @@
       "artist": "Joe Cocker & Jennifer Warnes",
       "title": "Up Where We Belong",
       "album": "An Officer and a Gentleman • 1982"
-    },
-    {
-      "time": "9:45 pm",
-      "artist": "Pointer Sisters",
-      "title": "I'm So Excited",
-      "album": "So Excited! • 1982"
     }
   ]
 }
