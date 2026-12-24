@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-23T21:33:45",
+  "updatedAt": "2026-12-23T21:37:18",
   "now": {
-    "artist": "Weezer",
-    "title": "Turning Up the Radio",
-    "album": "Death to False Metal • 2010",
+    "artist": "Ozzy Osbourne",
+    "title": "Mama, I'm Coming Home",
+    "album": "No More Tears • 1991",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:37 pm",
-      "artist": "Ozzy Osbourne",
-      "title": "Mama, I'm Coming Home"
-    },
     {
       "time": "9:42 pm",
       "artist": "Pantera",
@@ -21,9 +16,20 @@
       "time": "9:46 pm",
       "artist": "Pointer Sisters",
       "title": "I'm So Excited"
+    },
+    {
+      "time": "9:50 pm",
+      "artist": "Joe Cocker & Jennifer Warnes",
+      "title": "Up Where We Belong"
     }
   ],
   "recent": [
+    {
+      "time": "9:37 pm",
+      "artist": "Ozzy Osbourne",
+      "title": "Mama, I'm Coming Home",
+      "album": "No More Tears • 1991"
+    },
     {
       "time": "9:33 pm",
       "artist": "Weezer",
@@ -159,11 +165,6 @@
       "time": "7:40 pm",
       "artist": "Yola",
       "title": "Love All Night (Work All Day)"
-    },
-    {
-      "time": "7:37 pm",
-      "artist": "Ke$ha",
-      "title": "Tik Tok"
     }
   ]
 }
