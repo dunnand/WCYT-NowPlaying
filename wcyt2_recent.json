@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-23T21:53:12",
+  "updatedAt": "2026-12-23T21:56:37",
   "now": {
-    "artist": "Olivia Rodrigo",
-    "title": "stupid song",
-    "album": "",
-    "category": "AUDIO"
+    "artist": "My Morning Jacket",
+    "title": "Dancefloors",
+    "album": "It Still Moves • 2003",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "9:56 pm",
-      "artist": "My Morning Jacket",
-      "title": "Dancefloors"
-    },
     {
       "time": "10:02 pm",
       "artist": "Carly Simon",
@@ -26,9 +21,20 @@
       "time": "10:10 pm",
       "artist": "Grimes",
       "title": "Oblivion"
+    },
+    {
+      "time": "10:14 pm",
+      "artist": "Pearl Jam",
+      "title": "Even Flow"
     }
   ],
   "recent": [
+    {
+      "time": "9:56 pm",
+      "artist": "My Morning Jacket",
+      "title": "Dancefloors",
+      "album": "It Still Moves • 2003"
+    },
     {
       "time": "9:53 pm",
       "artist": "Olivia Rodrigo",
@@ -169,11 +175,6 @@
       "time": "7:59 pm",
       "artist": "Nick Cave and the Bad Seeds",
       "title": "Dig, Lazarus, Dig!!!"
-    },
-    {
-      "time": "7:54 pm",
-      "artist": "Mr. Mister",
-      "title": "Broken Wings"
     }
   ]
 }
