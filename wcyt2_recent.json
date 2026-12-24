@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-24T03:07:48",
+  "updatedAt": "2026-12-24T03:11:19",
   "now": {
-    "artist": "Taylor Swift",
-    "title": "Shake It Off",
-    "album": "1989 • 2014",
+    "artist": "Spin Doctors",
+    "title": "Little Miss Can't Be Wrong",
+    "album": "Pocket Full of Kryptonite • 1992",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:11 am",
-      "artist": "Spin Doctors",
-      "title": "Little Miss Can't Be Wrong"
-    },
     {
       "time": "3:15 am",
       "artist": "Spoon",
@@ -26,9 +21,20 @@
       "time": "3:23 am",
       "artist": "Genesis",
       "title": "Throwing It All Away"
+    },
+    {
+      "time": "3:27 am",
+      "artist": "Olivia Rodrigo",
+      "title": "the cure"
     }
   ],
   "recent": [
+    {
+      "time": "3:11 am",
+      "artist": "Spin Doctors",
+      "title": "Little Miss Can't Be Wrong",
+      "album": "Pocket Full of Kryptonite • 1992"
+    },
     {
       "time": "3:07 am",
       "artist": "Taylor Swift",
@@ -149,11 +155,6 @@
       "time": "1:16 am",
       "artist": "Smash Mouth",
       "title": "All Star"
-    },
-    {
-      "time": "1:13 am",
-      "artist": "Jamie Foxx",
-      "title": "Fly Love"
     }
   ]
 }
