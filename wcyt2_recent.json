@@ -1,29 +1,35 @@
 {
-  "updatedAt": "2026-12-24T08:06:45",
+  "updatedAt": "2026-12-24T08:10:45",
   "now": {
-    "artist": "Paula Cole",
-    "title": "I Don't Want To Wait",
-    "album": "This Fire • 1997",
+    "artist": "Jane Child",
+    "title": "Don't Wanna Fall In Love",
+    "album": "Jane Child • 1990",
     "category": "AUDIO"
   },
   "comingUp": [
     {
-      "time": "8:11 am",
+      "time": "8:15 am",
+      "artist": "Paula Cole",
+      "title": "I Don't Want To Wait"
+    },
+    {
+      "time": "8:19 am",
       "artist": "Jane Child",
       "title": "Don't Wanna Fall In Love"
     },
     {
-      "time": "8:15 am",
+      "time": "8:23 am",
       "artist": "Queen",
       "title": "Another One Bites The Dust"
-    },
-    {
-      "time": "8:19 am",
-      "artist": "Van Halen",
-      "title": "Jump"
     }
   ],
   "recent": [
+    {
+      "time": "8:10 am",
+      "artist": "Jane Child",
+      "title": "Don't Wanna Fall In Love",
+      "album": "Jane Child • 1990"
+    },
     {
       "time": "8:06 am",
       "artist": "Paula Cole",
@@ -152,11 +158,6 @@
       "time": "6:15 am",
       "artist": "Whitney Houston",
       "title": "I Will Always Love You"
-    },
-    {
-      "time": "6:11 am",
-      "artist": "Vanessa Williams",
-      "title": "Colors Of The Wind"
     }
   ]
 }
