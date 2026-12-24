@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-24T14:24:55",
+  "updatedAt": "2026-12-24T14:29:57",
   "now": {
-    "artist": "Coldplay",
-    "title": "Clocks",
-    "album": "A Rush of Blood to the Head • 2002",
+    "artist": "Radiohead",
+    "title": "The Numbers",
+    "album": "A Moon Shaped Pool • 2016",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:30 pm",
-      "artist": "Radiohead",
-      "title": "The Numbers"
-    },
     {
       "time": "2:36 pm",
       "artist": "Throbbing Gristle",
@@ -26,9 +21,20 @@
       "time": "2:42 pm",
       "artist": "Taylor Swift",
       "title": "Style"
+    },
+    {
+      "time": "2:47 pm",
+      "artist": "Carrie Underwood",
+      "title": "Before He Cheats"
     }
   ],
   "recent": [
+    {
+      "time": "2:29 pm",
+      "artist": "Radiohead",
+      "title": "The Numbers",
+      "album": "A Moon Shaped Pool • 2016"
+    },
     {
       "time": "2:24 pm",
       "artist": "Coldplay",
@@ -151,11 +157,6 @@
       "time": "12:42 pm",
       "artist": "The Cure",
       "title": "A Letter to Elise (7\" Remix Edit)"
-    },
-    {
-      "time": "12:37 pm",
-      "artist": "DJ Shadow",
-      "title": "Midnight In A Perfect World"
     }
   ]
 }
