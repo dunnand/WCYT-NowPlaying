@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-24T09:02:51",
+  "updatedAt": "2026-12-24T09:07:41",
   "now": {
-    "artist": "Wilco",
-    "title": "We Were Lucky",
-    "album": "Ode To Joy • 2019",
-    "category": "AUDIO"
+    "artist": "Modest Mouse",
+    "title": "Doin' the Cockroach",
+    "album": "Lonesome Crowded West • 1998",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "9:08 am",
-      "artist": "Modest Mouse",
-      "title": "Doin' the Cockroach"
-    },
     {
       "time": "9:12 am",
       "artist": "Neutral Milk Hotel",
@@ -26,9 +21,20 @@
       "time": "9:18 am",
       "artist": "ABBA",
       "title": "The Winner Takes It All"
+    },
+    {
+      "time": "9:23 am",
+      "artist": "Taylor Swift",
+      "title": "I Knew It, I Knew You"
     }
   ],
   "recent": [
+    {
+      "time": "9:07 am",
+      "artist": "Modest Mouse",
+      "title": "Doin' the Cockroach",
+      "album": "Lonesome Crowded West • 1998"
+    },
     {
       "time": "9:02 am",
       "artist": "Wilco",
@@ -171,11 +177,6 @@
       "time": "7:09 am",
       "artist": "Montell Jordan",
       "title": "This Is How We Do It"
-    },
-    {
-      "time": "7:04 am",
-      "artist": "Sturgill Simpson",
-      "title": "I Don't Mind"
     }
   ]
 }
