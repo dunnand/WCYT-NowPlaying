@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-24T02:04:49",
+  "updatedAt": "2026-12-24T02:05:00",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "The Beatles",
+    "title": "Julia",
+    "album": "The Beatles • 1968",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:05 am",
-      "artist": "The Beatles",
-      "title": "Julia"
-    },
     {
       "time": "2:08 am",
       "artist": "Thom Yorke",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "2:04 am",
+      "artist": "The Beatles",
+      "title": "Julia",
+      "album": "The Beatles • 1968"
+    },
     {
       "time": "2:01 am",
       "artist": "Owl City",
@@ -163,11 +164,6 @@
       "time": "12:01 am",
       "artist": "Ray Charles",
       "title": "Mess Around"
-    },
-    {
-      "time": "11:58 pm",
-      "artist": "The Cure",
-      "title": "Mint Car"
     }
   ]
 }
