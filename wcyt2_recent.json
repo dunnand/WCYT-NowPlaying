@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-24T13:32:48",
+  "updatedAt": "2026-12-24T13:35:56",
   "now": {
-    "artist": "The Beatles",
-    "title": "Only A Northern Song",
-    "album": "Yellow Submarine • 1969",
+    "artist": "Mad Season",
+    "title": "River of Deceit",
+    "album": "Above • 1995",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:36 pm",
-      "artist": "Mad Season",
-      "title": "River of Deceit"
-    },
     {
       "time": "1:41 pm",
       "artist": "Slowdive",
@@ -26,9 +21,20 @@
       "time": "1:48 pm",
       "artist": "OK Go",
       "title": "Do What You Want"
+    },
+    {
+      "time": "1:51 pm",
+      "artist": "The Beatles",
+      "title": "Long, Long, Long"
     }
   ],
   "recent": [
+    {
+      "time": "1:35 pm",
+      "artist": "Mad Season",
+      "title": "River of Deceit",
+      "album": "Above • 1995"
+    },
     {
       "time": "1:32 pm",
       "artist": "The Beatles",
@@ -157,11 +163,6 @@
       "time": "11:48 am",
       "artist": "Rihanna",
       "title": "What's My Name"
-    },
-    {
-      "time": "11:44 am",
-      "artist": "Pearl Jam",
-      "title": "State of Love and Trust"
     }
   ]
 }
