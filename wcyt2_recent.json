@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-24T16:15:06",
+  "updatedAt": "2026-12-24T16:18:38",
   "now": {
-    "artist": "ZZ Top",
-    "title": "La Grange",
-    "album": "Tres Hombres • 1974",
+    "artist": "Marianne Faithfull",
+    "title": "Broken English",
+    "album": "Broken English • 1979",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:19 pm",
-      "artist": "Marianne Faithfull",
-      "title": "Broken English"
-    },
     {
       "time": "4:23 pm",
       "artist": "The Beatles",
@@ -21,9 +16,20 @@
       "time": "4:27 pm",
       "artist": "Golden Smog",
       "title": "Until You Came Along"
+    },
+    {
+      "time": "4:32 pm",
+      "artist": "Beat Happening",
+      "title": "Noise"
     }
   ],
   "recent": [
+    {
+      "time": "4:18 pm",
+      "artist": "Marianne Faithfull",
+      "title": "Broken English",
+      "album": "Broken English • 1979"
+    },
     {
       "time": "4:15 pm",
       "artist": "ZZ Top",
@@ -157,11 +163,6 @@
       "time": "2:30 pm",
       "artist": "Radiohead",
       "title": "The Numbers"
-    },
-    {
-      "time": "2:25 pm",
-      "artist": "Coldplay",
-      "title": "Clocks"
     }
   ]
 }
