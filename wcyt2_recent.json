@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-24T10:37:24",
+  "updatedAt": "2026-12-24T10:40:14",
   "now": {
-    "artist": "The Beatles",
-    "title": "Rain",
-    "album": "single • 1966",
+    "artist": "Bruce Springsteen",
+    "title": "Human Touch",
+    "album": "Human Touch • 1992",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:40 am",
-      "artist": "Bruce Springsteen",
-      "title": "Human Touch"
-    },
     {
       "time": "10:45 am",
       "artist": "Nine Inch Nails",
@@ -26,9 +21,20 @@
       "time": "10:51 am",
       "artist": "Black Pumas",
       "title": "I'm Ready"
+    },
+    {
+      "time": "10:55 am",
+      "artist": "The Beatles",
+      "title": "Dizzy Miss Lizzy"
     }
   ],
   "recent": [
+    {
+      "time": "10:40 am",
+      "artist": "Bruce Springsteen",
+      "title": "Human Touch",
+      "album": "Human Touch • 1992"
+    },
     {
       "time": "10:37 am",
       "artist": "The Beatles",
@@ -172,12 +178,6 @@
       "artist": "Modest Mouse",
       "title": "Doin' the Cockroach",
       "album": "Lonesome Crowded West • 1998"
-    },
-    {
-      "time": "9:02 am",
-      "artist": "Wilco",
-      "title": "We Were Lucky",
-      "album": "Ode To Joy • 2019"
     }
   ]
 }
