@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-23T19:04:13",
+  "updatedAt": "2026-12-23T19:04:23",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "America",
+    "title": "A Horse With No Name",
+    "album": "America • 1971",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:04 pm",
-      "artist": "America",
-      "title": "A Horse With No Name"
-    },
     {
       "time": "7:08 pm",
       "artist": "Bachman",
@@ -26,9 +21,20 @@
       "time": "7:17 pm",
       "artist": "The Beatles",
       "title": "Oh! Darling"
+    },
+    {
+      "time": "7:20 pm",
+      "artist": "The Magnetic Fields",
+      "title": "Papa Was a Rodeo"
     }
   ],
   "recent": [
+    {
+      "time": "7:04 pm",
+      "artist": "America",
+      "title": "A Horse With No Name",
+      "album": "America • 1971"
+    },
     {
       "time": "7:01 pm",
       "artist": "Sabrina Carpenter",
@@ -166,11 +172,6 @@
       "time": "5:09 pm",
       "artist": "Steve Miller Band",
       "title": "Fly Like An Eagle"
-    },
-    {
-      "time": "5:05 pm",
-      "artist": "Olivia Rodrigo",
-      "title": "drop dead"
     }
   ]
 }
