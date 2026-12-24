@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-23T22:05:29",
+  "updatedAt": "2026-12-23T22:10:07",
   "now": {
-    "artist": "MGMT",
-    "title": "Kids",
-    "album": "Oracular Spectacular • 2007",
-    "category": "TUNES"
+    "artist": "Grimes",
+    "title": "Oblivion",
+    "album": "Visions • 2012",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:10 pm",
-      "artist": "Grimes",
-      "title": "Oblivion"
-    },
     {
       "time": "10:14 pm",
       "artist": "Pearl Jam",
@@ -34,6 +29,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "10:10 pm",
+      "artist": "Grimes",
+      "title": "Oblivion",
+      "album": "Visions • 2012"
+    },
     {
       "time": "10:05 pm",
       "artist": "MGMT",
@@ -177,11 +178,6 @@
       "artist": "Superchunk",
       "title": "Learned to Surf",
       "album": "Majestry Shredding • 2010"
-    },
-    {
-      "time": "8:07 pm",
-      "artist": "The Beatles",
-      "title": "Ob-La-Di, Ob-La-D"
     }
   ]
 }
