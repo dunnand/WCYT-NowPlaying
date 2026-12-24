@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-24T17:41:03",
+  "updatedAt": "2026-12-24T17:43:48",
   "now": {
-    "artist": "The Beatles",
-    "title": "Octopus's Garden",
-    "album": "Abbey Road • 1969",
+    "artist": "Wilco",
+    "title": "You Satellite",
+    "album": "Star Wars • 2015",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:44 pm",
-      "artist": "Wilco",
-      "title": "You Satellite"
-    },
     {
       "time": "5:49 pm",
       "artist": "Slowdive",
@@ -21,9 +16,20 @@
       "time": "5:54 pm",
       "artist": "Archers of Loaf",
       "title": "Harnessed in Slums"
+    },
+    {
+      "time": "5:58 pm",
+      "artist": "Dead Or Alive",
+      "title": "You Spin Me Round (Like A Record)"
     }
   ],
   "recent": [
+    {
+      "time": "5:43 pm",
+      "artist": "Wilco",
+      "title": "You Satellite",
+      "album": "Star Wars • 2015"
+    },
     {
       "time": "5:41 pm",
       "artist": "The Beatles",
@@ -167,12 +173,6 @@
       "artist": "The Weeknd",
       "title": "Can't Feel My Face",
       "album": ""
-    },
-    {
-      "time": "4:06 pm",
-      "artist": "Crosby, Stills & Nash",
-      "title": "Southern Cross",
-      "album": "Daylight Again • 1982"
     }
   ]
 }
