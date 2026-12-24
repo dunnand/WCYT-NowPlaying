@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-24T18:52:13",
+  "updatedAt": "2026-12-24T18:56:21",
   "now": {
-    "artist": "A Tribe Called Quest",
-    "title": "Scenario",
-    "album": "The Low End Theory • 1991",
-    "category": "AUDIO"
+    "artist": "Dinosaur Jr.",
+    "title": "Freak Scene",
+    "album": "Bug • 1988",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "6:56 pm",
-      "artist": "Dinosaur Jr.",
-      "title": "Freak Scene"
-    },
     {
       "time": "7:00 pm",
       "artist": "Don Henley",
@@ -21,9 +16,20 @@
       "time": "7:04 pm",
       "artist": "Koji Kondo",
       "title": "Super Mario 64 (Staff Roll)"
+    },
+    {
+      "time": "7:08 pm",
+      "artist": "Nina Simone",
+      "title": "To Be Young, Gifted and Black"
     }
   ],
   "recent": [
+    {
+      "time": "6:56 pm",
+      "artist": "Dinosaur Jr.",
+      "title": "Freak Scene",
+      "album": "Bug • 1988"
+    },
     {
       "time": "6:52 pm",
       "artist": "A Tribe Called Quest",
@@ -156,11 +162,6 @@
       "time": "5:02 pm",
       "artist": "Dan Fogelberg",
       "title": "Leader Of The Band"
-    },
-    {
-      "time": "4:58 pm",
-      "artist": "Crowded House",
-      "title": "Don't Dream It's Over"
     }
   ]
 }
