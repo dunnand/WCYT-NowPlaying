@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-24T12:12:01",
+  "updatedAt": "2026-12-24T12:12:22",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Whitmer Thomas",
+    "title": "Green Room Blues",
+    "album": "Green Room Blues • 2026",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:12 pm",
-      "artist": "Whitmer Thomas",
-      "title": "Green Room Blues"
-    },
     {
       "time": "12:16 pm",
       "artist": "Andrew Bird",
@@ -26,9 +21,20 @@
       "time": "12:25 pm",
       "artist": "Iron & Wine",
       "title": "Lovesong Of The Buzzard"
+    },
+    {
+      "time": "12:29 pm",
+      "artist": "Dean Johnson",
+      "title": "Death of the Party"
     }
   ],
   "recent": [
+    {
+      "time": "12:12 pm",
+      "artist": "Whitmer Thomas",
+      "title": "Green Room Blues",
+      "album": "Green Room Blues • 2026"
+    },
     {
       "time": "12:08 pm",
       "artist": "of Montreal",
@@ -172,12 +178,6 @@
       "artist": "Black Belt Eagle Scout",
       "title": "Loss & Relax",
       "album": "Single • 2019"
-    },
-    {
-      "time": "10:40 am",
-      "artist": "Anna Burch",
-      "title": "Party's Over",
-      "album": "If You're Dreaming • 2020"
     }
   ]
 }
