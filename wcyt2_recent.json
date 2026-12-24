@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-24T01:41:54",
+  "updatedAt": "2026-12-24T01:47:31",
   "now": {
-    "artist": "Dire Straits",
-    "title": "Sultans Of Swing",
-    "album": "Dire Straits • 1979",
+    "artist": "The Beatles",
+    "title": "Something",
+    "album": "Abbey Road • 1969",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:47 am",
-      "artist": "The Beatles",
-      "title": "Something"
-    },
     {
       "time": "1:50 am",
       "artist": "Stone Temple Pilots",
@@ -26,9 +21,20 @@
       "time": "1:58 am",
       "artist": "McGuire Sisters",
       "title": "Sincerely"
+    },
+    {
+      "time": "2:01 am",
+      "artist": "Owl City",
+      "title": "Fireflies"
     }
   ],
   "recent": [
+    {
+      "time": "1:47 am",
+      "artist": "The Beatles",
+      "title": "Something",
+      "album": "Abbey Road • 1969"
+    },
     {
       "time": "1:41 am",
       "artist": "Dire Straits",
@@ -158,11 +164,6 @@
       "time": "11:02 pm",
       "artist": "Cheap Trick",
       "title": "I Want You to Want Me"
-    },
-    {
-      "time": "10:59 pm",
-      "artist": "Jimmy Eat World",
-      "title": "The Middle"
     }
   ]
 }
