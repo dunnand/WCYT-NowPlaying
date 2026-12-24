@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-23T23:57:38",
+  "updatedAt": "2026-12-24T00:01:01",
   "now": {
-    "artist": "The Cure",
-    "title": "Mint Car",
-    "album": "Wild Mood Swings • 1996",
+    "artist": "Ray Charles",
+    "title": "Mess Around",
+    "album": "single • 1953",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:01 am",
-      "artist": "Ray Charles",
-      "title": "Mess Around"
-    },
     {
       "time": "12:04 am",
       "artist": "The Strokes",
@@ -26,9 +21,20 @@
       "time": "12:10 am",
       "artist": "Radiohead",
       "title": "True Love Waits"
+    },
+    {
+      "time": "12:15 am",
+      "artist": "Pulp",
+      "title": "Babies"
     }
   ],
   "recent": [
+    {
+      "time": "12:01 am",
+      "artist": "Ray Charles",
+      "title": "Mess Around",
+      "album": "single • 1953"
+    },
     {
       "time": "11:57 pm",
       "artist": "The Cure",
@@ -172,12 +178,6 @@
       "artist": "Pointer Sisters",
       "title": "I'm So Excited",
       "album": "So Excited! • 1982"
-    },
-    {
-      "time": "9:41 pm",
-      "artist": "Pantera",
-      "title": "Cowboys from Hell",
-      "album": "Cowboys From Hell • 1990"
     }
   ]
 }
