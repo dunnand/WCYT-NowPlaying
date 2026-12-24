@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-24T03:31:50",
+  "updatedAt": "2026-12-24T03:35:30",
   "now": {
-    "artist": "Harry Chapin",
-    "title": "Cat's In The Cradle",
-    "album": "Verities & Balderdash • 1974",
+    "artist": "The Beatles",
+    "title": "Don't Let Me Down",
+    "album": "single • 1969",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:35 am",
-      "artist": "The Beatles",
-      "title": "Don't Let Me Down"
-    },
     {
       "time": "3:39 am",
       "artist": "Boston",
@@ -26,9 +21,20 @@
       "time": "3:48 am",
       "artist": "Mazzy Star",
       "title": "Flowers in December"
+    },
+    {
+      "time": "3:53 am",
+      "artist": "Stereolab",
+      "title": "French Disko"
     }
   ],
   "recent": [
+    {
+      "time": "3:35 am",
+      "artist": "The Beatles",
+      "title": "Don't Let Me Down",
+      "album": "single • 1969"
+    },
     {
       "time": "3:31 am",
       "artist": "Harry Chapin",
@@ -155,11 +161,6 @@
       "time": "1:39 am",
       "artist": "The Beatles",
       "title": "Cry Baby Cry"
-    },
-    {
-      "time": "1:36 am",
-      "artist": "Firefall",
-      "title": "You Are The Woman"
     }
   ]
 }
