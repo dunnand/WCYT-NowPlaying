@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-24T16:38:11",
+  "updatedAt": "2026-12-24T16:43:02",
   "now": {
-    "artist": "Bob Dylan",
-    "title": "Summer Days",
-    "album": "Love and Theft • 2001",
+    "artist": "Kings of Leon",
+    "title": "Red Morning Light",
+    "album": "Youth & Young Manhood • 2003",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:43 pm",
-      "artist": "Kings of Leon",
-      "title": "Red Morning Light"
-    },
     {
       "time": "4:46 pm",
       "artist": "Selena Gomez",
@@ -26,9 +21,20 @@
       "time": "4:55 pm",
       "artist": "The Afghan Whigs",
       "title": "Conjure Me"
+    },
+    {
+      "time": "4:59 pm",
+      "artist": "Crowded House",
+      "title": "Don't Dream It's Over"
     }
   ],
   "recent": [
+    {
+      "time": "4:43 pm",
+      "artist": "Kings of Leon",
+      "title": "Red Morning Light",
+      "album": "Youth & Young Manhood • 2003"
+    },
     {
       "time": "4:38 pm",
       "artist": "Bob Dylan",
@@ -168,11 +174,6 @@
       "time": "2:54 pm",
       "artist": "Wiz Khalifa",
       "title": "Black & Yellow"
-    },
-    {
-      "time": "2:50 pm",
-      "artist": "Common",
-      "title": "GO!"
     }
   ]
 }
