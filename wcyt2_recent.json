@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-23T22:43:09",
+  "updatedAt": "2026-12-23T22:43:20",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Portishead",
+    "title": "Mysterons",
+    "album": "Dummy • 1994",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:43 pm",
-      "artist": "Portishead",
-      "title": "Mysterons"
-    },
     {
       "time": "10:48 pm",
       "artist": "R.E.M.",
@@ -26,9 +21,20 @@
       "time": "10:54 pm",
       "artist": "HAIM",
       "title": "Falling"
+    },
+    {
+      "time": "10:59 pm",
+      "artist": "Jimmy Eat World",
+      "title": "The Middle"
     }
   ],
   "recent": [
+    {
+      "time": "10:43 pm",
+      "artist": "Portishead",
+      "title": "Mysterons",
+      "album": "Dummy • 1994"
+    },
     {
       "time": "10:40 pm",
       "artist": "Built to Spill",
@@ -172,12 +178,6 @@
       "artist": "Christopher Cross",
       "title": "Sailing",
       "album": "Christopher Cross • 1979"
-    },
-    {
-      "time": "9:05 pm",
-      "artist": "The Beatles",
-      "title": "Love You To",
-      "album": "Revolver • 1966"
     }
   ]
 }
