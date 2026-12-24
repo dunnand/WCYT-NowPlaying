@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-23T21:27:44",
+  "updatedAt": "2026-12-23T21:30:58",
   "now": {
-    "artist": "The Strokes",
-    "title": "Last Nite.",
-    "album": "Is This It • 2001",
-    "category": "TUNES"
+    "artist": "The Beatles",
+    "title": "Tomorrow Never Knows",
+    "album": "Revolver • 1966",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:31 pm",
-      "artist": "The Beatles",
-      "title": "Tomorrow Never Knows"
-    },
     {
       "time": "9:34 pm",
       "artist": "Weezer",
@@ -26,9 +21,20 @@
       "time": "9:42 pm",
       "artist": "Pantera",
       "title": "Cowboys from Hell"
+    },
+    {
+      "time": "9:46 pm",
+      "artist": "Pointer Sisters",
+      "title": "I'm So Excited"
     }
   ],
   "recent": [
+    {
+      "time": "9:30 pm",
+      "artist": "The Beatles",
+      "title": "Tomorrow Never Knows",
+      "album": "Revolver • 1966"
+    },
     {
       "time": "9:27 pm",
       "artist": "The Strokes",
@@ -162,11 +168,6 @@
       "time": "7:33 pm",
       "artist": "The Postal Service",
       "title": "Sleeping In"
-    },
-    {
-      "time": "7:30 pm",
-      "artist": "Wilco",
-      "title": "More..."
     }
   ]
 }
