@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-24T03:39:07",
+  "updatedAt": "2026-12-24T03:45:03",
   "now": {
-    "artist": "Boston",
-    "title": "Don't Look Back",
-    "album": "Don’t Look Back • 1978",
+    "artist": "The Beatles",
+    "title": "Sexy Sadie",
+    "album": "The Beatles • 1968",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:45 am",
-      "artist": "The Beatles",
-      "title": "Sexy Sadie"
-    },
     {
       "time": "3:48 am",
       "artist": "Mazzy Star",
@@ -34,6 +29,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "3:45 am",
+      "artist": "The Beatles",
+      "title": "Sexy Sadie",
+      "album": "The Beatles • 1968"
+    },
     {
       "time": "3:39 am",
       "artist": "Boston",
@@ -162,11 +163,6 @@
       "time": "1:47 am",
       "artist": "The Beatles",
       "title": "Something"
-    },
-    {
-      "time": "1:42 am",
-      "artist": "Dire Straits",
-      "title": "Sultans Of Swing"
     }
   ]
 }
