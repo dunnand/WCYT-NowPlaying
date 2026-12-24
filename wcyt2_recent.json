@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-24T17:10:38",
+  "updatedAt": "2026-12-24T17:13:25",
   "now": {
-    "artist": "Freda Payne",
-    "title": "Band Of Gold",
-    "album": "Band of Gold • 1970",
+    "artist": "The Beatles",
+    "title": "Good Night",
+    "album": "The Beatles • 1968",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:13 pm",
-      "artist": "The Beatles",
-      "title": "Good Night"
-    },
     {
       "time": "5:17 pm",
       "artist": "Peaches & Herb",
@@ -26,9 +21,20 @@
       "time": "5:26 pm",
       "artist": "Peter Gabriel",
       "title": "Digging in the Dirt"
+    },
+    {
+      "time": "5:31 pm",
+      "artist": "Bruce Springsteen",
+      "title": "The Ghost of Tom Joad"
     }
   ],
   "recent": [
+    {
+      "time": "5:13 pm",
+      "artist": "The Beatles",
+      "title": "Good Night",
+      "album": "The Beatles • 1968"
+    },
     {
       "time": "5:10 pm",
       "artist": "Freda Payne",
@@ -172,12 +178,6 @@
       "artist": "Joe Turner & His Blues Kings",
       "title": "Shake, Rattle And Roll",
       "album": "The Boss of the Blues • 1956"
-    },
-    {
-      "time": "3:37 pm",
-      "artist": "Bad Religion",
-      "title": "American Jesus",
-      "album": "Recipe for Hate • 1993"
     }
   ]
 }
