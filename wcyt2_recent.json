@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-25T16:05:10",
+  "updatedAt": "2026-12-25T16:10:02",
   "now": {
-    "artist": "Tracy Chapman",
-    "title": "Fast Car",
-    "album": "Tracy Chapman • 1988",
+    "artist": "Weezer",
+    "title": "All My Favorite Songs",
+    "album": "OK Human • 2021",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:10 pm",
-      "artist": "Weezer",
-      "title": "All My Favorite Songs"
-    },
     {
       "time": "4:14 pm",
       "artist": "Kenny Rogers",
@@ -21,9 +16,20 @@
       "time": "4:17 pm",
       "artist": "The Kinks",
       "title": "Waterloo Sunset"
+    },
+    {
+      "time": "4:20 pm",
+      "artist": "Santana",
+      "title": "Samba Pa Ti"
     }
   ],
   "recent": [
+    {
+      "time": "4:10 pm",
+      "artist": "Weezer",
+      "title": "All My Favorite Songs",
+      "album": "OK Human • 2021"
+    },
     {
       "time": "4:05 pm",
       "artist": "Tracy Chapman",
@@ -151,11 +157,6 @@
       "time": "1:58 pm",
       "artist": "The Halo Benders",
       "title": "Halo Bender"
-    },
-    {
-      "time": "1:54 pm",
-      "artist": "Bat for Lashes",
-      "title": "Laura"
     }
   ]
 }
