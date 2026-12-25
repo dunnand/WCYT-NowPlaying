@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-25T02:39:11",
+  "updatedAt": "2026-12-25T02:45:21",
   "now": {
-    "artist": "Diana Ross",
-    "title": "Ain't No Mountain High Enough",
-    "album": "Diana Ross • 1970",
+    "artist": "Nancy Sinatra",
+    "title": "These Boots Are Made for Walkin'",
+    "album": "Boots • 1966",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:45 am",
-      "artist": "Nancy Sinatra",
-      "title": "These Boots Are Made for Walkin'"
-    },
     {
       "time": "2:48 am",
       "artist": "The Chemical Brothers",
@@ -26,9 +21,20 @@
       "time": "2:57 am",
       "artist": "Penguins",
       "title": "Earth Angel (Will You Be Mine)"
+    },
+    {
+      "time": "3:00 am",
+      "artist": "Florence + The Machine",
+      "title": "Dog Days Are Over"
     }
   ],
   "recent": [
+    {
+      "time": "2:45 am",
+      "artist": "Nancy Sinatra",
+      "title": "These Boots Are Made for Walkin'",
+      "album": "Boots • 1966"
+    },
     {
       "time": "2:39 am",
       "artist": "Diana Ross",
@@ -157,11 +163,6 @@
       "time": "12:43 am",
       "artist": "The Cars",
       "title": "Just What I Needed"
-    },
-    {
-      "time": "12:39 am",
-      "artist": "The Beatles",
-      "title": "Hey Bulldog"
     }
   ]
 }
