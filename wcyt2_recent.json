@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-25T11:21:32",
+  "updatedAt": "2026-12-25T11:24:07",
   "now": {
-    "artist": "The Cure",
-    "title": "Boys Don't Cry",
-    "album": "ALBUM: Boys Don't Cry • 1979",
+    "artist": "The Beatles",
+    "title": "Savoy Truffle",
+    "album": "The Beatles • 1968",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "11:24 am",
-      "artist": "The Beatles",
-      "title": "Savoy Truffle"
-    },
     {
       "time": "11:27 am",
       "artist": "Eno",
@@ -26,9 +21,20 @@
       "time": "11:35 am",
       "artist": "En Vogue",
       "title": "Don't Let Go (Love)"
+    },
+    {
+      "time": "11:40 am",
+      "artist": "Foo Fighters",
+      "title": "Everlong"
     }
   ],
   "recent": [
+    {
+      "time": "11:24 am",
+      "artist": "The Beatles",
+      "title": "Savoy Truffle",
+      "album": "The Beatles • 1968"
+    },
     {
       "time": "11:21 am",
       "artist": "The Cure",
@@ -153,11 +159,6 @@
       "time": "9:23 am",
       "artist": "Nilsson",
       "title": "Everybody's Talkin'"
-    },
-    {
-      "time": "9:20 am",
-      "artist": "Melissa Manchester",
-      "title": "Don't Cry Out Loud"
     }
   ]
 }
