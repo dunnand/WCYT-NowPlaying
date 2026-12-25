@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-25T08:36:20",
+  "updatedAt": "2026-12-25T08:38:59",
   "now": {
-    "artist": "Bob Dylan",
-    "title": "Song to Woody",
-    "album": "Bob Dylan • 1962",
+    "artist": "Bryan Adams",
+    "title": "Please Forgive Me",
+    "album": "So Far So Good • 1993",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:39 am",
-      "artist": "Bryan Adams",
-      "title": "Please Forgive Me"
-    },
     {
       "time": "8:44 am",
       "artist": "blink",
@@ -26,9 +21,20 @@
       "time": "8:50 am",
       "artist": "CAKE",
       "title": "Short Skirt/Long Jacket"
+    },
+    {
+      "time": "8:53 am",
+      "artist": "Coldplay",
+      "title": "The Scientist"
     }
   ],
   "recent": [
+    {
+      "time": "8:38 am",
+      "artist": "Bryan Adams",
+      "title": "Please Forgive Me",
+      "album": "So Far So Good • 1993"
+    },
     {
       "time": "8:36 am",
       "artist": "Bob Dylan",
@@ -159,11 +165,6 @@
       "time": "6:48 am",
       "artist": "Hole",
       "title": "Celebrity Skin"
-    },
-    {
-      "time": "6:44 am",
-      "artist": "Eagles",
-      "title": "Witchy Woman"
     }
   ]
 }
