@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-25T15:42:25",
+  "updatedAt": "2026-12-25T15:42:35",
   "now": {
-    "artist": "",
-    "title": "",
-    "album": "",
-    "category": "PRE"
+    "artist": "King Gizzard & The Lizard Wizard",
+    "title": "Yours",
+    "album": "Butterfly 3000 • 2021",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:42 pm",
-      "artist": "King Gizzard & The Lizard Wizard",
-      "title": "Yours"
-    },
     {
       "time": "3:47 pm",
       "artist": "Angel Olsen",
@@ -26,9 +21,20 @@
       "time": "3:53 pm",
       "artist": "Twisted Teens",
       "title": "Stalks"
+    },
+    {
+      "time": "3:56 pm",
+      "artist": "Caribou",
+      "title": "Leave House"
     }
   ],
   "recent": [
+    {
+      "time": "3:42 pm",
+      "artist": "King Gizzard & The Lizard Wizard",
+      "title": "Yours",
+      "album": "Butterfly 3000 • 2021"
+    },
     {
       "time": "3:37 pm",
       "artist": "Water From Your Eyes",
@@ -172,12 +178,6 @@
       "artist": "Aldous Harding",
       "title": "One Stop",
       "album": "Train on the Island • 2026"
-    },
-    {
-      "time": "2:10 pm",
-      "artist": "King Krule",
-      "title": "Flimsier",
-      "album": "Space Heavy • 2023"
     }
   ]
 }
