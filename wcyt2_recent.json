@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-25T01:16:59",
+  "updatedAt": "2026-12-25T01:17:07",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Daft Punk",
+    "title": "Da Funk",
+    "album": "Homework • 1997",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:17 am",
-      "artist": "Daft Punk",
-      "title": "Da Funk"
-    },
     {
       "time": "1:22 am",
       "artist": "Laura Branigan",
@@ -26,9 +21,20 @@
       "time": "1:30 am",
       "artist": "Chappell Roan",
       "title": "The Subway"
+    },
+    {
+      "time": "1:34 am",
+      "artist": "Common",
+      "title": "The Light"
     }
   ],
   "recent": [
+    {
+      "time": "1:17 am",
+      "artist": "Daft Punk",
+      "title": "Da Funk",
+      "album": "Homework • 1997"
+    },
     {
       "time": "1:13 am",
       "artist": "The Boo Radleys",
@@ -166,11 +172,6 @@
       "time": "10:39 pm",
       "artist": "Arrested Development",
       "title": "Tennessee"
-    },
-    {
-      "time": "10:35 pm",
-      "artist": "Digable Planets",
-      "title": "9th Wonder (Blackitolism)"
     }
   ]
 }
