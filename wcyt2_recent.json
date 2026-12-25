@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-25T15:20:04",
+  "updatedAt": "2026-12-25T15:20:22",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Creedence Clearwater Revival",
+    "title": "Have You Ever Seen the Rain?",
+    "album": "Pendulum • 1970",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:20 pm",
-      "artist": "Creedence Clearwater Revival",
-      "title": "Have You Ever Seen the Rain?"
-    },
     {
       "time": "3:23 pm",
       "artist": "Justin Timberlake",
@@ -31,9 +26,20 @@
       "time": "3:35 pm",
       "artist": "Foo Fighters",
       "title": "I'll Stick Around"
+    },
+    {
+      "time": "3:39 pm",
+      "artist": "The Decemberists",
+      "title": "Once in My Life"
     }
   ],
   "recent": [
+    {
+      "time": "3:20 pm",
+      "artist": "Creedence Clearwater Revival",
+      "title": "Have You Ever Seen the Rain?",
+      "album": "Pendulum • 1970"
+    },
     {
       "time": "3:15 pm",
       "artist": "Johnny Cash",
@@ -175,11 +181,6 @@
       "time": "1:03 pm",
       "artist": "Squeeze",
       "title": "Tempted"
-    },
-    {
-      "time": "1:00 pm",
-      "artist": "CAKE",
-      "title": "The Distance"
     }
   ]
 }
