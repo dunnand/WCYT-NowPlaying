@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-24T20:58:13",
+  "updatedAt": "2026-12-24T21:02:24",
   "now": {
-    "artist": "Rolling Stones",
-    "title": "Angie",
-    "album": "Goats Head Soup • 1973",
+    "artist": "The Beatles",
+    "title": "Rocky Racoon",
+    "album": "The Beatles • 1968",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:02 pm",
-      "artist": "The Beatles",
-      "title": "Rocky Racoon"
-    },
     {
       "time": "9:06 pm",
       "artist": "Elton John",
@@ -26,9 +21,20 @@
       "time": "9:19 pm",
       "artist": "Wire",
       "title": "Outdoor Miner"
+    },
+    {
+      "time": "9:20 pm",
+      "artist": "The Afghan Whigs",
+      "title": "Gentlemen"
     }
   ],
   "recent": [
+    {
+      "time": "9:02 pm",
+      "artist": "The Beatles",
+      "title": "Rocky Racoon",
+      "album": "The Beatles • 1968"
+    },
     {
       "time": "8:58 pm",
       "artist": "Rolling Stones",
@@ -172,12 +178,6 @@
       "artist": "Elvis Presley",
       "title": "Love Me",
       "album": "Elvis • 1956"
-    },
-    {
-      "time": "7:26 pm",
-      "artist": "Daft Punk",
-      "title": "Revolution 909",
-      "album": "Homework • 1997"
     }
   ]
 }
