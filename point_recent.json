@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-24T23:57:55",
+  "updatedAt": "2026-12-24T23:58:23",
   "now": {
-    "artist": "Sponsor",
-    "title": "Sponsor",
-    "album": "",
-    "category": "IDS"
+    "artist": "Dummy",
+    "title": "Mono Retriever",
+    "album": "Single (2022) • 2022",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "11:58 pm",
-      "artist": "Dummy",
-      "title": "Mono Retriever"
-    },
     {
       "time": "12:01 am",
       "artist": "Father John Misty",
@@ -26,9 +21,20 @@
       "time": "12:08 am",
       "artist": "Japanese Breakfast",
       "title": "12 Steps"
+    },
+    {
+      "time": "12:10 am",
+      "artist": "Destroyer",
+      "title": "Painter in Your Pocket"
     }
   ],
   "recent": [
+    {
+      "time": "11:58 pm",
+      "artist": "Dummy",
+      "title": "Mono Retriever",
+      "album": "Single (2022) • 2022"
+    },
     {
       "time": "11:17 pm",
       "artist": "SAULT",
@@ -160,11 +166,6 @@
       "time": "9:39 pm",
       "artist": "King Gizzard & The Lizard Wizard",
       "title": "Blue Morpho"
-    },
-    {
-      "time": "9:34 pm",
-      "artist": "Kate Bush",
-      "title": "Breathing"
     }
   ]
 }
