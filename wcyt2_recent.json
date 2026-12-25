@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-24T19:44:29",
+  "updatedAt": "2026-12-24T19:48:23",
   "now": {
-    "artist": "CAKE",
-    "title": "Frank Sinatra",
-    "album": "Fashion Nugget • 1996",
+    "artist": "De La Soul",
+    "title": "A Roller Skating Jam Named \"Saturdays\"",
+    "album": "De La Soul is Dead • 1991",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:48 pm",
-      "artist": "De La Soul",
-      "title": "A Roller Skating Jam Named \"Saturdays\""
-    },
     {
       "time": "7:53 pm",
       "artist": "Eagles",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "7:48 pm",
+      "artist": "De La Soul",
+      "title": "A Roller Skating Jam Named \"Saturdays\"",
+      "album": "De La Soul is Dead • 1991"
+    },
     {
       "time": "7:44 pm",
       "artist": "CAKE",
@@ -159,11 +160,6 @@
       "time": "5:54 pm",
       "artist": "Archers of Loaf",
       "title": "Harnessed in Slums"
-    },
-    {
-      "time": "5:49 pm",
-      "artist": "Slowdive",
-      "title": "Slowdive"
     }
   ]
 }
