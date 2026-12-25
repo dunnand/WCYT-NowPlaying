@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-25T11:35:16",
+  "updatedAt": "2026-12-25T11:40:07",
   "now": {
-    "artist": "En Vogue",
-    "title": "Don't Let Go (Love)",
-    "album": "EV3 • 1997",
+    "artist": "Foo Fighters",
+    "title": "Everlong",
+    "album": "The Colour and the Shape • 1997",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "11:40 am",
-      "artist": "Foo Fighters",
-      "title": "Everlong"
-    },
     {
       "time": "11:44 am",
       "artist": "Muddy Waters",
@@ -26,9 +21,20 @@
       "time": "11:51 am",
       "artist": "The Beatles",
       "title": "Slow Down"
+    },
+    {
+      "time": "11:54 am",
+      "artist": "Ed Sheeran",
+      "title": "Lego House"
     }
   ],
   "recent": [
+    {
+      "time": "11:40 am",
+      "artist": "Foo Fighters",
+      "title": "Everlong",
+      "album": "The Colour and the Shape • 1997"
+    },
     {
       "time": "11:35 am",
       "artist": "En Vogue",
@@ -149,11 +155,6 @@
       "time": "9:42 am",
       "artist": "De La Soul",
       "title": "Stakes Is High"
-    },
-    {
-      "time": "9:38 am",
-      "artist": "ABBA",
-      "title": "Fernando"
     }
   ]
 }
