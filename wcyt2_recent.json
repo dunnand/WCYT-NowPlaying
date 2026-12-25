@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-24T21:30:35",
+  "updatedAt": "2026-12-24T21:30:47",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "The Beatles",
+    "title": "I Saw Her Standing There",
+    "album": "Please Please Me • 1963",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:31 pm",
-      "artist": "The Beatles",
-      "title": "I Saw Her Standing There"
-    },
     {
       "time": "9:34 pm",
       "artist": "Reina del Cid",
@@ -26,9 +21,20 @@
       "time": "9:42 pm",
       "artist": "Depeche Mode",
       "title": "Enjoy the Silence"
+    },
+    {
+      "time": "9:47 pm",
+      "artist": "Glenn Frey",
+      "title": "The Heat Is On"
     }
   ],
   "recent": [
+    {
+      "time": "9:30 pm",
+      "artist": "The Beatles",
+      "title": "I Saw Her Standing There",
+      "album": "Please Please Me • 1963"
+    },
     {
       "time": "9:26 pm",
       "artist": "Kings of Leon",
@@ -172,12 +178,6 @@
       "artist": "Elvis Costello",
       "title": "Veronica",
       "album": "Spike • 1989"
-    },
-    {
-      "time": "7:52 pm",
-      "artist": "Eagles",
-      "title": "The Long Run",
-      "album": "The Long Run • 1980"
     }
   ]
 }
