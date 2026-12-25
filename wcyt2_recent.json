@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-25T18:07:18",
+  "updatedAt": "2026-12-25T18:11:13",
   "now": {
-    "artist": "Lipps Inc.",
-    "title": "Funky Town",
-    "album": "Mouth to Mouth • 1979",
+    "artist": "The Beatles",
+    "title": "Magical Mystery Tour",
+    "album": "Magical Mystery Tour • 1967",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "6:11 pm",
-      "artist": "The Beatles",
-      "title": "Magical Mystery Tour"
-    },
     {
       "time": "6:14 pm",
       "artist": "Pastor T.L. Barrett and The Youth for Christ Choir",
@@ -26,9 +21,20 @@
       "time": "6:27 pm",
       "artist": "Fleetwood Mac",
       "title": "Never Going Back Again"
+    },
+    {
+      "time": "6:30 pm",
+      "artist": "Oasis",
+      "title": "Don't Look Back in Anger"
     }
   ],
   "recent": [
+    {
+      "time": "6:11 pm",
+      "artist": "The Beatles",
+      "title": "Magical Mystery Tour",
+      "album": "Magical Mystery Tour • 1967"
+    },
     {
       "time": "6:07 pm",
       "artist": "Lipps Inc.",
@@ -155,11 +161,6 @@
       "time": "4:17 pm",
       "artist": "The Kinks",
       "title": "Waterloo Sunset"
-    },
-    {
-      "time": "4:14 pm",
-      "artist": "Kenny Rogers",
-      "title": "Lucille"
     }
   ]
 }
