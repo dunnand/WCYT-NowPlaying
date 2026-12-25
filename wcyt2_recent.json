@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-24T20:58:02",
+  "updatedAt": "2026-12-24T20:58:13",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Rolling Stones",
+    "title": "Angie",
+    "album": "Goats Head Soup • 1973",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:58 pm",
-      "artist": "Rolling Stones",
-      "title": "Angie"
-    },
     {
       "time": "9:02 pm",
       "artist": "The Beatles",
@@ -26,9 +21,20 @@
       "time": "9:11 pm",
       "artist": "James Brown",
       "title": "Cold Sweat"
+    },
+    {
+      "time": "9:19 pm",
+      "artist": "Wire",
+      "title": "Outdoor Miner"
     }
   ],
   "recent": [
+    {
+      "time": "8:58 pm",
+      "artist": "Rolling Stones",
+      "title": "Angie",
+      "album": "Goats Head Soup • 1973"
+    },
     {
       "time": "8:54 pm",
       "artist": "The Weeknd",
@@ -172,12 +178,6 @@
       "artist": "Daft Punk",
       "title": "Revolution 909",
       "album": "Homework • 1997"
-    },
-    {
-      "time": "7:22 pm",
-      "artist": "Rod Stewart",
-      "title": "You're In My Heart (The Final Acclaim)",
-      "album": "Foot Loose & Fancy Free • 1978"
     }
   ]
 }
