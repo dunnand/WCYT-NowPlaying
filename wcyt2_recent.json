@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-24T19:31:07",
+  "updatedAt": "2026-12-24T19:31:18",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Elvis Presley",
+    "title": "Love Me",
+    "album": "Elvis • 1956",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:31 pm",
-      "artist": "Elvis Presley",
-      "title": "Love Me"
-    },
     {
       "time": "7:34 pm",
       "artist": "blink",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "7:31 pm",
+      "artist": "Elvis Presley",
+      "title": "Love Me",
+      "album": "Elvis • 1956"
+    },
     {
       "time": "7:26 pm",
       "artist": "Daft Punk",
@@ -154,11 +155,6 @@
       "time": "5:35 pm",
       "artist": "Johnny Cash",
       "title": "I Walk The Line"
-    },
-    {
-      "time": "5:30 pm",
-      "artist": "Bruce Springsteen",
-      "title": "The Ghost of Tom Joad"
     }
   ]
 }
