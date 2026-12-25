@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-25T03:04:19",
+  "updatedAt": "2026-12-25T03:06:58",
   "now": {
-    "artist": "The Beatles",
-    "title": "With A Little Help From My Friends",
-    "album": "Sgt. Pepper's Lonely Hearts Club Band • 1967",
-    "category": "AUDIO"
+    "artist": "Beach House",
+    "title": "Wild",
+    "album": "Bloom • 2012",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "3:07 am",
-      "artist": "Beach House",
-      "title": "Wild"
-    },
     {
       "time": "3:12 am",
       "artist": "Faith No More",
@@ -21,9 +16,20 @@
       "time": "3:16 am",
       "artist": "Foo Fighters",
       "title": "Breakout"
+    },
+    {
+      "time": "3:20 am",
+      "artist": "Neil Diamond",
+      "title": "Hello Again"
     }
   ],
   "recent": [
+    {
+      "time": "3:06 am",
+      "artist": "Beach House",
+      "title": "Wild",
+      "album": "Bloom • 2012"
+    },
     {
       "time": "3:04 am",
       "artist": "The Beatles",
@@ -158,11 +164,6 @@
       "time": "1:07 am",
       "artist": "The Byrds",
       "title": "My Back Pages"
-    },
-    {
-      "time": "1:03 am",
-      "artist": "Coldplay",
-      "title": "Speed of Sound"
     }
   ]
 }
