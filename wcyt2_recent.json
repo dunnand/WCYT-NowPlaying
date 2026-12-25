@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-25T13:16:58",
+  "updatedAt": "2026-12-25T13:17:08",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Eric Clapton",
+    "title": "Wonderful Tonight",
+    "album": "Slowhand • 1978",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:17 pm",
-      "artist": "Eric Clapton",
-      "title": "Wonderful Tonight"
-    },
     {
       "time": "1:21 pm",
       "artist": "James Taylor",
@@ -26,9 +21,20 @@
       "time": "1:30 pm",
       "artist": "The Kinks",
       "title": "Sunny Afternoon"
+    },
+    {
+      "time": "1:33 pm",
+      "artist": "Mariah Carey",
+      "title": "Make It Happen"
     }
   ],
   "recent": [
+    {
+      "time": "1:17 pm",
+      "artist": "Eric Clapton",
+      "title": "Wonderful Tonight",
+      "album": "Slowhand • 1978"
+    },
     {
       "time": "1:13 pm",
       "artist": "Hirokazu Ando, Jun Ishikawa, Shogo Sakai, Noriyuki Iwadare, Tadashi Ikegami, Akira Miyagawa, Hiroki Hashimoto, Hironobu Inagaki, Atsuyoshi Isemura, Nobuyoshi Kobayashi, Torine, Sho Okada, Rio Hamamoto, Kanaya Oki, Yoshinori Hirai",
@@ -172,12 +178,6 @@
       "artist": "Muddy Waters",
       "title": "Hoochie Coochie Man",
       "album": "single • 1954"
-    },
-    {
-      "time": "11:40 am",
-      "artist": "Foo Fighters",
-      "title": "Everlong",
-      "album": "The Colour and the Shape • 1997"
     }
   ]
 }
