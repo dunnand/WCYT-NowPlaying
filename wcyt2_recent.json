@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-25T11:50:52",
+  "updatedAt": "2026-12-25T11:51:06",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "The Beatles",
+    "title": "Slow Down",
+    "album": "Long Tall Sally • 1964",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "11:51 am",
-      "artist": "The Beatles",
-      "title": "Slow Down"
-    },
     {
       "time": "11:54 am",
       "artist": "Ed Sheeran",
@@ -26,9 +21,20 @@
       "time": "12:00 pm",
       "artist": "Jon Bon Jovi",
       "title": "Blaze Of Glory"
+    },
+    {
+      "time": "12:06 pm",
+      "artist": "The Smiths",
+      "title": "Hand in Glove"
     }
   ],
   "recent": [
+    {
+      "time": "11:51 am",
+      "artist": "The Beatles",
+      "title": "Slow Down",
+      "album": "Long Tall Sally • 1964"
+    },
     {
       "time": "11:46 am",
       "artist": "Lady Gaga",
@@ -152,11 +158,6 @@
       "time": "9:54 am",
       "artist": "The Beatles",
       "title": "I Should Have known Better"
-    },
-    {
-      "time": "9:49 am",
-      "artist": "Daft Punk",
-      "title": "Robot Rock"
     }
   ]
 }
