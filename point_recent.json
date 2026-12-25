@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-24T23:04:29",
+  "updatedAt": "2026-12-24T23:07:25",
   "now": {
-    "artist": "Neutral Milk Hotel",
-    "title": "You've Passed",
-    "album": "On Avery Island • 1996",
+    "artist": "Elliott Smith",
+    "title": "Pictures of Me",
+    "album": "Either Or • 1997",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "11:07 pm",
-      "artist": "Elliott Smith",
-      "title": "Pictures of Me"
-    },
     {
       "time": "11:11 pm",
       "artist": "Hospital Ships",
@@ -21,9 +16,20 @@
       "time": "11:16 pm",
       "artist": "Dry Cleaning",
       "title": "Gary Ashby"
+    },
+    {
+      "time": "11:18 pm",
+      "artist": "SAULT",
+      "title": "Fearless"
     }
   ],
   "recent": [
+    {
+      "time": "11:07 pm",
+      "artist": "Elliott Smith",
+      "title": "Pictures of Me",
+      "album": "Either Or • 1997"
+    },
     {
       "time": "11:04 pm",
       "artist": "Neutral Milk Hotel",
@@ -151,11 +157,6 @@
       "time": "9:23 pm",
       "artist": "Nothing",
       "title": "never come never morning"
-    },
-    {
-      "time": "9:20 pm",
-      "artist": "Madi Diaz",
-      "title": "Fatal Optimist"
     }
   ]
 }
