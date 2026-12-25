@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-25T07:34:15",
+  "updatedAt": "2026-12-25T07:38:27",
   "now": {
-    "artist": "Foo Fighters",
-    "title": "Best of You",
-    "album": "In Your Honor • 2005",
+    "artist": "The Isley Brothers",
+    "title": "That Lady, Parts 1 & 2",
+    "album": "single • 1964",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:38 am",
-      "artist": "The Isley Brothers",
-      "title": "That Lady, Parts 1 & 2"
-    },
     {
       "time": "7:44 am",
       "artist": "Creedence Clearwater Revival",
@@ -26,9 +21,20 @@
       "time": "7:50 am",
       "artist": "Black Eyed Peas",
       "title": "Just Can't Get Enough"
+    },
+    {
+      "time": "7:54 am",
+      "artist": "Belle and Sebastian",
+      "title": "Waiting for the Moon to Rise"
     }
   ],
   "recent": [
+    {
+      "time": "7:38 am",
+      "artist": "The Isley Brothers",
+      "title": "That Lady, Parts 1 & 2",
+      "album": "single • 1964"
+    },
     {
       "time": "7:34 am",
       "artist": "Foo Fighters",
@@ -172,12 +178,6 @@
       "artist": "Angel Olsen",
       "title": "Shut Up Kiss Me",
       "album": "My Woman • 2016"
-    },
-    {
-      "time": "6:02 am",
-      "artist": "Sam Cooke",
-      "title": "Chain Gang",
-      "album": "Swing Low • 1961"
     }
   ]
 }
