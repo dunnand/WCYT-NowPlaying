@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-25T17:11:35",
+  "updatedAt": "2026-12-25T17:15:53",
   "now": {
-    "artist": "Supertramp",
-    "title": "Goodbye Stranger",
-    "album": "Breakfast in America • 1979",
+    "artist": "Randy Newman",
+    "title": "Sail Away",
+    "album": "Sail Away • 1972",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:16 pm",
-      "artist": "Randy Newman",
-      "title": "Sail Away"
-    },
     {
       "time": "5:19 pm",
       "artist": "Coldplay",
@@ -26,9 +21,20 @@
       "time": "5:26 pm",
       "artist": "Sade",
       "title": "Feel No Pain"
+    },
+    {
+      "time": "5:31 pm",
+      "artist": "CAKE",
+      "title": "Never There"
     }
   ],
   "recent": [
+    {
+      "time": "5:15 pm",
+      "artist": "Randy Newman",
+      "title": "Sail Away",
+      "album": "Sail Away • 1972"
+    },
     {
       "time": "5:11 pm",
       "artist": "Supertramp",
@@ -172,12 +178,6 @@
       "artist": "Lucinda Williams",
       "title": "Fruits of My Labor",
       "album": "World Without Tears • 2003"
-    },
-    {
-      "time": "3:39 pm",
-      "artist": "The Decemberists",
-      "title": "Once in My Life",
-      "album": "I'll Be Your Girl • 2018"
     }
   ]
 }
