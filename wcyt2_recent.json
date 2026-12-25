@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-25T01:17:07",
+  "updatedAt": "2026-12-25T01:22:31",
   "now": {
-    "artist": "Daft Punk",
-    "title": "Da Funk",
-    "album": "Homework • 1997",
+    "artist": "Laura Branigan",
+    "title": "Self Control",
+    "album": "Self Control • 1984",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:22 am",
-      "artist": "Laura Branigan",
-      "title": "Self Control"
-    },
     {
       "time": "1:27 am",
       "artist": "MC Lyte",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "1:22 am",
+      "artist": "Laura Branigan",
+      "title": "Self Control",
+      "album": "Self Control • 1984"
+    },
     {
       "time": "1:17 am",
       "artist": "Daft Punk",
@@ -167,11 +168,6 @@
       "time": "10:44 pm",
       "artist": "Irene Cara",
       "title": "Fame"
-    },
-    {
-      "time": "10:39 pm",
-      "artist": "Arrested Development",
-      "title": "Tennessee"
     }
   ]
 }
