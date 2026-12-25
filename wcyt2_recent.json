@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-25T11:40:07",
+  "updatedAt": "2026-12-25T11:44:10",
   "now": {
-    "artist": "Foo Fighters",
-    "title": "Everlong",
-    "album": "The Colour and the Shape • 1997",
+    "artist": "Muddy Waters",
+    "title": "Hoochie Coochie Man",
+    "album": "single • 1954",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "11:44 am",
-      "artist": "Muddy Waters",
-      "title": "Hoochie Coochie Man"
-    },
     {
       "time": "11:47 am",
       "artist": "Lady Gaga",
@@ -26,9 +21,20 @@
       "time": "11:54 am",
       "artist": "Ed Sheeran",
       "title": "Lego House"
+    },
+    {
+      "time": "11:57 am",
+      "artist": "Belle and Sebastian",
+      "title": "Expectations"
     }
   ],
   "recent": [
+    {
+      "time": "11:44 am",
+      "artist": "Muddy Waters",
+      "title": "Hoochie Coochie Man",
+      "album": "single • 1954"
+    },
     {
       "time": "11:40 am",
       "artist": "Foo Fighters",
@@ -150,11 +156,6 @@
       "time": "9:47 am",
       "artist": "Coasters",
       "title": "Poison Ivy"
-    },
-    {
-      "time": "9:42 am",
-      "artist": "De La Soul",
-      "title": "Stakes Is High"
     }
   ]
 }
