@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-25T07:54:58",
+  "updatedAt": "2026-12-25T07:55:10",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Cat Power",
+    "title": "Ruin",
+    "album": "Sun • 2012",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:55 am",
-      "artist": "Cat Power",
-      "title": "Ruin"
-    },
     {
       "time": "8:00 am",
       "artist": "Joanna Sternberg",
@@ -26,9 +21,20 @@
       "time": "8:05 am",
       "artist": "Just Mustard",
       "title": "Still"
+    },
+    {
+      "time": "8:09 am",
+      "artist": "Neko Case",
+      "title": "Man"
     }
   ],
   "recent": [
+    {
+      "time": "7:55 am",
+      "artist": "Cat Power",
+      "title": "Ruin",
+      "album": "Sun • 2012"
+    },
     {
       "time": "7:51 am",
       "artist": "Pom Pom Squad",
@@ -150,11 +156,6 @@
       "time": "6:08 am",
       "artist": "Benjamin Booker",
       "title": "SHOW AND TELL"
-    },
-    {
-      "time": "6:04 am",
-      "artist": "Gang of Four",
-      "title": "Outside the Trains Don't Run on Time"
     }
   ]
 }
