@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-25T00:53:28",
+  "updatedAt": "2026-12-25T00:55:53",
   "now": {
-    "artist": "Jim Croce",
-    "title": "I'll Have To Say I Love You In A Song",
-    "album": "I Got a Name • 1974",
+    "artist": "blink-182",
+    "title": "Adam's Song",
+    "album": "Enema of the State • 1999",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:56 am",
-      "artist": "blink",
-      "title": "182 - Adam's Song"
-    },
     {
       "time": "1:00 am",
       "artist": "John Lee Hooker",
@@ -26,9 +21,20 @@
       "time": "1:08 am",
       "artist": "The Byrds",
       "title": "My Back Pages"
+    },
+    {
+      "time": "1:11 am",
+      "artist": "Taylor Swift",
+      "title": "Cruel Summer"
     }
   ],
   "recent": [
+    {
+      "time": "12:55 am",
+      "artist": "blink-182",
+      "title": "Adam's Song",
+      "album": "Enema of the State • 1999"
+    },
     {
       "time": "12:53 am",
       "artist": "Jim Croce",
@@ -160,11 +166,6 @@
       "time": "10:18 pm",
       "artist": "Archers of Loaf",
       "title": "Wrong"
-    },
-    {
-      "time": "10:15 pm",
-      "artist": "Cher",
-      "title": "Half-Breed"
     }
   ]
 }
