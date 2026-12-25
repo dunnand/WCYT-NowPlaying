@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-25T11:56:56",
+  "updatedAt": "2026-12-25T12:00:29",
   "now": {
-    "artist": "Belle and Sebastian",
-    "title": "Expectations",
-    "album": "Tigermilk • 1996",
-    "category": "TUNES"
+    "artist": "Jon Bon Jovi",
+    "title": "Blaze Of Glory",
+    "album": "Blaze of Glory • 1990",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:00 pm",
-      "artist": "Jon Bon Jovi",
-      "title": "Blaze Of Glory"
-    },
     {
       "time": "12:06 pm",
       "artist": "The Smiths",
@@ -21,9 +16,25 @@
       "time": "12:09 pm",
       "artist": "Spandau Ballet",
       "title": "True"
+    },
+    {
+      "time": "12:15 pm",
+      "artist": "Olivia Rodrigo",
+      "title": "vampire"
+    },
+    {
+      "time": "12:18 pm",
+      "artist": "Lana Del Rey",
+      "title": "Chemtrails Over the Country Club"
     }
   ],
   "recent": [
+    {
+      "time": "12:00 pm",
+      "artist": "Jon Bon Jovi",
+      "title": "Blaze Of Glory",
+      "album": "Blaze of Glory • 1990"
+    },
     {
       "time": "11:56 am",
       "artist": "Belle and Sebastian",
@@ -150,11 +161,6 @@
       "time": "10:05 am",
       "artist": "Massive Attack",
       "title": "Unfinished Sympathy"
-    },
-    {
-      "time": "10:01 am",
-      "artist": "The Halo Benders",
-      "title": "Don't Touch My Bikini"
     }
   ]
 }
