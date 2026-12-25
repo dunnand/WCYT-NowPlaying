@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-25T00:42:44",
+  "updatedAt": "2026-12-25T00:46:25",
   "now": {
-    "artist": "The Cars",
-    "title": "Just What I Needed",
-    "album": "The Cars • 1978",
+    "artist": "Bob Dylan",
+    "title": "With God on Our Side",
+    "album": "With God on Our Side • 1964",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:46 am",
-      "artist": "Bob Dylan",
-      "title": "With God on Our Side"
-    },
     {
       "time": "12:53 am",
       "artist": "Jim Croce",
@@ -34,6 +29,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "12:46 am",
+      "artist": "Bob Dylan",
+      "title": "With God on Our Side",
+      "album": "With God on Our Side • 1964"
+    },
     {
       "time": "12:42 am",
       "artist": "The Cars",
@@ -163,11 +164,6 @@
       "time": "10:09 pm",
       "artist": "Radiohead",
       "title": "Daydreaming"
-    },
-    {
-      "time": "10:05 pm",
-      "artist": "Erykah Badu",
-      "title": "Didn't Cha Know"
     }
   ]
 }
