@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-25T01:07:26",
+  "updatedAt": "2026-12-25T01:10:29",
   "now": {
-    "artist": "The Byrds",
-    "title": "My Back Pages",
-    "album": "Younger Than Yesterday • 1967",
+    "artist": "Taylor Swift",
+    "title": "Cruel Summer",
+    "album": "Lover • 2019",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:10 am",
-      "artist": "Taylor Swift",
-      "title": "Cruel Summer"
-    },
     {
       "time": "1:13 am",
       "artist": "The Boo Radleys",
@@ -23,12 +18,18 @@
       "title": "Da Funk"
     },
     {
-      "time": "1:23 am",
+      "time": "1:22 am",
       "artist": "Laura Branigan",
       "title": "Self Control"
     }
   ],
   "recent": [
+    {
+      "time": "1:10 am",
+      "artist": "Taylor Swift",
+      "title": "Cruel Summer",
+      "album": "Lover • 2019"
+    },
     {
       "time": "1:07 am",
       "artist": "The Byrds",
@@ -164,11 +165,6 @@
       "time": "10:31 pm",
       "artist": "Slowdive",
       "title": "Sugar For The Pill"
-    },
-    {
-      "time": "10:28 pm",
-      "artist": "The Beatles",
-      "title": "Here Comes The Sun"
     }
   ]
 }
