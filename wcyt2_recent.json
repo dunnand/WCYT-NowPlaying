@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-24T19:52:17",
+  "updatedAt": "2026-12-24T19:52:43",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Eagles",
+    "title": "The Long Run",
+    "album": "The Long Run • 1980",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:53 pm",
-      "artist": "Eagles",
-      "title": "The Long Run"
-    },
     {
       "time": "7:56 pm",
       "artist": "Elvis Costello",
@@ -26,9 +21,20 @@
       "time": "8:03 pm",
       "artist": "Janis Joplin",
       "title": "Me And Bobby McGee"
+    },
+    {
+      "time": "8:08 pm",
+      "artist": "Karen Dalton",
+      "title": "Something on Your Mind"
     }
   ],
   "recent": [
+    {
+      "time": "7:52 pm",
+      "artist": "Eagles",
+      "title": "The Long Run",
+      "album": "The Long Run • 1980"
+    },
     {
       "time": "7:48 pm",
       "artist": "De La Soul",
@@ -160,11 +166,6 @@
       "time": "5:58 pm",
       "artist": "Dead Or Alive",
       "title": "You Spin Me Round (Like A Record)"
-    },
-    {
-      "time": "5:54 pm",
-      "artist": "Archers of Loaf",
-      "title": "Harnessed in Slums"
     }
   ]
 }
