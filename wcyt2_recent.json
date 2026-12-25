@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-25T15:31:04",
+  "updatedAt": "2026-12-25T15:35:13",
   "now": {
-    "artist": "Neutral Milk Hotel",
-    "title": "Ghost",
-    "album": "In The Aeroplane Over The Sea • 1998",
-    "category": "TUNES"
+    "artist": "Foo Fighters",
+    "title": "I'll Stick Around",
+    "album": "Foo Fighters • 1995",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:35 pm",
-      "artist": "Foo Fighters",
-      "title": "I'll Stick Around"
-    },
     {
       "time": "3:39 pm",
       "artist": "The Decemberists",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "3:35 pm",
+      "artist": "Foo Fighters",
+      "title": "I'll Stick Around",
+      "album": "Foo Fighters • 1995"
+    },
     {
       "time": "3:31 pm",
       "artist": "Neutral Milk Hotel",
@@ -172,12 +173,6 @@
       "artist": "Yo La Tengo",
       "title": "Upside-Down",
       "album": "May I Sing with Me • 1992"
-    },
-    {
-      "time": "1:58 pm",
-      "artist": "The Halo Benders",
-      "title": "Halo Bender",
-      "album": "Don't Tell Me Now • 1996"
     }
   ]
 }
