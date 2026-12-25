@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-25T01:07:16",
+  "updatedAt": "2026-12-25T01:07:26",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "The Byrds",
+    "title": "My Back Pages",
+    "album": "Younger Than Yesterday • 1967",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:07 am",
-      "artist": "The Byrds",
-      "title": "My Back Pages"
-    },
     {
       "time": "1:10 am",
       "artist": "Taylor Swift",
@@ -26,9 +21,20 @@
       "time": "1:17 am",
       "artist": "Daft Punk",
       "title": "Da Funk"
+    },
+    {
+      "time": "1:23 am",
+      "artist": "Laura Branigan",
+      "title": "Self Control"
     }
   ],
   "recent": [
+    {
+      "time": "1:07 am",
+      "artist": "The Byrds",
+      "title": "My Back Pages",
+      "album": "Younger Than Yesterday • 1967"
+    },
     {
       "time": "1:02 am",
       "artist": "Coldplay",
@@ -163,11 +169,6 @@
       "time": "10:28 pm",
       "artist": "The Beatles",
       "title": "Here Comes The Sun"
-    },
-    {
-      "time": "10:25 pm",
-      "artist": "Belle and Sebastian",
-      "title": "Funny Little Frog"
     }
   ]
 }
