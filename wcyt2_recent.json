@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-24T19:37:47",
+  "updatedAt": "2026-12-24T19:37:59",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "The Beatles",
+    "title": "Because",
+    "album": "Abbey Road • 1969",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:38 pm",
-      "artist": "The Beatles",
-      "title": "Because"
-    },
     {
       "time": "7:41 pm",
       "artist": "Rihanna",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "7:37 pm",
+      "artist": "The Beatles",
+      "title": "Because",
+      "album": "Abbey Road • 1969"
+    },
     {
       "time": "7:33 pm",
       "artist": "blink-182",
@@ -156,11 +157,6 @@
       "time": "5:41 pm",
       "artist": "The Beatles",
       "title": "Octopus's Garden"
-    },
-    {
-      "time": "5:38 pm",
-      "artist": "OK Go",
-      "title": "Get Over It"
     }
   ]
 }
