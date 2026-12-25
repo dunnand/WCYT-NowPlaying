@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-25T08:30:01",
+  "updatedAt": "2026-12-25T08:30:11",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Commodores",
+    "title": "Just To Be Close To You",
+    "album": "Hot on the Tracks • 1976",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:30 am",
-      "artist": "Commodores",
-      "title": "Just To Be Close To You"
-    },
     {
       "time": "8:36 am",
       "artist": "Bob Dylan",
@@ -34,6 +29,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "8:30 am",
+      "artist": "Commodores",
+      "title": "Just To Be Close To You",
+      "album": "Hot on the Tracks • 1976"
+    },
     {
       "time": "8:27 am",
       "artist": "The Kinks",
@@ -162,11 +163,6 @@
       "time": "6:42 am",
       "artist": "St. Vincent",
       "title": "New York"
-    },
-    {
-      "time": "6:37 am",
-      "artist": "Justin Timberlake",
-      "title": "Cry Me a River"
     }
   ]
 }
