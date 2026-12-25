@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-25T03:30:57",
+  "updatedAt": "2026-12-25T03:35:31",
   "now": {
-    "artist": "Commodores",
-    "title": "Easy",
-    "album": "Commodores • 1977",
+    "artist": "Electric Light Orchestra",
+    "title": "Strange Magic",
+    "album": "Face the Music • 1976",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:36 am",
-      "artist": "Electric Light Orchestra",
-      "title": "Strange Magic"
-    },
     {
       "time": "3:40 am",
       "artist": "Fugazi",
@@ -26,9 +21,20 @@
       "time": "3:47 am",
       "artist": "Lauryn Hill",
       "title": "Everything Is Everything"
+    },
+    {
+      "time": "3:52 am",
+      "artist": "Fugees",
+      "title": "Ready or Not"
     }
   ],
   "recent": [
+    {
+      "time": "3:35 am",
+      "artist": "Electric Light Orchestra",
+      "title": "Strange Magic",
+      "album": "Face the Music • 1976"
+    },
     {
       "time": "3:30 am",
       "artist": "Commodores",
@@ -170,11 +176,6 @@
       "time": "1:34 am",
       "artist": "Common",
       "title": "The Light"
-    },
-    {
-      "time": "1:29 am",
-      "artist": "Chappell Roan",
-      "title": "The Subway"
     }
   ]
 }
