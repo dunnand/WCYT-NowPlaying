@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-25T00:42:31",
+  "updatedAt": "2026-12-25T00:42:44",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "The Cars",
+    "title": "Just What I Needed",
+    "album": "The Cars • 1978",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:43 am",
-      "artist": "The Cars",
-      "title": "Just What I Needed"
-    },
     {
       "time": "12:46 am",
       "artist": "Bob Dylan",
@@ -31,9 +26,20 @@
       "time": "1:00 am",
       "artist": "John Lee Hooker",
       "title": "I'm in the Mood"
+    },
+    {
+      "time": "1:03 am",
+      "artist": "Coldplay",
+      "title": "Speed of Sound"
     }
   ],
   "recent": [
+    {
+      "time": "12:42 am",
+      "artist": "The Cars",
+      "title": "Just What I Needed",
+      "album": "The Cars • 1978"
+    },
     {
       "time": "12:39 am",
       "artist": "The Beatles",
@@ -162,11 +168,6 @@
       "time": "10:05 pm",
       "artist": "Erykah Badu",
       "title": "Didn't Cha Know"
-    },
-    {
-      "time": "10:02 pm",
-      "artist": "Doobie Brothers",
-      "title": "Takin' It To The Streets"
     }
   ]
 }
