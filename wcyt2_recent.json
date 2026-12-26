@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-26T00:16:55",
+  "updatedAt": "2026-12-26T00:22:34",
   "now": {
-    "artist": "Sigur Ros",
-    "title": "Star�lfur",
-    "album": "Agaetis byrjun • 1999",
-    "category": "TUNES"
+    "artist": "Juice Newton",
+    "title": "Queen Of Hearts",
+    "album": "Juice • 1981",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:22 am",
-      "artist": "Juice Newton",
-      "title": "Queen Of Hearts"
-    },
     {
       "time": "12:26 am",
       "artist": "Kurtis Blow",
@@ -21,9 +16,20 @@
       "time": "12:30 am",
       "artist": "Silk Sonic",
       "title": "Leave the Door Open"
+    },
+    {
+      "time": "12:34 am",
+      "artist": "The Who",
+      "title": "Love, Reign O'er Me"
     }
   ],
   "recent": [
+    {
+      "time": "12:22 am",
+      "artist": "Juice Newton",
+      "title": "Queen Of Hearts",
+      "album": "Juice • 1981"
+    },
     {
       "time": "12:16 am",
       "artist": "Sigur Ros",
@@ -151,11 +157,6 @@
       "time": "9:45 pm",
       "artist": "Nirvana",
       "title": "Drain You"
-    },
-    {
-      "time": "9:41 pm",
-      "artist": "Prince",
-      "title": "Nothing Compares 2 U"
     }
   ]
 }
