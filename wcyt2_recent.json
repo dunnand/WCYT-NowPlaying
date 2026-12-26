@@ -1,24 +1,19 @@
 {
-  "updatedAt": "2026-12-26T00:55:54",
+  "updatedAt": "2026-12-26T01:00:00",
   "now": {
-    "artist": "blink-182",
-    "title": "Adam's Song",
-    "album": "Enema of the State • 1999",
+    "artist": "John Lee Hooker",
+    "title": "I'm in the Mood",
+    "album": "single • 1951",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:00 am",
-      "artist": "John Lee Hooker",
-      "title": "I'm in the Mood"
-    },
     {
       "time": "1:03 am",
       "artist": "Coldplay",
       "title": "Speed of Sound"
     },
     {
-      "time": "1:08 am",
+      "time": "1:07 am",
       "artist": "The Byrds",
       "title": "My Back Pages"
     },
@@ -26,9 +21,20 @@
       "time": "1:11 am",
       "artist": "Taylor Swift",
       "title": "Cruel Summer"
+    },
+    {
+      "time": "1:14 am",
+      "artist": "The Boo Radleys",
+      "title": "Wish I Was Skinny"
     }
   ],
   "recent": [
+    {
+      "time": "1:00 am",
+      "artist": "John Lee Hooker",
+      "title": "I'm in the Mood",
+      "album": "single • 1951"
+    },
     {
       "time": "12:55 am",
       "artist": "blink-182",
@@ -165,11 +171,6 @@
       "time": "10:22 pm",
       "artist": "The Halo Benders",
       "title": "Your Asterisk"
-    },
-    {
-      "time": "10:19 pm",
-      "artist": "Barry Louis Polisar",
-      "title": "Me and You"
     }
   ]
 }
