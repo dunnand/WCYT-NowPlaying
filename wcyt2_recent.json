@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-25T19:23:28",
+  "updatedAt": "2026-12-25T19:28:26",
   "now": {
-    "artist": "Pearl Jam",
-    "title": "Yellow Ledbetter",
-    "album": "Single • 1992",
+    "artist": "Foo Fighters",
+    "title": "Learn to Fly",
+    "album": "There Is Nothing Left to Lose • 1999",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:28 pm",
-      "artist": "Foo Fighters",
-      "title": "Learn to Fly"
-    },
     {
       "time": "7:32 pm",
       "artist": "Beyonce",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "7:28 pm",
+      "artist": "Foo Fighters",
+      "title": "Learn to Fly",
+      "album": "There Is Nothing Left to Lose • 1999"
+    },
     {
       "time": "7:23 pm",
       "artist": "Pearl Jam",
@@ -163,11 +164,6 @@
       "time": "5:40 pm",
       "artist": "Daft Punk",
       "title": "Aerodynamic"
-    },
-    {
-      "time": "5:37 pm",
-      "artist": "M.I.A.",
-      "title": "Bird Flu"
     }
   ]
 }
