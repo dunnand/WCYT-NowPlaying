@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-25T22:08:27",
+  "updatedAt": "2026-12-25T22:12:21",
   "now": {
-    "artist": "Daft Punk",
-    "title": "Face to Face",
-    "album": "Discovery • 2001",
+    "artist": "The Beatles",
+    "title": "Hey Jude",
+    "album": "single • 1968",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:12 pm",
-      "artist": "The Beatles",
-      "title": "Hey Jude"
-    },
     {
       "time": "10:20 pm",
       "artist": "Barry Louis Polisar",
@@ -34,6 +29,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "10:12 pm",
+      "artist": "The Beatles",
+      "title": "Hey Jude",
+      "album": "single • 1968"
+    },
     {
       "time": "10:08 pm",
       "artist": "Daft Punk",
@@ -163,11 +164,6 @@
       "time": "8:18 pm",
       "artist": "The Sonics",
       "title": "Cinderella"
-    },
-    {
-      "time": "8:11 pm",
-      "artist": "Stevie Wonder",
-      "title": "Isn't She Lovely"
     }
   ]
 }
