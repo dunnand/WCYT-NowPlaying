@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-25T19:35:57",
+  "updatedAt": "2026-12-25T19:36:07",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "My Chemical Romance",
+    "title": "Dead!",
+    "album": "The Black Parade • 2006",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:36 pm",
-      "artist": "My Chemical Romance",
-      "title": "Dead!"
-    },
     {
       "time": "7:39 pm",
       "artist": "OK GO",
@@ -26,9 +21,20 @@
       "time": "7:48 pm",
       "artist": "Hole",
       "title": "Violet"
+    },
+    {
+      "time": "7:51 pm",
+      "artist": "Belle and Sebastian",
+      "title": "I Don't Love Anyone"
     }
   ],
   "recent": [
+    {
+      "time": "7:36 pm",
+      "artist": "My Chemical Romance",
+      "title": "Dead!",
+      "album": "The Black Parade • 2006"
+    },
     {
       "time": "7:32 pm",
       "artist": "Beyonce",
@@ -165,11 +171,6 @@
       "time": "5:48 pm",
       "artist": "Nirvana",
       "title": "All Apologies"
-    },
-    {
-      "time": "5:44 pm",
-      "artist": "FKA twigs",
-      "title": "Pendulum"
     }
   ]
 }
