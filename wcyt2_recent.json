@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-26T15:35:12",
+  "updatedAt": "2026-12-26T15:39:01",
   "now": {
-    "artist": "Foo Fighters",
-    "title": "I'll Stick Around",
-    "album": "Foo Fighters • 1995",
-    "category": "AUDIO"
+    "artist": "The Decemberists",
+    "title": "Once in My Life",
+    "album": "I'll Be Your Girl • 2018",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "3:39 pm",
-      "artist": "The Decemberists",
-      "title": "Once in My Life"
-    },
     {
       "time": "3:44 pm",
       "artist": "Lucinda Williams",
@@ -21,9 +16,20 @@
       "time": "3:49 pm",
       "artist": "Elliott Smith",
       "title": "Everything Reminds Me of Her"
+    },
+    {
+      "time": "3:51 pm",
+      "artist": "Beck",
+      "title": "Colors"
     }
   ],
   "recent": [
+    {
+      "time": "3:39 pm",
+      "artist": "The Decemberists",
+      "title": "Once in My Life",
+      "album": "I'll Be Your Girl • 2018"
+    },
     {
       "time": "3:35 pm",
       "artist": "Foo Fighters",
@@ -167,12 +173,6 @@
       "artist": "Starship",
       "title": "We Built This City",
       "album": "Knee Deep in the Hoopla • 1985"
-    },
-    {
-      "time": "2:02 pm",
-      "artist": "Yo La Tengo",
-      "title": "Upside-Down",
-      "album": "May I Sing with Me • 1992"
     }
   ]
 }
