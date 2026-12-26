@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-26T10:56:51",
+  "updatedAt": "2026-12-26T10:57:01",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
-    "category": "AUDIO"
+    "artist": "Beach House",
+    "title": "Zebra",
+    "album": "Teen Dream • 2010",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "10:57 am",
-      "artist": "Beach House",
-      "title": "Zebra"
-    },
     {
       "time": "11:02 am",
       "artist": "Hole",
@@ -26,9 +21,20 @@
       "time": "11:09 am",
       "artist": "Skid Row",
       "title": "I Remember You"
+    },
+    {
+      "time": "11:14 am",
+      "artist": "The Smithereens",
+      "title": "Behind The Wall Of Sleep"
     }
   ],
   "recent": [
+    {
+      "time": "10:56 am",
+      "artist": "Beach House",
+      "title": "Zebra",
+      "album": "Teen Dream • 2010"
+    },
     {
       "time": "10:52 am",
       "artist": "Justin Timberlake",
@@ -164,11 +170,6 @@
       "time": "8:50 am",
       "artist": "CAKE",
       "title": "Short Skirt/Long Jacket"
-    },
-    {
-      "time": "8:47 am",
-      "artist": "Bruno Mars",
-      "title": "Lazy Song"
     }
   ]
 }
