@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-26T06:02:26",
+  "updatedAt": "2026-12-26T06:02:52",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Sam Cooke",
+    "title": "Chain Gang",
+    "album": "Swing Low • 1961",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "6:03 am",
-      "artist": "Sam Cooke",
-      "title": "Chain Gang"
-    },
     {
       "time": "6:05 am",
       "artist": "Angel Olsen",
@@ -26,9 +21,20 @@
       "time": "6:13 am",
       "artist": "Digable Planets",
       "title": "Where I'm From"
+    },
+    {
+      "time": "6:18 am",
+      "artist": "Pat Benatar",
+      "title": "Hit Me With Your Best Shot"
     }
   ],
   "recent": [
+    {
+      "time": "6:02 am",
+      "artist": "Sam Cooke",
+      "title": "Chain Gang",
+      "album": "Swing Low • 1961"
+    },
     {
       "time": "5:57 am",
       "artist": "Elbow",
@@ -159,11 +165,6 @@
       "time": "3:58 am",
       "artist": "Belle and Sebastian",
       "title": "Step Into My Office, Baby"
-    },
-    {
-      "time": "3:55 am",
-      "artist": "Bobby Darin",
-      "title": "Beyond the Sea"
     }
   ]
 }
