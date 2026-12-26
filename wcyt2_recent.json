@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-25T21:34:34",
+  "updatedAt": "2026-12-25T21:37:07",
   "now": {
-    "artist": "Bob Dylan",
-    "title": "I'll Be Your Baby Tonight",
-    "album": "John Wesley Harding • 1967",
+    "artist": "Bruno Mars",
+    "title": "When I Was Your Man",
+    "album": "Unorthodox Jukebox • 2012",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:37 pm",
-      "artist": "Bruno Mars",
-      "title": "When I Was Your Man"
-    },
     {
       "time": "9:41 pm",
       "artist": "Prince",
@@ -21,9 +16,20 @@
       "time": "9:45 pm",
       "artist": "Nirvana",
       "title": "Drain You"
+    },
+    {
+      "time": "9:49 pm",
+      "artist": "Patrice Rushen",
+      "title": "Forget Me Nots"
     }
   ],
   "recent": [
+    {
+      "time": "9:37 pm",
+      "artist": "Bruno Mars",
+      "title": "When I Was Your Man",
+      "album": "Unorthodox Jukebox • 2012"
+    },
     {
       "time": "9:34 pm",
       "artist": "Bob Dylan",
@@ -144,11 +150,6 @@
       "time": "7:43 pm",
       "artist": "Alicia Keys",
       "title": "Girl On Fire"
-    },
-    {
-      "time": "7:39 pm",
-      "artist": "OK GO",
-      "title": "All Together Now"
     }
   ]
 }
