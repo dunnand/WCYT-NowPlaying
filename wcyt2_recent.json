@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-26T05:36:48",
+  "updatedAt": "2026-12-26T05:40:21",
   "now": {
-    "artist": "Johnny Cash",
-    "title": "Hurt",
-    "album": "American IV: The Man Comes Around • 2002",
-    "category": "AUDIO"
+    "artist": "Vampire Weekend",
+    "title": "Hannah Hunt",
+    "album": "Modern Vampires Of The City • 2013",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "5:40 am",
-      "artist": "Vampire Weekend",
-      "title": "Hannah Hunt"
-    },
     {
       "time": "5:44 am",
       "artist": "Counting Crows",
@@ -34,6 +29,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "5:40 am",
+      "artist": "Vampire Weekend",
+      "title": "Hannah Hunt",
+      "album": "Modern Vampires Of The City • 2013"
+    },
     {
       "time": "5:36 am",
       "artist": "Johnny Cash",
@@ -159,11 +160,6 @@
       "time": "3:40 am",
       "artist": "Fugazi",
       "title": "Cashout"
-    },
-    {
-      "time": "3:35 am",
-      "artist": "Electric Light Orchestra",
-      "title": "Strange Magic"
     }
   ]
 }
