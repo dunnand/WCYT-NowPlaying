@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-26T08:58:15",
+  "updatedAt": "2026-12-26T08:58:40",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
-    "category": "AUDIO"
+    "artist": "Arctic Monkeys",
+    "title": "Do I Wanna Know",
+    "album": "AM • 2013",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "8:59 am",
-      "artist": "Arctic Monkeys",
-      "title": "Do I Wanna Know"
-    },
     {
       "time": "9:03 am",
       "artist": "The Jesus and Mary Chain",
@@ -26,9 +21,20 @@
       "time": "9:09 am",
       "artist": "Sade",
       "title": "Smooth Operator"
+    },
+    {
+      "time": "9:13 am",
+      "artist": "Scorpions",
+      "title": "No One Like You"
     }
   ],
   "recent": [
+    {
+      "time": "8:58 am",
+      "artist": "Arctic Monkeys",
+      "title": "Do I Wanna Know",
+      "album": "AM • 2013"
+    },
     {
       "time": "8:53 am",
       "artist": "Coldplay",
@@ -152,11 +158,6 @@
       "time": "7:00 am",
       "artist": "Big Thief",
       "title": "Mary"
-    },
-    {
-      "time": "6:57 am",
-      "artist": "The Beatles",
-      "title": "Penny Lane"
     }
   ]
 }
