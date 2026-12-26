@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-26T12:48:28",
+  "updatedAt": "2026-12-26T12:48:42",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "The Beatles",
+    "title": "You Really Got A Hold On Me",
+    "album": "With the Beatles • 1963",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:49 pm",
-      "artist": "The Beatles",
-      "title": "You Really Got A Hold On Me"
-    },
     {
       "time": "12:52 pm",
       "artist": "Fall Out Boy",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "12:48 pm",
+      "artist": "The Beatles",
+      "title": "You Really Got A Hold On Me",
+      "album": "With the Beatles • 1963"
+    },
     {
       "time": "12:45 pm",
       "artist": "Kings of Leon",
@@ -163,11 +164,6 @@
       "time": "10:49 am",
       "artist": "Johnny Cash",
       "title": "Personal Jesus"
-    },
-    {
-      "time": "10:46 am",
-      "artist": "Wilco",
-      "title": "Quarters"
     }
   ]
 }
