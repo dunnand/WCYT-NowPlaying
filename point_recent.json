@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-26T09:10:10",
+  "updatedAt": "2026-12-26T09:14:28",
   "now": {
-    "artist": "Buck Meek",
-    "title": "Under The Bridge",
-    "album": "• 2026",
+    "artist": "Radiohead",
+    "title": "Lucky",
+    "album": "OK Computer • 1997",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:14 am",
-      "artist": "Radiohead",
-      "title": "Lucky"
-    },
     {
       "time": "9:19 am",
       "artist": "Freak Slug",
@@ -26,9 +21,20 @@
       "time": "9:27 am",
       "artist": "Julien Baker",
       "title": "Hound"
+    },
+    {
+      "time": "9:31 am",
+      "artist": "The White Stripes",
+      "title": "We're Going to Be Friends"
     }
   ],
   "recent": [
+    {
+      "time": "9:14 am",
+      "artist": "Radiohead",
+      "title": "Lucky",
+      "album": "OK Computer • 1997"
+    },
     {
       "time": "9:10 am",
       "artist": "Buck Meek",
@@ -172,12 +178,6 @@
       "artist": "Beatrix",
       "title": "Class Reunion",
       "album": "We Swallowed The Sky • 2026"
-    },
-    {
-      "time": "7:41 am",
-      "artist": "Westside Cowboy",
-      "title": "Kick Stones (The Boys)",
-      "album": "It Goes On • 2026"
     }
   ]
 }
