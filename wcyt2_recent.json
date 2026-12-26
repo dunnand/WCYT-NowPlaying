@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-25T19:36:07",
+  "updatedAt": "2026-12-25T19:39:16",
   "now": {
-    "artist": "My Chemical Romance",
-    "title": "Dead!",
-    "album": "The Black Parade • 2006",
+    "artist": "OK GO",
+    "title": "All Together Now",
+    "album": "single • 2020",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:39 pm",
-      "artist": "OK GO",
-      "title": "All Together Now"
-    },
     {
       "time": "7:43 pm",
       "artist": "Alicia Keys",
@@ -26,9 +21,20 @@
       "time": "7:51 pm",
       "artist": "Belle and Sebastian",
       "title": "I Don't Love Anyone"
+    },
+    {
+      "time": "7:55 pm",
+      "artist": "Love And Rockets",
+      "title": "So Alive"
     }
   ],
   "recent": [
+    {
+      "time": "7:39 pm",
+      "artist": "OK GO",
+      "title": "All Together Now",
+      "album": "single • 2020"
+    },
     {
       "time": "7:36 pm",
       "artist": "My Chemical Romance",
@@ -166,11 +172,6 @@
       "time": "5:52 pm",
       "artist": "The Halo Benders",
       "title": "Snowfall"
-    },
-    {
-      "time": "5:48 pm",
-      "artist": "Nirvana",
-      "title": "All Apologies"
     }
   ]
 }
