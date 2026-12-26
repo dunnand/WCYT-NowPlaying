@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-26T01:00:00",
+  "updatedAt": "2026-12-26T01:02:37",
   "now": {
-    "artist": "John Lee Hooker",
-    "title": "I'm in the Mood",
-    "album": "single • 1951",
+    "artist": "Coldplay",
+    "title": "Speed of Sound",
+    "album": "X&Y • 2005",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:03 am",
-      "artist": "Coldplay",
-      "title": "Speed of Sound"
-    },
     {
       "time": "1:07 am",
       "artist": "The Byrds",
@@ -23,12 +18,18 @@
       "title": "Cruel Summer"
     },
     {
-      "time": "1:14 am",
+      "time": "1:13 am",
       "artist": "The Boo Radleys",
       "title": "Wish I Was Skinny"
     }
   ],
   "recent": [
+    {
+      "time": "1:02 am",
+      "artist": "Coldplay",
+      "title": "Speed of Sound",
+      "album": "X&Y • 2005"
+    },
     {
       "time": "1:00 am",
       "artist": "John Lee Hooker",
@@ -166,11 +167,6 @@
       "time": "10:24 pm",
       "artist": "Perez Prado y Su Orquesta",
       "title": "Mambo No. 5"
-    },
-    {
-      "time": "10:22 pm",
-      "artist": "The Halo Benders",
-      "title": "Your Asterisk"
     }
   ]
 }
