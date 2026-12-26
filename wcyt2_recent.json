@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-26T16:20:13",
+  "updatedAt": "2026-12-26T16:20:22",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Santana",
+    "title": "Samba Pa Ti",
+    "album": "Abraxas • 1974",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:20 pm",
-      "artist": "Santana",
-      "title": "Samba Pa Ti"
-    },
     {
       "time": "4:25 pm",
       "artist": "The Meters",
@@ -26,9 +21,20 @@
       "time": "4:33 pm",
       "artist": "Meat Puppets",
       "title": "Violet Eyes"
+    },
+    {
+      "time": "4:37 pm",
+      "artist": "Elvis Presley",
+      "title": "Love Me Tender"
     }
   ],
   "recent": [
+    {
+      "time": "4:20 pm",
+      "artist": "Santana",
+      "title": "Samba Pa Ti",
+      "album": "Abraxas • 1974"
+    },
     {
       "time": "4:17 pm",
       "artist": "The Kinks",
@@ -172,12 +178,6 @@
       "artist": "The Kinks",
       "title": "Days",
       "album": "Arthur • 1969"
-    },
-    {
-      "time": "2:43 pm",
-      "artist": "Gorillaz",
-      "title": "Feel Good Inc.",
-      "album": "Demon Days • 2005"
     }
   ]
 }
