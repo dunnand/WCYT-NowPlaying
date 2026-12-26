@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-26T07:34:14",
+  "updatedAt": "2026-12-26T07:38:26",
   "now": {
-    "artist": "Foo Fighters",
-    "title": "Best of You",
-    "album": "In Your Honor • 2005",
+    "artist": "The Isley Brothers",
+    "title": "That Lady, Parts 1 & 2",
+    "album": "single • 1964",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:38 am",
-      "artist": "The Isley Brothers",
-      "title": "That Lady, Parts 1 & 2"
-    },
     {
       "time": "7:44 am",
       "artist": "Creedence Clearwater Revival",
@@ -26,9 +21,20 @@
       "time": "7:50 am",
       "artist": "Black Eyed Peas",
       "title": "Just Can't Get Enough"
+    },
+    {
+      "time": "7:54 am",
+      "artist": "Belle and Sebastian",
+      "title": "Waiting for the Moon to Rise"
     }
   ],
   "recent": [
+    {
+      "time": "7:38 am",
+      "artist": "The Isley Brothers",
+      "title": "That Lady, Parts 1 & 2",
+      "album": "single • 1964"
+    },
     {
       "time": "7:34 am",
       "artist": "Foo Fighters",
@@ -168,11 +174,6 @@
       "time": "5:40 am",
       "artist": "Vampire Weekend",
       "title": "Hannah Hunt"
-    },
-    {
-      "time": "5:37 am",
-      "artist": "Johnny Cash",
-      "title": "Hurt"
     }
   ]
 }
