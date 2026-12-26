@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-26T05:40:21",
+  "updatedAt": "2026-12-26T05:44:13",
   "now": {
-    "artist": "Vampire Weekend",
-    "title": "Hannah Hunt",
-    "album": "Modern Vampires Of The City • 2013",
-    "category": "TUNES"
+    "artist": "Counting Crows",
+    "title": "A Long December",
+    "album": "Recovering the Satellites • 1996",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:44 am",
-      "artist": "Counting Crows",
-      "title": "A Long December"
-    },
     {
       "time": "5:49 am",
       "artist": "De La Soul",
@@ -26,9 +21,20 @@
       "time": "5:57 am",
       "artist": "Elbow",
       "title": "Red"
+    },
+    {
+      "time": "6:03 am",
+      "artist": "Sam Cooke",
+      "title": "Chain Gang"
     }
   ],
   "recent": [
+    {
+      "time": "5:44 am",
+      "artist": "Counting Crows",
+      "title": "A Long December",
+      "album": "Recovering the Satellites • 1996"
+    },
     {
       "time": "5:40 am",
       "artist": "Vampire Weekend",
@@ -155,11 +161,6 @@
       "time": "3:44 am",
       "artist": "The Beatles",
       "title": "Honey Don't"
-    },
-    {
-      "time": "3:40 am",
-      "artist": "Fugazi",
-      "title": "Cashout"
     }
   ]
 }
