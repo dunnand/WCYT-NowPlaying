@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-25T21:34:19",
+  "updatedAt": "2026-12-25T21:34:34",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Bob Dylan",
+    "title": "I'll Be Your Baby Tonight",
+    "album": "John Wesley Harding • 1967",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:34 pm",
-      "artist": "Bob Dylan",
-      "title": "I'll Be Your Baby Tonight"
-    },
     {
       "time": "9:37 pm",
       "artist": "Bruno Mars",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "9:34 pm",
+      "artist": "Bob Dylan",
+      "title": "I'll Be Your Baby Tonight",
+      "album": "John Wesley Harding • 1967"
+    },
     {
       "time": "9:09 pm",
       "artist": "Luli Lucinha e o Bando",
@@ -148,11 +149,6 @@
       "time": "7:39 pm",
       "artist": "OK GO",
       "title": "All Together Now"
-    },
-    {
-      "time": "7:36 pm",
-      "artist": "My Chemical Romance",
-      "title": "Dead!"
     }
   ]
 }
