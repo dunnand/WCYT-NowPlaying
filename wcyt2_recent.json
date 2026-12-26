@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-26T09:32:52",
+  "updatedAt": "2026-12-26T09:38:04",
   "now": {
-    "artist": "The Kinks",
-    "title": "Shangri-La",
-    "album": "Arthur • 1969",
+    "artist": "ABBA",
+    "title": "Fernando",
+    "album": "Greatest Hits • 1975",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:38 am",
-      "artist": "ABBA",
-      "title": "Fernando"
-    },
     {
       "time": "9:42 am",
       "artist": "De La Soul",
@@ -26,9 +21,20 @@
       "time": "9:49 am",
       "artist": "Daft Punk",
       "title": "Robot Rock"
+    },
+    {
+      "time": "9:54 am",
+      "artist": "The Beatles",
+      "title": "I Should Have known Better"
     }
   ],
   "recent": [
+    {
+      "time": "9:38 am",
+      "artist": "ABBA",
+      "title": "Fernando",
+      "album": "Greatest Hits • 1975"
+    },
     {
       "time": "9:32 am",
       "artist": "The Kinks",
@@ -162,11 +168,6 @@
       "time": "7:44 am",
       "artist": "Creedence Clearwater Revival",
       "title": "Up Around The Bend"
-    },
-    {
-      "time": "7:38 am",
-      "artist": "The Isley Brothers",
-      "title": "That Lady, Parts 1 & 2"
     }
   ]
 }
