@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-26T03:19:55",
+  "updatedAt": "2026-12-26T03:23:26",
   "now": {
-    "artist": "Neil Diamond",
-    "title": "Hello Again",
-    "album": "The Jazz Singer • 1980",
+    "artist": "Nine Inch Nails",
+    "title": "Down in It",
+    "album": "Pretty Hate Machine • 1989",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:23 am",
-      "artist": "Nine Inch Nails",
-      "title": "Down in It"
-    },
     {
       "time": "3:27 am",
       "artist": "Justice",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "3:23 am",
+      "artist": "Nine Inch Nails",
+      "title": "Down in It",
+      "album": "Pretty Hate Machine • 1989"
+    },
     {
       "time": "3:19 am",
       "artist": "Neil Diamond",
@@ -165,11 +166,6 @@
       "time": "1:26 am",
       "artist": "MC Lyte",
       "title": "Cha Cha Cha"
-    },
-    {
-      "time": "1:22 am",
-      "artist": "Laura Branigan",
-      "title": "Self Control"
     }
   ]
 }
