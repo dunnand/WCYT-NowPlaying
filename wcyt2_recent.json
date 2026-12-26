@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-26T03:19:43",
+  "updatedAt": "2026-12-26T03:19:55",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Neil Diamond",
+    "title": "Hello Again",
+    "album": "The Jazz Singer • 1980",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:20 am",
-      "artist": "Neil Diamond",
-      "title": "Hello Again"
-    },
     {
       "time": "3:23 am",
       "artist": "Nine Inch Nails",
@@ -26,9 +21,20 @@
       "time": "3:31 am",
       "artist": "Commodores",
       "title": "Easy"
+    },
+    {
+      "time": "3:36 am",
+      "artist": "Electric Light Orchestra",
+      "title": "Strange Magic"
     }
   ],
   "recent": [
+    {
+      "time": "3:19 am",
+      "artist": "Neil Diamond",
+      "title": "Hello Again",
+      "album": "The Jazz Singer • 1980"
+    },
     {
       "time": "3:16 am",
       "artist": "Foo Fighters",
@@ -164,11 +170,6 @@
       "time": "1:22 am",
       "artist": "Laura Branigan",
       "title": "Self Control"
-    },
-    {
-      "time": "1:17 am",
-      "artist": "Daft Punk",
-      "title": "Da Funk"
     }
   ]
 }
