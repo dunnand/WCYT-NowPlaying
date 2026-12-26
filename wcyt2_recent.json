@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-25T22:38:29",
+  "updatedAt": "2026-12-25T22:38:44",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Metallica",
+    "title": "Enter Sandman",
+    "album": "Metallica • 1991",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:39 pm",
-      "artist": "Metallica",
-      "title": "Enter Sandman"
-    },
     {
       "time": "10:44 pm",
       "artist": "Michael Damian",
@@ -26,9 +21,20 @@
       "time": "10:51 pm",
       "artist": "The Killers",
       "title": "Caution"
+    },
+    {
+      "time": "10:55 pm",
+      "artist": "OutKast",
+      "title": "Hey Ya!"
     }
   ],
   "recent": [
+    {
+      "time": "10:38 pm",
+      "artist": "Metallica",
+      "title": "Enter Sandman",
+      "album": "Metallica • 1991"
+    },
     {
       "time": "10:35 pm",
       "artist": "The Presidents of the United States of America",
@@ -165,11 +171,6 @@
       "time": "8:43 pm",
       "artist": "Lucinda Williams",
       "title": "Car Wheels on a Gravel Road"
-    },
-    {
-      "time": "8:38 pm",
-      "artist": "clipping.",
-      "title": "Nothing Is Safe"
     }
   ]
 }
