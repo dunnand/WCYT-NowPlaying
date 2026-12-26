@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-26T07:34:00",
+  "updatedAt": "2026-12-26T07:34:14",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Gorillaz",
+    "title": "Orange County",
+    "album": "The Mountain • 2026",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:34 am",
-      "artist": "Gorillaz",
-      "title": "Orange County"
-    },
     {
       "time": "7:38 am",
       "artist": "Animal Collective",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "7:34 am",
+      "artist": "Gorillaz",
+      "title": "Orange County",
+      "album": "The Mountain • 2026"
+    },
     {
       "time": "7:30 am",
       "artist": "Jack White",
@@ -164,11 +165,6 @@
       "time": "5:48 am",
       "artist": "beabadoobee",
       "title": "Memories"
-    },
-    {
-      "time": "5:44 am",
-      "artist": "Savages",
-      "title": "T.I.W.Y.G."
     }
   ]
 }
