@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-26T03:04:08",
+  "updatedAt": "2026-12-26T03:04:20",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "The Beatles",
+    "title": "With A Little Help From My Friends",
+    "album": "Sgt. Pepper's Lonely Hearts Club Band • 1967",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:04 am",
-      "artist": "The Beatles",
-      "title": "With A Little Help From My Friends"
-    },
     {
       "time": "3:07 am",
       "artist": "Beach House",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "3:04 am",
+      "artist": "The Beatles",
+      "title": "With A Little Help From My Friends",
+      "album": "Sgt. Pepper's Lonely Hearts Club Band • 1967"
+    },
     {
       "time": "2:59 am",
       "artist": "Florence + The Machine",
@@ -160,11 +161,6 @@
       "time": "1:07 am",
       "artist": "The Byrds",
       "title": "My Back Pages"
-    },
-    {
-      "time": "1:03 am",
-      "artist": "Coldplay",
-      "title": "Speed of Sound"
     }
   ]
 }
