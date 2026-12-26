@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-26T09:54:13",
+  "updatedAt": "2026-12-26T09:54:23",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "The Beatles",
+    "title": "I Should Have known Better",
+    "album": "A Hard Day's Night • 1964",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:54 am",
-      "artist": "The Beatles",
-      "title": "I Should Have known Better"
-    },
     {
       "time": "9:57 am",
       "artist": "Vampire Weekend",
@@ -26,9 +21,20 @@
       "time": "10:05 am",
       "artist": "Massive Attack",
       "title": "Unfinished Sympathy"
+    },
+    {
+      "time": "10:10 am",
+      "artist": "Sheila E.",
+      "title": "A Love Bizarre"
     }
   ],
   "recent": [
+    {
+      "time": "9:54 am",
+      "artist": "The Beatles",
+      "title": "I Should Have known Better",
+      "album": "A Hard Day's Night • 1964"
+    },
     {
       "time": "9:16 am",
       "artist": "Punipunidenki",
@@ -148,11 +154,6 @@
       "time": "7:50 am",
       "artist": "Black Eyed Peas",
       "title": "Just Can't Get Enough"
-    },
-    {
-      "time": "7:46 am",
-      "artist": "Fugazi",
-      "title": "Blueprint"
     }
   ]
 }
