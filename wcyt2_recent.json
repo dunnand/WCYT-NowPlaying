@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-26T05:52:27",
+  "updatedAt": "2026-12-26T05:57:30",
   "now": {
-    "artist": "Ray Charles",
-    "title": "What'd I Say, Pt. 1 & 2",
-    "album": "single • 1959",
-    "category": "AUDIO"
+    "artist": "Elbow",
+    "title": "Red",
+    "album": "Asleep In the Back • 2001",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "5:57 am",
-      "artist": "Elbow",
-      "title": "Red"
-    },
     {
       "time": "6:03 am",
       "artist": "Sam Cooke",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "5:57 am",
+      "artist": "Elbow",
+      "title": "Red",
+      "album": "Asleep In the Back • 2001"
+    },
     {
       "time": "5:52 am",
       "artist": "Ray Charles",
@@ -158,11 +159,6 @@
       "time": "3:55 am",
       "artist": "Bobby Darin",
       "title": "Beyond the Sea"
-    },
-    {
-      "time": "3:52 am",
-      "artist": "Fugees",
-      "title": "Ready or Not"
     }
   ]
 }
