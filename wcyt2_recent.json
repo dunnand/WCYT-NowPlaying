@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-25T19:28:26",
+  "updatedAt": "2026-12-25T19:32:17",
   "now": {
-    "artist": "Foo Fighters",
-    "title": "Learn to Fly",
-    "album": "There Is Nothing Left to Lose • 1999",
+    "artist": "Beyonce",
+    "title": "Hold Up",
+    "album": "Lemonade • 2019",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:32 pm",
-      "artist": "Beyonce",
-      "title": "Hold Up"
-    },
     {
       "time": "7:36 pm",
       "artist": "My Chemical Romance",
@@ -21,9 +16,20 @@
       "time": "7:39 pm",
       "artist": "OK GO",
       "title": "All Together Now"
+    },
+    {
+      "time": "7:43 pm",
+      "artist": "Alicia Keys",
+      "title": "Girl On Fire"
     }
   ],
   "recent": [
+    {
+      "time": "7:32 pm",
+      "artist": "Beyonce",
+      "title": "Hold Up",
+      "album": "Lemonade • 2019"
+    },
     {
       "time": "7:28 pm",
       "artist": "Foo Fighters",
@@ -159,11 +165,6 @@
       "time": "5:44 pm",
       "artist": "FKA twigs",
       "title": "Pendulum"
-    },
-    {
-      "time": "5:40 pm",
-      "artist": "Daft Punk",
-      "title": "Aerodynamic"
     }
   ]
 }
