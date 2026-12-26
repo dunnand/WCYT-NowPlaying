@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-26T12:00:28",
+  "updatedAt": "2026-12-26T12:06:00",
   "now": {
-    "artist": "Jon Bon Jovi",
-    "title": "Blaze Of Glory",
-    "album": "Blaze of Glory • 1990",
+    "artist": "The Smiths",
+    "title": "Hand in Glove",
+    "album": "The Smiths • 1984",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:06 pm",
-      "artist": "The Smiths",
-      "title": "Hand in Glove"
-    },
     {
       "time": "12:09 pm",
       "artist": "Spandau Ballet",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "12:06 pm",
+      "artist": "The Smiths",
+      "title": "Hand in Glove",
+      "album": "The Smiths • 1984"
+    },
     {
       "time": "12:00 pm",
       "artist": "Jon Bon Jovi",
@@ -152,11 +153,6 @@
       "time": "10:05 am",
       "artist": "Massive Attack",
       "title": "Unfinished Sympathy"
-    },
-    {
-      "time": "10:01 am",
-      "artist": "The Halo Benders",
-      "title": "Don't Touch My Bikini"
     }
   ]
 }
