@@ -1,34 +1,40 @@
 {
-  "updatedAt": "2026-12-25T19:08:15",
+  "updatedAt": "2026-12-25T19:11:27",
   "now": {
-    "artist": "Three Dog Night",
-    "title": "An Old Fashioned Love Song",
-    "album": "Harmony • 1971",
+    "artist": "Elton John",
+    "title": "Saturday Night's Alright for Fighting",
+    "album": "Goodbye Yellow Brick Road • 1973",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:11 pm",
-      "artist": "Elton John",
-      "title": "Saturday Night's Alright for Fighting"
-    },
     {
       "time": "7:16 pm",
       "artist": "Muse",
       "title": "Bliss"
     },
     {
-      "time": "7:21 pm",
+      "time": "7:20 pm",
       "artist": "The Kinks",
       "title": "Dedicated Follower of Fashion"
     },
     {
-      "time": "7:24 pm",
+      "time": "7:23 pm",
       "artist": "Pearl Jam",
       "title": "Yellow Ledbetter"
+    },
+    {
+      "time": "7:28 pm",
+      "artist": "Foo Fighters",
+      "title": "Learn to Fly"
     }
   ],
   "recent": [
+    {
+      "time": "7:11 pm",
+      "artist": "Elton John",
+      "title": "Saturday Night's Alright for Fighting",
+      "album": "Goodbye Yellow Brick Road • 1973"
+    },
     {
       "time": "7:08 pm",
       "artist": "Three Dog Night",
@@ -159,11 +165,6 @@
       "time": "5:26 pm",
       "artist": "Sade",
       "title": "Feel No Pain"
-    },
-    {
-      "time": "5:23 pm",
-      "artist": "The Ronettes",
-      "title": "(The Best Part of) Breakin' Up"
     }
   ]
 }
