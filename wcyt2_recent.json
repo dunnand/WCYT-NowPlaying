@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-26T11:32:30",
+  "updatedAt": "2026-12-26T11:35:15",
   "now": {
-    "artist": "The Beatles",
-    "title": "Ticket To Ride",
-    "album": "Help! • 1965",
+    "artist": "En Vogue",
+    "title": "Don't Let Go (Love)",
+    "album": "EV3 • 1997",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "11:35 am",
-      "artist": "En Vogue",
-      "title": "Don't Let Go (Love)"
-    },
     {
       "time": "11:40 am",
       "artist": "Foo Fighters",
@@ -26,9 +21,20 @@
       "time": "11:47 am",
       "artist": "Lady Gaga",
       "title": "Poker Face"
+    },
+    {
+      "time": "11:51 am",
+      "artist": "The Beatles",
+      "title": "Slow Down"
     }
   ],
   "recent": [
+    {
+      "time": "11:35 am",
+      "artist": "En Vogue",
+      "title": "Don't Let Go (Love)",
+      "album": "EV3 • 1997"
+    },
     {
       "time": "11:32 am",
       "artist": "The Beatles",
@@ -156,11 +162,6 @@
       "time": "9:38 am",
       "artist": "ABBA",
       "title": "Fernando"
-    },
-    {
-      "time": "9:33 am",
-      "artist": "The Kinks",
-      "title": "Shangri-La"
     }
   ]
 }
