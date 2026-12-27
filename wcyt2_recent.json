@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-27T11:21:32",
+  "updatedAt": "2026-12-27T11:24:06",
   "now": {
-    "artist": "The Cure",
-    "title": "Boys Don't Cry",
-    "album": "ALBUM: Boys Don't Cry • 1979",
+    "artist": "The Beatles",
+    "title": "Savoy Truffle",
+    "album": "The Beatles • 1968",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "11:24 am",
-      "artist": "The Beatles",
-      "title": "Savoy Truffle"
-    },
     {
       "time": "11:27 am",
       "artist": "Eno",
@@ -26,9 +21,20 @@
       "time": "11:35 am",
       "artist": "En Vogue",
       "title": "Don't Let Go (Love)"
+    },
+    {
+      "time": "11:40 am",
+      "artist": "Foo Fighters",
+      "title": "Everlong"
     }
   ],
   "recent": [
+    {
+      "time": "11:24 am",
+      "artist": "The Beatles",
+      "title": "Savoy Truffle",
+      "album": "The Beatles • 1968"
+    },
     {
       "time": "11:21 am",
       "artist": "The Cure",
@@ -172,12 +178,6 @@
       "artist": "Daft Punk",
       "title": "Robot Rock",
       "album": "Human After All • 2005"
-    },
-    {
-      "time": "9:46 am",
-      "artist": "Coasters",
-      "title": "Poison Ivy",
-      "album": "single • 1959"
     }
   ]
 }
