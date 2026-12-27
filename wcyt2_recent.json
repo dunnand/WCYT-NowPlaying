@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-27T11:32:26",
+  "updatedAt": "2026-12-27T11:35:16",
   "now": {
-    "artist": "The Beatles",
-    "title": "Ticket To Ride",
-    "album": "Help! • 1965",
+    "artist": "En Vogue",
+    "title": "Don't Let Go (Love)",
+    "album": "EV3 • 1997",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "11:35 am",
-      "artist": "En Vogue",
-      "title": "Don't Let Go (Love)"
-    },
     {
       "time": "11:40 am",
       "artist": "Foo Fighters",
@@ -26,9 +21,20 @@
       "time": "11:47 am",
       "artist": "Lady Gaga",
       "title": "Poker Face"
+    },
+    {
+      "time": "11:51 am",
+      "artist": "The Beatles",
+      "title": "Slow Down"
     }
   ],
   "recent": [
+    {
+      "time": "11:35 am",
+      "artist": "En Vogue",
+      "title": "Don't Let Go (Love)",
+      "album": "EV3 • 1997"
+    },
     {
       "time": "11:32 am",
       "artist": "The Beatles",
@@ -172,12 +178,6 @@
       "artist": "The Halo Benders",
       "title": "Don't Touch My Bikini",
       "album": "God Don't Make No Junk • 1994"
-    },
-    {
-      "time": "9:57 am",
-      "artist": "Vampire Weekend",
-      "title": "Obvious Bicycle",
-      "album": "Modern Vampires Of The City • 2013"
     }
   ]
 }
