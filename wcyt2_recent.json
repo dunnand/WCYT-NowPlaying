@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-26T19:08:03",
+  "updatedAt": "2026-12-26T19:08:13",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Three Dog Night",
+    "title": "An Old Fashioned Love Song",
+    "album": "Harmony • 1971",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:08 pm",
-      "artist": "Three Dog Night",
-      "title": "An Old Fashioned Love Song"
-    },
     {
       "time": "7:11 pm",
       "artist": "Elton John",
@@ -26,9 +21,20 @@
       "time": "7:21 pm",
       "artist": "The Kinks",
       "title": "Dedicated Follower of Fashion"
+    },
+    {
+      "time": "7:24 pm",
+      "artist": "Pearl Jam",
+      "title": "Yellow Ledbetter"
     }
   ],
   "recent": [
+    {
+      "time": "7:08 pm",
+      "artist": "Three Dog Night",
+      "title": "An Old Fashioned Love Song",
+      "album": "Harmony • 1971"
+    },
     {
       "time": "7:05 pm",
       "artist": "Turnstile",
@@ -151,11 +157,6 @@
       "time": "5:19 pm",
       "artist": "Coldplay",
       "title": "Yellow"
-    },
-    {
-      "time": "5:16 pm",
-      "artist": "Randy Newman",
-      "title": "Sail Away"
     }
   ]
 }
