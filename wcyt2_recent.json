@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-27T01:40:57",
+  "updatedAt": "2026-12-27T01:44:58",
   "now": {
-    "artist": "Depeche Mode",
-    "title": "Precious",
-    "album": "Playing the Angel • 2005",
-    "category": "AUDIO"
+    "artist": "Vampire Weekend",
+    "title": "Ya Hey",
+    "album": "Modern Vampires Of The City • 2013",
+    "category": "TUNES"
   },
   "comingUp": [
-    {
-      "time": "1:45 am",
-      "artist": "Vampire Weekend",
-      "title": "Ya Hey"
-    },
     {
       "time": "1:50 am",
       "artist": "The Killers",
@@ -26,9 +21,20 @@
       "time": "1:58 am",
       "artist": "Blood Orange",
       "title": "You're Not Good Enough"
+    },
+    {
+      "time": "2:02 am",
+      "artist": "Elbow",
+      "title": "Grace Under Pressure"
     }
   ],
   "recent": [
+    {
+      "time": "1:44 am",
+      "artist": "Vampire Weekend",
+      "title": "Ya Hey",
+      "album": "Modern Vampires Of The City • 2013"
+    },
     {
       "time": "1:40 am",
       "artist": "Depeche Mode",
@@ -171,11 +177,6 @@
       "time": "11:08 pm",
       "artist": "Christina Perri",
       "title": "Jar Of Hearts"
-    },
-    {
-      "time": "11:02 pm",
-      "artist": "Elbow",
-      "title": "One Day Like This"
     }
   ]
 }
