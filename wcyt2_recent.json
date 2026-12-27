@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-26T22:00:18",
+  "updatedAt": "2026-12-26T22:00:28",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Billy Joel",
+    "title": "Piano Man",
+    "album": "Piano Man • 1973",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "10:00 pm",
-      "artist": "Billy Joel",
-      "title": "Piano Man"
-    },
     {
       "time": "10:04 pm",
       "artist": "Bob Seger & The Silver Bullet Band",
@@ -26,9 +21,20 @@
       "time": "10:12 pm",
       "artist": "The Beatles",
       "title": "Hey Jude"
+    },
+    {
+      "time": "10:20 pm",
+      "artist": "Barry Louis Polisar",
+      "title": "Me and You"
     }
   ],
   "recent": [
+    {
+      "time": "10:00 pm",
+      "artist": "Billy Joel",
+      "title": "Piano Man",
+      "album": "Piano Man • 1973"
+    },
     {
       "time": "9:57 pm",
       "artist": "Taylor Swift",
@@ -172,12 +178,6 @@
       "artist": "Five Satins",
       "title": "In The Still Of The Nite",
       "album": "single • 1956"
-    },
-    {
-      "time": "8:25 pm",
-      "artist": "Johnny Cash",
-      "title": "Rusty Cage",
-      "album": "Unchained • 1996"
     }
   ]
 }
