@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-26T20:18:08",
+  "updatedAt": "2026-12-26T20:20:46",
   "now": {
-    "artist": "The Sonics",
-    "title": "Cinderella",
-    "album": "Boom • 1966",
+    "artist": "Aerosmith",
+    "title": "Cryin'",
+    "album": "Get a Grip • 1993",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:21 pm",
-      "artist": "Aerosmith",
-      "title": "Cryin'"
-    },
     {
       "time": "8:26 pm",
       "artist": "Johnny Cash",
@@ -26,9 +21,20 @@
       "time": "8:32 pm",
       "artist": "Olivia Rodrigo",
       "title": "bad idea right?"
+    },
+    {
+      "time": "8:35 pm",
+      "artist": "The Ronettes",
+      "title": "Walking in the Rain"
     }
   ],
   "recent": [
+    {
+      "time": "8:20 pm",
+      "artist": "Aerosmith",
+      "title": "Cryin'",
+      "album": "Get a Grip • 1993"
+    },
     {
       "time": "8:18 pm",
       "artist": "The Sonics",
@@ -170,11 +176,6 @@
       "time": "6:34 pm",
       "artist": "Paul Anka",
       "title": "Put Your Head On My Shoulder"
-    },
-    {
-      "time": "6:29 pm",
-      "artist": "Oasis",
-      "title": "Don't Look Back in Anger"
     }
   ]
 }
