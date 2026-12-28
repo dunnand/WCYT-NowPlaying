@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-28T11:40:07",
+  "updatedAt": "2026-12-28T11:44:09",
   "now": {
-    "artist": "Foo Fighters",
-    "title": "Everlong",
-    "album": "The Colour and the Shape • 1997",
+    "artist": "Muddy Waters",
+    "title": "Hoochie Coochie Man",
+    "album": "single • 1954",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "11:44 am",
-      "artist": "Muddy Waters",
-      "title": "Hoochie Coochie Man"
-    },
     {
       "time": "11:47 am",
       "artist": "Lady Gaga",
@@ -26,9 +21,20 @@
       "time": "11:54 am",
       "artist": "Ed Sheeran",
       "title": "Lego House"
+    },
+    {
+      "time": "11:57 am",
+      "artist": "Belle and Sebastian",
+      "title": "Expectations"
     }
   ],
   "recent": [
+    {
+      "time": "11:44 am",
+      "artist": "Muddy Waters",
+      "title": "Hoochie Coochie Man",
+      "album": "single • 1954"
+    },
     {
       "time": "11:40 am",
       "artist": "Foo Fighters",
@@ -172,12 +178,6 @@
       "artist": "Sheila E.",
       "title": "A Love Bizarre",
       "album": "Romance 1600 • 1985"
-    },
-    {
-      "time": "10:04 am",
-      "artist": "Massive Attack",
-      "title": "Unfinished Sympathy",
-      "album": "Blue Lines • 1991"
     }
   ]
 }
