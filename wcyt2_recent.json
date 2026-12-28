@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-27T19:28:25",
+  "updatedAt": "2026-12-27T19:32:18",
   "now": {
-    "artist": "Foo Fighters",
-    "title": "Learn to Fly",
-    "album": "There Is Nothing Left to Lose • 1999",
+    "artist": "Beyonce",
+    "title": "Hold Up",
+    "album": "Lemonade • 2019",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:32 pm",
-      "artist": "Beyonce",
-      "title": "Hold Up"
-    },
     {
       "time": "7:36 pm",
       "artist": "My Chemical Romance",
@@ -21,9 +16,20 @@
       "time": "7:39 pm",
       "artist": "OK GO",
       "title": "All Together Now"
+    },
+    {
+      "time": "7:43 pm",
+      "artist": "Alicia Keys",
+      "title": "Girl On Fire"
     }
   ],
   "recent": [
+    {
+      "time": "7:32 pm",
+      "artist": "Beyonce",
+      "title": "Hold Up",
+      "album": "Lemonade • 2019"
+    },
     {
       "time": "7:28 pm",
       "artist": "Foo Fighters",
@@ -167,12 +173,6 @@
       "artist": "Willie Nelson",
       "title": "Always On My Mind",
       "album": "Always on My Mind • 1982"
-    },
-    {
-      "time": "5:52 pm",
-      "artist": "The Halo Benders",
-      "title": "Snowfall",
-      "album": "God Don't Make No Junk • 1994"
     }
   ]
 }
