@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-28T01:17:07",
+  "updatedAt": "2026-12-28T01:22:29",
   "now": {
-    "artist": "Daft Punk",
-    "title": "Da Funk",
-    "album": "Homework • 1997",
+    "artist": "Laura Branigan",
+    "title": "Self Control",
+    "album": "Self Control • 1984",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:22 am",
-      "artist": "Laura Branigan",
-      "title": "Self Control"
-    },
     {
       "time": "1:27 am",
       "artist": "MC Lyte",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "1:22 am",
+      "artist": "Laura Branigan",
+      "title": "Self Control",
+      "album": "Self Control • 1984"
+    },
     {
       "time": "1:17 am",
       "artist": "Daft Punk",
@@ -172,12 +173,6 @@
       "artist": "Christina Perri",
       "title": "Jar Of Hearts",
       "album": "Lovestrong. • 2011"
-    },
-    {
-      "time": "11:02 pm",
-      "artist": "Elbow",
-      "title": "One Day Like This",
-      "album": "The Seldom Seen Kid • 2008"
     }
   ]
 }
