@@ -1,24 +1,30 @@
 {
-  "updatedAt": "2026-12-28T02:47:08",
+  "updatedAt": "2026-12-28T02:47:20",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Dummy",
+    "title": "Touch the Perfect Speed",
+    "album": "do you love the color of the sky? • 2026",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:47 am",
-      "artist": "Dummy",
-      "title": "Touch the Perfect Speed"
-    },
     {
       "time": "2:52 am",
       "artist": "V Boys",
       "title": "The Bog Body"
+    },
+    {
+      "time": "2:55 am",
+      "artist": "The Decemberists",
+      "title": "Traveling On"
     }
   ],
   "recent": [
+    {
+      "time": "2:47 am",
+      "artist": "Dummy",
+      "title": "Touch the Perfect Speed",
+      "album": "do you love the color of the sky? • 2026"
+    },
     {
       "time": "2:44 am",
       "artist": "The Lemon Twigs",
@@ -147,11 +153,6 @@
       "time": "1:01 am",
       "artist": "Future Islands",
       "title": "Beauty of the Road"
-    },
-    {
-      "time": "12:57 am",
-      "artist": "Unknown Mortal Orchestra",
-      "title": "FFunny FFrends"
     }
   ]
 }
