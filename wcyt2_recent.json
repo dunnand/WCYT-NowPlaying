@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-28T07:33:59",
+  "updatedAt": "2026-12-28T07:34:13",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Foo Fighters",
+    "title": "Best of You",
+    "album": "In Your Honor • 2005",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:34 am",
-      "artist": "Foo Fighters",
-      "title": "Best of You"
-    },
     {
       "time": "7:38 am",
       "artist": "The Isley Brothers",
@@ -23,7 +18,7 @@
       "title": "Up Around The Bend"
     },
     {
-      "time": "7:46 am",
+      "time": "7:47 am",
       "artist": "Fugazi",
       "title": "Blueprint"
     },
@@ -34,6 +29,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "7:34 am",
+      "artist": "Foo Fighters",
+      "title": "Best of You",
+      "album": "In Your Honor • 2005"
+    },
     {
       "time": "7:31 am",
       "artist": "King Harvest",
@@ -157,11 +158,6 @@
       "time": "5:44 am",
       "artist": "Counting Crows",
       "title": "A Long December"
-    },
-    {
-      "time": "5:40 am",
-      "artist": "Vampire Weekend",
-      "title": "Hannah Hunt"
     }
   ]
 }
