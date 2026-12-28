@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-28T08:37:22",
+  "updatedAt": "2026-12-28T08:37:37",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Radiohead",
+    "title": "Morning Bell",
+    "album": "Kid A • 2000",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:38 am",
-      "artist": "Radiohead",
-      "title": "Morning Bell"
-    },
     {
       "time": "8:42 am",
       "artist": "Neon Indian",
@@ -24,6 +19,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "8:37 am",
+      "artist": "Radiohead",
+      "title": "Morning Bell",
+      "album": "Kid A • 2000"
+    },
     {
       "time": "8:34 am",
       "artist": "Graham Hunt",
@@ -161,11 +162,6 @@
       "time": "6:51 am",
       "artist": "Foxygen",
       "title": "Follow The Leader"
-    },
-    {
-      "time": "6:48 am",
-      "artist": "The Linda Lindas",
-      "title": "No Obligation"
     }
   ]
 }
