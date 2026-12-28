@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-28T13:24:53",
+  "updatedAt": "2026-12-28T13:25:06",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Coldplay",
+    "title": "Trouble",
+    "album": "Parachutes • 2000",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:25 pm",
-      "artist": "Coldplay",
-      "title": "Trouble"
-    },
     {
       "time": "1:29 pm",
       "artist": "The Kinks",
@@ -34,6 +29,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "1:25 pm",
+      "artist": "Coldplay",
+      "title": "Trouble",
+      "album": "Parachutes • 2000"
+    },
     {
       "time": "1:20 pm",
       "artist": "James Taylor",
@@ -157,11 +158,6 @@
       "time": "11:32 am",
       "artist": "The Beatles",
       "title": "Ticket To Ride"
-    },
-    {
-      "time": "11:27 am",
-      "artist": "Eno",
-      "title": "Baby's on Fire"
     }
   ]
 }
