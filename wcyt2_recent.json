@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-27T21:34:34",
+  "updatedAt": "2026-12-27T21:37:07",
   "now": {
-    "artist": "Bob Dylan",
-    "title": "I'll Be Your Baby Tonight",
-    "album": "John Wesley Harding • 1967",
+    "artist": "Bruno Mars",
+    "title": "When I Was Your Man",
+    "album": "Unorthodox Jukebox • 2012",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:37 pm",
-      "artist": "Bruno Mars",
-      "title": "When I Was Your Man"
-    },
     {
       "time": "9:41 pm",
       "artist": "Prince",
@@ -21,9 +16,20 @@
       "time": "9:45 pm",
       "artist": "Nirvana",
       "title": "Drain You"
+    },
+    {
+      "time": "9:49 pm",
+      "artist": "Patrice Rushen",
+      "title": "Forget Me Nots"
     }
   ],
   "recent": [
+    {
+      "time": "9:37 pm",
+      "artist": "Bruno Mars",
+      "title": "When I Was Your Man",
+      "album": "Unorthodox Jukebox • 2012"
+    },
     {
       "time": "9:34 pm",
       "artist": "Bob Dylan",
@@ -167,12 +173,6 @@
       "artist": "Faces",
       "title": "Ooh La La",
       "album": "Ooh La La • 1973"
-    },
-    {
-      "time": "8:02 pm",
-      "artist": "The Neighbourhood",
-      "title": "Devil's Advocate",
-      "album": "Chip Chrome & the Mono-Tones • 2020"
     }
   ]
 }
