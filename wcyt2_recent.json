@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-28T01:07:14",
+  "updatedAt": "2026-12-28T01:07:24",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "The Byrds",
+    "title": "My Back Pages",
+    "album": "Younger Than Yesterday • 1967",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:07 am",
-      "artist": "The Byrds",
-      "title": "My Back Pages"
-    },
     {
       "time": "1:10 am",
       "artist": "Taylor Swift",
@@ -26,9 +21,20 @@
       "time": "1:17 am",
       "artist": "Daft Punk",
       "title": "Da Funk"
+    },
+    {
+      "time": "1:23 am",
+      "artist": "Laura Branigan",
+      "title": "Self Control"
     }
   ],
   "recent": [
+    {
+      "time": "1:07 am",
+      "artist": "The Byrds",
+      "title": "My Back Pages",
+      "album": "Younger Than Yesterday • 1967"
+    },
     {
       "time": "1:02 am",
       "artist": "Coldplay",
@@ -172,12 +178,6 @@
       "artist": "The Killers",
       "title": "Caution",
       "album": "Imploding the Mirage • 2020"
-    },
-    {
-      "time": "10:47 pm",
-      "artist": "Johnny Hates Jazz",
-      "title": "Shattered Dreams",
-      "album": "Turn Back the Clock • 1988"
     }
   ]
 }
