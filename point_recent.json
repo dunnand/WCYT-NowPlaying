@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-28T03:42:30",
+  "updatedAt": "2026-12-28T03:42:43",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Ramones",
+    "title": "Havana Affair",
+    "album": "Ramones • 1976",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:43 am",
-      "artist": "Ramones",
-      "title": "Havana Affair"
-    },
     {
       "time": "3:45 am",
       "artist": "Bully",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "3:42 am",
+      "artist": "Ramones",
+      "title": "Havana Affair",
+      "album": "Ramones • 1976"
+    },
     {
       "time": "3:38 am",
       "artist": "Chastity Belt",
@@ -171,11 +172,6 @@
       "time": "1:51 am",
       "artist": "Woods",
       "title": "Between The Past"
-    },
-    {
-      "time": "1:48 am",
-      "artist": "Vundabar",
-      "title": "Beta Fish"
     }
   ]
 }
