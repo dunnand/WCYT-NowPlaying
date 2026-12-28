@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-28T09:38:04",
+  "updatedAt": "2026-12-28T09:42:10",
   "now": {
-    "artist": "ABBA",
-    "title": "Fernando",
-    "album": "Greatest Hits • 1975",
+    "artist": "De La Soul",
+    "title": "Stakes Is High",
+    "album": "Stakes is High • 1996",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:42 am",
-      "artist": "De La Soul",
-      "title": "Stakes Is High"
-    },
     {
       "time": "9:47 am",
       "artist": "Coasters",
@@ -26,9 +21,20 @@
       "time": "9:54 am",
       "artist": "The Beatles",
       "title": "I Should Have known Better"
+    },
+    {
+      "time": "9:57 am",
+      "artist": "Vampire Weekend",
+      "title": "Obvious Bicycle"
     }
   ],
   "recent": [
+    {
+      "time": "9:42 am",
+      "artist": "De La Soul",
+      "title": "Stakes Is High",
+      "album": "Stakes is High • 1996"
+    },
     {
       "time": "9:38 am",
       "artist": "ABBA",
@@ -172,12 +178,6 @@
       "artist": "Lucinda Williams",
       "title": "Sweet Old World",
       "album": "Sweet Old World • 1992"
-    },
-    {
-      "time": "8:04 am",
-      "artist": "Beastie Boys",
-      "title": "Sabotage",
-      "album": "Ill Communication • 1994"
     }
   ]
 }
