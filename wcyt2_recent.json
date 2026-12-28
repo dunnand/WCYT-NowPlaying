@@ -1,24 +1,19 @@
 {
-  "updatedAt": "2026-12-28T00:55:52",
+  "updatedAt": "2026-12-28T00:59:59",
   "now": {
-    "artist": "blink-182",
-    "title": "Adam's Song",
-    "album": "Enema of the State • 1999",
+    "artist": "John Lee Hooker",
+    "title": "I'm in the Mood",
+    "album": "single • 1951",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:00 am",
-      "artist": "John Lee Hooker",
-      "title": "I'm in the Mood"
-    },
     {
       "time": "1:03 am",
       "artist": "Coldplay",
       "title": "Speed of Sound"
     },
     {
-      "time": "1:08 am",
+      "time": "1:07 am",
       "artist": "The Byrds",
       "title": "My Back Pages"
     },
@@ -26,9 +21,20 @@
       "time": "1:11 am",
       "artist": "Taylor Swift",
       "title": "Cruel Summer"
+    },
+    {
+      "time": "1:14 am",
+      "artist": "The Boo Radleys",
+      "title": "Wish I Was Skinny"
     }
   ],
   "recent": [
+    {
+      "time": "12:59 am",
+      "artist": "John Lee Hooker",
+      "title": "I'm in the Mood",
+      "album": "single • 1951"
+    },
     {
       "time": "12:55 am",
       "artist": "blink-182",
@@ -172,12 +178,6 @@
       "artist": "Michael Damian",
       "title": "Rock On",
       "album": "Where Do We Go from Here • 1989"
-    },
-    {
-      "time": "10:38 pm",
-      "artist": "Metallica",
-      "title": "Enter Sandman",
-      "album": "Metallica • 1991"
     }
   ]
 }
