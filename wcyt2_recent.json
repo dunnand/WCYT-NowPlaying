@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-28T04:02:26",
+  "updatedAt": "2026-12-28T04:02:39",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "The Beatles",
+    "title": "Getting Better",
+    "album": "Sgt. Pepper's Lonely Hearts Club Band • 1967",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:03 am",
-      "artist": "The Beatles",
-      "title": "Getting Better"
-    },
     {
       "time": "4:05 am",
       "artist": "Rihanna",
@@ -26,9 +21,20 @@
       "time": "4:13 am",
       "artist": "CAKE",
       "title": "Friend Is a Four Letter Word"
+    },
+    {
+      "time": "4:17 am",
+      "artist": "Oingo Boingo",
+      "title": "Just Another Day"
     }
   ],
   "recent": [
+    {
+      "time": "4:02 am",
+      "artist": "The Beatles",
+      "title": "Getting Better",
+      "album": "Sgt. Pepper's Lonely Hearts Club Band • 1967"
+    },
     {
       "time": "3:58 am",
       "artist": "Belle and Sebastian",
@@ -162,11 +168,6 @@
       "time": "2:02 am",
       "artist": "Elbow",
       "title": "Grace Under Pressure"
-    },
-    {
-      "time": "1:58 am",
-      "artist": "Blood Orange",
-      "title": "You're Not Good Enough"
     }
   ]
 }
