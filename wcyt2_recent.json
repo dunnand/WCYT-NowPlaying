@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-28T00:53:25",
+  "updatedAt": "2026-12-28T00:55:52",
   "now": {
-    "artist": "Jim Croce",
-    "title": "I'll Have To Say I Love You In A Song",
-    "album": "I Got a Name • 1974",
+    "artist": "blink-182",
+    "title": "Adam's Song",
+    "album": "Enema of the State • 1999",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:56 am",
-      "artist": "blink",
-      "title": "182 - Adam's Song"
-    },
     {
       "time": "1:00 am",
       "artist": "John Lee Hooker",
@@ -26,9 +21,20 @@
       "time": "1:08 am",
       "artist": "The Byrds",
       "title": "My Back Pages"
+    },
+    {
+      "time": "1:11 am",
+      "artist": "Taylor Swift",
+      "title": "Cruel Summer"
     }
   ],
   "recent": [
+    {
+      "time": "12:55 am",
+      "artist": "blink-182",
+      "title": "Adam's Song",
+      "album": "Enema of the State • 1999"
+    },
     {
       "time": "12:53 am",
       "artist": "Jim Croce",
@@ -172,11 +178,6 @@
       "artist": "Metallica",
       "title": "Enter Sandman",
       "album": "Metallica • 1991"
-    },
-    {
-      "time": "10:12 pm",
-      "artist": "The Beatles",
-      "title": "Hey Jude"
     }
   ]
 }
