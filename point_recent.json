@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-29T09:08:25",
+  "updatedAt": "2026-12-29T09:08:53",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Beck",
+    "title": "Loser",
+    "album": "Mellow Gold • 1994",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:09 am",
-      "artist": "Beck",
-      "title": "Loser"
-    },
     {
       "time": "9:13 am",
       "artist": "Waxahatchee",
@@ -26,9 +21,20 @@
       "time": "9:20 am",
       "artist": "SPELLLING",
       "title": "Turning Wheel"
+    },
+    {
+      "time": "9:23 am",
+      "artist": "Cloud Nothings",
+      "title": "I'd Get Along"
     }
   ],
   "recent": [
+    {
+      "time": "9:08 am",
+      "artist": "Beck",
+      "title": "Loser",
+      "album": "Mellow Gold • 1994"
+    },
     {
       "time": "9:03 am",
       "artist": "Julien Baker",
@@ -150,11 +156,6 @@
       "time": "7:27 am",
       "artist": "Babe Rainbow",
       "title": "Waterfall"
-    },
-    {
-      "time": "7:25 am",
-      "artist": "Sylvan Esso",
-      "title": "Hot Slob"
     }
   ]
 }
