@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-29T04:34:17",
+  "updatedAt": "2026-12-29T04:34:31",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Ty Segall",
+    "title": "Glass",
+    "album": "Chrome • 2026",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:34 am",
-      "artist": "Ty Segall",
-      "title": "Glass"
-    },
     {
       "time": "4:39 am",
       "artist": "Alex G",
@@ -26,9 +21,20 @@
       "time": "4:45 am",
       "artist": "Beach Fossils",
       "title": "Shallow"
+    },
+    {
+      "time": "4:49 am",
+      "artist": "Aphex Twin",
+      "title": "Come To Daddy (Pappy Mix)"
     }
   ],
   "recent": [
+    {
+      "time": "4:34 am",
+      "artist": "Ty Segall",
+      "title": "Glass",
+      "album": "Chrome • 2026"
+    },
     {
       "time": "4:30 am",
       "artist": "Deep Sea Diver",
@@ -172,12 +178,6 @@
       "artist": "Yeah Yeah Yeahs",
       "title": "Y Control",
       "album": "Fever To Tell • 2003"
-    },
-    {
-      "time": "3:03 am",
-      "artist": "The Weather Station",
-      "title": "Window",
-      "album": "Humanhood • 2025"
     }
   ]
 }
