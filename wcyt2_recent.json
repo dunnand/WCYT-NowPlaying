@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-29T08:30:00",
+  "updatedAt": "2026-12-29T08:30:10",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Commodores",
+    "title": "Just To Be Close To You",
+    "album": "Hot on the Tracks • 1976",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:30 am",
-      "artist": "Commodores",
-      "title": "Just To Be Close To You"
-    },
     {
       "time": "8:36 am",
       "artist": "Bob Dylan",
@@ -34,6 +29,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "8:30 am",
+      "artist": "Commodores",
+      "title": "Just To Be Close To You",
+      "album": "Hot on the Tracks • 1976"
+    },
     {
       "time": "8:27 am",
       "artist": "The Kinks",
@@ -177,12 +178,6 @@
       "artist": "The Beatles",
       "title": "Penny Lane",
       "album": "Magical Mystery Tour • 1967"
-    },
-    {
-      "time": "6:54 am",
-      "artist": "Kimya Dawson",
-      "title": "Tire Swing",
-      "album": "Remember That I Love You • 2006"
     }
   ]
 }
