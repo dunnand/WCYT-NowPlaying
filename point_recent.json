@@ -1,24 +1,30 @@
 {
-  "updatedAt": "2026-12-29T01:49:37",
+  "updatedAt": "2026-12-29T01:49:47",
   "now": {
-    "artist": "",
-    "title": "",
-    "album": "",
-    "category": "PRE"
+    "artist": "St. Vincent",
+    "title": "Surgeon",
+    "album": "Strange Mercy • 2011",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:50 am",
-      "artist": "St. Vincent",
-      "title": "Surgeon"
-    },
     {
       "time": "1:54 am",
       "artist": "Vampire Weekend",
       "title": "Big Blue"
+    },
+    {
+      "time": "1:57 am",
+      "artist": "Sylvan Esso",
+      "title": "Didn't Care"
     }
   ],
   "recent": [
+    {
+      "time": "1:49 am",
+      "artist": "St. Vincent",
+      "title": "Surgeon",
+      "album": "Strange Mercy • 2011"
+    },
     {
       "time": "1:47 am",
       "artist": "Frankie Cosmos",
@@ -162,12 +168,6 @@
       "artist": "Kurt Vile",
       "title": "Life Like This",
       "album": "b'lieve i'm goin down... • 2015"
-    },
-    {
-      "time": "12:17 am",
-      "artist": "Belle and Sebastian",
-      "title": "Get Me Away From Here, I'm Dying",
-      "album": "If You're Feeling Sinister • 1996"
     }
   ]
 }
