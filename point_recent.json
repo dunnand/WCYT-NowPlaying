@@ -1,24 +1,30 @@
 {
-  "updatedAt": "2026-12-29T10:40:38",
+  "updatedAt": "2026-12-29T10:42:23",
   "now": {
-    "artist": "Kevin Morby",
-    "title": "1234",
-    "album": "City Music • 2017",
+    "artist": "Bodega",
+    "title": "Jack In Titanic",
+    "album": "Endless Scroll • 2018",
     "category": "AUDIO"
   },
   "comingUp": [
     {
-      "time": "10:42 am",
-      "artist": "Bodega",
-      "title": "Jack In Titanic"
-    },
-    {
       "time": "10:45 am",
       "artist": "The Clash",
       "title": "Lost in the Supermarket"
+    },
+    {
+      "time": "10:50 am",
+      "artist": "Snail Mail",
+      "title": "Thinning"
     }
   ],
   "recent": [
+    {
+      "time": "10:42 am",
+      "artist": "Bodega",
+      "title": "Jack In Titanic",
+      "album": "Endless Scroll • 2018"
+    },
     {
       "time": "10:40 am",
       "artist": "Kevin Morby",
@@ -162,12 +168,6 @@
       "artist": "Waxahatchee",
       "title": "Hear You",
       "album": "Out in the Storm • 2017"
-    },
-    {
-      "time": "9:08 am",
-      "artist": "Beck",
-      "title": "Loser",
-      "album": "Mellow Gold • 1994"
     }
   ]
 }
