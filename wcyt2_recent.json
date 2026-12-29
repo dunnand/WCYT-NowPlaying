@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-29T15:31:03",
+  "updatedAt": "2026-12-29T15:35:13",
   "now": {
-    "artist": "Neutral Milk Hotel",
-    "title": "Ghost",
-    "album": "In The Aeroplane Over The Sea • 1998",
-    "category": "TUNES"
+    "artist": "Foo Fighters",
+    "title": "I'll Stick Around",
+    "album": "Foo Fighters • 1995",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "3:35 pm",
-      "artist": "Foo Fighters",
-      "title": "I'll Stick Around"
-    },
     {
       "time": "3:39 pm",
       "artist": "The Decemberists",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "3:35 pm",
+      "artist": "Foo Fighters",
+      "title": "I'll Stick Around",
+      "album": "Foo Fighters • 1995"
+    },
     {
       "time": "3:31 pm",
       "artist": "Neutral Milk Hotel",
@@ -149,11 +150,6 @@
       "time": "1:29 pm",
       "artist": "The Kinks",
       "title": "Sunny Afternoon"
-    },
-    {
-      "time": "1:25 pm",
-      "artist": "Coldplay",
-      "title": "Trouble"
     }
   ]
 }
