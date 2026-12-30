@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-29T19:44:10",
+  "updatedAt": "2026-12-29T19:44:26",
   "now": {
-    "artist": "",
-    "title": "",
-    "album": "",
-    "category": "PRE"
+    "artist": "The Decemberists",
+    "title": "The Engine Driver",
+    "album": "Picaresque • 2005",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:44 pm",
-      "artist": "The Decemberists",
-      "title": "The Engine Driver"
-    },
     {
       "time": "7:49 pm",
       "artist": "This is Lorelei",
@@ -21,9 +16,20 @@
       "time": "7:52 pm",
       "artist": "Wolf Alice",
       "title": "Don't Delete The Kisses"
+    },
+    {
+      "time": "7:57 pm",
+      "artist": "Tunde Adebimpe",
+      "title": "Somebody New"
     }
   ],
   "recent": [
+    {
+      "time": "7:44 pm",
+      "artist": "The Decemberists",
+      "title": "The Engine Driver",
+      "album": "Picaresque • 2005"
+    },
     {
       "time": "7:21 pm",
       "artist": "Sunny Day Real Estate",
@@ -143,11 +149,6 @@
       "time": "5:52 pm",
       "artist": "American Football",
       "title": "No Feeling"
-    },
-    {
-      "time": "5:48 pm",
-      "artist": "TV on the Radio",
-      "title": "Ambulance"
     }
   ]
 }
