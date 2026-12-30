@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-30T07:10:11",
+  "updatedAt": "2026-12-30T07:10:26",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "The Last Dinner Party",
+    "title": "This Is The Killer Speaking",
+    "album": "From the Pyre • 2025",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:10 am",
-      "artist": "The Last Dinner Party",
-      "title": "This Is The Killer Speaking"
-    },
     {
       "time": "7:14 am",
       "artist": "Westside Cowboy",
@@ -26,9 +21,20 @@
       "time": "7:21 am",
       "artist": "Friko",
       "title": "Still Around"
+    },
+    {
+      "time": "7:24 am",
+      "artist": "Jens Lekman",
+      "title": "What's That Perfume That You Wear?"
     }
   ],
   "recent": [
+    {
+      "time": "7:10 am",
+      "artist": "The Last Dinner Party",
+      "title": "This Is The Killer Speaking",
+      "album": "From the Pyre • 2025"
+    },
     {
       "time": "7:06 am",
       "artist": "Momma",
@@ -149,11 +155,6 @@
       "time": "5:25 am",
       "artist": "Little Dragon",
       "title": "Frisco"
-    },
-    {
-      "time": "5:22 am",
-      "artist": "Islands",
-      "title": "Vapours"
     }
   ]
 }
