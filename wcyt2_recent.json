@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-29T20:20:48",
+  "updatedAt": "2026-12-29T20:25:56",
   "now": {
-    "artist": "Aerosmith",
-    "title": "Cryin'",
-    "album": "Get a Grip • 1993",
+    "artist": "Johnny Cash",
+    "title": "Rusty Cage",
+    "album": "Unchained • 1996",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:26 pm",
-      "artist": "Johnny Cash",
-      "title": "Rusty Cage"
-    },
     {
       "time": "8:29 pm",
       "artist": "Five Satins",
@@ -26,9 +21,20 @@
       "time": "8:35 pm",
       "artist": "The Ronettes",
       "title": "Walking in the Rain"
+    },
+    {
+      "time": "8:38 pm",
+      "artist": "clipping.",
+      "title": "Nothing Is Safe"
     }
   ],
   "recent": [
+    {
+      "time": "8:25 pm",
+      "artist": "Johnny Cash",
+      "title": "Rusty Cage",
+      "album": "Unchained • 1996"
+    },
     {
       "time": "8:20 pm",
       "artist": "Aerosmith",
@@ -151,11 +157,6 @@
       "time": "6:29 pm",
       "artist": "Oasis",
       "title": "Don't Look Back in Anger"
-    },
-    {
-      "time": "6:27 pm",
-      "artist": "Fleetwood Mac",
-      "title": "Never Going Back Again"
     }
   ]
 }
