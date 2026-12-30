@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-29T19:08:16",
+  "updatedAt": "2026-12-29T19:11:28",
   "now": {
-    "artist": "Three Dog Night",
-    "title": "An Old Fashioned Love Song",
-    "album": "Harmony • 1971",
+    "artist": "Elton John",
+    "title": "Saturday Night's Alright for Fighting",
+    "album": "Goodbye Yellow Brick Road • 1973",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:12 pm",
-      "artist": "Elton John",
-      "title": "Saturday Night's Alright for Fighting"
-    },
     {
       "time": "7:16 pm",
       "artist": "Muse",
@@ -23,12 +18,23 @@
       "title": "Dedicated Follower of Fashion"
     },
     {
-      "time": "7:24 pm",
+      "time": "7:23 pm",
       "artist": "Pearl Jam",
       "title": "Yellow Ledbetter"
+    },
+    {
+      "time": "7:28 pm",
+      "artist": "Foo Fighters",
+      "title": "Learn to Fly"
     }
   ],
   "recent": [
+    {
+      "time": "7:11 pm",
+      "artist": "Elton John",
+      "title": "Saturday Night's Alright for Fighting",
+      "album": "Goodbye Yellow Brick Road • 1973"
+    },
     {
       "time": "7:08 pm",
       "artist": "Three Dog Night",
@@ -158,11 +164,6 @@
       "time": "5:23 pm",
       "artist": "The Ronettes",
       "title": "(The Best Part of) Breakin' Up"
-    },
-    {
-      "time": "5:19 pm",
-      "artist": "Coldplay",
-      "title": "Yellow"
     }
   ]
 }
