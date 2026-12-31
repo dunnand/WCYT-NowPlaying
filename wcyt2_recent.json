@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-31T16:17:04",
+  "updatedAt": "2026-12-31T16:20:22",
   "now": {
-    "artist": "The Kinks",
-    "title": "Waterloo Sunset",
-    "album": "Something Else by the Kinks • 1967",
+    "artist": "Santana",
+    "title": "Samba Pa Ti",
+    "album": "Abraxas • 1974",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:20 pm",
-      "artist": "Santana",
-      "title": "Samba Pa Ti"
-    },
     {
       "time": "4:25 pm",
       "artist": "The Meters",
@@ -26,9 +21,20 @@
       "time": "4:33 pm",
       "artist": "Meat Puppets",
       "title": "Violet Eyes"
+    },
+    {
+      "time": "4:37 pm",
+      "artist": "Elvis Presley",
+      "title": "Love Me Tender"
     }
   ],
   "recent": [
+    {
+      "time": "4:20 pm",
+      "artist": "Santana",
+      "title": "Samba Pa Ti",
+      "album": "Abraxas • 1974"
+    },
     {
       "time": "4:17 pm",
       "artist": "The Kinks",
@@ -150,11 +156,6 @@
       "time": "2:23 pm",
       "artist": "John Denver",
       "title": "Sunshine On My Shoulders"
-    },
-    {
-      "time": "2:20 pm",
-      "artist": "The Kinks",
-      "title": "Victoria"
     }
   ]
 }
