@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-31T13:16:56",
+  "updatedAt": "2026-12-31T13:17:06",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "Eric Clapton",
+    "title": "Wonderful Tonight",
+    "album": "Slowhand • 1978",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:17 pm",
-      "artist": "Eric Clapton",
-      "title": "Wonderful Tonight"
-    },
     {
       "time": "1:21 pm",
       "artist": "James Taylor",
@@ -26,9 +21,20 @@
       "time": "1:30 pm",
       "artist": "The Kinks",
       "title": "Sunny Afternoon"
+    },
+    {
+      "time": "1:33 pm",
+      "artist": "Mariah Carey",
+      "title": "Make It Happen"
     }
   ],
   "recent": [
+    {
+      "time": "1:17 pm",
+      "artist": "Eric Clapton",
+      "title": "Wonderful Tonight",
+      "album": "Slowhand • 1978"
+    },
     {
       "time": "12:49 pm",
       "artist": "The Beatles",
@@ -148,11 +154,6 @@
       "time": "11:21 am",
       "artist": "The Cure",
       "title": "Boys Don't Cry"
-    },
-    {
-      "time": "11:17 am",
-      "artist": "Koji Kondo",
-      "title": "Super Mario World (Ending)"
     }
   ]
 }
