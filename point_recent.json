@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-31T05:37:15",
+  "updatedAt": "2026-12-31T05:37:32",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Eels",
+    "title": "I Like Birds",
+    "album": "Daisies of the Galaxy • 2000",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:37 am",
-      "artist": "Eels",
-      "title": "I Like Birds"
-    },
     {
       "time": "5:40 am",
       "artist": "Beach House",
@@ -24,6 +19,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "5:37 am",
+      "artist": "Eels",
+      "title": "I Like Birds",
+      "album": "Daisies of the Galaxy • 2000"
+    },
     {
       "time": "5:34 am",
       "artist": "Baby Berserk",
@@ -153,11 +154,6 @@
       "time": "3:53 am",
       "artist": "Corridor",
       "title": "Pow"
-    },
-    {
-      "time": "3:46 am",
-      "artist": "Kurt Vile",
-      "title": "Feel My Pain"
     }
   ]
 }
