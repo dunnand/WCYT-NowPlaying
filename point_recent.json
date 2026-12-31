@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-31T07:08:14",
+  "updatedAt": "2026-12-31T07:08:28",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Dinosaur Jr.",
+    "title": "No Friends",
+    "album": "There Near • 2026",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:08 am",
-      "artist": "Dinosaur Jr.",
-      "title": "No Friends"
-    },
     {
       "time": "7:12 am",
       "artist": "POND",
@@ -26,9 +21,20 @@
       "time": "7:19 am",
       "artist": "Bon Iver",
       "title": "Creature Fear"
+    },
+    {
+      "time": "7:23 am",
+      "artist": "Whitmer Thomas",
+      "title": "Green Room Blues"
     }
   ],
   "recent": [
+    {
+      "time": "7:08 am",
+      "artist": "Dinosaur Jr.",
+      "title": "No Friends",
+      "album": "There Near • 2026"
+    },
     {
       "time": "7:05 am",
       "artist": "Sylvan Esso",
@@ -150,11 +156,6 @@
       "time": "5:25 am",
       "artist": "Atlas Sound",
       "title": "Octoberland"
-    },
-    {
-      "time": "5:20 am",
-      "artist": "R.E.M.",
-      "title": "It's the End of the World as We Know It (and I Feel Fine)"
     }
   ]
 }
