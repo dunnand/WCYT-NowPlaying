@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-31T08:08:01",
+  "updatedAt": "2026-12-31T08:08:17",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Broken Social Scene",
+    "title": "Relief",
+    "album": "Remember the Humans • 2026",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:08 am",
-      "artist": "Broken Social Scene",
-      "title": "Relief"
-    },
     {
       "time": "8:12 am",
       "artist": "TV Star",
@@ -26,9 +21,20 @@
       "time": "8:18 am",
       "artist": "LCD Soundsystem",
       "title": "Movement"
+    },
+    {
+      "time": "8:21 am",
+      "artist": "Buck Meek",
+      "title": "Under The Bridge"
     }
   ],
   "recent": [
+    {
+      "time": "8:08 am",
+      "artist": "Broken Social Scene",
+      "title": "Relief",
+      "album": "Remember the Humans • 2026"
+    },
     {
       "time": "8:04 am",
       "artist": "Kurt Vile",
@@ -166,11 +172,6 @@
       "time": "6:24 am",
       "artist": "070 Shake",
       "title": "Skins and Bones"
-    },
-    {
-      "time": "6:20 am",
-      "artist": "Jonathan Richman",
-      "title": "Dancing in a lesbian Bar"
     }
   ]
 }
