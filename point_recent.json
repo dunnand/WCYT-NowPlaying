@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-31T04:39:19",
+  "updatedAt": "2026-12-31T04:39:44",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Ramones",
+    "title": "Beat on the Brat",
+    "album": "Ramones • 1976",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:40 am",
-      "artist": "Ramones",
-      "title": "Beat on the Brat"
-    },
     {
       "time": "4:42 am",
       "artist": "Neko Case",
@@ -24,6 +19,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "4:39 am",
+      "artist": "Ramones",
+      "title": "Beat on the Brat",
+      "album": "Ramones • 1976"
+    },
     {
       "time": "4:34 am",
       "artist": "Dummy",
@@ -159,11 +160,6 @@
       "time": "2:51 am",
       "artist": "Dinosaur Jr.",
       "title": "Freak Scene"
-    },
-    {
-      "time": "2:46 am",
-      "artist": "Christine and the Queens",
-      "title": "Rendez-vous in your arms"
     }
   ]
 }
