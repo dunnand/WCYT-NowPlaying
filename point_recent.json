@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-31T07:22:30",
+  "updatedAt": "2026-12-31T07:22:41",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Whitmer Thomas",
+    "title": "Green Room Blues",
+    "album": "Green Room Blues • 2026",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:23 am",
-      "artist": "Whitmer Thomas",
-      "title": "Green Room Blues"
-    },
     {
       "time": "7:27 am",
       "artist": "Low",
@@ -26,9 +21,20 @@
       "time": "7:34 am",
       "artist": "The Strokes",
       "title": "Under Control"
+    },
+    {
+      "time": "7:37 am",
+      "artist": "La Luz",
+      "title": "Poppies"
     }
   ],
   "recent": [
+    {
+      "time": "7:22 am",
+      "artist": "Whitmer Thomas",
+      "title": "Green Room Blues",
+      "album": "Green Room Blues • 2026"
+    },
     {
       "time": "7:19 am",
       "artist": "Bon Iver",
@@ -154,11 +160,6 @@
       "time": "5:37 am",
       "artist": "Eels",
       "title": "I Like Birds"
-    },
-    {
-      "time": "5:35 am",
-      "artist": "Baby Berserk",
-      "title": "French Manicure"
     }
   ]
 }
