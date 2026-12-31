@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-31T13:17:06",
+  "updatedAt": "2026-12-31T13:20:39",
   "now": {
-    "artist": "Eric Clapton",
-    "title": "Wonderful Tonight",
-    "album": "Slowhand • 1978",
+    "artist": "James Taylor",
+    "title": "Up On The Roof",
+    "album": "Flag • 1979",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "1:21 pm",
-      "artist": "James Taylor",
-      "title": "Up On The Roof"
-    },
     {
       "time": "1:25 pm",
       "artist": "Coldplay",
@@ -26,9 +21,20 @@
       "time": "1:33 pm",
       "artist": "Mariah Carey",
       "title": "Make It Happen"
+    },
+    {
+      "time": "1:38 pm",
+      "artist": "Golden Smog",
+      "title": "To Call My Own"
     }
   ],
   "recent": [
+    {
+      "time": "1:20 pm",
+      "artist": "James Taylor",
+      "title": "Up On The Roof",
+      "album": "Flag • 1979"
+    },
     {
       "time": "1:17 pm",
       "artist": "Eric Clapton",
@@ -149,11 +155,6 @@
       "time": "11:24 am",
       "artist": "The Beatles",
       "title": "Savoy Truffle"
-    },
-    {
-      "time": "11:21 am",
-      "artist": "The Cure",
-      "title": "Boys Don't Cry"
     }
   ]
 }
