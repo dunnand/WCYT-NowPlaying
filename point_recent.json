@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2027-01-01T05:41:43",
+  "updatedAt": "2027-01-01T05:42:02",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Beach House",
+    "title": "L'Inconnue",
+    "album": "7 • 2018",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:42 am",
-      "artist": "Beach House",
-      "title": "L'Inconnue"
-    },
     {
       "time": "5:46 am",
       "artist": "Militarie Gun",
@@ -24,6 +19,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "5:42 am",
+      "artist": "Beach House",
+      "title": "L'Inconnue",
+      "album": "7 • 2018"
+    },
     {
       "time": "5:23 am",
       "artist": "Sylvan Esso",
@@ -143,11 +144,6 @@
       "time": "3:59 am",
       "artist": "Kevin Morby",
       "title": "Die Young"
-    },
-    {
-      "time": "3:54 am",
-      "artist": "This Is Lorelei",
-      "title": "Two Legs"
     }
   ]
 }
