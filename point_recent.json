@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2027-01-01T08:08:11",
+  "updatedAt": "2027-01-01T08:08:29",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "The Black Keys",
+    "title": "Tighten Up",
+    "album": "Brothers • 2010",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:08 am",
-      "artist": "The Black Keys",
-      "title": "Tighten Up"
-    },
     {
       "time": "8:12 am",
       "artist": "Surf Curse",
@@ -26,9 +21,20 @@
       "time": "8:18 am",
       "artist": "Kevin Morby",
       "title": "Dorothy"
+    },
+    {
+      "time": "8:23 am",
+      "artist": "Deer Tick",
+      "title": "The Bump"
     }
   ],
   "recent": [
+    {
+      "time": "8:08 am",
+      "artist": "The Black Keys",
+      "title": "Tighten Up",
+      "album": "Brothers • 2010"
+    },
     {
       "time": "8:04 am",
       "artist": "Phoenix",
@@ -172,12 +178,6 @@
       "artist": "Dummy",
       "title": "Touch the Perfect Speed",
       "album": "do you love the color of the sky? • 2026"
-    },
-    {
-      "time": "6:36 am",
-      "artist": "The Strokes",
-      "title": "Lonely in the Future",
-      "album": "Reality Awaits • 2026"
     }
   ]
 }
