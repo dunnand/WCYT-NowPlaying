@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2027-01-01T17:40:15",
+  "updatedAt": "2027-01-01T17:43:48",
   "now": {
-    "artist": "Daft Punk",
-    "title": "Aerodynamic",
-    "album": "Discovery • 2001",
+    "artist": "FKA twigs",
+    "title": "Pendulum",
+    "album": "LP1 • 2014",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:44 pm",
-      "artist": "FKA twigs",
-      "title": "Pendulum"
-    },
     {
       "time": "5:49 pm",
       "artist": "Nirvana",
@@ -26,9 +21,20 @@
       "time": "5:56 pm",
       "artist": "Willie Nelson",
       "title": "Always On My Mind"
+    },
+    {
+      "time": "6:00 pm",
+      "artist": "X",
+      "title": "Burning House Of Love"
     }
   ],
   "recent": [
+    {
+      "time": "5:43 pm",
+      "artist": "FKA twigs",
+      "title": "Pendulum",
+      "album": "LP1 • 2014"
+    },
     {
       "time": "5:40 pm",
       "artist": "Daft Punk",
@@ -172,12 +178,6 @@
       "artist": "Kenny Rogers",
       "title": "Lucille",
       "album": "Kenny Rogers • 1977"
-    },
-    {
-      "time": "4:10 pm",
-      "artist": "Weezer",
-      "title": "All My Favorite Songs",
-      "album": "OK Human • 2021"
     }
   ]
 }
