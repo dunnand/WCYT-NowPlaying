@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2027-01-01T05:01:12",
+  "updatedAt": "2027-01-01T05:04:12",
   "now": {
-    "artist": "Perfume Genius",
-    "title": "Jason",
-    "album": "Set My Heart on Fire Immediately • 2020",
+    "artist": "Destroyer",
+    "title": "Chinatown",
+    "album": "Kaputt • 2011",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:04 am",
-      "artist": "Destroyer",
-      "title": "Chinatown"
-    },
     {
       "time": "5:08 am",
       "artist": "St. Vincent",
@@ -26,9 +21,20 @@
       "time": "5:15 am",
       "artist": "Woods",
       "title": "Love Is Love"
+    },
+    {
+      "time": "5:20 am",
+      "artist": "Fleet Foxes",
+      "title": "Montezuma"
     }
   ],
   "recent": [
+    {
+      "time": "5:04 am",
+      "artist": "Destroyer",
+      "title": "Chinatown",
+      "album": "Kaputt • 2011"
+    },
     {
       "time": "5:01 am",
       "artist": "Perfume Genius",
@@ -172,12 +178,6 @@
       "artist": "Catholic Action",
       "title": "I'm No Artist",
       "album": "Celebrated By Strangers • 2020"
-    },
-    {
-      "time": "3:30 am",
-      "artist": "Fontaines D.C.",
-      "title": "Mimesis",
-      "album": "Dopamine Chamber • 2026"
     }
   ]
 }
