@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2027-01-01T12:31:23",
+  "updatedAt": "2027-01-01T12:31:33",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Atlas Sound",
+    "title": "This Property Is Condemned",
+    "album": "Thanatos • 2026",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:31 pm",
-      "artist": "Atlas Sound",
-      "title": "This Property Is Condemned"
-    },
     {
       "time": "12:35 pm",
       "artist": "Kurt Vile",
@@ -24,6 +19,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "12:31 pm",
+      "artist": "Atlas Sound",
+      "title": "This Property Is Condemned",
+      "album": "Thanatos • 2026"
+    },
     {
       "time": "12:27 pm",
       "artist": "Rostam feat. Clairo",
@@ -167,12 +168,6 @@
       "artist": "Porridge Radio",
       "title": "Sick Of The Blues",
       "album": "Clouds In The Sky They Will Always Be There For Me • 2024"
-    },
-    {
-      "time": "11:01 am",
-      "artist": "Wilco",
-      "title": "I'm a Wheel",
-      "album": "A Ghost Is Born • 2004"
     }
   ]
 }
