@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2027-01-01T18:55:07",
+  "updatedAt": "2027-01-01T18:55:17",
   "now": {
-    "artist": "Liner",
-    "title": "Liner",
-    "album": "",
+    "artist": "ZZ Top",
+    "title": "Legs",
+    "album": "Eliminator • 1984",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "6:55 pm",
-      "artist": "ZZ Top",
-      "title": "Legs"
-    },
     {
       "time": "7:00 pm",
       "artist": "Herbie Hancock",
@@ -26,9 +21,20 @@
       "time": "7:08 pm",
       "artist": "Three Dog Night",
       "title": "An Old Fashioned Love Song"
+    },
+    {
+      "time": "7:12 pm",
+      "artist": "Elton John",
+      "title": "Saturday Night's Alright for Fighting"
     }
   ],
   "recent": [
+    {
+      "time": "6:55 pm",
+      "artist": "ZZ Top",
+      "title": "Legs",
+      "album": "Eliminator • 1984"
+    },
     {
       "time": "6:51 pm",
       "artist": "Peabo Bryson & Regina Belle",
@@ -172,12 +178,6 @@
       "artist": "The Ronettes",
       "title": "(The Best Part of) Breakin' Up",
       "album": "Presenting the Fabulous Ronettes Featuring Veronica • 1964"
-    },
-    {
-      "time": "5:18 pm",
-      "artist": "Coldplay",
-      "title": "Yellow",
-      "album": "Parachutes • 2000"
     }
   ]
 }
