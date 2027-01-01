@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-31T19:22:14",
+  "updatedAt": "2026-12-31T19:22:27",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "My Morning Jacket",
+    "title": "Complex",
+    "album": "My Morning Jacket • 2021",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "7:22 pm",
-      "artist": "My Morning Jacket",
-      "title": "Complex"
-    },
     {
       "time": "7:27 pm",
       "artist": "Remember Sports",
@@ -24,6 +19,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "7:22 pm",
+      "artist": "My Morning Jacket",
+      "title": "Complex",
+      "album": "My Morning Jacket • 2021"
+    },
     {
       "time": "7:18 pm",
       "artist": "Dummy",
@@ -166,11 +167,6 @@
       "time": "5:37 pm",
       "artist": "Pulp",
       "title": "Begging For Change"
-    },
-    {
-      "time": "5:34 pm",
-      "artist": "Liquid Liquid",
-      "title": "Bellhead"
     }
   ]
 }
