@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2027-01-01T08:22:36",
+  "updatedAt": "2027-01-01T08:22:50",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Deer Tick",
+    "title": "The Bump",
+    "album": "Divine Providence • 2011",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:23 am",
-      "artist": "Deer Tick",
-      "title": "The Bump"
-    },
     {
       "time": "8:26 am",
       "artist": "Deerhoof",
@@ -26,9 +21,20 @@
       "time": "8:33 am",
       "artist": "La Luz",
       "title": "In the Country"
+    },
+    {
+      "time": "8:37 am",
+      "artist": "bar italia",
+      "title": "changer"
     }
   ],
   "recent": [
+    {
+      "time": "8:22 am",
+      "artist": "Deer Tick",
+      "title": "The Bump",
+      "album": "Divine Providence • 2011"
+    },
     {
       "time": "8:17 am",
       "artist": "Kevin Morby",
@@ -172,12 +178,6 @@
       "artist": "Deep Sea Diver",
       "title": "Billboard Heart",
       "album": "Billboard Heart • 2025"
-    },
-    {
-      "time": "6:52 am",
-      "artist": "Shame",
-      "title": "After Party",
-      "album": "Cutthroat • 2025"
     }
   ]
 }
