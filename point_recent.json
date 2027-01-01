@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2027-01-01T16:12:34",
+  "updatedAt": "2027-01-01T16:12:46",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Whitmer Thomas",
+    "title": "Green Room Blues",
+    "album": "Green Room Blues • 2026",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "4:13 pm",
-      "artist": "Whitmer Thomas",
-      "title": "Green Room Blues"
-    },
     {
       "time": "4:17 pm",
       "artist": "black midi",
@@ -29,6 +24,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "4:12 pm",
+      "artist": "Whitmer Thomas",
+      "title": "Green Room Blues",
+      "album": "Green Room Blues • 2026"
+    },
     {
       "time": "4:07 pm",
       "artist": "Mdou Moctar",
@@ -153,11 +154,6 @@
       "time": "2:30 pm",
       "artist": "Twisted Teens",
       "title": "Be An Angel"
-    },
-    {
-      "time": "2:26 pm",
-      "artist": "Dinosaur Jr.",
-      "title": "Blowin' Up"
     }
   ]
 }
