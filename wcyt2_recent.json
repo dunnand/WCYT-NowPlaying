@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2027-01-01T00:16:58",
+  "updatedAt": "2027-01-01T00:22:32",
   "now": {
-    "artist": "Sigur Ros",
-    "title": "Star�lfur",
-    "album": "Agaetis byrjun • 1999",
-    "category": "TUNES"
+    "artist": "Juice Newton",
+    "title": "Queen Of Hearts",
+    "album": "Juice • 1981",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:22 am",
-      "artist": "Juice Newton",
-      "title": "Queen Of Hearts"
-    },
     {
       "time": "12:26 am",
       "artist": "Kurtis Blow",
@@ -21,9 +16,20 @@
       "time": "12:30 am",
       "artist": "Silk Sonic",
       "title": "Leave the Door Open"
+    },
+    {
+      "time": "12:34 am",
+      "artist": "The Who",
+      "title": "Love, Reign O'er Me"
     }
   ],
   "recent": [
+    {
+      "time": "12:22 am",
+      "artist": "Juice Newton",
+      "title": "Queen Of Hearts",
+      "album": "Juice • 1981"
+    },
     {
       "time": "12:16 am",
       "artist": "Sigur Ros",
@@ -167,12 +173,6 @@
       "artist": "Daft Punk",
       "title": "Face to Face",
       "album": "Discovery • 2001"
-    },
-    {
-      "time": "10:03 pm",
-      "artist": "Bob Seger & The Silver Bullet Band",
-      "title": "We’ve Got Tonight",
-      "album": "Stranger in Town • 1979"
     }
   ]
 }
