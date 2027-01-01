@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2027-01-01T05:27:32",
+  "updatedAt": "2027-01-01T05:32:27",
   "now": {
-    "artist": "Daft Punk",
-    "title": "Digital Love",
-    "album": "Discovery • 2001",
+    "artist": "Sparks",
+    "title": "Beat the Clock",
+    "album": "No. 1 in Heaven • 1979",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:32 am",
-      "artist": "Sparks",
-      "title": "Beat the Clock"
-    },
     {
       "time": "5:37 am",
       "artist": "Johnny Cash",
@@ -26,9 +21,25 @@
       "time": "5:44 am",
       "artist": "Counting Crows",
       "title": "A Long December"
+    },
+    {
+      "time": "5:49 am",
+      "artist": "De La Soul",
+      "title": "Let, Let Me In"
+    },
+    {
+      "time": "5:52 am",
+      "artist": "Ray Charles",
+      "title": "What'd I Say, Pt. 1 & 2"
     }
   ],
   "recent": [
+    {
+      "time": "5:32 am",
+      "artist": "Sparks",
+      "title": "Beat the Clock",
+      "album": "No. 1 in Heaven • 1979"
+    },
     {
       "time": "5:27 am",
       "artist": "Daft Punk",
@@ -172,12 +183,6 @@
       "artist": "Belle and Sebastian",
       "title": "Step Into My Office, Baby",
       "album": "Dear Catastrophe Waitress • 2003"
-    },
-    {
-      "time": "3:55 am",
-      "artist": "Bobby Darin",
-      "title": "Beyond the Sea",
-      "album": "single • 1950"
     }
   ]
 }
