@@ -1,24 +1,30 @@
 {
-  "updatedAt": "2027-01-01T05:48:10",
+  "updatedAt": "2027-01-01T05:48:40",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Beirut",
+    "title": "East Harlem",
+    "album": "The Rip Tide • 2011",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "5:49 am",
-      "artist": "Beirut",
-      "title": "East Harlem"
-    },
     {
       "time": "5:53 am",
       "artist": "The Microphones",
       "title": "Something"
+    },
+    {
+      "time": "5:57 am",
+      "artist": "Courtney Barnett",
+      "title": "Mantis"
     }
   ],
   "recent": [
+    {
+      "time": "5:48 am",
+      "artist": "Beirut",
+      "title": "East Harlem",
+      "album": "The Rip Tide • 2011"
+    },
     {
       "time": "5:46 am",
       "artist": "Militarie Gun",
@@ -140,11 +146,6 @@
       "time": "4:06 am",
       "artist": "Unknown Mortal Orchestra",
       "title": "American Guilt"
-    },
-    {
-      "time": "4:03 am",
-      "artist": "Phoebe Bridgers",
-      "title": "Anything"
     }
   ]
 }
