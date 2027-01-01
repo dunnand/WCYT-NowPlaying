@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2027-01-01T14:19:46",
+  "updatedAt": "2027-01-01T14:23:23",
   "now": {
-    "artist": "The Kinks",
-    "title": "Victoria",
-    "album": "Arthur • 1969",
+    "artist": "John Denver",
+    "title": "Sunshine On My Shoulders",
+    "album": "Poems, Prayers & Promises • 1971",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "2:23 pm",
-      "artist": "John Denver",
-      "title": "Sunshine On My Shoulders"
-    },
     {
       "time": "2:28 pm",
       "artist": "The Isley Brothers",
@@ -26,9 +21,25 @@
       "time": "2:36 pm",
       "artist": "Erykah Badu",
       "title": "On & On"
+    },
+    {
+      "time": "2:40 pm",
+      "artist": "The Flamingos",
+      "title": "I Only Have Eyes for You"
+    },
+    {
+      "time": "2:43 pm",
+      "artist": "Gorillaz",
+      "title": "Feel Good Inc."
     }
   ],
   "recent": [
+    {
+      "time": "2:23 pm",
+      "artist": "John Denver",
+      "title": "Sunshine On My Shoulders",
+      "album": "Poems, Prayers & Promises • 1971"
+    },
     {
       "time": "2:19 pm",
       "artist": "The Kinks",
@@ -172,12 +183,6 @@
       "artist": "The Beatles",
       "title": "You Really Got A Hold On Me",
       "album": "With the Beatles • 1963"
-    },
-    {
-      "time": "12:45 pm",
-      "artist": "Kings of Leon",
-      "title": "The Bucket",
-      "album": "Aha Shake Heartbreak • 2004"
     }
   ]
 }
