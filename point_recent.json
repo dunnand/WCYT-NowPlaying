@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-31T21:29:34",
+  "updatedAt": "2026-12-31T21:30:05",
   "now": {
-    "artist": "Sponsor",
-    "title": "Sponsor",
-    "album": "",
-    "category": "IDS"
+    "artist": "The Smiths",
+    "title": "Still Ill",
+    "album": "The Smiths • 1984",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:30 pm",
-      "artist": "The Smiths",
-      "title": "Still Ill"
-    },
     {
       "time": "9:33 pm",
       "artist": "Naked Giants",
@@ -26,9 +21,20 @@
       "time": "9:41 pm",
       "artist": "Big Thief",
       "title": "Century"
+    },
+    {
+      "time": "9:44 pm",
+      "artist": "Lucy Dacus",
+      "title": "Ankles"
     }
   ],
   "recent": [
+    {
+      "time": "9:30 pm",
+      "artist": "The Smiths",
+      "title": "Still Ill",
+      "album": "The Smiths • 1984"
+    },
     {
       "time": "9:24 pm",
       "artist": "Father John Misty",
@@ -172,12 +178,6 @@
       "artist": "The Flaming Lips",
       "title": "God Will Control The Werewolves",
       "album": "The Teardrop Throbs • 2026"
-    },
-    {
-      "time": "7:51 pm",
-      "artist": "Star Moles",
-      "title": "Born Again",
-      "album": "Highway to Hell • 2026"
     }
   ]
 }
