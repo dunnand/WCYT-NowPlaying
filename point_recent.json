@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2027-01-01T11:33:37",
+  "updatedAt": "2027-01-01T11:33:47",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "The Flaming Lips",
+    "title": "God Will Control The Werewolves",
+    "album": "The Teardrop Throbs • 2026",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "11:34 am",
-      "artist": "The Flaming Lips",
-      "title": "God Will Control The Werewolves"
-    },
     {
       "time": "11:38 am",
       "artist": "L'Rain",
@@ -24,6 +19,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "11:33 am",
+      "artist": "The Flaming Lips",
+      "title": "God Will Control The Werewolves",
+      "album": "The Teardrop Throbs • 2026"
+    },
     {
       "time": "11:28 am",
       "artist": "Fontaines D.C.",
@@ -167,12 +168,6 @@
       "artist": "Samia",
       "title": "Bovine Excision",
       "album": "Bloodless • 2025"
-    },
-    {
-      "time": "10:02 am",
-      "artist": "Mitski",
-      "title": "Where's My Phone?",
-      "album": "Nothing's About to Happen to Me • 2026"
     }
   ]
 }
