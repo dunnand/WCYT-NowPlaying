@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2027-01-01T00:04:24",
+  "updatedAt": "2027-01-01T00:04:32",
   "now": {
-    "artist": "",
-    "title": "",
-    "album": "",
-    "category": "PRE"
+    "artist": "The Decemberists",
+    "title": "Make You Better",
+    "album": "What A Terrible World, What A Beautiful World • 2015",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:04 am",
-      "artist": "The Decemberists",
-      "title": "Make You Better"
-    },
     {
       "time": "12:09 am",
       "artist": "Beach House",
@@ -26,9 +21,20 @@
       "time": "12:17 am",
       "artist": "Tanlines",
       "title": "The Big Mess"
+    },
+    {
+      "time": "12:21 am",
+      "artist": "Lower Dens",
+      "title": "Ondine"
     }
   ],
   "recent": [
+    {
+      "time": "12:04 am",
+      "artist": "The Decemberists",
+      "title": "Make You Better",
+      "album": "What A Terrible World, What A Beautiful World • 2015"
+    },
     {
       "time": "12:00 am",
       "artist": "Father John Misty",
@@ -150,11 +156,6 @@
       "time": "9:47 pm",
       "artist": "Twisted Teens",
       "title": "Be An Angel"
-    },
-    {
-      "time": "9:44 pm",
-      "artist": "Lucy Dacus",
-      "title": "Ankles"
     }
   ]
 }
