@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2027-01-01T08:56:42",
+  "updatedAt": "2027-01-01T08:57:00",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Whitmer Thomas",
+    "title": "Green Room Blues",
+    "album": "Green Room Blues • 2026",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:57 am",
-      "artist": "Whitmer Thomas",
-      "title": "Green Room Blues"
-    },
     {
       "time": "9:01 am",
       "artist": "Waxahatchee",
@@ -26,9 +21,20 @@
       "time": "9:09 am",
       "artist": "Lucid Express",
       "title": "Faux Sweetness"
+    },
+    {
+      "time": "9:13 am",
+      "artist": "Broken Social Scene",
+      "title": "Relief"
     }
   ],
   "recent": [
+    {
+      "time": "8:57 am",
+      "artist": "Whitmer Thomas",
+      "title": "Green Room Blues",
+      "album": "Green Room Blues • 2026"
+    },
     {
       "time": "8:52 am",
       "artist": "Cheekface",
@@ -152,11 +158,6 @@
       "time": "7:16 am",
       "artist": "Alex G",
       "title": "Sarah"
-    },
-    {
-      "time": "7:14 am",
-      "artist": "Panda Bear",
-      "title": "Ends Meet (Live at Power Station)"
     }
   ]
 }
