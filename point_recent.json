@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2027-01-02T08:50:14",
+  "updatedAt": "2027-01-02T08:50:42",
   "now": {
-    "artist": "Sponsor",
-    "title": "Sponsor",
-    "album": "",
-    "category": "IDS"
+    "artist": "American Football",
+    "title": "No Feeling",
+    "album": "American Football • 2026",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:51 am",
-      "artist": "American Football",
-      "title": "No Feeling"
-    },
     {
       "time": "8:55 am",
       "artist": "Spoon",
@@ -26,9 +21,20 @@
       "time": "9:02 am",
       "artist": "Rancid",
       "title": "Ruby Soho"
+    },
+    {
+      "time": "9:05 am",
+      "artist": "Bloc Party",
+      "title": "Like Eating Glass"
     }
   ],
   "recent": [
+    {
+      "time": "8:50 am",
+      "artist": "American Football",
+      "title": "No Feeling",
+      "album": "American Football • 2026"
+    },
     {
       "time": "8:46 am",
       "artist": "PUNCHBAG",
@@ -149,11 +155,6 @@
       "time": "7:09 am",
       "artist": "Quivers",
       "title": "Bottle The Nervous"
-    },
-    {
-      "time": "7:05 am",
-      "artist": "Lucy Dacus",
-      "title": "Bullseye"
     }
   ]
 }
