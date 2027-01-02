@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2027-01-02T09:01:58",
+  "updatedAt": "2027-01-02T09:04:33",
   "now": {
-    "artist": "Rancid",
-    "title": "Ruby Soho",
-    "album": "...And Out Come the Wolves • 1995",
+    "artist": "Bloc Party",
+    "title": "Like Eating Glass",
+    "album": "Silent Alarm • 2005",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:05 am",
-      "artist": "Bloc Party",
-      "title": "Like Eating Glass"
-    },
     {
       "time": "9:09 am",
       "artist": "Joy Division",
@@ -26,9 +21,20 @@
       "time": "9:17 am",
       "artist": "Hoodoo Gurus",
       "title": "I Want You Back"
+    },
+    {
+      "time": "9:20 am",
+      "artist": "twisted teens",
+      "title": "Why Did You Miss It?"
     }
   ],
   "recent": [
+    {
+      "time": "9:04 am",
+      "artist": "Bloc Party",
+      "title": "Like Eating Glass",
+      "album": "Silent Alarm • 2005"
+    },
     {
       "time": "9:01 am",
       "artist": "Rancid",
@@ -153,11 +159,6 @@
       "time": "7:26 am",
       "artist": "At",
       "title": "Punish My Mind"
-    },
-    {
-      "time": "7:20 am",
-      "artist": "Parquet Courts",
-      "title": "One Man, No City"
     }
   ]
 }
