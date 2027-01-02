@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2027-01-02T09:23:31",
+  "updatedAt": "2027-01-02T09:23:44",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "This is Lorelei",
+    "title": "Oh No Now My",
+    "album": "Oh No Now My • 2026",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:24 am",
-      "artist": "This is Lorelei",
-      "title": "Oh No Now My"
-    },
     {
       "time": "9:27 am",
       "artist": "Dead Man's Bones",
@@ -26,9 +21,20 @@
       "time": "9:34 am",
       "artist": "Alabama Shakes",
       "title": "American Dream"
+    },
+    {
+      "time": "9:39 am",
+      "artist": "Greg Freeman",
+      "title": "Point and Shoot"
     }
   ],
   "recent": [
+    {
+      "time": "9:23 am",
+      "artist": "This is Lorelei",
+      "title": "Oh No Now My",
+      "album": "Oh No Now My • 2026"
+    },
     {
       "time": "9:09 am",
       "artist": "Joy Division",
@@ -148,11 +154,6 @@
       "time": "7:44 am",
       "artist": "Hovvdy",
       "title": "Blast"
-    },
-    {
-      "time": "7:40 am",
-      "artist": "Savages",
-      "title": "She Will"
     }
   ]
 }
