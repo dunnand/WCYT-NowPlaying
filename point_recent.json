@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2027-01-01T23:15:44",
+  "updatedAt": "2027-01-01T23:16:00",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Modest Mouse",
+    "title": "Life's a Dream",
+    "album": "An Eraser and a Maze • 2026",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "11:16 pm",
-      "artist": "Modest Mouse",
-      "title": "Life's a Dream"
-    },
     {
       "time": "11:21 pm",
       "artist": "Sharon Van Etten",
@@ -24,6 +19,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "11:16 pm",
+      "artist": "Modest Mouse",
+      "title": "Life's a Dream",
+      "album": "An Eraser and a Maze • 2026"
+    },
     {
       "time": "11:12 pm",
       "artist": "Amyl and the Sniffers",
@@ -167,12 +168,6 @@
       "artist": "Belle & Sebastian",
       "title": "Colette and the Mystery Girl (Feat. Lisa Helps the Blind)",
       "album": "If You're Feeling Sinister • 2026"
-    },
-    {
-      "time": "9:39 pm",
-      "artist": "MJ Lenderman",
-      "title": "You Don't Know The Shape I'm In",
-      "album": "Manning Fireworks • 2024"
     }
   ]
 }
