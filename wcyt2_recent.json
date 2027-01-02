@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2027-01-02T00:42:40",
+  "updatedAt": "2027-01-02T00:46:22",
   "now": {
-    "artist": "The Cars",
-    "title": "Just What I Needed",
-    "album": "The Cars • 1978",
+    "artist": "Bob Dylan",
+    "title": "With God on Our Side",
+    "album": "With God on Our Side • 1964",
     "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "12:46 am",
-      "artist": "Bob Dylan",
-      "title": "With God on Our Side"
-    },
     {
       "time": "12:53 am",
       "artist": "Jim Croce",
@@ -34,6 +29,12 @@
     }
   ],
   "recent": [
+    {
+      "time": "12:46 am",
+      "artist": "Bob Dylan",
+      "title": "With God on Our Side",
+      "album": "With God on Our Side • 1964"
+    },
     {
       "time": "12:42 am",
       "artist": "The Cars",
@@ -177,12 +178,6 @@
       "artist": "The Who",
       "title": "Armenia City in the Sky",
       "album": "The Who Sell Out • 1967"
-    },
-    {
-      "time": "10:27 pm",
-      "artist": "Oasis",
-      "title": "Stop Crying Your Heart Out",
-      "album": "Heathen Chemistry • 2002"
     }
   ]
 }
