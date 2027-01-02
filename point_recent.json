@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2027-01-02T09:08:52",
+  "updatedAt": "2027-01-02T09:09:04",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Joy Division",
+    "title": "Disorder",
+    "album": "Unknown Pleasures • 1979",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "9:09 am",
-      "artist": "Joy Division",
-      "title": "Disorder"
-    },
     {
       "time": "9:12 am",
       "artist": "The Flaming Lips",
@@ -26,9 +21,20 @@
       "time": "9:20 am",
       "artist": "twisted teens",
       "title": "Why Did You Miss It?"
+    },
+    {
+      "time": "9:24 am",
+      "artist": "This is Lorelei",
+      "title": "Oh No Now My"
     }
   ],
   "recent": [
+    {
+      "time": "9:09 am",
+      "artist": "Joy Division",
+      "title": "Disorder",
+      "album": "Unknown Pleasures • 1979"
+    },
     {
       "time": "9:04 am",
       "artist": "Bloc Party",
@@ -154,11 +160,6 @@
       "time": "7:29 am",
       "artist": "DIIV",
       "title": "Dare Me"
-    },
-    {
-      "time": "7:26 am",
-      "artist": "At",
-      "title": "Punish My Mind"
     }
   ]
 }
