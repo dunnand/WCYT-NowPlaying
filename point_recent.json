@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2027-01-02T08:19:31",
+  "updatedAt": "2027-01-02T08:19:42",
   "now": {
-    "artist": "Liners",
-    "title": "Liner",
-    "album": "",
-    "category": "IDS"
+    "artist": "Freak Slug",
+    "title": "If I Could",
+    "album": "Amulet • 2026",
+    "category": "AUDIO"
   },
   "comingUp": [
-    {
-      "time": "8:20 am",
-      "artist": "Freak Slug",
-      "title": "If I Could"
-    },
     {
       "time": "8:23 am",
       "artist": "Phoebe Bridgers",
@@ -26,9 +21,20 @@
       "time": "8:30 am",
       "artist": "Kurt Vile",
       "title": "99 BPM"
+    },
+    {
+      "time": "8:35 am",
+      "artist": "Turnstile",
+      "title": "MYSTERY"
     }
   ],
   "recent": [
+    {
+      "time": "8:19 am",
+      "artist": "Freak Slug",
+      "title": "If I Could",
+      "album": "Amulet • 2026"
+    },
     {
       "time": "8:15 am",
       "artist": "Wild Pink",
@@ -161,11 +167,6 @@
       "time": "6:37 am",
       "artist": "Father John Misty",
       "title": "The Payoff"
-    },
-    {
-      "time": "6:33 am",
-      "artist": "Thom Yorke",
-      "title": "The Clock"
     }
   ]
 }
